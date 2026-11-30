@@ -32,7 +32,7 @@ A room's messages are kept for a set number of days after each one is sent, 10 b
 
 ## When the connection drops
 
-Chats you've opened stay readable, and new messages wait with **Waiting to send** until you're back.
+Messages you write wait on this device until you're back. Everything else needs a connection.
 
 ## Next steps
 

@@ -4,7 +4,7 @@ title: How AChat works
 description: The two identities in AChat — an account and an anonymous display name — which chat types exist, where messages live, and how long each kind is kept.
 keywords: [how AChat works, anonymous vs account chat, chat retention, on-device search, offline messages]
 last_update:
-  date: 2026-11-27
+  date: 2026-11-30
   author: AChat team
 ---
 
@@ -25,7 +25,7 @@ last_update:
 ## Where messages live
 
 - **On AChat's servers:** every chat's messages, so each device can fetch them. End-to-end encrypted messages are stored in a form the servers and AChat's administrators can't read.
-- **On your devices:** chats and files you've opened, so they load fast and open offline, plus an outbox of messages waiting to send. Search runs here, over what the device holds.
+- **On your devices:** chats and files you've opened, so they load faster when connected, plus an outbox of messages waiting to send. Search runs here, over what the device holds.
 - **Your keys:** on your linked devices, and restorable with your recovery key. AChat doesn't keep a copy.
 
 ## How long things last

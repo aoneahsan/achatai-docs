@@ -4,7 +4,7 @@
 
 | Context | Value |
 |---|---|
-| Repository | Public `aoneahsan/achatai-docs` · `main` (live rebuild docs) · `rebuild-release` (retained branch at the same commit) · remote `origin` |
+| Repository | Public `aoneahsan/achatai-docs` · `main` (live rebuild docs) · `rebuild-release` (retained branch at the same commit) · remote `o` |
 | Product source | The app at `../achat` (the rebuild, live since the W9 cutover) |
 | Stack | Docusaurus 3.10.2 · TypeScript 6 · Node 20+ · Yarn 4.18.1 (`yarn.lock`) |
 | Last optimized | 2026-10-31 |
@@ -43,6 +43,7 @@ personal chats, groups, communities, status and anonymous rooms, on the web and 
 | `blog/` | Posts by the AChat team, one `.md` each (front matter: `slug`, `title`, `description`, `authors: [team]`, `image`, `date`; `{/* truncate */}` after the opening line), each image in `static/img/social/`. Empty, the blog stays off; the first post turns on the blog, its RSS/Atom feeds, its sitemap entries, its place in `/feed`, `/feed.xml` and `/sitemap`, and the Blog links (`src/data/blog.ts`) |
 | `docs/tracking/achatai-docs-content-tracker.json` | Content state; read only the relevant entry |
 | `docs/MANUAL-TASKS.md` | Owner-only setup |
+| `docs/REPORTED-ISSUES.md` and `docs/RESOLVED-ISSUES.md` | Open and resolved project issues |
 
 The canonical host is defined by `static/CNAME` and `docusaurus.config.ts`; Docusaurus emits `sitemap.xml`.
 The sibling app proves the Android/Play identifier is `com.aoneahsan.achat`.

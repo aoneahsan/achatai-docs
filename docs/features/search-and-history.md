@@ -1,14 +1,14 @@
 ---
 sidebar_position: 12
-title: Search & offline history
-description: AChat search runs on your device over the messages it holds. Chats you've opened stay readable offline, and messages you write offline wait in an outbox.
+title: Search & message outbox
+description: AChat search runs on your device over the messages it holds. Messages you write offline wait in an outbox until the connection returns.
 keywords: [on-device search, search chats, offline chat, message outbox, AChat search]
 last_update:
-  date: 2026-10-01
+  date: 2026-11-30
   author: AChat team
 ---
 
-# Search & offline history
+# Search & message outbox
 
 **Search runs on your device, over the messages it holds, so your search terms stay there.**
 
@@ -19,9 +19,9 @@ last_update:
 - Search covers up to a set number of chats, pinned first, then your most recent, and a set number of the newest messages in each. AChat's admins set both numbers, and the search page tells you how many chats it covers.
 - **Ctrl+K** (or **⌘K**) finds a chat or a page.
 
-## Offline
+## When the connection drops
 
-- Chats and files you've opened are kept on the device, so they load faster and can open offline.
+- Messages you write wait on this device until you're back. Everything else needs a connection.
 - Messages you write offline wait in the **Outbox** with **Waiting to send**, then send in order when a connection returns. A message says **Sent** only once it has arrived.
 - If some messages can't send, you can retry them or discard any you no longer need.
 - A chat with device and location history on needs a connection to open.
