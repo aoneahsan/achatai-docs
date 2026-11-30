@@ -49,8 +49,13 @@ AChat n'affiche pas de publicités de régies et ne vend pas tes données person
 | Statuts | 24 heures |
 | Historique de localisation | Jusqu'à ce que la discussion soit supprimée définitivement de la Corbeille ou expire |
 | Ton profil et ton nom d'utilisateur | Jusqu'à ce que tu supprimes ton compte |
-| Enregistrements d'écran | 30 jours, sauf un petit échantillon que Microsoft garde jusqu'à 9 mois. Les cartes de chaleur et les enregistrements que l'équipe met en favoris sont gardés 9 mois |
-| Messages de contact, signalements, traces de paiement, rapports d'erreur et statistiques, sauvegardes | Une durée fixée, indiquée sur la page de confidentialité |
+| Enregistrements, clics et cartes de chaleur Microsoft Clarity | Clarity conserve normalement la lecture des sessions pendant 30 jours. Microsoft peut conserver certains enregistrements, données de clics et cartes de chaleur jusqu’à neuf mois. Ces durées sont propres à Clarity, distinctes des 90 jours des données d’AChat. |
+| Messages envoyés via le formulaire de contact | Supprimés 90 jours après leur réception par AChat. |
+| Données de diagnostic et d’utilisation contrôlées par AChat | Supprimées 90 jours après leur enregistrement. Les autres fournisseurs conservent leurs propres données selon les durées qu’ils indiquent. |
+| Signalements que tu envoies | Conservés tant que le signalement est ouvert, puis supprimés 90 jours après sa résolution. |
+| Données de paiement (référence, montant et date) | Conservées tant que le paiement ou l’abonnement est actif, puis supprimées 90 jours après sa fin. |
+| Journal des actions de l’équipe AChat | Supprimé 90 jours après l’action. |
+| Sauvegardes distinctes d’AChat | AChat n’utilise actuellement aucun système de sauvegarde distinct. |
 | Discussions enregistrées sur un appareil | Jusqu'à ce que tu t'y déconnectes ou que tu libères de l'espace |
 | Un export que tu télécharges | Tant que tu gardes le fichier |
 

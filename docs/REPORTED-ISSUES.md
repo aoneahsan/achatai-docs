@@ -12,4 +12,4 @@
 
 **Workaround:** The app-host detail pages are live and linked from the docs list.
 
-**Expected fix:** Add docs-specific, translated detail pages for every eligible product, each with a distinct documented angle, self-canonical prerendered HTML, structured data and sitemap entries. Route docs Details actions to those pages. The Story content-map row and exact 22-page English source draft were approved on 2026-11-30. The staged click dummy awaits design approval; translations, implementation and live proof remain.
+**Expected fix:** Add docs-specific, translated detail pages for every eligible product, each with a distinct documented angle, self-canonical prerendered HTML, structured data and sitemap entries. Route docs Details actions to those pages. The Story content-map row, 22-page English source draft and staged click dummy were approved on 2026-11-30. All 22 routes and eleven language catalogues are implemented locally; controlled-browser render, deployment and live proof remain before closure.

@@ -49,8 +49,13 @@ AChat doesn't show ads from ad networks and doesn't sell your personal data. It 
 | Status updates | 24 hours |
 | Location history | Until the chat is permanently deleted from Trash or expires |
 | Your profile and username | Until you delete your account |
-| Screen recordings | 30 days, except a small sample Microsoft keeps for up to 9 months. Heatmaps and recordings the team marks as favourites are kept for 9 months |
-| Contact messages, reports, payment records, error reports and analytics, backups | A set time, shown on the privacy page |
+| Microsoft Clarity recordings, clicks and heatmaps | Clarity normally keeps session playback for 30 days. Microsoft may keep selected recordings, click data and heatmaps for up to nine months. These are Clarity's periods, separate from AChat's 90-day records. |
+| Messages sent through the contact form | Deleted 90 days after AChat receives them. |
+| Diagnostic and usage records AChat controls | Deleted 90 days after they are recorded. Other providers keep their own records under their stated periods. |
+| Reports you send | Kept while the report is open, then deleted 90 days after it is resolved. |
+| Payment records (reference, amount and date) | Kept while the payment or paid plan is active, then deleted 90 days after it ends. |
+| AChat team action log | Deleted 90 days after the action. |
+| Separate AChat backups | AChat does not currently run a separate backup system. |
 | Chats saved on a device | Until you sign out or free up space there |
 | An export you download | As long as you keep the file |
 

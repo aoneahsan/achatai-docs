@@ -1,0 +1,420 @@
+{
+  "callvault": {
+    "title": "CallVault，留住你在电话里说过的话",
+    "intro": "AChat 还没有通话功能，所以你的一些对话仍在电话里进行，而 CallVault 会在 Android 上通过手机提供的音频来源录下这些通话，并把它们存进一个可以搜索的资料库。",
+    "bridge": "为通话里谈的事准备：CallVault 在 Android 上录下通话，并让它们可以搜索。",
+    "qa": [
+      {
+        "question": "录音之后能做什么？",
+        "answer": "回放、搜索、添加备注或导出。"
+      },
+      {
+        "question": "录音存在哪里？",
+        "answer": "在手机上。只有你开启 CallVault 的私有云备份，录音才会离开手机。"
+      },
+      {
+        "question": "每台手机都能用吗？",
+        "answer": "取决于手机。CallVault 通过每台 Android 手机提供的音频来源录音。"
+      }
+    ]
+  },
+  "capacitor-auth-manager": {
+    "title": "Capacitor Auth Manager，AChat 使用的登录包",
+    "intro": "你用 Google 登录 AChat 时，这一步就由 Capacitor Auth Manager 处理。它是一个 npm 包，让 Capacitor 应用只需调用一次 Google 登录，就能在网页、Android 和 iOS 上表现一致。",
+    "bridge": "AChat 的 Google 登录背后用的就是这个包，适合任何在做 Capacitor 应用的人。",
+    "qa": [
+      {
+        "question": "它是给谁用的？",
+        "answer": "开发 Capacitor 应用、想要 Google 登录又不想逐个平台去接的人。"
+      },
+      {
+        "question": "需要 Firebase 吗？",
+        "answer": "不需要。"
+      },
+      {
+        "question": "支持哪些登录方式？",
+        "answer": "第 3 版只支持 Google。"
+      }
+    ]
+  },
+  "clearhire": {
+    "title": "ClearHire，为别人分享给你的那个职位",
+    "intro": "招聘信息总在群组和社区里被转来转去，遇到合适的，ClearHire 就是你写回复简历的地方，从一份结构化的个人资料开始。它是一款适配 ATS 的简历生成器。",
+    "bridge": "在群里看到招聘信息？ClearHire 帮你发出一份 ATS 能读懂的简历。",
+    "qa": [
+      {
+        "question": "这里的“适配 ATS”是什么意思？",
+        "answer": "很多雇主会先用招聘追踪软件筛简历。ClearHire 按这种筛选来生成简历，并能在你投递前检查。"
+      },
+      {
+        "question": "里面还有什么？",
+        "answer": "50 多个求职工具，从写要点到 ATS 检查。"
+      },
+      {
+        "question": "什么是已验证的工作经历流程？",
+        "answer": "确认你资料中工作经历的方法，能增加可信度。"
+      }
+    ]
+  },
+  "eatthis": {
+    "title": "Eat This，回答“我们吃什么？”",
+    "intro": "这是每晚都会刷屏家庭群的问题。Eat This 换个方向来回答：按你想多补充的营养、按你现在的感受，或者按一天中的时间去找食物，它会告诉你什么合适。",
+    "bridge": "为“吃什么好？”的聊天准备：Eat This 按营养、心情或时段帮你找吃的。",
+    "qa": [
+      {
+        "question": "一份能提供多少？",
+        "answer": "Eat This 会显示一份食物提供多少某种营养，方便你选择前先比较。"
+      },
+      {
+        "question": "手头紧的时候有帮助吗？",
+        "answer": "能。它会指出便宜的选择。"
+      },
+      {
+        "question": "这是医疗建议吗？",
+        "answer": "不是。遇到该问医生的问题，它会告诉你。"
+      }
+    ]
+  },
+  "empora": {
+    "title": "Empora，让 WooCommerce 店铺少装几个插件",
+    "intro": "如果你在网上卖东西、整天在聊天里回复顾客，你的店铺大概跑在一堆各管一件事的插件上。Empora 把 WooCommerce 店铺模块装进同一个 WordPress 插件里。",
+    "bridge": "在经营 WooCommerce 店铺？Empora 把你需要的商店模块装进一个插件。",
+    "qa": [
+      {
+        "question": "每个模块都得用吗？",
+        "answer": "不用。你自己选择开启哪些模块。"
+      },
+      {
+        "question": "许可证在哪里管理？",
+        "answer": "在 Empora 的网页后台里，可选的店铺连接也在那里处理。"
+      },
+      {
+        "question": "适合哪些店铺？",
+        "answer": "运行 WooCommerce 的 WordPress 店铺。"
+      }
+    ]
+  },
+  "habitforge": {
+    "title": "HabitForge，和朋友一起坚持的习惯",
+    "intro": "有些群就是为了互相督促而存在的。晨走、连续阅读、一起学的一门语言：HabitForge 把这种坚持变成一根看得见的绳子，每次打卡都更粗，停下的地方会磨损。",
+    "bridge": "和朋友一起的习惯挑战，排行榜随时可以退出。",
+    "qa": [
+      {
+        "question": "能和朋友一起吗？",
+        "answer": "可以：好友、挑战和排行榜。你随时可以退出排行榜。"
+      },
+      {
+        "question": "绳子显示的是什么？",
+        "answer": "每次打卡都会让它更粗，中断的地方会显出磨损。"
+      },
+      {
+        "question": "在哪里运行？",
+        "answer": "网页和 Android，一个账户通用。"
+      }
+    ]
+  },
+  "labflow": {
+    "title": "LabFlow，用一个系统运转诊断实验室",
+    "intro": "化验结果不该以别人转发的照片来传递。LabFlow 是诊断实验室从病人到来到报告发出全程使用的软件，每个样本和它的结果都放在同一个地方，所以报告出自实验室本身，而不是一张截图。",
+    "bridge": "直接来自化验室的检验报告，发出前都经过核对。",
+    "qa": [
+      {
+        "question": "报告什么时候才算最终版？",
+        "answer": "只有在有人发布之后。每个结果先是草稿，发布前要经过核对。"
+      },
+      {
+        "question": "实验室还需要别的软件吗？",
+        "answer": "需要得更少。计费、库存和质控也都在 LabFlow 里。"
+      },
+      {
+        "question": "在哪里运行？",
+        "answer": "网页和 Android。"
+      }
+    ]
+  },
+  "lifewell": {
+    "title": "LifeWell，收好你总发给自己的健康记录",
+    "intro": "很多人留着一个和自己的聊天，只为记下一次血压读数或漏吃的一片药。LifeWell 给这些记录一个正式的家，把体征、喝水、用药、睡眠和营养放进一个应用。按你自己的方式记录健康。",
+    "bridge": "别再给自己发健康备忘了：LifeWell 把体征、用药和睡眠放在一处。",
+    "qa": [
+      {
+        "question": "它还能记录什么？",
+        "answer": "月经、生育力和宝宝的成长节点。"
+      },
+      {
+        "question": "电脑和手机都能用吗？",
+        "answer": "可以。它能在网页和 Android 上使用，并在设备间同步。"
+      },
+      {
+        "question": "这些记录应该放在哪里？",
+        "answer": "放在 LifeWell 中，让日期和测量值保存在一起，而不是淹没在给自己的聊天里。"
+      }
+    ]
+  },
+  "linux-cleanup": {
+    "title": "linux-cleanup，每次运行都留一张清单",
+    "intro": "清理工具通常只告诉你腾出了多少空间。linux-cleanup 会预览它能删除的缓存路径，每次真正运行前先试运行，结束后留下一张清单，让你看清什么留下了、什么删掉了。",
+    "bridge": "要清理 Linux 机器？linux-cleanup 先做一次试运行，完成后给你一份清单。",
+    "qa": [
+      {
+        "question": "删除前能先看看吗？",
+        "answer": "可以。先预览路径、查看限制，再进行一次试运行。扫描和试运行都不会删除任何东西。"
+      },
+      {
+        "question": "怎么获取？",
+        "answer": "作为 x86_64 Linux 桌面应用，打包为 AppImage 或 .deb；或者用 npx 运行 MIT 许可的命令行版本。"
+      },
+      {
+        "question": "为什么要保留操作记录？",
+        "answer": "它列出工具处理过的路径，便于你对照预演结果检查。"
+      }
+    ]
+  },
+  "macleanup": {
+    "title": "macleanup，不碰你个人文件夹的 Mac 清理",
+    "intro": "别人在聊天里发给你的文件，最后都落进你自己的文件夹。macleanup 是默认安全的 macOS 清理和维护工具，不管你让它清理哪一类，它都毫无例外地不碰个人文件夹。",
+    "bridge": "清理 Mac，不用担心别人发给你的文件：macleanup 从不碰个人文件夹。",
+    "qa": [
+      {
+        "question": "它会意外删掉东西吗？",
+        "answer": "不会。删除任何东西前，它都会真正试运行一次。"
+      },
+      {
+        "question": "它清理什么？",
+        "answer": "和它的 Linux、Windows 版本相同的分类，用于 macOS。"
+      },
+      {
+        "question": "在哪里获取？",
+        "answer": "在 GitHub 上。"
+      }
+    ]
+  },
+  "native-update": {
+    "title": "Native Update，AChat 的修复如何送到你的手机",
+    "intro": "我们修好 AChat 的某个问题后，Android 应用往往在你下次打开时就已经修好了，不用等 Google Play 上的新版本。Native Update 用实时的空中包更新，让 Capacitor 应用做到这一点。",
+    "bridge": "AChat 的 Android 应用能在 Play 版本之间收到修复，靠的就是它。",
+    "qa": [
+      {
+        "question": "它会取代 Play 商店吗？",
+        "answer": "不会。需要完整版本更新时，它会在应用内显示商店自己的更新和评分提示。"
+      },
+      {
+        "question": "服务器由谁运行？",
+        "answer": "可以自己运行。它的后端是开源的，可以自行托管。"
+      },
+      {
+        "question": "使用 AChat 的人会看到什么？",
+        "answer": "应用会显示当前构建版本，并在发布记录要求更新时提示更新。"
+      }
+    ]
+  },
+  "netcage": {
+    "title": "NetCage，一个应用离线，聊天照常",
+    "intro": "有时某个应用狂吃流量，而你只想让消息照常进来。NetCage 可以只给你选中的那一个 Android 应用断开 Wi-Fi 和移动网络，手机的其他部分，包括你的聊天，都保持在线。",
+    "bridge": "只让一个 Android 应用断开移动数据，你的聊天和其他一切照常联网。",
+    "qa": [
+      {
+        "question": "能只屏蔽移动数据吗？",
+        "answer": "可以。规则可以只针对 Wi-Fi、移动数据，或两者都针对。"
+      },
+      {
+        "question": "能按计划运行吗？",
+        "answer": "配置方案把应用分组，并在你选择的日期和时间应用规则。"
+      },
+      {
+        "question": "这条规则会改变 AChat 吗？",
+        "answer": "只有在你选择限制 AChat 时才会。NetCage 一次控制一个选定的 Android 应用。"
+      }
+    ]
+  },
+  "pregnancypal": {
+    "title": "PregnancyPal，一周又一周，一次产检到下一次",
+    "intro": "两次产检之间有太多要记：周二感觉怎样、这周有什么变化、本想问医生什么。PregnancyPal 是陪你度过每一周的安静伙伴，所有这些都有地方记下来。",
+    "bridge": "一个安静的地方，按周记录症状、心情和下一次产检。",
+    "qa": [
+      {
+        "question": "可以记录什么？",
+        "answer": "体征、症状、情绪和预约。"
+      },
+      {
+        "question": "每周显示什么？",
+        "answer": "逐周跟踪，包括营养和运动。"
+      },
+      {
+        "question": "医生能看到吗？",
+        "answer": "你可以导出一份方便医生阅读的 PDF。"
+      }
+    ]
+  },
+  "rentparty": {
+    "title": "Rent Party，大家在哪儿都能加入的游戏之夜",
+    "intro": "Rent Party 是一款可以中途停下、之后再继续的地产买卖交易桌游。朋友分散在几个城市，就给他们开一个在线房间；大家都在同一张沙发上，就传着一部手机玩。",
+    "bridge": "朋友聚会的游戏之夜：在线开一个 Rent Party 房间，或者大家传着一部手机玩。",
+    "qa": [
+      {
+        "question": "今晚没人有空？",
+        "answer": "那就和电脑角色一起玩。"
+      },
+      {
+        "question": "钱由谁来管？",
+        "answer": "游戏自己管。玩到一半停下，大家回来时你的地产还是你的。"
+      },
+      {
+        "question": "哪个应用负责游戏？",
+        "answer": "RentParty 管理房间和回合；朋友可以在 AChat 中分享邀请。"
+      }
+    ]
+  },
+  "smsapp": {
+    "title": "SMS App，联系只能发短信找到的人",
+    "intro": "不是每个你要联系的人都用聊天应用。SMS App 从你自己的 Android 设备大量发送短信，所以给整份名单的提醒是从你的 SIM 卡发出，而不是从一个你素不相识的服务。",
+    "bridge": "给不用任何聊天应用的人：SMS App 用你自己的 Android 手机发短信。",
+    "qa": [
+      {
+        "question": "能发给一份名单吗？",
+        "answer": "可以：单条、批量和定时消息。"
+      },
+      {
+        "question": "一个团队能分担发送吗？",
+        "answer": "它管理设备注册和一组志愿者。"
+      },
+      {
+        "question": "它注重隐私吗？",
+        "answer": "它是 Android 原生应用，以隐私为先。"
+      }
+    ]
+  },
+  "strata-storage": {
+    "title": "Strata Storage，AChat 保存你设置的地方",
+    "intro": "你在 AChat 里选的主题、字号和语言都通过 Strata Storage 保存。它是一个 npm 包，在 localStorage、IndexedDB、cookie 和原生存储之上提供同一套存储 API，开发者在哪儿都写同样的调用。",
+    "bridge": "让 AChat 的设置保存在你每台设备上的存储层。",
+    "qa": [
+      {
+        "question": "手机上的敏感数据怎么办？",
+        "answer": "在原生端，它使用 Keychain 和 Keystore。"
+      },
+      {
+        "question": "它会引入其他包吗？",
+        "answer": "不会。它零依赖，在网页、iOS 和 Android 上都能用。"
+      },
+      {
+        "question": "这是聊天备份吗？",
+        "answer": "不是。Strata Storage 保存受支持的设备端状态，不能从服务器恢复聊天记录。"
+      }
+    ]
+  },
+  "tilawah": {
+    "title": "Tilawah，有老师在听的诵读",
+    "intro": "有些东西很难靠一条语音学会。在 Tilawah 上，老师会在一对一的直播课里听你诵读并纠正你；课与课之间还有 Tajweed 和 Tafseer 的录播课程。",
+    "bridge": "向老师诵读《古兰经》，老师实时聆听并纠正你。",
+    "qa": [
+      {
+        "question": "能按自己的节奏学吗？",
+        "answer": "可以。录播课程没有时间表，Tilawah 会记住你学到了哪里。"
+      },
+      {
+        "question": "直播课在什么时候？",
+        "answer": "在适合你的时间，按你所在的时区显示。"
+      },
+      {
+        "question": "AChat 聊天能纠正诵读吗？",
+        "answer": "不能。Tilawah 提供文字聊天无法替代的一对一实时聆听和回应。"
+      }
+    ]
+  },
+  "trizlink": {
+    "title": "Trizlink，你在聊天里分享的链接",
+    "intro": "聊天里的长链接看起来像噪音。Trizlink 生成带品牌的短链接，后缀由你自己选，还会显示每个链接被打开了多少次，在你把同一个链接发到好几个群时很有用。",
+    "bridge": "把链接贴进聊天前先缩短它，还能看到有多少人打开了。",
+    "qa": [
+      {
+        "question": "能用自己的域名吗？",
+        "answer": "可以，短链接和主页链接页都行。"
+      },
+      {
+        "question": "主页链接页是什么？",
+        "answer": "一个放下你所有链接的页面。"
+      },
+      {
+        "question": "还有别的吗？",
+        "answer": "50 多个内置小工具。"
+      }
+    ]
+  },
+  "video-controls-plus": {
+    "title": "Video Controls Plus，截下你想发的那一帧",
+    "intro": "“2:14 那里发生了什么？”用那一帧画面来回答最省事。Video Controls Plus 可以逐帧浏览任何 HTML5 视频并截图，所以你发回去的正是对方问的那张画面。",
+    "bridge": "把视频停在准确的那一帧，截图后连同回复一起发出。",
+    "qa": [
+      {
+        "question": "能放慢吗？",
+        "answer": "从 0.1× 到 16×，还能对某一段做 A–B 循环。"
+      },
+      {
+        "question": "能记笔记吗？",
+        "answer": "带时间戳的笔记，以及 40 多个快捷键。"
+      },
+      {
+        "question": "声音太小怎么办？",
+        "answer": "最多放大到 400%。"
+      }
+    ]
+  },
+  "waylock": {
+    "title": "Waylock，守住你承诺的停靠点的路线",
+    "intro": "顾客发消息问你几点到时，路线最好和你说的一致，这正是 Waylock 的用处：一个叠在 Google 地图上的路线规划层，面向 Android 上的司机和快递员。",
+    "bridge": "答应过客户第一个到？Waylock 在路线重排时把那一站固定住。",
+    "qa": [
+      {
+        "question": "能让某些停靠点保持顺序吗？",
+        "answer": "可以。把你选的停靠点固定住，Waylock 会围绕它们安排其余路线。"
+      },
+      {
+        "question": "走错路了怎么办？",
+        "answer": "你选的路线会留在屏幕上，旁边可以选择回到原路线或换一条新的。"
+      },
+      {
+        "question": "旅程在哪里进行？",
+        "answer": "在手机上的 Waylock 中。AChat 可以讨论计划，但路线保存在移动应用里。"
+      }
+    ]
+  },
+  "windowsweep": {
+    "title": "windowsweep，全程离线的 Windows 清理",
+    "intro": "windowsweep 清理 Windows 电脑时完全不联网，而且碰任何路径之前都会先说出它的名字。什么都不会离开这台电脑。",
+    "bridge": "不用联网就能清理 Windows 电脑，每个路径都先给你看。",
+    "qa": [
+      {
+        "question": "删什么由你决定吗？",
+        "answer": "是的。个人文件要在一次真正的试运行之后逐行选择。"
+      },
+      {
+        "question": "覆盖多少内容？",
+        "answer": "30 个类别。"
+      },
+      {
+        "question": "需要安装吗？",
+        "answer": "不用。用 npx 运行，或使用 Windows 桌面应用。"
+      }
+    ]
+  },
+  "ztools": {
+    "title": "ZTools，为你正要粘贴的那段内容",
+    "intro": "把原始 JSON 或编码字符串直接贴进聊天，大家只能眯着眼看。ZTools 把格式化、转换、编码和生成工具都放在一键之内，而且一切都在你的浏览器里运行，你贴的内容不会被上传。",
+    "bridge": "把 JSON 片段整理好或把字符串解码后再贴进聊天，什么都不上传。",
+    "qa": [
+      {
+        "question": "能离线用吗？",
+        "answer": "可以。"
+      },
+      {
+        "question": "在哪里能用？",
+        "answer": "网页、Android 和 Chrome 里都能用。"
+      },
+      {
+        "question": "AChat 会执行转换吗？",
+        "answer": "不会。ZTools 在自己的页面完成转换；是否分享结果由你决定。"
+      }
+    ]
+  }
+}

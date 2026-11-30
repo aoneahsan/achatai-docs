@@ -1,16 +1,15 @@
-import useLocale from '@site/src/components/Ecosystem/use-locale';
 import React from 'react';
 import Layout from '@theme/Layout';
+import Link from '@docusaurus/Link';
 import { useHistory, useLocation } from '@docusaurus/router';
 import roster from '../data/ecosystem.json';
 import { relFor } from '../data/link-policy';
-import { PRODUCTS, detailUrl, useW, type Words } from '../components/Ecosystem/data';
+import { PRODUCTS, useW, type Words } from '../components/Ecosystem/data';
 import styles from './ecosystem.module.css';
 
 /*
  * /ecosystem on the docs site (approved dummy ecosystem.html, OD-31): every other Zaions product as a grid (default),
- * list or table, held in `?view=`. "Details" opens the product's page on the AChat app, written from AChat's angle;
- * the docs do not repeat those 22 pages.
+ * list or table, held in `?view=`. "Details" opens the docs' own product page.
  */
 
 const VIEWS = ['grid', 'list', 'table'] as const;
@@ -36,7 +35,6 @@ function where(id: string, url: string, w: Words): string {
 
 export default function Ecosystem(): React.ReactElement {
   const w = useW();
-  const { locale } = useLocale();
   const { search, pathname } = useLocation();
   const history = useHistory();
   const asked = new URLSearchParams(search).get('view');
@@ -77,9 +75,9 @@ export default function Ecosystem(): React.ReactElement {
                         {w('eco.visit', { name: p.name })}
                       </a>{' '}
                       ·{' '}
-                      <a href={detailUrl(p.id, locale)} target="_blank" rel={relFor(detailUrl(p.id, locale))}>
+                      <Link to={`/ecosystem/${p.id}`}>
                         {w('eco.details')}
-                      </a>
+                      </Link>
                     </td>
                   </tr>
                 ))}
@@ -100,9 +98,9 @@ export default function Ecosystem(): React.ReactElement {
                   <a className="button button--primary" href={p.url} target="_blank" rel={relFor(p.url)}>
                     {w('eco.visit', { name: p.name })}
                   </a>
-                  <a className="button button--secondary" href={detailUrl(p.id, locale)} target="_blank" rel={relFor(detailUrl(p.id, locale))}>
+                  <Link className="button button--secondary" to={`/ecosystem/${p.id}`}>
                     {w('eco.details')}
-                  </a>
+                  </Link>
                 </div>
               </li>
             ))}

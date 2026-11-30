@@ -9,6 +9,7 @@ import type { DirectoryGroup, DirectoryPage } from '../plugins/docs-directory';
 import styles from './sitemap.module.css';
 import { BLOG_DESCRIPTION, BLOG_PATH, BLOG_TITLE } from '@site/src/data/blog';
 import { platformHref } from '@site/src/data/platforms';
+import { PRODUCTS, useW } from '../components/Ecosystem/data';
 
 /**
  * The readable /sitemap page: every docs page as a card, grouped as the sidebar groups them (src/plugins/docs-directory.ts),
@@ -65,13 +66,14 @@ function Card({ page }: { page: DirectoryPage }): ReactNode {
 }
 
 export default function SitemapPage(): ReactNode {
+  const w = useW();
   const docGroups = usePluginData('docs-directory') as DirectoryGroup[];
   const feed = usePluginData('changelog-feed') as FeedData;
   const withPosts = feed.posts.length > 0;
   // Once the blog has posts, they follow the docs as their own group, led by the blog's own page.
   const groups = useMemo<DirectoryGroup[]>(
-    () =>
-      withPosts
+    () => [
+      ...(withPosts
         ? [
             ...docGroups,
             {
@@ -82,8 +84,17 @@ export default function SitemapPage(): ReactNode {
               ],
             },
           ]
-        : docGroups,
-    [docGroups, feed.posts, withPosts]
+        : docGroups),
+      {
+        label: w('eco.h1'),
+        pages: PRODUCTS.map((product) => ({
+          title: product.name,
+          description: w(`eco.p.${product.id}.card`),
+          path: `/ecosystem/${product.id}`,
+        })),
+      },
+    ],
+    [docGroups, feed.posts, withPosts, w]
   );
   const location = useLocation();
   const history = useHistory();

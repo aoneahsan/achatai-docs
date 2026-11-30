@@ -1,0 +1,420 @@
+{
+  "callvault": {
+    "title": "CallVault, para las conversaciones que tienes por teléfono",
+    "intro": "AChat todavía no tiene llamadas, así que algunas de tus conversaciones siguen pasando por teléfono, y CallVault graba esas llamadas en Android a través de la fuente de audio que el teléfono pone a su alcance. Las guarda en una biblioteca donde puedes buscar.",
+    "bridge": "Para lo que se habla por llamada: CallVault graba esas llamadas en Android y las deja listas para buscar.",
+    "qa": [
+      {
+        "question": "¿Qué puedes hacer después con una grabación?",
+        "answer": "Escucharla, buscarla, agregarle notas o exportarla."
+      },
+      {
+        "question": "¿Dónde quedan las grabaciones?",
+        "answer": "En el teléfono. Solo salen de ahí si activas la copia de seguridad privada en la nube de CallVault."
+      },
+      {
+        "question": "¿Funciona en cualquier teléfono?",
+        "answer": "Depende del teléfono. CallVault graba con la fuente de audio que cada teléfono Android pone a su alcance."
+      }
+    ]
+  },
+  "capacitor-auth-manager": {
+    "title": "Capacitor Auth Manager, el paquete de inicio de sesión que usa AChat",
+    "intro": "Cuando inicias sesión en AChat con Google, Capacitor Auth Manager se encarga de ese paso. Es un paquete de npm que le da a una app hecha con Capacitor una sola llamada de inicio de sesión con Google que funciona igual en la web, en Android y en iOS.",
+    "bridge": "El paquete detrás del inicio de sesión con Google de AChat, para quien crea una app con Capacitor.",
+    "qa": [
+      {
+        "question": "¿Para quién es?",
+        "answer": "Para quienes crean apps con Capacitor y quieren el inicio de sesión con Google sin configurar cada plataforma por separado."
+      },
+      {
+        "question": "¿Necesita Firebase?",
+        "answer": "No."
+      },
+      {
+        "question": "¿Qué proveedores de inicio de sesión admite?",
+        "answer": "Google es el único proveedor en la versión 3."
+      }
+    ]
+  },
+  "clearhire": {
+    "title": "ClearHire, para la oferta de trabajo que alguien te compartió",
+    "intro": "Las ofertas de trabajo circulan todo el tiempo en grupos y comunidades, y cuando una te queda bien, ClearHire es donde armas el currículum que envías, a partir de un perfil estructurado. Es un creador de currículums pensado para los filtros ATS.",
+    "bridge": "¿Viste una oferta de trabajo en un grupo? ClearHire te ayuda a enviar un currículum que los filtros ATS pueden leer.",
+    "qa": [
+      {
+        "question": "¿Qué significa aquí “pensado para ATS”?",
+        "answer": "Muchas empresas revisan primero los currículums con software de seguimiento. ClearHire los prepara para ese filtro y puede revisar el tuyo antes de que te postules."
+      },
+      {
+        "question": "¿Qué más incluye?",
+        "answer": "Más de 50 herramientas para tu carrera, desde redactar viñetas hasta revisiones ATS."
+      },
+      {
+        "question": "¿Qué son los flujos de empleo verificado?",
+        "answer": "Formas de confirmar la experiencia laboral de tu perfil. Eso da confianza."
+      }
+    ]
+  },
+  "eatthis": {
+    "title": "Eat This, para la pregunta de “¿qué comemos?”",
+    "intro": "Es la pregunta que llena el chat familiar cada tarde. Eat This la responde desde otro lado: buscas comida por un nutriente que quieres comer más, por cómo te sientes o por la hora del día, y te muestra lo que encaja.",
+    "bridge": "Para el chat de “¿qué comemos?”: Eat This busca comida por nutriente, por ánimo o por hora del día.",
+    "qa": [
+      {
+        "question": "¿Cuánto aporta una porción?",
+        "answer": "Eat This muestra cuánto de un nutriente aporta una porción, para que compares antes de elegir."
+      },
+      {
+        "question": "¿Sirve cuando el dinero está justo?",
+        "answer": "Sí. Te señala una opción barata."
+      },
+      {
+        "question": "¿Es un consejo médico?",
+        "answer": "No. Te dice cuándo una pregunta es para un médico."
+      }
+    ]
+  },
+  "empora": {
+    "title": "Empora, menos plugins para una tienda en WooCommerce",
+    "intro": "Si vendes en línea y respondes a tus clientes por chat todo el día, seguramente tu tienda funciona con una pila de plugins que hacen una cosa cada uno. Empora reúne módulos de tienda para WooCommerce en un solo plugin de WordPress.",
+    "bridge": "¿Tienes una tienda en WooCommerce? Empora reúne los módulos que necesitas en un solo plugin.",
+    "qa": [
+      {
+        "question": "¿Tienes que usar todos los módulos?",
+        "answer": "No. Tú eliges qué módulos activar."
+      },
+      {
+        "question": "¿Dónde se gestionan las licencias?",
+        "answer": "En el panel web de Empora, que también se encarga de las conexiones opcionales con la tienda."
+      },
+      {
+        "question": "¿Para qué tiendas es?",
+        "answer": "Para tiendas en WordPress que usan WooCommerce."
+      }
+    ]
+  },
+  "habitforge": {
+    "title": "HabitForge, un hábito que sostienes con amigos",
+    "intro": "Algunos grupos existen para darse ánimo entre sí. Una caminata por la mañana, una racha de lectura, un idioma que aprenden juntos: HabitForge convierte esa constancia en una cuerda que puedes ver, más gruesa con cada registro y deshilachada donde paraste.",
+    "bridge": "Un reto de hábitos con amigos, y un ranking del que puedes salir cuando quieras.",
+    "qa": [
+      {
+        "question": "¿Se puede hacer con amigos?",
+        "answer": "Sí: amigos, retos y un ranking. Puedes salir del ranking cuando quieras."
+      },
+      {
+        "question": "¿Qué muestra la cuerda?",
+        "answer": "Cada registro la engrosa. Un hueco se ve deshilachado."
+      },
+      {
+        "question": "¿Dónde funciona?",
+        "answer": "En la web y en Android, con una sola cuenta."
+      }
+    ]
+  },
+  "labflow": {
+    "title": "LabFlow, un laboratorio de diagnóstico en un solo sistema",
+    "intro": "Los resultados de laboratorio no deberían viajar como la foto que alguien reenvía. LabFlow es el software que usa un laboratorio de diagnóstico desde que llega el paciente hasta que sale el informe, con cada muestra y su resultado en el mismo lugar, para que el informe venga del laboratorio y no de una captura de pantalla.",
+    "bridge": "Resultados que salen del propio laboratorio, revisados antes de que alguien los envíe.",
+    "qa": [
+      {
+        "question": "¿Cuándo es definitivo un informe?",
+        "answer": "Solo cuando alguien lo libera. Cada resultado empieza como borrador y se revisa antes de liberarse."
+      },
+      {
+        "question": "¿El laboratorio necesita otro software?",
+        "answer": "Menos. La facturación, el inventario y el control de calidad también están en LabFlow."
+      },
+      {
+        "question": "¿Dónde funciona?",
+        "answer": "En la web y en Android."
+      }
+    ]
+  },
+  "lifewell": {
+    "title": "LifeWell, para las notas de salud que te mandas a ti",
+    "intro": "Mucha gente tiene un chat consigo misma solo para anotar una presión arterial o una pastilla que olvidó, y LifeWell les da a esas notas un lugar propio, con signos vitales, agua, medicinas, sueño y nutrición en una sola app. Llevas tu salud a tu manera.",
+    "bridge": "Deja de mandarte notas de salud por chat: LifeWell guarda tus signos vitales, medicinas y sueño en un solo lugar.",
+    "qa": [
+      {
+        "question": "¿Qué más registra?",
+        "answer": "Periodos, fertilidad y los hitos del bebé."
+      },
+      {
+        "question": "¿Se puede usar en la computadora y en el teléfono?",
+        "answer": "Sí. Funciona en la web y en Android, y se sincroniza entre dispositivos."
+      },
+      {
+        "question": "¿Dónde conviene guardar esas notas?",
+        "answer": "En LifeWell, donde las fechas y mediciones quedan juntas en vez de perderse en un chat contigo mismo."
+      }
+    ]
+  },
+  "linux-cleanup": {
+    "title": "linux-cleanup, con un comprobante después de cada limpieza",
+    "intro": "Las herramientas de limpieza suelen decirte cuánto espacio liberaron y poco más. linux-cleanup te muestra las rutas de caché que puede borrar, hace una prueba en seco antes de cada limpieza real y te deja un comprobante al final, para que veas qué se quedó y qué se fue.",
+    "bridge": "¿Vas a limpiar una máquina Linux? linux-cleanup hace primero una prueba en seco y después te deja un comprobante.",
+    "qa": [
+      {
+        "question": "¿Puedes revisar antes de que se borre algo?",
+        "answer": "Sí. Revisa las rutas, mira los límites y luego haz una prueba en seco. Ni el escaneo ni la prueba en seco borran nada."
+      },
+      {
+        "question": "¿Cómo lo consigues?",
+        "answer": "Como app de escritorio para Linux x86_64, en AppImage o .deb, o como la línea de comandos con licencia MIT que ejecutas con npx."
+      },
+      {
+        "question": "¿Por qué guardar el registro?",
+        "answer": "Enumera las rutas que tocó la herramienta para que puedas comparar el resultado con la prueba previa."
+      }
+    ]
+  },
+  "macleanup": {
+    "title": "macleanup, limpieza de Mac que deja en paz tus carpetas",
+    "intro": "Los archivos que te mandan por chat terminan en tus propias carpetas. macleanup es limpieza y mantenimiento para macOS, seguro por defecto, y se niega a tocar las carpetas personales sin excepción, pidas la sección que pidas.",
+    "bridge": "Limpia una Mac sin arriesgar los archivos que te mandaron: macleanup nunca toca tus carpetas personales.",
+    "qa": [
+      {
+        "question": "¿Puede borrar algo por sorpresa?",
+        "answer": "No. Hace una prueba en seco real antes de quitar nada."
+      },
+      {
+        "question": "¿Qué limpia?",
+        "answer": "El mismo catálogo de secciones que sus versiones para Linux y Windows, para macOS."
+      },
+      {
+        "question": "¿Dónde lo consigues?",
+        "answer": "En GitHub."
+      }
+    ]
+  },
+  "native-update": {
+    "title": "Native Update, cómo llegan a tu teléfono los arreglos de AChat",
+    "intro": "Cuando arreglamos algo en AChat, muchas veces la app de Android ya lo tiene la próxima vez que la abres, sin esperar una nueva versión en Google Play. Native Update lo hace posible en apps de Capacitor con actualizaciones del paquete por aire.",
+    "bridge": "La razón por la que la app de AChat para Android recibe arreglos entre versiones de Play.",
+    "qa": [
+      {
+        "question": "¿Reemplaza a Play Store?",
+        "answer": "No. Cuando hace falta una versión completa, muestra dentro de la app los avisos de actualización y de reseña de la propia tienda."
+      },
+      {
+        "question": "¿Quién maneja el servidor?",
+        "answer": "Puedes hacerlo tú. Su backend es de código abierto y puedes alojarlo por tu cuenta."
+      },
+      {
+        "question": "¿Qué ve quien usa AChat?",
+        "answer": "La app muestra su versión y pide actualizar cuando el registro de la versión lo exige."
+      }
+    ]
+  },
+  "netcage": {
+    "title": "NetCage, una app sin conexión mientras tus chats siguen funcionando",
+    "intro": "A veces una app se come tus datos cuando lo único que quieres es que te sigan llegando los mensajes. NetCage puede bloquear el Wi-Fi y los datos móviles de una sola app de Android que tú elijas, mientras el resto del teléfono, tus chats incluidos, sigue en línea.",
+    "bridge": "Corta los datos móviles de una sola app de Android mientras tus chats y todo lo demás siguen conectados.",
+    "qa": [
+      {
+        "question": "¿Se pueden bloquear solo los datos móviles?",
+        "answer": "Sí. Una regla puede aplicarse al Wi-Fi, a los datos móviles o a ambos."
+      },
+      {
+        "question": "¿Puede funcionar con horario?",
+        "answer": "Los perfiles agrupan apps y aplican reglas en los días y horas que elijas."
+      },
+      {
+        "question": "¿La regla cambia AChat?",
+        "answer": "Solo si eliges AChat como la app que vas a restringir. NetCage controla una app de Android a la vez."
+      }
+    ]
+  },
+  "pregnancypal": {
+    "title": "PregnancyPal, semana a semana y de cita en cita",
+    "intro": "Entre una cita y otra hay mucho que recordar: cómo te sentiste el martes, qué cambió esta semana, qué querías preguntarle al médico. PregnancyPal te acompaña con calma cada semana, con un lugar para anotarlo todo.",
+    "bridge": "Un lugar tranquilo, semana a semana, para tus síntomas, tu ánimo y la próxima cita.",
+    "qa": [
+      {
+        "question": "¿Qué puedes anotar?",
+        "answer": "Signos vitales, síntomas, ánimo y citas."
+      },
+      {
+        "question": "¿Qué muestra cada semana?",
+        "answer": "Seguimiento semana a semana, con nutrición y ejercicio."
+      },
+      {
+        "question": "¿Lo puede ver tu médico?",
+        "answer": "Puedes exportar un PDF pensado para que lo lea un médico."
+      }
+    ]
+  },
+  "rentparty": {
+    "title": "Rent Party, una noche de juegos a la que tu grupo entra desde cualquier lugar",
+    "intro": "Rent Party es un juego de mesa de comprar e intercambiar propiedades que puedes dejar y retomar. Si tus amigos están repartidos en varias ciudades, abre una sala en línea para ellos; si todos están en el mismo sillón, pásense un solo teléfono.",
+    "bridge": "Noche de juegos para tu grupo: abre una sala de Rent Party en línea o pásense un solo teléfono.",
+    "qa": [
+      {
+        "question": "¿Nadie puede esta noche?",
+        "answer": "Juega contra los personajes de la computadora."
+      },
+      {
+        "question": "¿Quién se encarga del dinero?",
+        "answer": "El juego. Si paran a la mitad, tus propiedades siguen siendo tuyas cuando el grupo vuelve."
+      },
+      {
+        "question": "¿Qué app lleva la partida?",
+        "answer": "RentParty lleva la sala y los turnos. En AChat, los amigos pueden compartir la invitación."
+      }
+    ]
+  },
+  "smsapp": {
+    "title": "SMS App, para la gente a la que solo llegas por mensaje de texto",
+    "intro": "No toda la gente a la que necesitas avisar usa una app de chat. SMS App envía mensajes de texto a gran escala desde tu propio dispositivo Android, así que un recordatorio a toda una lista sale de tu SIM y no de un servicio que nunca has visto.",
+    "bridge": "Para quienes no usan ninguna app de chat: SMS App envía mensajes de texto desde tu propio teléfono Android.",
+    "qa": [
+      {
+        "question": "¿Se puede enviar a una lista?",
+        "answer": "Sí: mensajes individuales, por lotes y programados."
+      },
+      {
+        "question": "¿Un grupo puede repartirse los envíos?",
+        "answer": "Gestiona el registro de dispositivos y un grupo de voluntarios."
+      },
+      {
+        "question": "¿Es privada?",
+        "answer": "Es nativa de Android y prioriza la privacidad."
+      }
+    ]
+  },
+  "strata-storage": {
+    "title": "Strata Storage, donde AChat guarda tus ajustes",
+    "intro": "Tu tema, el tamaño del texto y el idioma que eliges en AChat se guardan con Strata Storage. Es un paquete de npm con una sola API de almacenamiento sobre localStorage, IndexedDB, cookies y el almacenamiento nativo, así que quien desarrolla escribe la misma llamada en todas partes.",
+    "bridge": "La capa de almacenamiento que guarda los ajustes de AChat en cada dispositivo que usas.",
+    "qa": [
+      {
+        "question": "¿Y los datos delicados en un teléfono?",
+        "answer": "En nativo usa Keychain y Keystore."
+      },
+      {
+        "question": "¿Arrastra otros paquetes?",
+        "answer": "No. No tiene dependencias y funciona en la web, iOS y Android."
+      },
+      {
+        "question": "¿Es una copia de seguridad de los chats?",
+        "answer": "No. Strata Storage guarda datos compatibles en el dispositivo; no restaura el historial de chats desde el servidor."
+      }
+    ]
+  },
+  "tilawah": {
+    "title": "Tilawah, recitación con un maestro que escucha",
+    "intro": "Hay cosas que cuestan aprender con una nota de voz. En Tilawah, un maestro te escucha recitar y te corrige en una sesión en vivo solo para ti, y entre sesiones hay lecciones grabadas de Tajweed y Tafseer.",
+    "bridge": "Recita el Corán ante un maestro que te escucha y te corrige, en vivo.",
+    "qa": [
+      {
+        "question": "¿Puedes ir a tu propio ritmo?",
+        "answer": "Sí. Las lecciones grabadas no tienen horario, y Tilawah lleva la cuenta de cuánto has avanzado."
+      },
+      {
+        "question": "¿Cuándo son las sesiones en vivo?",
+        "answer": "En los horarios que te convengan, mostrados en tu zona horaria."
+      },
+      {
+        "question": "¿Puede un chat de AChat corregir la recitación?",
+        "answer": "No. Tilawah ofrece escucha y respuesta en directo entre dos personas, algo que un chat de texto no puede dar."
+      }
+    ]
+  },
+  "trizlink": {
+    "title": "Trizlink, para los enlaces que compartes en chats",
+    "intro": "Un enlace largo en un chat parece ruido. Trizlink crea enlaces cortos con tu marca y la terminación que elijas, y te muestra cuántas veces se abrió cada uno, algo útil cuando compartiste el mismo enlace en varios grupos.",
+    "bridge": "Acorta un enlace antes de pegarlo en un chat y mira cuántas personas lo abrieron.",
+    "qa": [
+      {
+        "question": "¿Se puede usar tu propio dominio?",
+        "answer": "Sí, para los enlaces cortos y las páginas de enlace en la bio."
+      },
+      {
+        "question": "¿Qué es una página de enlace en la bio?",
+        "answer": "Una página con todos tus enlaces."
+      },
+      {
+        "question": "¿Algo más?",
+        "answer": "Más de 50 utilidades incluidas."
+      }
+    ]
+  },
+  "video-controls-plus": {
+    "title": "Video Controls Plus, para el cuadro que quieres enviar",
+    "intro": "“¿Qué pasa en el 2:14?” se responde mejor con el cuadro mismo. Video Controls Plus avanza por cualquier video HTML5 cuadro por cuadro y hace capturas, para que la imagen que mandas sea justo la que te pidieron.",
+    "bridge": "Detén un video en el cuadro exacto, haz una captura y envíala con tu respuesta.",
+    "qa": [
+      {
+        "question": "¿Se puede poner más lento?",
+        "answer": "De 0.1× a 16×, con un bucle A–B para repetir una parte."
+      },
+      {
+        "question": "¿Puedes tomar notas?",
+        "answer": "Notas con marca de tiempo, y más de 40 atajos."
+      },
+      {
+        "question": "¿Y si el audio se oye bajo?",
+        "answer": "Súbelo hasta 400 %."
+      }
+    ]
+  },
+  "waylock": {
+    "title": "Waylock, rutas que respetan las paradas que prometiste",
+    "intro": "Cuando un cliente te escribe para preguntar a qué hora llegas, ayuda que la ruta coincida con lo que le dijiste, y para eso está Waylock: una capa de planificación sobre Google Maps para conductores y repartidores en Android.",
+    "bridge": "¿Le prometiste a un cliente que llegarías primero con él? Waylock fija esa parada mientras reordena la ruta.",
+    "qa": [
+      {
+        "question": "¿Algunas paradas pueden mantener su orden?",
+        "answer": "Sí. Fija las paradas que elijas y Waylock ordena el resto de la ruta a su alrededor."
+      },
+      {
+        "question": "¿Y si te equivocas de vuelta?",
+        "answer": "Tu ruta elegida sigue en pantalla junto a la opción de volver a ella o tomar una nueva."
+      },
+      {
+        "question": "¿Dónde transcurre el viaje?",
+        "answer": "En Waylock, en el teléfono. AChat puede llevar el plan, pero la ruta queda en la app móvil."
+      }
+    ]
+  },
+  "windowsweep": {
+    "title": "windowsweep, limpieza de Windows sin conexión",
+    "intro": "windowsweep limpia una máquina con Windows sin conectarse a internet en ningún momento, y nombra cada ruta antes de tocarla. Nada sale de la máquina.",
+    "bridge": "Limpia una PC con Windows sin conectarse a internet, y muestra cada ruta antes.",
+    "qa": [
+      {
+        "question": "¿Tú decides qué se va?",
+        "answer": "Sí. Los archivos personales se eligen fila por fila, después de una prueba en seco real."
+      },
+      {
+        "question": "¿Cuánto abarca?",
+        "answer": "30 secciones."
+      },
+      {
+        "question": "¿Hay que instalarlo?",
+        "answer": "No. Ejecútalo con npx o usa la app de escritorio para Windows."
+      }
+    ]
+  },
+  "ztools": {
+    "title": "ZTools, para el fragmento que estás por pegar",
+    "intro": "Pegar JSON sin formato o un texto codificado en un chat deja a todos entrecerrando los ojos. ZTools tiene formateadores, convertidores, codificadores y generadores a un clic, y como todo funciona en tu navegador, nada de lo que pegas se sube.",
+    "bridge": "Ordena un fragmento de JSON o decodifica un texto antes de pegarlo en un chat. No se sube nada.",
+    "qa": [
+      {
+        "question": "¿Funciona sin conexión?",
+        "answer": "Sí."
+      },
+      {
+        "question": "¿Dónde lo puedes usar?",
+        "answer": "En la web, en Android y en Chrome."
+      },
+      {
+        "question": "¿Hace AChat la conversión?",
+        "answer": "No. ZTools la hace en su propia página; tú decides si compartes el resultado."
+      }
+    ]
+  }
+}

@@ -43,7 +43,5 @@ export function useW(): Words {
   return wordsFor(i18n.currentLocale);
 }
 
-/** The app's page about a product, written from AChat's angle. */
+/** The app host for product links outside these docs. */
 export const APP = 'https://achat.aoneahsan.com';
-export const detailUrl = (id: string, locale = 'en') =>
-  locale === 'en' ? `${APP}/ecosystem/${id}` : `${APP}/${locale}/ecosystem/${id}`;

@@ -49,8 +49,13 @@ O AChat não mostra anúncios de redes de publicidade e não vende seus dados pe
 | Status | 24 horas |
 | Histórico de localização | Até a conversa ser excluída de vez da Lixeira ou expirar |
 | Seu perfil e nome de usuário | Até você excluir a conta |
-| Gravações de tela | 30 dias, exceto uma pequena amostra que a Microsoft guarda por até 9 meses. Mapas de calor e gravações que a equipe marca como favoritas ficam 9 meses |
-| Mensagens de contato, denúncias, registros de pagamento, relatórios de erro e análises, backups | Um tempo definido, mostrado na página de privacidade |
+| Gravações, cliques e mapas de calor do Microsoft Clarity | O Clarity normalmente guarda a reprodução de sessões por 30 dias. A Microsoft pode guardar algumas gravações, dados de cliques e mapas de calor por até nove meses. Esses são os prazos do Clarity, separados dos 90 dias dos registros do AChat. |
+| Mensagens enviadas pelo formulário de contato | Excluídas 90 dias após o recebimento pelo AChat. |
+| Dados de diagnóstico e uso sob controle do AChat | Excluídos 90 dias após o registro. Outros provedores guardam seus dados pelos prazos que informam. |
+| Denúncias que você envia | Mantidos enquanto a denúncia estiver aberta e excluídos 90 dias após a resolução. |
+| Registros de pagamento (referência, valor e data) | Mantidos enquanto o pagamento ou plano pago estiver ativo e excluídos 90 dias após o encerramento. |
+| Registro de ações da equipe AChat | Excluído 90 dias após a ação. |
+| Backups separados do AChat | O AChat não mantém atualmente um sistema separado de backup. |
 | Conversas salvas num dispositivo | Até você sair da conta ali ou liberar espaço |
 | Uma exportação que você baixa | Enquanto você guardar o arquivo |
 

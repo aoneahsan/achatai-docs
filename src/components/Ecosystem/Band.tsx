@@ -1,8 +1,7 @@
-import useLocale from '@site/src/components/Ecosystem/use-locale';
 import React, { useEffect, useRef, useState } from 'react';
 import Link from '@docusaurus/Link';
 import { relFor } from '../../data/link-policy';
-import { PRODUCTS, detailUrl, useW } from './data';
+import { PRODUCTS, useW } from './data';
 import styles from './styles.module.css';
 
 /*
@@ -16,7 +15,6 @@ const reduced = () => typeof window !== 'undefined' && window.matchMedia('(prefe
 
 export default function EcosystemBand(): React.ReactElement {
   const w = useW();
-  const { locale } = useLocale();
   const track = useRef<HTMLDivElement>(null);
   const [index, setIndex] = useState(0);
   const [held, setHeld] = useState(false);
@@ -101,9 +99,9 @@ export default function EcosystemBand(): React.ReactElement {
                 <a className="button button--primary" href={p.url} target="_blank" rel={relFor(p.url)}>
                   {w('eco.visit', { name: p.name })}
                 </a>
-                <a className="button button--secondary" href={detailUrl(p.id, locale)} target="_blank" rel={relFor(detailUrl(p.id, locale))}>
+                <Link className="button button--secondary" to={`/ecosystem/${p.id}`}>
                   {w('eco.details')}
-                </a>
+                </Link>
               </div>
             </div>
           ))}

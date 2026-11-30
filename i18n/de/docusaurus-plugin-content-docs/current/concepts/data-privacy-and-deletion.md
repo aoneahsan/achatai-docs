@@ -49,8 +49,13 @@ AChat zeigt keine Werbung von Werbenetzwerken und verkauft deine personenbezogen
 | Status | 24 Stunden |
 | Standortverlauf | Bis der Chat endgültig aus dem Papierkorb gelöscht wird oder abläuft |
 | Dein Profil und Benutzername | Bis du dein Konto löschst |
-| Bildschirmaufnahmen | 30 Tage, außer einer kleinen Stichprobe, die Microsoft bis zu 9 Monate behält. Heatmaps und Aufnahmen, die das Team als Favoriten markiert, bleiben 9 Monate |
-| Kontaktnachrichten, Meldungen, Zahlungsbelege, Fehlerberichte und Analysen, Sicherungen | Eine festgelegte Zeit, angegeben auf der Datenschutzseite |
+| Aufzeichnungen, Klickdaten und Heatmaps von Microsoft Clarity | Clarity bewahrt Sitzungswiedergaben normalerweise 30 Tage auf. Microsoft kann ausgewählte Aufzeichnungen, Klickdaten und Heatmaps bis zu neun Monate aufbewahren. Das sind Clarity-Fristen, getrennt von den 90 Tagen für AChat-Daten. |
+| Über das Kontaktformular gesendete Nachrichten | 90 Tage nach Eingang bei AChat gelöscht. |
+| Diagnose- und Nutzungsdaten, die AChat verwaltet | 90 Tage nach der Erfassung gelöscht. Andere Anbieter bewahren eigene Daten nach ihren angegebenen Fristen auf. |
+| Meldungen, die du sendest | Während der Bearbeitung aufbewahrt und 90 Tage nach Abschluss gelöscht. |
+| Zahlungsdaten (Referenz, Betrag und Datum) | Während der Zahlung oder des bezahlten Plans aufbewahrt und 90 Tage nach dessen Ende gelöscht. |
+| Aktionsprotokoll des AChat-Teams | 90 Tage nach der Aktion gelöscht. |
+| Separate AChat-Sicherungen | AChat betreibt derzeit kein separates Sicherungssystem. |
 | Auf einem Gerät gespeicherte Chats | Bis du dich dort abmeldest oder Speicher freigibst |
 | Ein Export, den du herunterlädst | So lange du die Datei behältst |
 
