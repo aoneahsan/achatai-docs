@@ -36,13 +36,12 @@ yarn serve
 
 ## Deploy
 
-Pushing `main` runs [the GitHub Pages workflow](.github/workflows/deploy-pages.yml). The workflow builds the
-site and publishes its `build/` output. `static/CNAME` assigns the custom documentation domain.
+After the local gates, the built `build/` output is published to the `gh-pages` branch. `static/CNAME`
+assigns the custom documentation domain.
 
 ## Structure
 
 ```text
-.github/workflows/deploy-pages.yml  GitHub Pages build and deployment
 docs/                               Documentation pages and tracking records
 src/css/custom.css                  AChat theme styles
 src/pages/index.tsx                 Documentation homepage

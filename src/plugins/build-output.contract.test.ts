@@ -76,7 +76,7 @@ describe('built docs search contract', () => {
   });
 
   it('marks up every FAQ page and builds no tag pages', () => {
-    const faqs = urls.filter((u) => /\/faq\/$/.test(u) && !u.includes('/white-label/'));
+    const faqs = urls.filter((u) => u.endsWith('/faq/') && !u.includes('/white-label/'));
     expect(faqs.length).toBeGreaterThanOrEqual(11);
     for (const url of faqs) {
       const html = readFileSync(join(BUILD, fileFor(url.slice(SITE.length))), 'utf8');

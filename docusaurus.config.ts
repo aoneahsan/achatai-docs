@@ -294,6 +294,8 @@ const config: Config = {
             'MANUAL-TASKS.md',
             'REPORTED-ISSUES.md',
             'RESOLVED-ISSUES.md',
+            'PACKAGES.md',
+            'story/**',
             // The search-console fix log is a record for the next session, not a page (same path in every repo).
             'search-consoles/**',
           ],

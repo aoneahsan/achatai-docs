@@ -1,0 +1,15 @@
+{
+  "options": {
+    "typeAware": true
+  },
+  "ignorePatterns": [
+    "build/**",
+    ".docusaurus/**",
+    "node_modules/**"
+  ],
+  "rules": {
+    "no-console": "error",
+    "typescript/no-deprecated": "error",
+    "typescript/no-explicit-any": "error"
+  }
+}

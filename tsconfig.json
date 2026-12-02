@@ -11,6 +11,10 @@
     "moduleResolution": "bundler",
     "module": "esnext",
     "noEmit": true,
+    "strict": true,
+    "sourceMap": false,
+    "inlineSourceMap": false,
+    "declarationMap": false,
     "paths": {
       "@site/*": [
         "./*"

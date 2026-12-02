@@ -1,0 +1,11 @@
+# Documentation dependencies
+
+**Last Updated:** 2026-12-02
+
+## December 2026 pass
+
+The public AChat docs site now uses Docusaurus 3.10.2, React 19.3.1, TypeScript 7.0.2, Vite 8.4.1, Vitest 5.1.2, `@types/react` 19.3.3, Oxlint 1.96.0, `oxlint-tsgolint` 7.0.2009 and Yarn 4.19.0. `.nvmrc` selects Node 26.14.0 LTS; the engine range matches the supported Node lines of Vite and Vitest. This repository has no `typescript-eslint` or Capacitor CLI, so TypeScript 7 works here without inheriting a blocker from another project. A fresh `npm-check-updates` run found no newer direct packages.
+
+**Implementation plan:** Update `package.json`, `yarn.lock`, `.nvmrc` and the Yarn pin together. Add a typed Oxlint gate with `oxlint` and its TypeScript 7 backend, including deprecation detection, then put `lint` into `gates`. Fix any findings in the affected `src/` files, `docusaurus.config.ts` or `sidebars.ts` using supported APIs. Keep this inventory and any dependency fallout in this file; exclude it from Docusaurus's published docs in `docusaurus.config.ts`. The existing post-build plugin will also reject a machine path in the client bundle. Correct the stack/version line in the `AGENTS.md` and `CLAUDE.md` pair and the outdated deployment description in `README.md`. No database, user data, secrets or schema changes are involved.
+
+**Verification:** `yarn install --immutable`, strict `yarn typecheck`, typed `yarn lint`, all 11 locales of `yarn build`, and `yarn test` (6/6) passed on Node 26.14.0. Temporary probes confirmed that the type gate rejects TS2322 and lint rejects a deprecated call; both probes were removed and the gates passed again. The build emitted no warnings after the browserslist database refresh. Its client bundles contain no local machine prefixes, and internal records including this file are absent from the build. Yarn still reports transitive Docusaurus and Algolia peer metadata warnings; the same dependency families were present before this pass, and the build and tests exercise their installed paths. The main session owns phone/desktop rendering, source and Pages pushes, and live byte comparison. A bad deployed build is rolled back by republishing the previous verified Pages output.
