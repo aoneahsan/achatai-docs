@@ -4,7 +4,7 @@ title: Começo rápido
 description: Comece sua primeira conversa no AChat, com um amigo pelo nome de usuário ou numa sala anônima pelo link, e guarde sua chave de recuperação.
 keywords: [começar uma conversa, começo rápido do AChat, adicionar contato pelo nome de usuário, criar sala anônima, chave de recuperação]
 last_update:
-  date: 2026-09-28
+  date: 2026-12-02
   author: Equipe do AChat
 ---
 
@@ -32,7 +32,7 @@ As mensagens de uma sala ficam por um número definido de dias depois de enviada
 
 ## Quando a conexão cai
 
-As conversas que você já abriu continuam legíveis, e as mensagens novas esperam com **Aguardando envio** até você voltar.
+As mensagens que você escreve esperam neste aparelho e são enviadas assim que você volta. Todo o resto precisa de conexão.
 
 ## Próximos passos
 

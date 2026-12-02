@@ -4,7 +4,7 @@ title: Schnellstart
 description: Starte dein erstes Gespräch in AChat, mit einem Freund über den Benutzernamen oder in einem anonymen Raum über einen Link, und bewahre deinen Wiederherstellungsschlüssel auf.
 keywords: [Chat starten, AChat Schnellstart, Kontakt per Benutzername hinzufügen, anonymen Raum erstellen, Wiederherstellungsschlüssel]
 last_update:
-  date: 2026-09-28
+  date: 2026-12-02
   author: AChat-Team
 ---
 
@@ -32,7 +32,7 @@ Die Nachrichten eines Raums bleiben nach dem Senden eine festgelegte Zahl von Ta
 
 ## Wenn die Verbindung abbricht
 
-Chats, die du schon geöffnet hast, bleiben lesbar, und neue Nachrichten warten mit **Wartet auf Senden**, bis du wieder da bist.
+Nachrichten, die du schreibst, warten auf diesem Gerät und gehen raus, sobald du zurück bist. Alles andere braucht eine Verbindung.
 
 ## Nächste Schritte
 

@@ -45,7 +45,7 @@
     "message": "Quando a conexão cai"
   },
   "home.feature.offline.body": {
-    "message": "As conversas que você já abriu continuam legíveis, e as mensagens novas esperam com \"Aguardando envio\" até você voltar. Uma mensagem só diz \"Enviada\" depois que chegou."
+    "message": "As mensagens que você escreve esperam neste dispositivo e são enviadas assim que você volta. Todo o resto precisa de conexão. Uma mensagem só diz \"Enviada\" depois que chegou."
   },
   "home.feature.plans.title": {
     "message": "Planos"

@@ -52,7 +52,7 @@ const FEATURES = (): Feature[] => [
     body: translate({
       id: 'home.feature.offline.body',
       message:
-        'Chats you\'ve opened stay readable, and new messages wait with "Waiting to send" until you\'re back. A message says "Sent" only once it has arrived.',
+        'Messages you write wait on this device and send the moment you\'re back. Everything else needs a connection. A message says "Sent" only once it has arrived.',
     }),
   },
   {

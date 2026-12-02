@@ -1,8 +1,11 @@
-.layout { display: grid; grid-template-columns: minmax(12rem, 17rem) minmax(0, 1fr); gap: clamp(1rem, 3vw, 3rem); max-width: var(--ifm-container-width-xl); margin-inline: auto; padding: 2rem var(--ifm-spacing-horizontal) 4rem; }
-.nav { min-width: 0; position: sticky; top: calc(var(--ifm-navbar-height) + 1rem); align-self: start; max-height: calc(100vh - var(--ifm-navbar-height) - 2rem); overflow-y: auto; }
+/* Mobile first: one column with a scrolling row of product links; from 48.0625rem (769 px) the sticky side list beside the page.
+   width: 100% because the theme's main wrapper is a flex column: with auto inline margins the item would otherwise shrink to
+   its max-content width (the whole row of product links), capped only at the container width, and overflow every phone. */
+.layout { width: 100%; max-width: var(--ifm-container-width-xl); margin-inline: auto; padding: 2rem var(--ifm-spacing-horizontal) 4rem; }
+.nav { min-width: 0; margin-block-end: 1rem; }
 .back { display: inline-flex; align-items: center; min-height: 2.75rem; margin-block-end: 1rem; font-weight: 650; }
-.navLinks { display: grid; gap: .15rem; }
-.navLink { display: flex; align-items: center; min-height: 2.75rem; padding: .35rem .65rem; border-radius: var(--ifm-card-border-radius); text-decoration: none; }
+.navLinks { display: flex; overflow-x: auto; gap: .25rem; padding-block-end: .5rem; }
+.navLink { flex: none; display: flex; align-items: center; min-height: 2.75rem; padding: .35rem .65rem; border-radius: var(--ifm-card-border-radius); text-decoration: none; }
 .navLink[aria-current='page'] { background: var(--ifm-color-emphasis-200); font-weight: 700; }
 .detail { min-width: 0; padding: clamp(1.25rem, 3vw, 3rem); border: 1px solid var(--ifm-color-emphasis-300); border-radius: var(--ifm-card-border-radius); background: var(--ifm-background-surface-color); }
 .hero { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem; margin-block-end: 1.5rem; }
@@ -16,4 +19,4 @@
 .question p { margin: 0; }
 .actions { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; margin-block-start: 1.5rem; }
 .actions :global(.button) { min-height: 2.75rem; display: inline-flex; align-items: center; }
-@media (max-width: 48rem) { .layout { display: block; } .nav { position: static; max-height: none; margin-block-end: 1rem; } .navLinks { display: flex; overflow-x: auto; gap: .25rem; padding-block-end: .5rem; } .navLink { flex: none; } }
+@media (min-width: 48.0625rem) { .layout { display: grid; grid-template-columns: minmax(12rem, 17rem) minmax(0, 1fr); gap: clamp(1rem, 3vw, 3rem); } .nav { position: sticky; top: calc(var(--ifm-navbar-height) + 1rem); align-self: start; max-height: calc(100vh - var(--ifm-navbar-height) - 2rem); overflow-y: auto; margin-block-end: 0; } .navLinks { display: grid; gap: .15rem; overflow-x: visible; padding-block-end: 0; } }

@@ -1,5 +1,6 @@
+/* Mobile first; from 997 px (Infima's desktop edge) the taller hero. */
 .heroBanner {
-  padding: 5rem 1rem 4rem;
+  padding: 3rem 1rem 2rem;
   text-align: center;
   position: relative;
   overflow: hidden;
@@ -68,9 +69,9 @@
   font-weight: 600;
 }
 
-@media (max-width: 996px) {
+@media (min-width: 997px) {
   .heroBanner {
-    padding: 3rem 1rem 2rem;
+    padding: 5rem 1rem 4rem;
   }
 }
 
