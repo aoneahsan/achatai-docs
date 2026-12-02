@@ -45,7 +45,7 @@
     "message": "断网的时候"
   },
   "home.feature.offline.body": {
-    "message": "打开过的聊天仍然可读，新消息会显示“等待发送”，直到你重新联网。消息真正送达后才会显示“已发送”。"
+    "message": "你写的消息会在这台设备上等待，一联网就发送。其他一切都需要联网。消息只有在送达后才会显示“已发送”。"
   },
   "home.feature.plans.title": {
     "message": "套餐"

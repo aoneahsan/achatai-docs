@@ -1,14 +1,14 @@
 ---
 sidebar_position: 12
-title: Busca e histórico offline
-description: A busca do AChat roda no seu aparelho, sobre as mensagens que ele guarda. Conversas que você abriu continuam legíveis offline, e mensagens escritas offline esperam numa caixa de saída.
+title: Busca e caixa de saída
+description: A busca do AChat roda no seu aparelho, sobre as mensagens que ele guarda. Mensagens escritas offline esperam numa caixa de saída até a conexão voltar.
 keywords: [busca no aparelho, buscar conversas, chat offline, caixa de saída de mensagens, busca no AChat]
 last_update:
-  date: 2026-10-01
+  date: 2026-12-02
   author: Equipe do AChat
 ---
 
-# Busca e histórico offline
+# Busca e caixa de saída
 
 **A busca roda no seu aparelho, sobre as mensagens que ele guarda, então os seus termos de busca ficam lá.**
 
@@ -19,9 +19,9 @@ last_update:
 - A busca cobre até um número definido de conversas, primeiro as fixadas, depois as mais recentes, e um número definido das mensagens mais novas de cada uma. Os admins do AChat definem os dois números, e a página de busca diz quantas conversas ela cobre.
 - **Ctrl+K** (ou **⌘K**) encontra uma conversa ou uma página.
 
-## Offline
+## Quando a conexão cai
 
-- Conversas e arquivos que você abriu ficam guardados no aparelho, então carregam mais rápido e abrem offline.
+- As mensagens que você escreve esperam neste aparelho e são enviadas assim que você volta. Todo o resto precisa de conexão.
 - Mensagens escritas offline esperam na **Caixa de saída** com **Aguardando envio** e saem em ordem quando a conexão volta. Uma mensagem só diz **Enviada** depois que chegou.
 - Se algumas mensagens não conseguirem sair, você pode tentar de novo ou descartar as que não precisa mais.
 - Uma conversa com histórico de aparelho e localização ligado precisa de conexão para abrir.

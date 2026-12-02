@@ -45,7 +45,7 @@
     "message": "Quand la connexion tombe"
   },
   "home.feature.offline.body": {
-    "message": "Les discussions déjà ouvertes restent lisibles, et les nouveaux messages attendent avec « En attente d'envoi » jusqu'à ton retour. Un message n'indique « Envoyé » qu'une fois arrivé."
+    "message": "Les messages que tu écris attendent sur cet appareil et partent dès ton retour. Tout le reste demande une connexion. Un message n'affiche « Envoyé » qu'une fois arrivé."
   },
   "home.feature.plans.title": {
     "message": "Offres"

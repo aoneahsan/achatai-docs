@@ -45,7 +45,7 @@
     "message": "Wenn die Verbindung abbricht"
   },
   "home.feature.offline.body": {
-    "message": "Chats, die du schon geöffnet hast, bleiben lesbar, und neue Nachrichten warten mit „Wartet auf Senden“, bis du wieder online bist. „Gesendet“ steht erst da, wenn die Nachricht angekommen ist."
+    "message": "Nachrichten, die du schreibst, warten auf diesem Gerät und gehen raus, sobald du zurück bist. Alles andere braucht eine Verbindung. Eine Nachricht zeigt „Gesendet“ erst, wenn sie angekommen ist."
   },
   "home.feature.plans.title": {
     "message": "Tarife"

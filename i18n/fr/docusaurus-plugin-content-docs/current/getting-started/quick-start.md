@@ -4,7 +4,7 @@ title: Démarrage rapide
 description: Lance ta première conversation sur AChat, avec un ami par son nom d'utilisateur ou dans un salon anonyme par lien, et garde ta clé de récupération.
 keywords: [démarrer une discussion, démarrage rapide AChat, ajouter un contact par nom d'utilisateur, créer un salon anonyme, clé de récupération]
 last_update:
-  date: 2026-09-28
+  date: 2026-12-02
   author: Équipe AChat
 ---
 
@@ -32,7 +32,7 @@ Les messages d'un salon sont gardés un nombre de jours fixé après leur envoi,
 
 ## Quand la connexion tombe
 
-Les discussions déjà ouvertes restent lisibles, et les nouveaux messages attendent avec **En attente d'envoi** jusqu'à ton retour.
+Les messages que tu écris attendent sur cet appareil et partent dès ton retour. Tout le reste demande une connexion.
 
 ## Étapes suivantes
 
