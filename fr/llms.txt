@@ -72,6 +72,28 @@ This `llms.txt` follows the [llmstxt.org](https://llmstxt.org) spec.
 - [Changelog](https://achat-docs.aoneahsan.com/changelog/): release history.
 - [About the developer](https://achat-docs.aoneahsan.com/about-developer/): who builds AChat (Ahsan Mahmood and Zaions), why it exists and how it got here, with dates.
 - [Products from Zaions](https://achat-docs.aoneahsan.com/ecosystem/): every other product the AChat team makes, and how each fits beside your chats.
+- [CallVault beside AChat](https://achat-docs.aoneahsan.com/ecosystem/callvault/): what it does and why it is linked from these docs.
+- [Capacitor Auth Manager beside AChat](https://achat-docs.aoneahsan.com/ecosystem/capacitor-auth-manager/): what it does and why it is linked from these docs.
+- [ClearHire beside AChat](https://achat-docs.aoneahsan.com/ecosystem/clearhire/): what it does and why it is linked from these docs.
+- [Eat This beside AChat](https://achat-docs.aoneahsan.com/ecosystem/eatthis/): what it does and why it is linked from these docs.
+- [Empora beside AChat](https://achat-docs.aoneahsan.com/ecosystem/empora/): what it does and why it is linked from these docs.
+- [HabitForge beside AChat](https://achat-docs.aoneahsan.com/ecosystem/habitforge/): what it does and why it is linked from these docs.
+- [LabFlow beside AChat](https://achat-docs.aoneahsan.com/ecosystem/labflow/): what it does and why it is linked from these docs.
+- [LifeWell beside AChat](https://achat-docs.aoneahsan.com/ecosystem/lifewell/): what it does and why it is linked from these docs.
+- [linux-cleanup beside AChat](https://achat-docs.aoneahsan.com/ecosystem/linux-cleanup/): what it does and why it is linked from these docs.
+- [macleanup beside AChat](https://achat-docs.aoneahsan.com/ecosystem/macleanup/): what it does and why it is linked from these docs.
+- [Native Update beside AChat](https://achat-docs.aoneahsan.com/ecosystem/native-update/): what it does and why it is linked from these docs.
+- [NetCage beside AChat](https://achat-docs.aoneahsan.com/ecosystem/netcage/): what it does and why it is linked from these docs.
+- [PregnancyPal beside AChat](https://achat-docs.aoneahsan.com/ecosystem/pregnancypal/): what it does and why it is linked from these docs.
+- [RentParty beside AChat](https://achat-docs.aoneahsan.com/ecosystem/rentparty/): what it does and why it is linked from these docs.
+- [SMS App beside AChat](https://achat-docs.aoneahsan.com/ecosystem/smsapp/): what it does and why it is linked from these docs.
+- [Strata Storage beside AChat](https://achat-docs.aoneahsan.com/ecosystem/strata-storage/): what it does and why it is linked from these docs.
+- [Tilawah beside AChat](https://achat-docs.aoneahsan.com/ecosystem/tilawah/): what it does and why it is linked from these docs.
+- [Trizlink beside AChat](https://achat-docs.aoneahsan.com/ecosystem/trizlink/): what it does and why it is linked from these docs.
+- [Video Controls Plus beside AChat](https://achat-docs.aoneahsan.com/ecosystem/video-controls-plus/): what it does and why it is linked from these docs.
+- [Waylock beside AChat](https://achat-docs.aoneahsan.com/ecosystem/waylock/): what it does and why it is linked from these docs.
+- [windowsweep beside AChat](https://achat-docs.aoneahsan.com/ecosystem/windowsweep/): what it does and why it is linked from these docs.
+- [ZTools beside AChat](https://achat-docs.aoneahsan.com/ecosystem/ztools/): what it does and why it is linked from these docs.
 
 ## Links
 
