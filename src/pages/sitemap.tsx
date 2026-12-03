@@ -126,7 +126,7 @@ export default function SitemapPage(): ReactNode {
     >
       <main className="container margin-vert--lg">
         <h1>{translate({ id: 'sitemap.title', message: 'Sitemap' })}</h1>
-        <p>
+        <p className={styles.lead}>
           <Translate
             id={withPosts ? 'sitemap.lead.withPosts' : 'sitemap.lead'}
             values={{

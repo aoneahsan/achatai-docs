@@ -84,6 +84,30 @@ describe('built docs search contract', () => {
     }
     expect(existsSync(join(BUILD, 'tags'))).toBe(false);
   });
+
+  // Search audit 2026-12-02 (SA-ACHAT-011, -012, -013, -016).
+  it('names every locale sitemap in robots.txt and blocks no search engine', () => {
+    const robots = readFileSync(join(BUILD, 'robots.txt'), 'utf8');
+    const lines = [...robots.matchAll(/^Sitemap: (\S+)$/gm)].map((m) => m[1] ?? '');
+    expect(lines).toEqual(['', ...LOCALES].map((l) => `${SITE}/${l ? `${l}/` : ''}sitemap.xml`));
+    for (const line of lines) expect(existsSync(join(BUILD, line.slice(SITE.length))), line).toBe(true);
+    expect(robots).not.toMatch(/User-agent: PetalBot\s+Disallow: \//);
+  });
+
+  it('serves 404 pages that name no other page', () => {
+    for (const l of ['', ...LOCALES]) {
+      const html = readFileSync(join(BUILD, l, '404.html'), 'utf8');
+      expect(html.match(/hreflang=/g) ?? [], `${l || 'en'} 404`).toEqual([]);
+    }
+  });
+
+  it('ends llms.txt with an Optional section and links only built pages', () => {
+    const llms = readFileSync(join(BUILD, 'llms.txt'), 'utf8');
+    expect([...llms.matchAll(/^## (.+)$/gm)].map((m) => m[1]?.trim()).at(-1)).toBe('Optional');
+    const own = [...llms.matchAll(/\]\((https:\/\/achat-docs\.aoneahsan\.com\/[^)]*)\)/g)].map((m) => m[1] ?? '');
+    expect(own.length).toBeGreaterThan(40);
+    expect(own.filter((u) => !existsSync(join(BUILD, fileFor(u.slice(SITE.length)))))).toEqual([]);
+  });
 });
 
 describe('pageProblems', () => {

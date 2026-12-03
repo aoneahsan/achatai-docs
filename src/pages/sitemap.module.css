@@ -40,8 +40,14 @@
   color: var(--ifm-color-primary);
 }
 
+/* RED-DOCS-03: the introduction keeps the reading measure instead of running 1,288 px wide. */
+.lead {
+  max-inline-size: 70ch;
+}
+
+/* RED-DOCS-05: card text is 16 px, the phone reading size. */
 .cardText {
   margin: 0;
-  font-size: 0.92rem;
+  font-size: 1rem;
   color: var(--ifm-color-emphasis-800);
 }

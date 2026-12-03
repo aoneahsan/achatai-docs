@@ -221,6 +221,7 @@ const config: Config = {
             name: owner.organization.name,
             alternateName: owner.organization.alternateName,
             url: owner.organization.url,
+            logo: owner.organization.logo,
             founder: { '@id': PERSON_ID },
             sameAs: owner.organization.sameAs,
           },

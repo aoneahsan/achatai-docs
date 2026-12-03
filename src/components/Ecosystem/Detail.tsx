@@ -41,7 +41,7 @@ export default function Detail({ id }: { id: string }): React.ReactElement {
   return (
     <Layout title={copy.title} description={w(`eco.p.${id}.card`)}>
       <Head><script type="application/ld+json">{faq}</script></Head>
-      <main className={styles.layout}>
+      <main className={styles.layout} data-layout-narrow="prose">
         <nav className={styles.nav} aria-label={w('eco.h1')}>
           <Link className={styles.back} to="/ecosystem">{w('eco.back')}</Link>
           <div className={styles.navLinks}>

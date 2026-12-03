@@ -1,6 +1,6 @@
 {
-  "sourceCommit": "a6e72646d341cbe70398ba064b04c646acad9172",
-  "vendored": "2026-11-26",
+  "sourceCommit": "61976efd5c823d1dfb4c500ac38449b1dbe6be24",
+  "vendored": "2026-12-02",
   "person": {
     "name": "Ahsan Mahmood",
     "alternateName": [
@@ -16,7 +16,10 @@
       "https://aoneahsan.com",
       "https://zaions.com",
       "https://github.com/aoneahsan",
-      "https://www.linkedin.com/in/aoneahsan"
+      "https://www.linkedin.com/in/aoneahsan",
+      "https://www.npmjs.com/~aoneahsan",
+      "https://www.upwork.com/freelancers/aoneahsan",
+      "https://orcid.org/0009-0006-2311-8687"
     ],
     "jobTitle": "Founder and developer, Zaions"
   },
@@ -27,6 +30,7 @@
       "Zaions projects"
     ],
     "url": "https://zaions.com",
+    "logo": "https://zaions.com/assets/logos/zaions-mark.png",
     "founder": "Ahsan Mahmood",
     "sameAs": [
       "https://zaions.com",

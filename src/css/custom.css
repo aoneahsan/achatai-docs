@@ -104,3 +104,58 @@ html[lang='hi'] {
   --ifm-line-height-base: 1.7;
   --ifm-heading-line-height: 1.35;
 }
+
+/* ---------------------------------------------------------------------------
+ * Every device (responsive audit 2026-12-02). Mobile first: base rules, then pointer and min-width queries add to them.
+ * ------------------------------------------------------------------------- */
+
+/* RED-DOCS-03: one reading measure. Paragraphs, lists, quotes and callouts stop at 70ch, so a line stays readable on a
+   laptop and on a wide screen; tables, code and images keep the whole column. */
+.markdown > :where(p, ul, ol, blockquote, dl, details, .theme-admonition) {
+  max-inline-size: 70ch;
+}
+
+/* RED-DOCS-02: on a touch screen everything a finger aims at is a 44 px target: the menu button, the brand, the sidebar
+   and the table of contents, breadcrumbs, "Edit this page", footer links, buttons, and the links that start a list item
+   or sit in a table. A link inside a sentence keeps its text height (WCAG 2.5.8's inline exception). */
+@media (pointer: coarse) {
+  .navbar__toggle,
+  .theme-announcement-bar .close,
+  .menu__caret {
+    min-inline-size: 2.75rem;
+    min-block-size: 2.75rem;
+  }
+  .navbar__brand,
+  .menu__link,
+  .theme-doc-toc-mobile > button {
+    min-block-size: 2.75rem;
+  }
+  .dropdown__link,
+  .table-of-contents__link {
+    display: flex;
+    align-items: center;
+    min-block-size: 2.75rem;
+  }
+  .footer__link-item,
+  .breadcrumbs__link,
+  .theme-edit-this-page,
+  .button:not(.button--block),
+  .markdown li > a:first-child,
+  .markdown table a {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: 2.75rem;
+  }
+  .button:not(.button--block) {
+    justify-content: center;
+  }
+}
+/* The desktop navbar's links exist only from Infima's 997 px edge (below it they move into the menu sheet). */
+@media (pointer: coarse) and (min-width: 997px) {
+  .navbar__item.navbar__link,
+  .navbar__item.dropdown > .navbar__link {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: 2.75rem;
+  }
+}

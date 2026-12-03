@@ -35,7 +35,7 @@ export default function AboutDeveloper(): React.ReactElement {
   const w = useW();
   return (
     <Layout title={w('dev.meta.title')} description={w('dev.meta.description')}>
-      <main className={styles.main}>
+      <main className={`${styles.main} ${styles.prose}`} data-layout-narrow="prose">
         <h1>{w('dev.h1')}</h1>
         <p className={styles.intro}>{w('dev.lead')}</p>
         <div className={styles.actions}>

@@ -1,6 +1,6 @@
 {
-  "sourceCommit": "05c3295c7b524bfb9d6f2637f17b36a8880c75fa",
-  "vendored": "2026-11-26",
+  "sourceCommit": "61976efd5c823d1dfb4c500ac38449b1dbe6be24",
+  "vendored": "2026-12-02",
   "currentProductId": "achat",
   "products": [
     {
@@ -57,8 +57,8 @@
         },
         {
           "id": "capacitor-auth-manager-3",
-          "text": "Google is the only enabled provider in version 3.x.",
-          "checked": "2026-11-25"
+          "text": "Google is the only enabled provider in version 4.x.",
+          "checked": "2026-12-02"
         }
       ],
       "logo": "/ecosystem/capacitor-auth-manager.svg"

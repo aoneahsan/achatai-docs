@@ -11,8 +11,12 @@
 .head { display: flex; align-items: center; gap: 0.75rem; }
 .name { margin: 0; font-size: 1.1rem; }
 .card { margin: 0; }
-.where { margin: 0; font-size: 0.95rem; color: var(--ifm-color-emphasis-700); }
+.where { margin: 0; font-size: 1rem; color: var(--ifm-color-emphasis-700); }
 .actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-block-end: 1.5rem; }
 .actions :global(.button) { min-block-size: 2.75rem; display: inline-flex; align-items: center; }
 .tableWrap { overflow-x: auto; }
 .tableWrap td a { display: inline-flex; align-items: center; min-block-size: 2.75rem; }
+/* RED-DOCS-03/04: a page of prose (/about-developer/) is one centred column at the reading measure, marked
+   data-layout-narrow="prose" in its markup; its list links are 44 px targets on a touch screen. */
+.prose { max-width: calc(70ch + 2 * var(--ifm-spacing-horizontal)); }
+@media (pointer: coarse) { .prose li > a:first-child { display: inline-flex; align-items: center; min-block-size: 2.75rem; } }
