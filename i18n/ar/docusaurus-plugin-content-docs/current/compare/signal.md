@@ -1,9 +1,9 @@
 ---
 sidebar_position: 4
 title: الانتقال من Signal إلى AChat
-description: "لمستخدمي Signal المنتقلين إلى AChat: ابدأ في متصفح، واحفظ مفتاح الاسترداد الذي لا يملكه Signal، وأبقِ Signal للمكالمات. تم التحقق في 2026-11-22."
+description: "لمستخدمي Signal المنتقلين إلى AChat: البدء في متصفح، وحفظ مفتاح الاسترداد الذي لا يملكه Signal، وإبقاء Signal للمكالمات. تم التحقق في 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: فريق AChat
 ---
 
@@ -15,12 +15,12 @@ last_update:
 
 ## الإعداد بجانب Signal
 
-لا تحتاج إلى ترك Signal لتجرّب. معظم الناس يستخدمون الاثنين لفترة.
+التجربة لا تتطلب ترك Signal. معظم الناس يستخدمون الاثنين لفترة.
 
-1. افتح AChat في متصفح حاسوبك و[سجّل الدخول](/getting-started/quick-start). لا شيء لتثبيته، ولا هاتف يجب إقرانه أولًا. اختر اسم مستخدم؛ لا يُطلب رقم هاتف.
-2. دوّن مفتاح الاسترداد حين يعرضه AChat، لأنه يُعرض مرة واحدة ([الأجهزة ومفتاح الاسترداد](/features/devices-and-recovery)). هذا هو الجزء الذي لا يستطيع Signal منحك إياه، فعامله كمفتاح البيت.
-3. حين تكون مع شخص من Signal، امسحا رمزي QR لبعضكما. وإلا فأرسل رابط دعوتك في محادثتكما على Signal ([المحادثات الشخصية وجهات الاتصال](/features/personal-chats-and-contacts)).
-4. طابق رموز الأمان حين تربط جهازًا ثانيًا لك. تطابق الرموز يعني أنه الجهاز الذي قصدت ربطه.
+1. فتح AChat في متصفح حاسوبك و[تسجيل الدخول](/getting-started/quick-start). لا شيء لتثبيته، ولا هاتف يجب إقرانه أولًا. ثم اختيار اسم مستخدم؛ لا يُطلب رقم هاتف.
+2. تدوين مفتاح الاسترداد حين يعرضه AChat، لأنه يُعرض مرة واحدة ([الأجهزة ومفتاح الاسترداد](/features/devices-and-recovery)). هذا هو الجزء الذي لا يستطيع Signal منحك إياه، فهو بمنزلة مفتاح البيت.
+3. عند اللقاء بشخص من Signal، يمسح كل منكما رمز QR للآخر. وإلا فيكفي إرسال رابط دعوتك في محادثتكما على Signal ([المحادثات الشخصية وجهات الاتصال](/features/personal-chats-and-contacts)).
+4. مطابقة رموز الأمان عند ربط جهاز ثانٍ لك. تطابق الرموز يعني أنه الجهاز الذي قصدت ربطه.
 
 تبقى المكالمات على Signal. وتبقى رسائل Signal القديمة هناك أيضًا، لأن AChat لا يستورد محادثات من تطبيقات أخرى.
 
@@ -32,10 +32,10 @@ last_update:
 | تشفير تام بين الطرفين في المحادثات الشخصية | نعم | نعم (<a href="https://signal.org/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 | يعود السجل على جهاز جديد | جزئيًا | جزئيًا (<a href="https://support.signal.org/hc/en-us/articles/360007059752-Backup-and-Restore-Messages" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 
-يقول الاثنان «جزئيًا» لأسباب مختلفة. في AChat يعني ذلك جهازًا مرتبطًا أو مفتاح الاسترداد. وإن فقدت الاثنين، لا يستطيع أحد استعادة سجلّك، ولا نحن.
+يقول الاثنان «جزئيًا» لأسباب مختلفة. في AChat يعني ذلك جهازًا مرتبطًا أو مفتاح الاسترداد. وإن فقدت الاثنين، تستطيع مساعدة الاسترداد استعادة سجلّك بعد انتظار سبعة أيام، ما لم تكن قد أُوقفت.
 
 | الخطة | السعر | المصدر |
 |---|---|---|
 | Signal | مجاني | <a href="https://signal.org/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-خطط AChat في [صفحة الأسعار](https://achat.aoneahsan.com/ar/pricing). وتحقق من جانب Signal في <a href="https://signal.org" target="_blank" rel="noopener noreferrer nofollow">موقع Signal</a>.
+خطط AChat في [صفحة الأسعار](https://achat.aoneahsan.com/ar/pricing). وجانب Signal قابل للتحقق في <a href="https://signal.org" target="_blank" rel="noopener noreferrer nofollow">موقع Signal</a>.

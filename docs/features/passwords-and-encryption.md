@@ -4,7 +4,7 @@ title: Passwords & encryption
 description: Which AChat chats are end-to-end encrypted, what a room password protects, and the limits — open rooms, communities and status aren't end-to-end encrypted.
 keywords: [end-to-end encrypted chat, room password, encrypted group chat, AChat encryption]
 last_update:
-  date: 2026-10-01
+  date: 2026-12-03
   author: AChat team
 ---
 
@@ -23,7 +23,7 @@ last_update:
 | Communities and their channels | No |
 | Status updates | No. AChat's servers can read them; access rules limit who else sees each one |
 
-AChat stores end-to-end encrypted messages in a form its servers and administrators can't read. AChat doesn't keep a copy of your message keys.
+AChat stores end-to-end encrypted messages in a form its servers and administrators can't read. Recovery help is the one exception, while it's on: its sealed copy of your history key can restore your history.
 
 ## Room passwords
 

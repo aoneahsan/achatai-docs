@@ -3,7 +3,7 @@ sidebar_position: 10
 title: Passer de Wire à AChat
 description: "Wire est facturé par personne aux équipes d'entreprise. Si vous l'utilisiez avec vos proches, voici comment ce cercle passe à AChat. Vérifié le 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Équipe AChat
 ---
 
@@ -33,7 +33,7 @@ La page des tarifs de Wire confirme le chiffrement de bout en bout. Elle ne dit 
 |---|---|---|
 | Chiffrement de bout en bout des chats personnels | Oui | Oui (<a href="https://wire.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
 
-AChat ne demande jamais de numéro de téléphone. Son historique revient par un appareil associé ou votre clé de récupération, et sans l'un ni l'autre personne ne peut le restaurer, nous compris. AChat n'a pas d'appels vocaux ou vidéo.
+AChat ne demande jamais de numéro de téléphone. Son historique revient par un appareil associé ou votre clé de récupération, et sans l'un ni l'autre l'aide à la récupération peut le restaurer après une attente de sept jours, sauf si vous l'avez désactivée. AChat n'a pas d'appels vocaux ou vidéo.
 
 | Forfait | Prix | Source |
 |---|---|---|

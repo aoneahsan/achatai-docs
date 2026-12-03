@@ -4,7 +4,7 @@ title: "Webhooks"
 description: "Webhooks AChat : ajoutez une adresse https, choisissez des événements et vérifiez la signature Standard Webhooks de chaque livraison en Node ou en Python. Tous les événements et leurs données, le calendrier des nouvelles tentatives, la pause et ce qui désactive une adresse."
 keywords: [webhooks AChat, Standard Webhooks, signature de webhook, vérifier webhook-signature, HMAC-SHA256, webhook de demande de contact]
 last_update:
-  date: 2026-11-21
+  date: 2026-12-03
   author: Équipe AChat
 ---
 
@@ -63,7 +63,7 @@ webhook-signature: v1,nTT91qcpymGUsm8mf2biKHcRldxftN3Jyd3ZkufNi1g=
 | `message.created` | Un message est arrivé dans un salon ouvert ou un canal dont vous faites partie | `id`, `chat_id`, `created_at` |
 | `webhook.test` | Vous avez choisi **Envoyer un événement de test** | `message` : `"Test event"` |
 
-`message.created` ne se déclenche que pour les messages texte et les liens des salons ouverts et des canaux. Un message dans une discussion directe, un groupe ou un salon avec mot de passe ne crée jamais d'événement, car AChat ne peut pas le lire. Chaque `id` correspond à l'élément de même identifiant dans l'[API](./api.md) : récupérez `/messages/{id}`, `/status/{id}` ou `/contacts/{id}` avec une clé qui a la permission.
+`message.created` ne se déclenche que pour les messages texte et les liens des salons ouverts et des canaux. Un message dans une discussion directe, un groupe ou un salon avec mot de passe ne crée jamais d'événement, car les serveurs d'AChat ne peuvent pas le lire. Chaque `id` correspond à l'élément de même identifiant dans l'[API](./api.md) : récupérez `/messages/{id}`, `/status/{id}` ou `/contacts/{id}` avec une clé qui a la permission.
 
 Un événement n'est enregistré que tant qu'une de vos adresses l'écoute. Ajoutez d'abord l'adresse ; les changements antérieurs à son existence ne sont pas envoyés plus tard.
 

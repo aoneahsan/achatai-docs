@@ -4,7 +4,7 @@ title: "AChat API"
 description: "AChat の REST API：ベース URL、Authorization ヘッダー、応答の形、エラーコード、カーソルによるページ送りと制限、そしてプロフィールやステータスからオープンなルームのメッセージまで、すべてのリソースを動く curl の例とともに。"
 keywords: [AChat API, AChat REST API, achat_pat, AChat OpenAPI, AChat curl, ステータス API, ブロックリスト API]
 last_update:
-  date: 2026-11-27
+  date: 2026-12-03
   author: AChat チーム
 ---
 
@@ -212,7 +212,7 @@ curl -s "$ACHAT_API/contacts?limit=50" -H "Authorization: Bearer $ACHAT_KEY"
 | `id`、`created_at` | |
 | `kind` | `direct`、`group`、`anonymous_room`、`channel` |
 | `title`、`topic` | チャットにないときは `null` |
-| `end_to_end` | メッセージがエンドツーエンド暗号化されていて、ここでは決して読めないとき `true` |
+| `end_to_end` | メッセージがエンドツーエンド暗号化されていて、API が読めないとき `true` |
 | `has_password` | パスワード付きのルームなら `true` |
 | `last_message_at`、`joined_at` | ないときは `null` |
 

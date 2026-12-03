@@ -3,7 +3,7 @@ sidebar_position: 9
 title: Passer de Viber à AChat
 description: "Viber, ce sont des appels et des messages gratuits. Gardez-le pour les appels ; déplacez vos messages vers AChat sans numéro de téléphone, ou essayez d'abord un salon par lien. Vérifié le 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Équipe AChat
 ---
 
@@ -32,7 +32,7 @@ Telles que nous les avons lues, les pages de Viber ne disaient ni si l'on peut s
 |---|---|---|
 | L'historique revient sur un nouvel appareil | En partie | En partie (<a href="https://www.viber.com/en/faq/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
 
-Pour AChat, « en partie » signifie un appareil associé ou la clé de récupération. Perdez les deux, et personne ne peut restaurer votre historique, nous compris.
+Pour AChat, « en partie » signifie un appareil associé ou la clé de récupération. Perdez les deux, et l'aide à la récupération peut restaurer votre historique après une attente de sept jours, sauf si vous l'avez désactivée.
 
 | Forfait | Prix | Source |
 |---|---|---|

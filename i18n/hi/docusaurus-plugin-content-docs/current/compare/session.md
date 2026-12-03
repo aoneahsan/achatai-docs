@@ -3,7 +3,7 @@ sidebar_position: 6
 title: Session से AChat पर आना
 description: Session आपसे कोई पहचान नहीं जोड़ता और मैसेज ऑनियन रूटिंग से भेजता है। कब AChat की कम्युनिटी और लिंक वाले रूम जोड़ने लायक़ हैं, और कैसे। 2026-11-22 को जाँचा गया।
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat टीम
 ---
 
@@ -32,6 +32,6 @@ Session से कुछ भी इम्पोर्ट नहीं होत�
 | निजी चैट में एंड-टू-एंड एन्क्रिप्शन | हाँ | हाँ (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
 | नए डिवाइस पर हिस्ट्री वापस आती है | आंशिक | आंशिक (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
 
-रिकवरी की और हर जुड़ा डिवाइस खो दें, तो आपका AChat इतिहास कोई वापस नहीं ला सकता, हम भी नहीं। AChat में वॉइस या वीडियो कॉल नहीं है।
+रिकवरी की और हर जुड़ा डिवाइस खो दें, तो आपका AChat इतिहास सिर्फ़ रिकवरी मदद वापस ला सकती है, सात दिन के इंतज़ार के बाद, अगर उसे बंद नहीं किया गया है। AChat में वॉइस या वीडियो कॉल नहीं है।
 
 Session की लिखने लायक़ कोई कीमत हमें नहीं मिली। AChat की [कीमतों के पेज](https://achat.aoneahsan.com/hi/pricing) पर है। ख़ुद <a href="https://getsession.org" target="_blank" rel="noopener noreferrer nofollow">Session की वेबसाइट</a> पर जाँचें।

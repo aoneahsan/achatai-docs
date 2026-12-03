@@ -4,7 +4,7 @@ title: FAQ
 description: Direct answers about AChat — accounts, encryption, anonymous rooms, how long messages last, plans, location history, account deletion and platforms.
 keywords: [AChat FAQ, is AChat encrypted, anonymous chat questions, AChat plans, delete AChat account]
 last_update:
-  date: 2026-11-27
+  date: 2026-12-03
   author: AChat team
 ---
 
@@ -32,7 +32,7 @@ Personal chats and groups keep their history until someone deletes it, unless th
 
 ## What if I lose every device?
 
-Your recovery key or another linked device brings your history back. Google sign-in alone can't, and the AChat team can't either, because AChat doesn't keep a copy of your message keys. See [Devices & recovery key](/features/devices-and-recovery).
+Your recovery key or another linked device brings your history back. Google sign-in alone can't. If you lose both, recovery help can, after two-step verification and a seven-day wait, unless you turned it off. See [Devices & recovery key](/features/devices-and-recovery).
 
 ## Can I delete a message?
 

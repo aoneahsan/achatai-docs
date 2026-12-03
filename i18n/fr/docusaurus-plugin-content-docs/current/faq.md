@@ -4,7 +4,7 @@ title: Questions fréquentes
 description: Des réponses directes sur AChat — comptes, chiffrement, salons anonymes, durée des messages, offres, historique de localisation, suppression du compte et plateformes.
 keywords: [questions fréquentes AChat, AChat est-il chiffré, questions sur la discussion anonyme, offres AChat, supprimer son compte AChat]
 last_update:
-  date: 2026-11-27
+  date: 2026-12-03
   author: Équipe AChat
 ---
 
@@ -32,7 +32,7 @@ Les discussions personnelles et les groupes gardent leur historique jusqu'à ce 
 
 ## Et si je perds tous mes appareils ?
 
-Ta clé de récupération ou un autre appareil associé ramène ton historique. La connexion Google seule ne le peut pas, et l'équipe AChat non plus, car AChat ne garde aucune copie des clés de tes messages. Voir [Appareils et clé de récupération](/features/devices-and-recovery).
+Ta clé de récupération ou un autre appareil associé ramène ton historique. La connexion Google seule ne le peut pas. Si tu perds les deux, l'aide à la récupération le peut, après la vérification en deux étapes et une attente de sept jours, sauf si tu l'as désactivée. Voir [Appareils et clé de récupération](/features/devices-and-recovery).
 
 ## Je peux supprimer un message ?
 

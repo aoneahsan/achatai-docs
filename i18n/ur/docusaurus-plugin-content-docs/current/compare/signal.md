@@ -3,7 +3,7 @@ sidebar_position: 4
 title: Signal سے AChat پر آنا
 description: 'Signal والے AChat پر آئیں تو: براؤزر سے شروع کریں، وہ ریکوری کی محفوظ کریں جو Signal میں نہیں، اور کالز کے لیے Signal رکھیں۔ 2026-11-22 کو جانچا گیا۔'
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat ٹیم
 ---
 
@@ -32,7 +32,7 @@ last_update:
 | ذاتی چیٹس میں اینڈ ٹو اینڈ انکرپشن | ہاں | ہاں (<a href="https://signal.org/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 | نئی ڈیوائس پر ہسٹری واپس آتی ہے | جزوی | جزوی (<a href="https://support.signal.org/hc/en-us/articles/360007059752-Backup-and-Restore-Messages" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 
-دونوں "جزوی" کہتے ہیں، الگ الگ وجوہات سے۔ AChat پر اس کا مطلب ہے منسلک ڈیوائس یا ریکوری کی۔ دونوں کھو جائیں، تو کوئی آپ کی تاریخ بحال نہیں کر سکتا، ہم بھی نہیں۔
+دونوں "جزوی" کہتے ہیں، الگ الگ وجوہات سے۔ AChat پر اس کا مطلب ہے منسلک ڈیوائس یا ریکوری کی۔ دونوں کھو جائیں، تو ریکوری مدد سات دن کے انتظار کے بعد آپ کی تاریخ بحال کر سکتی ہے، اگر اسے بند نہیں کیا گیا۔
 
 | پلان | قیمت | ماخذ |
 |---|---|---|

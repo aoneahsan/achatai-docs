@@ -3,7 +3,7 @@ sidebar_position: 3
 title: Moving from Telegram to AChat
 description: "Leaving Telegram for AChat: link every device you use before you need it, save the recovery key, and rebuild groups from contacts. Checked 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat team
 ---
 
@@ -33,7 +33,7 @@ Your Telegram history stays in Telegram. AChat doesn't import chats from other a
 | End-to-end encryption on personal chats | Yes | Partly (<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 | History comes back on a new device | Partly | Yes (<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 
-That "Partly" is the trade. Another linked device or your recovery key brings your history back. Without either, nobody can restore it, the AChat team included. AChat also has no voice or video calls.
+That "Partly" is the trade. Another linked device or your recovery key brings your history back. Without either, recovery help can restore it after a seven-day wait, unless you've turned it off. AChat also has no voice or video calls.
 
 | Plan | Price | Source |
 |---|---|---|

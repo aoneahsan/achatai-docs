@@ -4,7 +4,7 @@ title: Passwörter und Verschlüsselung
 description: Welche Chats in AChat Ende-zu-Ende-verschlüsselt sind, was ein Raumpasswort schützt, und die Grenzen – offene Räume, Communities und Status sind nicht Ende-zu-Ende-verschlüsselt.
 keywords: [Ende-zu-Ende-verschlüsselter Chat, Raumpasswort, verschlüsselter Gruppenchat, AChat Verschlüsselung]
 last_update:
-  date: 2026-10-01
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -23,7 +23,7 @@ last_update:
 | Communities und ihre Kanäle | Nein |
 | Status | Nein. Die Server von AChat können sie lesen; Zugriffsregeln begrenzen, wer sonst jeden einzelnen sieht |
 
-AChat speichert Ende-zu-Ende-verschlüsselte Nachrichten in einer Form, die weder seine Server noch seine Administratoren lesen können. AChat bewahrt keine Kopie deiner Nachrichtenschlüssel auf.
+AChat speichert Ende-zu-Ende-verschlüsselte Nachrichten in einer Form, die weder seine Server noch seine Administratoren lesen können. Die Wiederherstellungshilfe ist die eine Ausnahme, solange sie an ist: Ihre versiegelte Kopie deines Verlaufsschlüssels kann deinen Verlauf wiederherstellen.
 
 ## Raumpasswörter
 

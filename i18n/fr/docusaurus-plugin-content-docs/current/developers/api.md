@@ -4,7 +4,7 @@ title: "L'API d'AChat"
 description: "L'API REST d'AChat : l'URL de base, l'en-tête Authorization, l'enveloppe de réponse, les codes d'erreur, la pagination par curseur et les limites, puis chaque ressource avec un exemple curl qui fonctionne, de votre profil et vos statuts aux messages des salons ouverts."
 keywords: [API AChat, API REST AChat, achat_pat, OpenAPI AChat, curl AChat, API des statuts, API de la liste de blocage]
 last_update:
-  date: 2026-11-27
+  date: 2026-12-03
   author: Équipe AChat
 ---
 
@@ -212,7 +212,7 @@ Les discussions dont vous faites partie, en lecture seule, avec `chats:read`.
 | `id`, `created_at` | |
 | `kind` | `direct`, `group`, `anonymous_room` ou `channel` |
 | `title`, `topic` | `null` quand la discussion n'en a pas |
-| `end_to_end` | `true` quand les messages sont chiffrés de bout en bout et jamais lisibles ici |
+| `end_to_end` | `true` quand les messages sont chiffrés de bout en bout, si bien que l'API ne peut pas les lire |
 | `has_password` | `true` pour un salon avec mot de passe |
 | `last_message_at`, `joined_at` | `null` quand il n'y en a pas |
 

@@ -3,7 +3,7 @@ sidebar_position: 7
 title: Переход из SimpleX Chat в AChat
 description: "В SimpleX Chat вообще нет идентификаторов пользователей; AChat намеренно даёт вам имя пользователя. Как его выбрать, как делиться и как пользоваться комнатами, которые можно встроить. Проверено 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Команда AChat
 ---
 
@@ -32,6 +32,6 @@ last_update:
 | Сквозное шифрование личных чатов | Да | Да (<a href="https://simplex.chat/faq/" target="_blank" rel="noopener noreferrer nofollow">их страница</a>) |
 | История возвращается на новом устройстве | Частично | Да (<a href="https://simplex.chat/faq/" target="_blank" rel="noopener noreferrer nofollow">их страница</a>) |
 
-В AChat история возвращается только через привязанное устройство или ключ восстановления, и без них её не восстановит никто, включая команду AChat. В AChat нет голосовых и видеозвонков.
+В AChat история возвращается через привязанное устройство или ключ восстановления, а без них её может восстановить помощь с восстановлением после семи дней ожидания, если вы её не выключили. В AChat нет голосовых и видеозвонков.
 
 На проверенных страницах цены не указаны. Сколько стоит AChat — на [странице цен](https://achat.aoneahsan.com/ru/pricing). Их цены — на <a href="https://simplex.chat" target="_blank" rel="noopener noreferrer nofollow">сайте SimpleX Chat</a>.

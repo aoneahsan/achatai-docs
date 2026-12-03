@@ -3,7 +3,7 @@ sidebar_position: 6
 title: Pasarte de Session a AChat
 description: "Session no vincula ningún identificador a ti y envía los mensajes por enrutamiento cebolla. Cuándo merece la pena sumar las comunidades y las salas por enlace de AChat, y cómo. Comprobado el 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipo de AChat
 ---
 
@@ -32,6 +32,6 @@ No se importa nada de Session.
 | Cifrado de extremo a extremo en chats personales | Sí | Sí (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
 | El historial vuelve en un dispositivo nuevo | En parte | En parte (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
 
-Si pierdes la clave de recuperación y todos los dispositivos vinculados, nadie puede restaurar tu historial de AChat, nosotros tampoco. AChat no tiene llamadas de voz ni de vídeo.
+Si pierdes la clave de recuperación y todos los dispositivos vinculados, solo la ayuda de recuperación puede restaurar tu historial de AChat, tras una espera de siete días, salvo que la hayas desactivado. AChat no tiene llamadas de voz ni de vídeo.
 
 No encontramos un precio que indicar de Session. Los de AChat están en la [página de precios](https://achat.aoneahsan.com/es/pricing). Compruébalo tú en la <a href="https://getsession.org" target="_blank" rel="noopener noreferrer nofollow">web de Session</a>.

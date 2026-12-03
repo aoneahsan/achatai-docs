@@ -3,7 +3,7 @@ sidebar_position: 8
 title: Passer d'Element à AChat
 description: "Element est une messagerie pour les organisations ; AChat est pour vous et les personnes avec qui vous gardez le contact. Qui devrait rester, et comment déplacer un cercle personnel. Vérifié le 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Équipe AChat
 ---
 
@@ -31,7 +31,7 @@ Nous avons lu la page des tarifs d'Element. Elle indique qu'on peut s'inscrire s
 |---|---|---|
 | Inscription sans numéro de téléphone | Oui | Oui (<a href="https://element.io/en/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
 
-Sur AChat, les discussions personnelles sont chiffrées de bout en bout. Un appareil associé ou votre clé de récupération ramène votre historique, et sans eux personne ne peut le restaurer, nous compris. Il n'y a pas d'appels vocaux ou vidéo.
+Sur AChat, les discussions personnelles sont chiffrées de bout en bout. Un appareil associé ou votre clé de récupération ramène votre historique, et sans eux l'aide à la récupération peut le restaurer après une attente de sept jours, sauf si vous l'avez désactivée. Il n'y a pas d'appels vocaux ou vidéo.
 
 | Forfait | Prix | Source |
 |---|---|---|

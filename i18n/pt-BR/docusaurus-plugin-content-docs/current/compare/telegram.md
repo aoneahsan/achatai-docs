@@ -3,7 +3,7 @@ sidebar_position: 3
 title: Do Telegram para o AChat
 description: "Saindo do Telegram para o AChat: vincule todos os aparelhos que você usa antes de precisar, salve a chave de recuperação e refaça os grupos a partir dos contatos. Conferido em 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipe do AChat
 ---
 
@@ -33,7 +33,7 @@ O seu histórico do Telegram fica no Telegram. O AChat não importa conversas de
 | Criptografia de ponta a ponta nas conversas pessoais | Sim | Em parte (<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
 | O histórico volta em um dispositivo novo | Em parte | Sim (<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
 
-Esse "Em parte" é a troca. Outro aparelho vinculado ou a sua chave de recuperação traz o histórico de volta. Sem nenhum dos dois, ninguém consegue restaurar, nem a equipe do AChat. O AChat também não tem chamadas de voz nem de vídeo.
+Esse "Em parte" é a troca. Outro aparelho vinculado ou a sua chave de recuperação traz o histórico de volta. Sem nenhum dos dois, a ajuda de recuperação consegue restaurá-lo depois de uma espera de sete dias, a não ser que você a tenha desativado. O AChat também não tem chamadas de voz nem de vídeo.
 
 | Plano | Preço | Fonte |
 |---|---|---|

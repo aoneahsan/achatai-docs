@@ -1,6 +1,6 @@
 {
   "link.title.Get AChat": {
-    "message": "احصل على AChat",
+    "message": "الحصول على AChat",
     "description": "The title of the footer links column with title=Get AChat in the footer"
   },
   "link.title.Documentation": {
@@ -64,7 +64,7 @@
     "description": "The label of footer link with label=More from Zaions linking to /ecosystem"
   },
   "link.item.label.Contact": {
-    "message": "تواصل معنا",
+    "message": "التواصل معنا",
     "description": "The label of footer link with label=Contact linking to https://achat.aoneahsan.com/contact"
   },
   "link.item.label.Plans and pricing": {

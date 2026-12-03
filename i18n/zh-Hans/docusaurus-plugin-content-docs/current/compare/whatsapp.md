@@ -3,7 +3,7 @@ sidebar_position: 2
 title: 从 WhatsApp 搬到 AChat
 description: 从 WhatsApp 换到 AChat：那里的联系人是手机号，这里是用户名，所以每个人都要通过邀请链接搬过来。核对于 2026-11-22。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat 团队
 ---
 
@@ -31,6 +31,6 @@ last_update:
 | 个人聊天端到端加密 | 是 | 我们查看的页面上没有说明 |
 | 换新设备后记录能找回 | 部分 | 部分（<a href="https://faq.whatsapp.com/481135090640375" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
 
-我们这边的“部分”是这个意思：另一台已关联的设备或你的恢复密钥能找回你的加密历史。两者都没了，谁都无法恢复，包括我们。
+我们这边的“部分”是这个意思：另一台已关联的设备或你的恢复密钥能找回你的加密历史。两者都没了，只要你没有关闭恢复协助，等待七天后也能恢复。
 
 我们没有找到可以列出的价格。AChat 的套餐和价格见[价格页面](https://achat.aoneahsan.com/zh-Hans/pricing)。要核实这些，请打开 <a href="https://www.whatsapp.com" target="_blank" rel="noopener noreferrer nofollow">WhatsApp 网站</a>。

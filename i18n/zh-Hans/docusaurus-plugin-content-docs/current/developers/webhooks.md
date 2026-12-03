@@ -4,7 +4,7 @@ title: "Webhook"
 description: "AChat Webhook：添加 https 地址，选择事件，并用 Node 或 Python 验证每次投递的 Standard Webhooks 签名。每个事件及其载荷、重试时间表、暂停，以及什么会让地址被关闭。"
 keywords: [AChat Webhook, Standard Webhooks, Webhook 签名, webhook-signature 验证, HMAC-SHA256, 联系人请求 Webhook]
 last_update:
-  date: 2026-11-21
+  date: 2026-12-03
   author: AChat 团队
 ---
 
@@ -63,7 +63,7 @@ webhook-signature: v1,nTT91qcpymGUsm8mf2biKHcRldxftN3Jyd3ZkufNi1g=
 | `message.created` | 你所在的开放房间或频道里来了一条消息 | `id`、`chat_id`、`created_at` |
 | `webhook.test` | 你选择了 **发送测试事件** | `message`：`"Test event"` |
 
-`message.created` 只针对开放房间和频道里的文字和链接消息。私人聊天、群组或带密码房间里的消息从不产生事件，因为 AChat 读不了它们。每个 `id` 都对应 [API](./api.md) 里同一 ID 的记录：用有相应权限的密钥获取 `/messages/{id}`、`/status/{id}` 或 `/contacts/{id}`。
+`message.created` 只针对开放房间和频道里的文字和链接消息。私人聊天、群组或带密码房间里的消息从不产生事件，因为 AChat 的服务器读不了它们。每个 `id` 都对应 [API](./api.md) 里同一 ID 的记录：用有相应权限的密钥获取 `/messages/{id}`、`/status/{id}` 或 `/contacts/{id}`。
 
 只有在你的某个地址在监听时，事件才会被记录。请先添加地址；地址存在之前发生的变化不会补发。
 

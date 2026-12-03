@@ -4,7 +4,7 @@ title: Quick Start
 description: Start your first AChat conversation, with a friend by username or in an anonymous room by link, and save your recovery key.
 keywords: [start a chat, AChat quick start, add contact by username, create anonymous room, recovery key]
 last_update:
-  date: 2026-09-28
+  date: 2026-12-03
   author: AChat team
 ---
 
@@ -16,7 +16,7 @@ last_update:
 
 1. Open [achat.aoneahsan.com](https://achat.aoneahsan.com), choose **Use an account**, then **Continue with Google**.
 2. Choose a username. It's how friends find you.
-3. Save your **recovery key** when AChat shows it. It's the only way back to your history if you lose every device, and AChat shows it only once. See [Devices & recovery key](/features/devices-and-recovery).
+3. Save your **recovery key** when AChat shows it. It brings your history back if you lose every device, and AChat shows it only once. Recovery help is the other way back, after a seven-day wait. See [Devices & recovery key](/features/devices-and-recovery).
 4. Open **Contacts** and add someone by username, invite link or QR code.
 5. Once they accept, open the chat and send a message.
 

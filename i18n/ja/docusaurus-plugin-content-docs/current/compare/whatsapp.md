@@ -3,7 +3,7 @@ sidebar_position: 2
 title: WhatsApp から AChat へ
 description: WhatsApp から AChat へ：向こうでは連絡先は電話番号、こちらではユーザー名なので、一人ずつ招待リンクで移ります。2026-11-22 確認。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat チーム
 ---
 
@@ -31,6 +31,6 @@ WhatsApp では、あなたの番号を知っている人ならあなたを見�
 | 個人チャットのエンドツーエンド暗号化 | はい | 確認したページに記載なし |
 | 新しいデバイスで履歴が戻る | 一部 | 一部（<a href="https://faq.whatsapp.com/481135090640375" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
 
-こちらの「一部」の意味はこうです。リンクしたほかの端末か復元キーがあれば、暗号化された履歴が戻ります。両方なくすと、私たちを含め誰も復元できません。
+こちらの「一部」の意味はこうです。リンクしたほかの端末か復元キーがあれば、暗号化された履歴が戻ります。両方なくしても、復元サポートをオフにしていなければ、7 日間の待機のあとに復元できます。
 
 掲載できる料金は見つかりませんでした。AChat のプランと料金は[料金のページ](https://achat.aoneahsan.com/ja/pricing)にあります。確かめるには <a href="https://www.whatsapp.com" target="_blank" rel="noopener noreferrer nofollow">WhatsApp のサイト</a> を開いてください。

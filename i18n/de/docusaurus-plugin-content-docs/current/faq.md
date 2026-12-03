@@ -4,7 +4,7 @@ title: Häufige Fragen
 description: Klare Antworten zu AChat — Konten, Verschlüsselung, anonyme Räume, wie lange Nachrichten bleiben, Tarife, Standortverlauf, Konto löschen und Plattformen.
 keywords: [AChat häufige Fragen, ist AChat verschlüsselt, Fragen zum anonymen Chat, AChat Tarife, AChat-Konto löschen]
 last_update:
-  date: 2026-11-27
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -32,7 +32,7 @@ Persönliche Chats und Gruppen behalten ihren Verlauf, bis jemand ihn löscht, a
 
 ## Was, wenn ich alle Geräte verliere?
 
-Dein Wiederherstellungsschlüssel oder ein anderes verknüpftes Gerät bringt deinen Verlauf zurück. Die Google-Anmeldung allein kann das nicht, und das AChat-Team auch nicht, weil AChat keine Kopie deiner Nachrichtenschlüssel hat. Siehe [Geräte und Wiederherstellungsschlüssel](/features/devices-and-recovery).
+Dein Wiederherstellungsschlüssel oder ein anderes verknüpftes Gerät bringt deinen Verlauf zurück. Die Google-Anmeldung allein kann das nicht. Verlierst du beides, kann die Wiederherstellungshilfe ihn nach der Bestätigung in zwei Schritten und sieben Tagen Wartezeit zurückholen, außer du hast sie ausgeschaltet. Siehe [Geräte und Wiederherstellungsschlüssel](/features/devices-and-recovery).
 
 ## Kann ich eine Nachricht löschen?
 

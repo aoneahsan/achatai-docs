@@ -3,7 +3,7 @@ sidebar_position: 2
 title: Do WhatsApp para o AChat
 description: "Saindo do WhatsApp para o AChat: lá os seus contatos são números de telefone e aqui são nomes de usuário, então cada pessoa vem por link de convite. Conferido em 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipe do AChat
 ---
 
@@ -31,6 +31,6 @@ No WhatsApp, quem tem o seu número consegue te achar. No AChat ninguém te acha
 | Criptografia de ponta a ponta nas conversas pessoais | Sim | Não informado nas páginas que conferimos |
 | O histórico volta em um dispositivo novo | Em parte | Em parte (<a href="https://faq.whatsapp.com/481135090640375" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
 
-"Em parte", do nosso lado, quer dizer isto: outro aparelho vinculado ou a sua chave de recuperação traz de volta o seu histórico criptografado. Perdeu os dois, ninguém consegue restaurar, nem nós.
+"Em parte", do nosso lado, quer dizer isto: outro aparelho vinculado ou a sua chave de recuperação traz de volta o seu histórico criptografado. Perdeu os dois, a ajuda de recuperação consegue restaurá-lo depois de uma espera de sete dias, a não ser que você a tenha desativado.
 
 Não encontramos um preço para listar. Planos e preços do AChat: a [página de preços](https://achat.aoneahsan.com/pt-BR/pricing). Para conferir tudo isso, abra o <a href="https://www.whatsapp.com" target="_blank" rel="noopener noreferrer nofollow">site do WhatsApp</a>.

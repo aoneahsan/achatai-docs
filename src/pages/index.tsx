@@ -44,7 +44,7 @@ const FEATURES = (): Feature[] => [
     body: translate({
       id: 'home.feature.devices.body',
       message:
-        'Link the devices you approve, and keep a recovery key. If you lose every device, the key brings your history back. Google sign-in alone can\'t, and AChat keeps no copy of your keys.',
+        'Link the devices you approve, and keep a recovery key. If you lose every device, the key brings your history back; Google sign-in alone can\'t. Recovery help, on unless you turn it off, can restore it after a seven-day wait.',
     }),
   },
   {

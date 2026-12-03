@@ -3,7 +3,7 @@ sidebar_position: 4
 title: Von Signal zu AChat wechseln
 description: "Für Signal-Nutzer auf dem Weg zu AChat: im Browser starten, den Wiederherstellungsschlüssel speichern, den Signal nicht hat, und Signal für Anrufe behalten. Geprüft am 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -32,7 +32,7 @@ Anrufe bleiben bei Signal. Alte Signal-Nachrichten auch, da AChat keine Chats au
 | Ende-zu-Ende-Verschlüsselung in persönlichen Chats | Ja | Ja (<a href="https://signal.org/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
 | Verlauf kommt auf neuem Gerät zurück | Teilweise | Teilweise (<a href="https://support.signal.org/hc/en-us/articles/360007059752-Backup-and-Restore-Messages" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
 
-Beide sagen „Teilweise“, aus verschiedenen Gründen. Bei AChat heißt es: ein verknüpftes Gerät oder der Wiederherstellungsschlüssel. Verlierst du beides, kann niemand deinen Verlauf wiederherstellen, auch wir nicht.
+Beide sagen „Teilweise“, aus verschiedenen Gründen. Bei AChat heißt es: ein verknüpftes Gerät oder der Wiederherstellungsschlüssel. Verlierst du beides, kann die Wiederherstellungshilfe deinen Verlauf nach sieben Tagen Wartezeit wiederherstellen, außer du hast sie ausgeschaltet.
 
 | Tarif | Preis | Quelle |
 |---|---|---|

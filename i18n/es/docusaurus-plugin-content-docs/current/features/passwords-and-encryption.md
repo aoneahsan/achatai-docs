@@ -4,7 +4,7 @@ title: Contraseñas y cifrado
 description: 'Qué chats de AChat tienen cifrado de extremo a extremo, qué protege la contraseña de una sala, y los límites: las salas abiertas, las comunidades y los estados no tienen cifrado de extremo a extremo.'
 keywords: ['chat con cifrado de extremo a extremo', 'contraseña de sala', 'chat de grupo cifrado', 'cifrado de AChat']
 last_update:
-  date: 2026-10-01
+  date: 2026-12-03
   author: Equipo de AChat
 ---
 
@@ -23,7 +23,7 @@ last_update:
 | Comunidades y sus canales | No |
 | Estados | No. Los servidores de AChat pueden leerlos; unas reglas de acceso limitan quién más ve cada uno |
 
-AChat guarda los mensajes con cifrado de extremo a extremo de forma que ni sus servidores ni sus administradores pueden leerlos. AChat no guarda una copia de las claves de tus mensajes.
+AChat guarda los mensajes con cifrado de extremo a extremo de forma que ni sus servidores ni sus administradores pueden leerlos. La ayuda de recuperación es la única excepción, mientras está activada: su copia sellada de la clave de tu historial puede restaurar tu historial.
 
 ## Contraseñas de sala
 

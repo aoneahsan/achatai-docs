@@ -4,7 +4,7 @@ title: Sicherheits- und Verschlüsselungsmodell
 description: Was die Ende-zu-Ende-Verschlüsselung von AChat abdeckt und was nicht, wie Schlüssel, verknüpfte Geräte und der Wiederherstellungsschlüssel zusammenhängen, und die Grenzen, die keine App aufheben kann.
 keywords: [AChat Sicherheit, Modell der Ende-zu-Ende-Verschlüsselung, Wiederherstellungsschlüssel, verknüpfte Geräte, Bedrohungsmodell]
 last_update:
-  date: 2026-11-21
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -16,7 +16,7 @@ last_update:
 
 - Nachrichten in diesen Chats sind nur auf den Geräten der Leute darin lesbar.
 - AChat speichert sie in einer Form, die weder seine Server noch seine Administratoren lesen können.
-- AChat hat keine Kopie deiner Nachrichtenschlüssel und kann deinen Verlauf daher weder lesen noch wiederherstellen.
+- Ist die Wiederherstellungshilfe aus, hat AChat keine Kopie deines Verlaufsschlüssels und kann deinen Verlauf daher weder lesen noch wiederherstellen. Ist sie an (die Voreinstellung), bewahrt sein Wiederherstellungsdienst eine versiegelte Kopie auf und kann den Verlauf nach den Wiederherstellungsprüfungen zurückholen.
 - Push-Benachrichtigungen enthalten den Namen des Chats oder des Absenders, nie den Nachrichtentext.
 - Die Suche schaut nur auf Nachrichten, die schon auf deinem Gerät sind.
 - Auch andere Apps können sie nicht lesen. Ein Zugangsschlüssel, ein KI-Assistent oder ein Webhook sieht Namen und Mitglieder eines verschlüsselten Chats, nie seine Nachrichten. Siehe [AChat für Entwickler](/developers#what-other-apps-can-reach).
@@ -26,7 +26,7 @@ last_update:
 - **Verknüpfte Geräte** halten jeweils deine Schlüssel. Gibst du ein Gerät frei, kann es deine Chats samt Verlauf lesen und als du Nachrichten senden. Vergleiche die Sicherheitscodes, um eine Verknüpfung zu prüfen.
 - **Ein Gerät zu entfernen** stoppt neue Nachrichten an dieses Gerät und meldet es ab. Was es schon gespeichert hat, bleibt darauf.
 - **Gruppen bekommen neue Schlüssel**, wenn sich ihre Mitglieder ändern, damit Ausgetretene keine neuen Nachrichten lesen.
-- **Den Wiederherstellungsschlüssel** bewahrst du auf. Die Google-Anmeldung allein stellt deinen Verlauf nicht wieder her. Verlierst du den Schlüssel und alle verknüpften Geräte, kann ihn niemand wiederherstellen.
+- **Den Wiederherstellungsschlüssel** bewahrst du auf. Die Google-Anmeldung allein stellt deinen Verlauf nicht wieder her. Verlierst du den Schlüssel und alle verknüpften Geräte, kann ihn nur noch die Wiederherstellungshilfe zurückholen, solange sie an ist.
 
 ## Raumpasswörter
 

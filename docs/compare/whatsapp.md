@@ -3,7 +3,7 @@ sidebar_position: 2
 title: Moving from WhatsApp to AChat
 description: "Leaving WhatsApp for AChat: your contacts are phone numbers there and usernames here, so each person moves by invite link. Checked 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat team
 ---
 
@@ -31,6 +31,6 @@ On WhatsApp, someone who has your number can find you. Nobody can find you on AC
 | End-to-end encryption on personal chats | Yes | Not stated on the pages we checked |
 | History comes back on a new device | Partly | Partly (<a href="https://faq.whatsapp.com/481135090640375" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 
-"Partly" on our side means this: another linked device or your recovery key brings your encrypted history back. Lose both, and nobody can restore it, including us.
+"Partly" on our side means this: another linked device or your recovery key brings your encrypted history back. Lose both, and recovery help can restore it after a seven-day wait, unless you've turned it off.
 
 We didn't find a price to list. AChat's plans and prices: the [pricing page](https://achat.aoneahsan.com/pricing). To check any of this, open the <a href="https://www.whatsapp.com" target="_blank" rel="noopener noreferrer nofollow">WhatsApp website</a>.

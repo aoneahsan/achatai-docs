@@ -3,7 +3,7 @@ sidebar_position: 8
 title: Von Element zu AChat wechseln
 description: "Element ist Chat für Organisationen; AChat ist für dich und die Leute, mit denen du in Kontakt bleibst. Wer bleiben sollte und wie ein persönlicher Kreis umzieht. Geprüft am 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -31,7 +31,7 @@ Wir haben die Preisseite von Element gelesen. Dort steht, dass man sich ohne Tel
 |---|---|---|
 | Anmeldung ohne Telefonnummer | Ja | Ja (<a href="https://element.io/en/pricing" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
 
-Bei AChat sind persönliche Chats Ende-zu-Ende-verschlüsselt. Ein verknüpftes Gerät oder dein Wiederherstellungsschlüssel holt deinen Verlauf zurück, und ohne sie kann ihn niemand wiederherstellen, auch wir nicht. Sprach- oder Videoanrufe gibt es nicht.
+Bei AChat sind persönliche Chats Ende-zu-Ende-verschlüsselt. Ein verknüpftes Gerät oder dein Wiederherstellungsschlüssel holt deinen Verlauf zurück, und ohne sie kann die Wiederherstellungshilfe ihn nach sieben Tagen Wartezeit wiederherstellen, außer du hast sie ausgeschaltet. Sprach- oder Videoanrufe gibt es nicht.
 
 | Tarif | Preis | Quelle |
 |---|---|---|

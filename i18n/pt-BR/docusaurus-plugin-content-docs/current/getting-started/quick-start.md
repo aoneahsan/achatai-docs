@@ -4,7 +4,7 @@ title: Começo rápido
 description: Comece sua primeira conversa no AChat, com um amigo pelo nome de usuário ou numa sala anônima pelo link, e guarde sua chave de recuperação.
 keywords: [começar uma conversa, começo rápido do AChat, adicionar contato pelo nome de usuário, criar sala anônima, chave de recuperação]
 last_update:
-  date: 2026-12-02
+  date: 2026-12-03
   author: Equipe do AChat
 ---
 
@@ -16,7 +16,7 @@ last_update:
 
 1. Abra [achat.aoneahsan.com](https://achat.aoneahsan.com/pt-BR), escolha **Usar uma conta** e depois **Continuar com o Google**.
 2. Escolha um nome de usuário. É assim que os amigos encontram você.
-3. Guarde sua **chave de recuperação** quando o AChat mostrar. É o único caminho de volta ao seu histórico se você perder todos os dispositivos, e o AChat mostra só uma vez. Veja [Dispositivos e chave de recuperação](/features/devices-and-recovery).
+3. Guarde sua **chave de recuperação** quando o AChat mostrar. Ela traz seu histórico de volta se você perder todos os dispositivos, e o AChat mostra só uma vez. A ajuda de recuperação é o outro caminho de volta, depois de uma espera de sete dias. Veja [Dispositivos e chave de recuperação](/features/devices-and-recovery).
 4. Abra **Contatos** e adicione alguém pelo nome de usuário, link de convite ou QR code.
 5. Quando a pessoa aceitar, abra a conversa e mande uma mensagem.
 

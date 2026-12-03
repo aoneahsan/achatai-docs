@@ -15,7 +15,7 @@ last_update:
 ## المنصة المفتوحة (2026-11-21)
 
 - **[واجهة برمجة AChat](./api.md)** على `https://vhkerwyxmhaxfyjbvsha.supabase.co/functions/v1/api/v1`، مع [مفاتيح وصول](./access-keys.md) (`achat_pat_…`) تُنشأ من الحساب › تطبيقات أخرى. يمكن قراءة ملفك الشخصي وإعداداتك ومنشورات حالتك (النصية) وقائمة المحظورين وتغييرها؛ أما جهات الاتصال والمحادثات ورسائل الغرف المفتوحة والمجتمعات والقنوات فللقراءة فقط. ويوجد مستند OpenAPI 3.1 على `/openapi.json`.
-- **[اتصال المساعدين](./assistants.md)** على `https://vhkerwyxmhaxfyjbvsha.supabase.co/functions/v1/mcp` لـ Claude وChatGPT وClaude Code وCursor. توافق على كل منها في AChat، وينتظر الحذف الذي يجريه مساعد موافقتك على `/developers/confirm`.
+- **[اتصال المساعدين](./assistants.md)** على `https://vhkerwyxmhaxfyjbvsha.supabase.co/functions/v1/mcp` لـ Claude وChatGPT وClaude Code وCursor. ولكل منها موافقة منك في AChat، والحذف الذي يجريه مساعد ينتظر موافقتك على `/developers/confirm`.
 - **[الـ webhooks](./webhooks.md)** لأحد عشر حدثًا، موقّعة وفق Standard Webhooks، ولا تحمل إلا المعرّفات والأوقات.
 - **[تسجيل الدخول بخطوتين](./two-step-sign-in.md)** بتطبيق مصادقة وعشرة رموز استرداد وخيار تذكّر المتصفح 7 أيام. وهو إلزامي للحسابات التي تدير شاشات إدارة AChat.
 - تبقى المحادثات المشفّرة من الطرف إلى الطرف خارج كل ذلك: ترى التطبيقات الخارجية اسم المحادثة وأعضاءها، ولا ترى رسائلها أبدًا.

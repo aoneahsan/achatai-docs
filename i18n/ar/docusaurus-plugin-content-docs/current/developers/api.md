@@ -4,13 +4,13 @@ title: "واجهة برمجة AChat"
 description: "واجهة REST في AChat: عنوان URL الأساسي، وترويسة Authorization، وغلاف الرد، ورموز الأخطاء، والتقسيم إلى صفحات بالمؤشر والحدود، ثم كل مورد مع مثال curl يعمل، من ملفك الشخصي ومنشورات حالتك إلى رسائل الغرف المفتوحة."
 keywords: [واجهة برمجة AChat, AChat REST API, achat_pat, OpenAPI في AChat, curl في AChat, واجهة الحالة, واجهة قائمة المحظورين]
 last_update:
-  date: 2026-11-27
+  date: 2026-12-03
   author: فريق AChat
 ---
 
 # واجهة برمجة AChat
 
-**أرسل [مفتاح وصول](./access-keys.md) بوصفه رمز Bearer إلى `https://vhkerwyxmhaxfyjbvsha.supabase.co/functions/v1/api/v1` فتحصل على JSON.** يمكن قراءة ملفك الشخصي وإعداداتك ومنشورات حالتك وقائمة المحظورين وتغييرها؛ أما جهات الاتصال والمحادثات ورسائل الغرف المفتوحة والمجتمعات والقنوات فللقراءة فقط. ولا يوجد في الواجهة أي شيء مشفّر من الطرف إلى الطرف إطلاقًا.
+**يكفي إرسال [مفتاح وصول](./access-keys.md) بوصفه رمز Bearer إلى `https://vhkerwyxmhaxfyjbvsha.supabase.co/functions/v1/api/v1` ليصل الرد بصيغة JSON.** يمكن قراءة ملفك الشخصي وإعداداتك ومنشورات حالتك وقائمة المحظورين وتغييرها؛ أما جهات الاتصال والمحادثات ورسائل الغرف المفتوحة والمجتمعات والقنوات فللقراءة فقط. ولا يوجد في الواجهة أي شيء مشفّر من الطرف إلى الطرف إطلاقًا.
 
 المرجع المقروء آليًا هو [`openapi.json`](https://vhkerwyxmhaxfyjbvsha.supabase.co/functions/v1/api/v1/openapi.json) ‏(OpenAPI 3.1)، ومتاح أيضًا بصيغة [`openapi.md`](https://vhkerwyxmhaxfyjbvsha.supabase.co/functions/v1/api/v1/openapi.md). ولا يحتاج أي منهما إلى مفتاح.
 
@@ -61,8 +61,8 @@ curl -s "$ACHAT_API/token" -H "Authorization: Bearer $ACHAT_KEY"
 | 405 | `method_not_allowed` | المورد لا يقبل هذه الطريقة، مثل POST إلى جهات الاتصال |
 | 409 | `conflict` | رفضت قاعدة في AChat التغيير؛ وتقول الرسالة أيها بكلمات بسيطة |
 | 413 | `payload_too_large` | الجسم كبير جدًا |
-| 429 | `rate_limited` | طلبات كثيرة جدًا؛ راجع [الحدود](#limits) |
-| 500 | `internal` | الخطأ منا. أرسل `correlation_id` إلى فريق AChat عبر [صفحة التواصل](https://achat.aoneahsan.com/ar/contact) |
+| 429 | `rate_limited` | طلبات كثيرة جدًا؛ التفاصيل في [الحدود](#limits) |
+| 500 | `internal` | الخطأ منا، ويفيد إرسال `correlation_id` إلى فريق AChat عبر [صفحة التواصل](https://achat.aoneahsan.com/ar/contact) |
 
 الرسالة مكتوبة لإنسان ولا تحمل أبدًا تتبع مكدس أو SQL أو سرًا. ودون أي مفتاح:
 
@@ -78,7 +78,7 @@ curl -s "$ACHAT_API/token" -H "Authorization: Bearer $ACHAT_KEY"
 
 ## الصفحات والترتيب والتصفية
 
-تُرجع القوائم 20 سجلًا افتراضيًا و50 كحد أقصى (من `limit=1` إلى `limit=50`). وحين يوجد المزيد، يحمل `meta.next_cursor` مؤشرًا: أرسله مجددًا بوصفه `cursor` مع الاستعلام نفسه لتحصل على الصفحة التالية، وتوقف حين يصبح `null`. المؤشر مرتبط بالاستعلام الذي جاء منه؛ فإن غيّرت الترتيب أو أحد المرشحات رفضه AChat، فابدأ من جديد دونه.
+تُرجع القوائم 20 سجلًا افتراضيًا و50 كحد أقصى (من `limit=1` إلى `limit=50`). وحين يوجد المزيد، يحمل `meta.next_cursor` مؤشرًا يُرسل مجددًا بوصفه `cursor` مع الاستعلام نفسه لجلب الصفحة التالية، حتى يصبح `null`. المؤشر مرتبط بالاستعلام الذي جاء منه؛ فإن غيّرت الترتيب أو أحد المرشحات رفضه AChat، فيلزم البدء من جديد دونه.
 
 يقبل `sort` القيم التي يذكرها كل مورد أدناه؛ و`-` في البداية تعني الأحدث أولًا. وتُكتب المرشحات بصيغة `field.op=value`:
 
@@ -89,11 +89,11 @@ curl -s "$ACHAT_API/status?kind.eq=text&created_at.gte=2026-11-21T00:00:00Z&sort
 
 ## الحدود {#limits}
 
-يحق لكل مفتاح أو اتصال 120 طلبًا في الدقيقة. وفوق ذلك تحدد خطتك عدد الطلبات التي يحق للحساب كله إجراؤها يوميًا، محسوبة من منتصف الليل بتوقيت UTC عبر كل المفاتيح والمساعدين (5,000 في Free افتراضيًا؛ راجع [ما تسمح به خطتك](./index.md#what-your-plan-allows)). يحمل كل رد `ratelimit-limit` و`ratelimit-remaining` و`ratelimit-reset` (الثواني المتبقية حتى يُعاد ضبط أضيق الحدود)؛ ويضيف `429` الترويسة `retry-after` بالثواني. وتظل الطلبات تُحتسب أثناء رفضك، لذا تمهّل بدل الإعادة في حلقة.
+يحق لكل مفتاح أو اتصال 120 طلبًا في الدقيقة. وفوق ذلك تحدد خطتك عدد الطلبات التي يحق للحساب كله إجراؤها يوميًا، محسوبة من منتصف الليل بتوقيت UTC عبر كل المفاتيح والمساعدين (5,000 في Free افتراضيًا؛ التفاصيل في [ما تسمح به خطتك](./index.md#what-your-plan-allows)). يحمل كل رد `ratelimit-limit` و`ratelimit-remaining` و`ratelimit-reset` (الثواني المتبقية حتى يُعاد ضبط أضيق الحدود)؛ ويضيف `429` الترويسة `retry-after` بالثواني. وتظل الطلبات تُحتسب أثناء رفضك، لذا فالتمهّل أفضل من الإعادة في حلقة.
 
 ## الملف الشخصي
 
-ملفك الشخصي: سجل واحد، معرّفه `id` هو معرّفك. و`username` للقراءة فقط هنا، لأن اسم المستخدم الجديد يمر بمسار المطالبة في التطبيق. اقرأ بـ `profile:read`، وغيّر بـ `profile:write`.
+ملفك الشخصي: سجل واحد، معرّفه `id` هو معرّفك. و`username` للقراءة فقط هنا، لأن اسم المستخدم الجديد يمر بمسار المطالبة في التطبيق. القراءة بـ `profile:read`، والتغيير بـ `profile:write`.
 
 | الحقل | النوع | ملاحظات |
 |---|---|---|
@@ -117,13 +117,13 @@ curl -s -X PATCH "$ACHAT_API/profile/6f0d2a4e-1b7c-4e39-8d52-0a9c3f71b2e8" \
 
 ## الإعدادات
 
-إعداداتك: سجل واحد، على `/preferences`. اقرأ بـ `preferences:read`، وغيّر بـ `preferences:write`.
+إعداداتك: سجل واحد، على `/preferences`. القراءة بـ `preferences:read`، والتغيير بـ `preferences:write`.
 
 | الحقل | القيم |
 |---|---|
-| `presence_visibility` | `everyone` أو `contacts` أو `nobody`: من يرى إن كنت متصلًا |
+| `presence_visibility` | `everyone` أو `contacts` أو `nobody`: من يرى حالة اتصالك |
 | `read_receipts` | `true` أو `false` |
-| `language` | `en` أو `zh-Hans` أو `hi` أو `es` أو `ar` أو `fr` أو `pt-BR` أو `ru` أو `ja` أو `ur` أو `de`، أو `null` حين لا تُحدد لغة |
+| `language` | `en` أو `zh-Hans` أو `hi` أو `es` أو `ar` أو `fr` أو `pt-BR` أو `ru` أو `ja` أو `ur` أو `de`، أو `null` حين لا تُحدَّد لغة |
 | `notify_sounds` | `true` أو `false` |
 | `notify_preview` | `name` أو `none`: هل يعرض الإشعار من كتب |
 | `notify_mute_all` | `true` أو `false` |
@@ -142,7 +142,7 @@ curl -s -X PATCH "$ACHAT_API/preferences/6f0d2a4e-1b7c-4e39-8d52-0a9c3f71b2e8" \
 
 ## منشورات الحالة
 
-منشورات حالتك خلال آخر 24 ساعة. اقرأ بـ `status:read`؛ وانشر بـ `status:write`؛ واحذف بـ `status:delete`.
+منشورات حالتك خلال آخر 24 ساعة. القراءة بـ `status:read`؛ والنشر بـ `status:write`؛ والحذف بـ `status:delete`.
 
 | الحقل | ملاحظات |
 |---|---|
@@ -170,12 +170,12 @@ curl -s -X DELETE "$ACHAT_API/status/STATUS_ID" -H "Authorization: Bearer $ACHAT
 
 ## الأشخاص المحظورون
 
-الأشخاص الذين حظرتهم، باسم المستخدم والاسم اللذين يعرضونهما. اقرأ بـ `blocks:read`؛ واحظر بـ `blocks:write`؛ وارفع الحظر بـ `blocks:delete`. و`id` هنا هو معرّف الشخص المحظور.
+الأشخاص الذين حظرتهم، باسم المستخدم والاسم اللذين يعرضونهما. القراءة بـ `blocks:read`؛ والحظر بـ `blocks:write`؛ ورفع الحظر بـ `blocks:delete`. و`id` هنا هو معرّف الشخص المحظور.
 
 | الحقل | ملاحظات |
 |---|---|
 | `id` | معرّف الشخص المحظور |
-| `username` | اسمه. لحظر شخص، أرسله |
+| `username` | اسمه، وهو ما يُرسل لحظر شخص |
 | `name` | الاسم الذي يعرضه؛ للقراءة فقط |
 | `created_at` | متى حظرته |
 
@@ -205,14 +205,14 @@ curl -s "$ACHAT_API/contacts?limit=50" -H "Authorization: Bearer $ACHAT_KEY"
 
 ## المحادثات
 
-المحادثات التي تنتمي إليها، للقراءة فقط، بـ `chats:read`.
+المحادثات التي تضمّك، للقراءة فقط، بـ `chats:read`.
 
 | الحقل | ملاحظات |
 |---|---|
 | `id`، `created_at` | |
 | `kind` | `direct` أو `group` أو `anonymous_room` أو `channel` |
 | `title`، `topic` | `null` حين لا يكون للمحادثة ذلك |
-| `end_to_end` | `true` حين تكون الرسائل مشفّرة من الطرف إلى الطرف ولا تُقرأ هنا أبدًا |
+| `end_to_end` | `true` حين تكون الرسائل مشفّرة من الطرف إلى الطرف، فلا تستطيع واجهة البرمجة قراءتها |
 | `has_password` | `true` للغرفة ذات كلمة المرور |
 | `last_message_at`، `joined_at` | `null` حين لا يوجد |
 
@@ -226,7 +226,7 @@ curl -s "$ACHAT_API/chats?kind.eq=anonymous_room" -H "Authorization: Bearer $ACH
 
 ## الرسائل {#messages}
 
-الرسائل في الغرف المفتوحة والقنوات التي تنتمي إليها، كما كتبها الناس: للقراءة فقط، بـ `chats:read`. الغرف ذات كلمة المرور والمحادثات المباشرة والمجموعات ليست هنا، ولا رسائل العرض لمرة واحدة، ولا الرسائل التي أزالها مشرف، ولا المرفقات أو التفاعلات أو الاستطلاعات.
+الرسائل في الغرف المفتوحة والقنوات التي تضمّك، كما كتبها الناس: للقراءة فقط، بـ `chats:read`. الغرف ذات كلمة المرور والمحادثات المباشرة والمجموعات ليست هنا، ولا رسائل العرض لمرة واحدة، ولا الرسائل التي أزالها مشرف، ولا المرفقات أو التفاعلات أو الاستطلاعات.
 
 | الحقل | ملاحظات |
 |---|---|
@@ -247,7 +247,7 @@ curl -s "$ACHAT_API/messages?chat_id.eq=CHAT_ID&created_at.gte=2026-11-21T00:00:
 
 ## المجتمعات
 
-المجتمعات التي أنت عضو فيها، للقراءة فقط، بـ `communities:read`: `id` و`name` و`about` و`topic` (`general` أو `tech` أو `gaming` أو `study` أو `creative` أو `support` أو `local` أو `random`) و`join_mode` (`open` أو `account`) و`member_count` و`role` الخاص بك (`owner` أو `admin` أو `member`) و`joined_at`. الترتيب: `name` (الافتراضي) أو `-joined_at`.
+المجتمعات التي تضمّك، للقراءة فقط، بـ `communities:read`: `id` و`name` و`about` و`topic` (`general` أو `tech` أو `gaming` أو `study` أو `creative` أو `support` أو `local` أو `random`) و`join_mode` (`open` أو `account`) و`member_count` و`role` الخاص بك (`owner` أو `admin` أو `member`) و`joined_at`. الترتيب: `name` (الافتراضي) أو `-joined_at`.
 
 ```bash
 curl -s "$ACHAT_API/communities" -H "Authorization: Bearer $ACHAT_KEY"
@@ -255,7 +255,7 @@ curl -s "$ACHAT_API/communities" -H "Authorization: Bearer $ACHAT_KEY"
 
 ## القنوات
 
-القنوات التي تستطيع رؤيتها في مجتمعاتك، للقراءة فقط، بـ `communities:read`: `id` و`community_id` و`chat_id` (اقرأ رسائلها عبر [الرسائل](#messages)) و`name` و`topic` و`access` (`open` أو `private`) و`position`. المرشح: `community_id.eq`. الترتيب: `position`.
+القنوات التي يمكنك رؤيتها في مجتمعاتك، للقراءة فقط، بـ `communities:read`: `id` و`community_id` و`chat_id` (رسائلها عبر [الرسائل](#messages)) و`name` و`topic` و`access` (`open` أو `private`) و`position`. المرشح: `community_id.eq`. الترتيب: `position`.
 
 ```bash
 curl -s "$ACHAT_API/channels?community_id.eq=COMMUNITY_ID" -H "Authorization: Bearer $ACHAT_KEY"
@@ -275,4 +275,4 @@ curl -s "$ACHAT_API/channels?community_id.eq=COMMUNITY_ID" -H "Authorization: Be
 }
 ```
 
-تفتح الرابط، وترى ما سيذهب، وتقول نعم أو لا في AChat خلال 10 دقائق. راجع [الحذف ينتظرك](./assistants.md#deletes-wait-for-you).
+يكفي فتح الرابط لرؤية ما سيذهب، ثم الرد بنعم أو لا في AChat خلال 10 دقائق. التفاصيل في [الحذف ينتظرك](./assistants.md#deletes-wait-for-you).

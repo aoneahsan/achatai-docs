@@ -3,7 +3,7 @@ sidebar_position: 5
 title: Von Threema zu AChat wechseln
 description: "Threema fragt weder nach Telefonnummer noch nach E-Mail. AChat-Konten melden sich mit Google an, anonyme Räume brauchen aber nichts. Was du mitnimmst und was du behältst. Geprüft am 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -35,7 +35,7 @@ Deine Threema-Chats kommen nicht mit. AChat importiert keine Chats aus anderen A
 | Ende-zu-Ende-Verschlüsselung in persönlichen Chats | Ja | Auf den geprüften Seiten nicht angegeben |
 | Verlauf kommt auf neuem Gerät zurück | Teilweise | Teilweise (<a href="https://threema.ch/en/faq" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
 
-Ohne verknüpftes Gerät oder Wiederherstellungsschlüssel kann niemand den AChat-Verlauf wiederherstellen, auch wir nicht. Sprach- und Videoanrufe gibt es in AChat nicht.
+Ohne verknüpftes Gerät oder Wiederherstellungsschlüssel kann nur die Wiederherstellungshilfe den AChat-Verlauf wiederherstellen, nach sieben Tagen Wartezeit, außer du hast sie ausgeschaltet. Sprach- und Videoanrufe gibt es in AChat nicht.
 
 | Tarif | Preis | Quelle |
 |---|---|---|

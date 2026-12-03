@@ -4,7 +4,7 @@ title: "Webhook"
 description: "AChat の Webhook：https のアドレスを追加し、イベントを選び、各配信の Standard Webhooks 署名を Node か Python で検証します。すべてのイベントとペイロード、再試行の予定、一時停止、アドレスがオフになる条件。"
 keywords: [AChat Webhook, Standard Webhooks, Webhook の署名, webhook-signature の検証, HMAC-SHA256, 連絡先リクエストの Webhook]
 last_update:
-  date: 2026-11-21
+  date: 2026-12-03
   author: AChat チーム
 ---
 
@@ -63,7 +63,7 @@ webhook-signature: v1,nTT91qcpymGUsm8mf2biKHcRldxftN3Jyd3ZkufNi1g=
 | `message.created` | 参加しているオープンなルームやチャンネルにメッセージが届いた | `id`、`chat_id`、`created_at` |
 | `webhook.test` | **テストイベントを送る** を選んだ | `message`：`"Test event"` |
 
-`message.created` はオープンなルームとチャンネルのテキストとリンクのメッセージだけが対象です。個人チャット、グループ、パスワード付きのルームのメッセージは、AChat が読めないのでイベントになりません。各 `id` は [API](./api.md) の同じ ID のレコードに対応します。権限を持つキーで `/messages/{id}`、`/status/{id}`、`/contacts/{id}` を取得してください。
+`message.created` はオープンなルームとチャンネルのテキストとリンクのメッセージだけが対象です。個人チャット、グループ、パスワード付きのルームのメッセージは、AChat のサーバーが読めないのでイベントになりません。各 `id` は [API](./api.md) の同じ ID のレコードに対応します。権限を持つキーで `/messages/{id}`、`/status/{id}`、`/contacts/{id}` を取得してください。
 
 イベントが記録されるのは、あなたのアドレスのどれかが待ち受けているあいだだけです。先にアドレスを追加してください。アドレスができる前の変更があとから送られることはありません。
 

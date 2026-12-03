@@ -3,7 +3,7 @@ sidebar_position: 9
 title: Viber から AChat へ
 description: Viber は無料の通話とメッセージ。通話は Viber で続け、メッセージは電話番号なしの AChat へ。まずはリンクでルームを試すのも手です。2026-11-22 確認。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat チーム
 ---
 
@@ -32,7 +32,7 @@ Viber の履歴は移りません。AChat はほかのアプリのチャット�
 |---|---|---|
 | 新しいデバイスで履歴が戻る | 一部 | 一部（<a href="https://www.viber.com/en/faq/" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
 
-AChat の「一部」は、リンクした端末か復元キーのことです。両方なくすと、私たちを含め誰も履歴を戻せません。
+AChat の「一部」は、リンクした端末か復元キーのことです。両方なくしても、復元サポートをオフにしていなければ、7 日間の待機のあとに履歴を戻せます。
 
 | プラン | 料金 | 出典 |
 |---|---|---|

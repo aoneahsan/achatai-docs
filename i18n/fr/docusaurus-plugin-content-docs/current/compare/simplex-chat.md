@@ -3,7 +3,7 @@ sidebar_position: 7
 title: Passer de SimpleX Chat à AChat
 description: "SimpleX Chat n'a aucun identifiant d'utilisateur ; AChat vous donne volontairement un nom d'utilisateur. Le choisir, le partager et utiliser des salons à intégrer. Vérifié le 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Équipe AChat
 ---
 
@@ -32,6 +32,6 @@ Les discussions restent dans SimpleX. AChat n'importe rien depuis d'autres apps.
 | Chiffrement de bout en bout des chats personnels | Oui | Oui (<a href="https://simplex.chat/faq/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
 | L'historique revient sur un nouvel appareil | En partie | Oui (<a href="https://simplex.chat/faq/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
 
-Sur AChat, l'historique ne revient que par un appareil associé ou votre clé de récupération, et sans eux personne ne peut le restaurer, l'équipe AChat comprise. AChat n'a pas d'appels vocaux ou vidéo.
+Sur AChat, l'historique revient par un appareil associé ou votre clé de récupération, et sans eux l'aide à la récupération peut le restaurer après une attente de sept jours, sauf si vous l'avez désactivée. AChat n'a pas d'appels vocaux ou vidéo.
 
 Aucun prix n'était indiqué sur les pages consultées. Ce que coûte AChat est sur la [page des tarifs](https://achat.aoneahsan.com/fr/pricing). Le <a href="https://simplex.chat" target="_blank" rel="noopener noreferrer nofollow">site de SimpleX Chat</a> donne les leurs.

@@ -4,7 +4,7 @@ title: Modèle de sécurité et de chiffrement
 description: Ce que couvre le chiffrement de bout en bout d'AChat et ce qu'il ne couvre pas, comment s'articulent les clés, les appareils associés et la clé de récupération, et les limites qu'aucune app ne peut lever.
 keywords: [sécurité AChat, modèle de chiffrement de bout en bout, clé de récupération, appareils associés, modèle de menace]
 last_update:
-  date: 2026-11-21
+  date: 2026-12-03
   author: Équipe AChat
 ---
 
@@ -16,7 +16,7 @@ last_update:
 
 - Les messages de ces discussions ne se lisent que sur les appareils des personnes qui y sont.
 - AChat les stocke sous une forme que ni ses serveurs ni ses administrateurs ne peuvent lire.
-- AChat ne garde aucune copie des clés de tes messages : il ne peut ni lire ni restaurer ton historique.
+- Quand l'aide à la récupération est désactivée, AChat ne garde aucune copie de la clé de ton historique : il ne peut ni lire ni restaurer ton historique. Quand elle est activée (le réglage par défaut), son service de récupération garde une copie scellée et peut le restaurer après les vérifications de récupération.
 - Les notifications push contiennent le nom de la discussion ou de l'expéditeur, jamais le texte du message.
 - La recherche ne porte que sur les messages déjà présents sur ton appareil.
 - Les autres apps ne peuvent pas les lire non plus. Une clé d'accès, un assistant IA ou un webhook voit le nom et les membres d'une discussion chiffrée, jamais ses messages. Voir [AChat pour les développeurs](/developers#what-other-apps-can-reach).
@@ -26,7 +26,7 @@ last_update:
 - **Les appareils associés** détiennent chacun tes clés. Approuver un appareil lui permet de lire tes discussions, historique compris, et d'envoyer des messages en ton nom. Compare les codes de sécurité pour vérifier une association.
 - **Retirer un appareil** l'empêche de recevoir les nouveaux messages et le déconnecte. Ce qu'il a déjà stocké reste dessus.
 - **Les groupes changent de clés** quand leurs membres changent, donc ceux qui sont partis ne lisent pas les nouveaux messages.
-- **La clé de récupération**, c'est à toi de la garder. La connexion Google seule ne restaure pas ton historique. Si tu perds la clé et tous tes appareils associés, personne ne peut le restaurer.
+- **La clé de récupération**, c'est à toi de la garder. La connexion Google seule ne restaure pas ton historique. Si tu perds la clé et tous tes appareils associés, seule l'aide à la récupération peut le restaurer, tant qu'elle est activée.
 
 ## Mots de passe des salons
 

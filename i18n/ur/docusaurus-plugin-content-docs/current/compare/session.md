@@ -3,7 +3,7 @@ sidebar_position: 6
 title: Session سے AChat پر آنا
 description: Session آپ سے کوئی شناخت نہیں جوڑتا اور پیغامات اونین روٹنگ سے بھیجتا ہے۔ کب AChat کی کمیونٹیز اور لنک والے رومز شامل کرنے کے لائق ہیں، اور کیسے۔ 2026-11-22 کو جانچا گیا۔
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat ٹیم
 ---
 
@@ -32,6 +32,6 @@ Session سے کچھ بھی امپورٹ نہیں ہوتا۔
 | ذاتی چیٹس میں اینڈ ٹو اینڈ انکرپشن | ہاں | ہاں (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 | نئی ڈیوائس پر ہسٹری واپس آتی ہے | جزوی | جزوی (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 
-ریکوری کی اور ہر منسلک ڈیوائس کھو دیں، تو آپ کی AChat تاریخ کوئی بحال نہیں کر سکتا، ہم بھی نہیں۔ AChat میں آواز یا ویڈیو کال نہیں۔
+ریکوری کی اور ہر منسلک ڈیوائس کھو دیں، تو آپ کی AChat تاریخ صرف ریکوری مدد بحال کر سکتی ہے، سات دن کے انتظار کے بعد، اگر اسے بند نہیں کیا گیا۔ AChat میں آواز یا ویڈیو کال نہیں۔
 
 Session کی درج کرنے لائق کوئی قیمت ہمیں نہیں ملی۔ AChat کی [قیمتوں کے صفحے](https://achat.aoneahsan.com/ur/pricing) پر ہے۔ خود <a href="https://getsession.org" target="_blank" rel="noopener noreferrer nofollow">Session کی ویب سائٹ</a> پر جانچیں۔

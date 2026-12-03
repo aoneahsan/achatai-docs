@@ -4,7 +4,7 @@ title: Démarrage rapide
 description: Lance ta première conversation sur AChat, avec un ami par son nom d'utilisateur ou dans un salon anonyme par lien, et garde ta clé de récupération.
 keywords: [démarrer une discussion, démarrage rapide AChat, ajouter un contact par nom d'utilisateur, créer un salon anonyme, clé de récupération]
 last_update:
-  date: 2026-12-02
+  date: 2026-12-03
   author: Équipe AChat
 ---
 
@@ -16,7 +16,7 @@ last_update:
 
 1. Ouvre [achat.aoneahsan.com](https://achat.aoneahsan.com/fr), choisis **Utiliser un compte**, puis **Continuer avec Google**.
 2. Choisis un nom d'utilisateur. C'est comme ça que tes amis te trouvent.
-3. Garde ta **clé de récupération** quand AChat l'affiche. C'est le seul moyen de retrouver ton historique si tu perds tous tes appareils, et AChat ne l'affiche qu'une fois. Voir [Appareils et clé de récupération](/features/devices-and-recovery).
+3. Garde ta **clé de récupération** quand AChat l'affiche. Elle ramène ton historique si tu perds tous tes appareils, et AChat ne l'affiche qu'une fois. L'aide à la récupération est l'autre moyen de le retrouver, après une attente de sept jours. Voir [Appareils et clé de récupération](/features/devices-and-recovery).
 4. Ouvre **Contacts** et ajoute quelqu'un par nom d'utilisateur, lien d'invitation ou QR code.
 5. Une fois que la personne accepte, ouvre la discussion et envoie un message.
 

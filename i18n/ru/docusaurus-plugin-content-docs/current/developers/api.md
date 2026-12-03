@@ -4,7 +4,7 @@ title: "API AChat"
 description: "REST API AChat: базовый URL, заголовок Authorization, формат ответа, коды ошибок, постраничная выдача по курсору и лимиты, а затем каждый ресурс с рабочим примером curl — от профиля и статусов до сообщений открытых комнат."
 keywords: [API AChat, REST API AChat, achat_pat, OpenAPI AChat, curl AChat, API статусов, API списка заблокированных]
 last_update:
-  date: 2026-11-27
+  date: 2026-12-03
   author: Команда AChat
 ---
 
@@ -212,7 +212,7 @@ curl -s "$ACHAT_API/contacts?limit=50" -H "Authorization: Bearer $ACHAT_KEY"
 | `id`, `created_at` | |
 | `kind` | `direct`, `group`, `anonymous_room` или `channel` |
 | `title`, `topic` | `null`, если у чата их нет |
-| `end_to_end` | `true`, если сообщения защищены сквозным шифрованием и здесь никогда не читаются |
+| `end_to_end` | `true`, если сообщения защищены сквозным шифрованием, поэтому API не может их прочитать |
 | `has_password` | `true` для комнаты с паролем |
 | `last_message_at`, `joined_at` | `null`, если нет |
 

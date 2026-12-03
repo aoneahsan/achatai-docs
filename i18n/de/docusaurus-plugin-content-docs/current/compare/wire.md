@@ -3,7 +3,7 @@ sidebar_position: 10
 title: Von Wire zu AChat wechseln
 description: "Wire berechnet Business-Teams pro Person. Hast du es mit Freunden und Familie genutzt, zieht dieser Kreis so zu AChat um. Geprüft am 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -33,7 +33,7 @@ Die Preisseite von Wire bestätigt Ende-zu-Ende-Verschlüsselung. Ob man sich oh
 |---|---|---|
 | Ende-zu-Ende-Verschlüsselung in persönlichen Chats | Ja | Ja (<a href="https://wire.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
 
-AChat fragt nie nach einer Telefonnummer. Der Verlauf kommt über ein verknüpftes Gerät oder deinen Wiederherstellungsschlüssel zurück, und ohne beides kann ihn niemand wiederherstellen, auch wir nicht. AChat hat keine Sprach- oder Videoanrufe.
+AChat fragt nie nach einer Telefonnummer. Der Verlauf kommt über ein verknüpftes Gerät oder deinen Wiederherstellungsschlüssel zurück, und ohne beides kann die Wiederherstellungshilfe ihn nach sieben Tagen Wartezeit wiederherstellen, außer du hast sie ausgeschaltet. AChat hat keine Sprach- oder Videoanrufe.
 
 | Tarif | Preis | Quelle |
 |---|---|---|

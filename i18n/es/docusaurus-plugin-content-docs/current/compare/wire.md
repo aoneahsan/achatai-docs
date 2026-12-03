@@ -3,7 +3,7 @@ sidebar_position: 10
 title: Pasarte de Wire a AChat
 description: "Wire cobra por persona a los equipos de empresa. Si lo usabas con amigos y familia, así se muda ese círculo a AChat. Comprobado el 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipo de AChat
 ---
 
@@ -33,7 +33,7 @@ La página de precios de Wire confirma el cifrado de extremo a extremo. No dice 
 |---|---|---|
 | Cifrado de extremo a extremo en chats personales | Sí | Sí (<a href="https://wire.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
 
-AChat nunca pide número de teléfono. Su historial vuelve a través de un dispositivo vinculado o de tu clave de recuperación, y sin ninguno de los dos nadie puede restaurarlo, nosotros tampoco. AChat no tiene llamadas de voz ni de vídeo.
+AChat nunca pide número de teléfono. Su historial vuelve a través de un dispositivo vinculado o de tu clave de recuperación, y sin ninguno de los dos la ayuda de recuperación puede restaurarlo tras una espera de siete días, salvo que la hayas desactivado. AChat no tiene llamadas de voz ni de vídeo.
 
 | Plan | Precio | Fuente |
 |---|---|---|

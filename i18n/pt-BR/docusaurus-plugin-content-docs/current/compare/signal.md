@@ -3,7 +3,7 @@ sidebar_position: 4
 title: Do Signal para o AChat
 description: "Quem usa Signal e vem para o AChat: comece no navegador, salve a chave de recuperação que o Signal não tem e fique com o Signal para ligações. Conferido em 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipe do AChat
 ---
 
@@ -32,7 +32,7 @@ As ligações ficam no Signal. As mensagens antigas do Signal também, já que o
 | Criptografia de ponta a ponta nas conversas pessoais | Sim | Sim (<a href="https://signal.org/" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
 | O histórico volta em um dispositivo novo | Em parte | Em parte (<a href="https://support.signal.org/hc/en-us/articles/360007059752-Backup-and-Restore-Messages" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
 
-Os dois dizem "Em parte" por motivos diferentes. No AChat, quer dizer um aparelho vinculado ou a chave de recuperação. Perdeu os dois, ninguém consegue restaurar o seu histórico, nem nós.
+Os dois dizem "Em parte" por motivos diferentes. No AChat, quer dizer um aparelho vinculado ou a chave de recuperação. Perdeu os dois, a ajuda de recuperação consegue restaurar o seu histórico depois de uma espera de sete dias, a não ser que você a tenha desativado.
 
 | Plano | Preço | Fonte |
 |---|---|---|

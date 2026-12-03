@@ -3,7 +3,7 @@ sidebar_position: 6
 title: Von Session zu AChat wechseln
 description: "Session verknüpft keine Kennung mit dir und leitet Nachrichten per Onion-Routing. Wann sich die Communities und Link-Räume von AChat lohnen, und wie. Geprüft am 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -32,6 +32,6 @@ Aus Session wird nichts importiert.
 | Ende-zu-Ende-Verschlüsselung in persönlichen Chats | Ja | Ja (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
 | Verlauf kommt auf neuem Gerät zurück | Teilweise | Teilweise (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
 
-Verlierst du den Wiederherstellungsschlüssel und jedes verknüpfte Gerät, kann niemand deinen AChat-Verlauf wiederherstellen, auch wir nicht. AChat hat keine Sprach- oder Videoanrufe.
+Verlierst du den Wiederherstellungsschlüssel und jedes verknüpfte Gerät, kann nur die Wiederherstellungshilfe deinen AChat-Verlauf wiederherstellen, nach sieben Tagen Wartezeit, außer du hast sie ausgeschaltet. AChat hat keine Sprach- oder Videoanrufe.
 
 Einen Preis für Session zum Auflisten haben wir nicht gefunden. Die von AChat stehen auf der [Preisseite](https://achat.aoneahsan.com/de/pricing). Prüf es selbst auf der <a href="https://getsession.org" target="_blank" rel="noopener noreferrer nofollow">Website von Session</a>.

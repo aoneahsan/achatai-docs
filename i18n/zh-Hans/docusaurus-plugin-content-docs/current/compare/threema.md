@@ -3,7 +3,7 @@ sidebar_position: 5
 title: 从 Threema 搬到 AChat
 description: Threema 不要手机号也不要邮箱。AChat 账号用 Google 登录，但匿名房间什么都不要。哪些要搬，哪些该留。核对于 2026-11-22。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat 团队
 ---
 
@@ -35,7 +35,7 @@ last_update:
 | 个人聊天端到端加密 | 是 | 我们查看的页面上没有说明 |
 | 换新设备后记录能找回 | 部分 | 部分（<a href="https://threema.ch/en/faq" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
 
-没有已关联的设备或恢复密钥时，谁都无法恢复 AChat 的历史，包括我们。AChat 里没有语音或视频通话。
+没有已关联的设备或恢复密钥时，只有恢复协助能恢复 AChat 的历史，需要等待七天，前提是你没有关闭它。AChat 里没有语音或视频通话。
 
 | 套餐 | 价格 | 来源 |
 |---|---|---|

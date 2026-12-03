@@ -4,7 +4,7 @@ title: 快速开始
 description: 开始你的第一次 AChat 对话：通过用户名和朋友聊，或通过链接进入匿名房间，并保存好恢复密钥。
 keywords: [开始聊天, AChat 快速开始, 按用户名添加联系人, 创建匿名房间, 恢复密钥]
 last_update:
-  date: 2026-12-02
+  date: 2026-12-03
   author: AChat 团队
 ---
 
@@ -16,7 +16,7 @@ last_update:
 
 1. 打开 [achat.aoneahsan.com](https://achat.aoneahsan.com/zh-Hans)，选择 **使用账户**，然后 **使用 Google 继续**。
 2. 选一个用户名。朋友就是靠它找到你。
-3. AChat 显示 **恢复密钥** 时把它保存好。如果所有设备都丢了，这是找回记录的唯一办法，而且 AChat 只显示一次。参见[设备与恢复密钥](/features/devices-and-recovery)。
+3. AChat 显示 **恢复密钥** 时把它保存好。如果所有设备都丢了，它能找回记录，而且 AChat 只显示一次。另一种找回办法是恢复协助，需要等待七天。参见[设备与恢复密钥](/features/devices-and-recovery)。
 4. 打开 **联系人**，通过用户名、邀请链接或二维码添加某人。
 5. 对方接受后，打开聊天发一条消息。
 

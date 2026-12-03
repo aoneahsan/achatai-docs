@@ -1,6 +1,6 @@
 {
   "apps.here": {
-    "message": "أنت تقرؤه الآن"
+    "message": "بين يديك الآن"
   },
   "feed.heading.withPosts": {
     "message": "المنشورات وسجل التغييرات"
@@ -9,7 +9,7 @@
     "message": "خلاصة سجل التغييرات"
   },
   "feed.follow": {
-    "message": "لمتابعتها في قارئ الخلاصات، أضف {file} ‏(RSS 2.0)."
+    "message": "لمتابعتها في قارئ الخلاصات، يكفي إضافة {file} ‏(RSS 2.0)."
   },
   "feed.kind.post": {
     "message": "منشور في المدونة"
@@ -18,7 +18,7 @@
     "message": "سجل التغييرات"
   },
   "home.feature.chats.title": {
-    "message": "محادثات مع من تعرفهم"
+    "message": "محادثات مع معارفك"
   },
   "home.feature.chats.body": {
     "message": "يجدك أصدقاؤك باسم المستخدم أو رابط الدعوة أو رمز QR، وليس برقم الهاتف أبدًا. المحادثات الشخصية والمجموعات الخاصة وملفاتها مشفّرة من الطرف إلى الطرف، فلا تُقرأ كل رسالة إلا على أجهزة هؤلاء الأشخاص."
@@ -27,7 +27,7 @@
     "message": "غرف مجهولة"
   },
   "home.feature.rooms.body": {
-    "message": "بلا حساب: اختر اسمًا يظهر وشارك رابط الغرفة. تبقى كل رسالة عددًا محددًا من الأيام، ويمكن لمن لديه حساب الاحتفاظ بالغرفة مدة أطول. المجهولية لا تعني استحالة التتبع."
+    "message": "بلا حساب: يكفي اختيار اسم يظهر ومشاركة رابط الغرفة. تبقى كل رسالة عددًا محددًا من الأيام، ويمكن لمن لديه حساب الاحتفاظ بالغرفة مدة أطول. المجهولية لا تعني استحالة التتبع."
   },
   "home.feature.groups.title": {
     "message": "المجموعات والمجتمعات"
@@ -39,13 +39,13 @@
     "message": "سجلّك على كل جهاز"
   },
   "home.feature.devices.body": {
-    "message": "اربط الأجهزة التي توافق عليها، واحتفظ بمفتاح استرداد. إن فقدت كل أجهزتك، يعيد المفتاح سجلّك. تسجيل الدخول بـ Google وحده لا يكفي، ولا يحتفظ AChat بأي نسخة من مفاتيحك."
+    "message": "كل جهاز يُربط بموافقتك، ومفتاح الاسترداد يبقى معك. إن فقدت كل أجهزتك، يعيد المفتاح سجلّك؛ ولا يكفي تسجيل الدخول بـ Google وحده. ومساعدة الاسترداد، المفعّلة ما لم تُوقَف، تستطيع استعادته بعد انتظار سبعة أيام."
   },
   "home.feature.offline.title": {
     "message": "حين ينقطع الاتصال"
   },
   "home.feature.offline.body": {
-    "message": "الرسائل التي تكتبها تنتظر على هذا الجهاز وتُرسل فور عودتك. كل ما عدا ذلك يحتاج اتصالًا. ولا تظهر «أُرسلت» على الرسالة إلا بعد وصولها."
+    "message": "الرسائل التي كتبتها تنتظر على هذا الجهاز وتُرسل فور عودتك. كل ما عدا ذلك يحتاج اتصالًا. ولا تظهر «أُرسلت» على الرسالة إلا بعد وصولها."
   },
   "home.feature.plans.title": {
     "message": "الخطط"
@@ -114,7 +114,7 @@
     "message": "التشفير، الغرف المجهولة، الخطط"
   },
   "sitemap.search.none": {
-    "message": "لا توجد صفحة تطابق \"{query}\". جرّب كلمات أقل أو أقصر."
+    "message": "لا توجد صفحة تطابق «{query}». قد تنفع كلمات أقل أو أقصر."
   },
   "sitemap.app.heading": {
     "message": "تطبيق AChat"
@@ -136,7 +136,7 @@
     "description": "The title of the fallback page when the page crashed"
   },
   "theme.BackToTopButton.buttonAriaLabel": {
-    "message": "إنتقل للأعلى",
+    "message": "العودة إلى الأعلى",
     "description": "The ARIA label for the back to top button"
   },
   "theme.blog.archive.title": {
@@ -176,7 +176,7 @@
     "description": "The label of the link targeting the tag list page"
   },
   "theme.colorToggle.ariaLabel.mode.system": {
-    "message": "system mode",
+    "message": "وضع النظام",
     "description": "The name for the system color mode"
   },
   "theme.colorToggle.ariaLabel.mode.light": {
@@ -208,18 +208,18 @@
     "description": "The label used to navigate to the next doc"
   },
   "theme.docs.tagDocListPageTitle.nDocsTagged": {
-    "message": "مستند موسوم واحد|{count} مستندات موسومة",
+    "message": "لا مستندات موسومة|مستند موسوم واحد|مستندان موسومان|{count} مستندات موسومة|{count} مستندًا موسومًا|{count} مستند موسوم",
     "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.docs.tagDocListPageTitle": {
-    "message": "{nDocsTagged} مستند موسوم بـ \"{tagName}\"",
+    "message": "{nDocsTagged} بالوسم «{tagName}»",
     "description": "The title of the page for a docs tag"
   },
   "theme.docs.versionBadge.label": {
     "message": "الإصدار: {versionLabel}"
   },
   "theme.docs.versions.unreleasedVersionLabel": {
-    "message": "هذه الوثائق لم يتم طرحها بَعـد للإصدار {siteTitle} {versionLabel}.",
+    "message": "هذه الوثائق للإصدار {siteTitle} {versionLabel} لم تُطرح بعد.",
     "description": "The label used to tell the user that he's browsing an unreleased doc version"
   },
   "theme.docs.versions.unmaintainedVersionLabel": {
@@ -227,11 +227,11 @@
     "description": "The label used to tell the user that he's browsing an unmaintained doc version"
   },
   "theme.docs.versions.latestVersionSuggestionLabel": {
-    "message": "للحصول على أحدث الوثائق، راجع {latestVersionLink} ({versionLabel}).",
+    "message": "أحدث الوثائق في {latestVersionLink} ({versionLabel}).",
     "description": "The label used to tell the user to check the latest version"
   },
   "theme.docs.versions.latestVersionLinkLabel": {
-    "message": "احدث إصدار",
+    "message": "أحدث إصدار",
     "description": "The label used for the latest version suggestion link label"
   },
   "theme.common.editThisPage": {
@@ -239,7 +239,7 @@
     "description": "The link label to edit the current page"
   },
   "theme.common.headingLinkTitle": {
-    "message": "إرتباط مُبـاشر بالعنوان {heading}",
+    "message": "رابط مباشر إلى العنوان {heading}",
     "description": "Title for link to heading"
   },
   "theme.lastUpdated.atDate": {
@@ -267,7 +267,7 @@
     "description": "The label alongside a tag list"
   },
   "theme.admonition.caution": {
-    "message": "حذر",
+    "message": "انتباه",
     "description": "The default label used for the Caution admonition (:::caution)"
   },
   "theme.admonition.danger": {
@@ -287,7 +287,7 @@
     "description": "The default label used for the Tip admonition (:::tip)"
   },
   "theme.admonition.warning": {
-    "message": "warning",
+    "message": "تحذير",
     "description": "The default label used for the Warning admonition (:::warning)"
   },
   "theme.AnnouncementBar.closeButtonAriaLabel": {
@@ -295,51 +295,51 @@
     "description": "The ARIA label for close button of announcement bar"
   },
   "theme.blog.sidebar.navAriaLabel": {
-    "message": "أحدث مُشـاركات المدونة",
+    "message": "أحدث مقالات المدونة",
     "description": "The ARIA label for recent posts in the blog sidebar"
   },
   "theme.DocSidebarItem.expandCategoryAriaLabel": {
-    "message": "Expand sidebar category '{label}'",
+    "message": "توسيع قسم «{label}» في الشريط الجانبي",
     "description": "The ARIA label to expand the sidebar category"
   },
   "theme.DocSidebarItem.collapseCategoryAriaLabel": {
-    "message": "Collapse sidebar category '{label}'",
+    "message": "طي قسم «{label}» في الشريط الجانبي",
     "description": "The ARIA label to collapse the sidebar category"
   },
   "theme.IconExternalLink.ariaLabel": {
-    "message": "(opens in new tab)",
+    "message": "(يُفتح في علامة تبويب جديدة)",
     "description": "The ARIA label for the external link icon"
   },
   "theme.NavBar.navAriaLabel": {
-    "message": "Main",
+    "message": "التنقل الرئيسي",
     "description": "The ARIA label for the main navigation"
   },
   "theme.navbar.mobileLanguageDropdown.label": {
-    "message": "اللُغـات",
+    "message": "اللغات",
     "description": "The label for the mobile language switcher dropdown"
   },
   "theme.NotFound.p1": {
-    "message": "لم نتمكن من العثور على ما كنت تبحث عنه.",
+    "message": "لم نعثر على الصفحة المطلوبة.",
     "description": "The first paragraph of the 404 page"
   },
   "theme.NotFound.p2": {
-    "message": "يُـرجى الإتصال بمالك الموقع الذي ربطك بعنوان URL الأصلي وإخباره بأن الارتباط الخاص به مُعطل.",
+    "message": "يُرجى إبلاغ صاحب الموقع الذي أوصلك إلى هذا العنوان بأن الرابط معطّل.",
     "description": "The 2nd paragraph of the 404 page"
   },
   "theme.TOCCollapsible.toggleButtonLabel": {
-    "message": "مُحتويات هذه الصفحة",
+    "message": "محتويات هذه الصفحة",
     "description": "The label used by the button on the collapsible TOC component"
   },
   "theme.blog.post.readMore": {
-    "message": "اقرأ المزيد",
+    "message": "قراءة المزيد",
     "description": "The label used in blog post item excerpts to link to full blog posts"
   },
   "theme.blog.post.readMoreLabel": {
-    "message": "اقرأ المزيد {title}",
+    "message": "قراءة المزيد عن {title}",
     "description": "The ARIA label for the link to full blog posts from excerpts"
   },
   "theme.blog.post.readingTime.plurals": {
-    "message": "{readingTime} دقائق قراءة|{readingTime} دقائق قراءة",
+    "message": "أقل من دقيقة للقراءة|دقيقة واحدة للقراءة|دقيقتان للقراءة|{readingTime} دقائق للقراءة|{readingTime} دقيقة للقراءة|{readingTime} دقيقة للقراءة",
     "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.CodeBlock.copy": {
@@ -351,7 +351,7 @@
     "description": "The copied button label on code blocks"
   },
   "theme.CodeBlock.copyButtonAriaLabel": {
-    "message": "نسخ الرمز إلى الحافظة",
+    "message": "نسخ الشيفرة إلى الحافظة",
     "description": "The ARIA label for copy code blocks button"
   },
   "theme.CodeBlock.wordWrapToggle": {
@@ -371,11 +371,11 @@
     "description": "The title attribute for collapse button of doc sidebar"
   },
   "theme.docs.sidebar.navAriaLabel": {
-    "message": "Docs sidebar",
+    "message": "الشريط الجانبي للتوثيق",
     "description": "The ARIA label for the sidebar navigation"
   },
   "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
-    "message": "Close navigation bar",
+    "message": "إغلاق شريط التنقل",
     "description": "The ARIA label for close button of mobile sidebar"
   },
   "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
@@ -383,15 +383,15 @@
     "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
   },
   "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
-    "message": "Toggle navigation bar",
+    "message": "إظهار شريط التنقل أو إخفاؤه",
     "description": "The ARIA label for hamburger menu button of mobile navigation"
   },
   "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
-    "message": "Expand the dropdown",
+    "message": "توسيع القائمة المنسدلة",
     "description": "The ARIA label of the button to expand the mobile dropdown navbar item"
   },
   "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
-    "message": "Collapse the dropdown",
+    "message": "طي القائمة المنسدلة",
     "description": "The ARIA label of the button to collapse the mobile dropdown navbar item"
   },
   "theme.docs.sidebar.expandButtonTitle": {
@@ -403,11 +403,11 @@
     "description": "The ARIA label and title attribute for expand button of doc sidebar"
   },
   "theme.blog.post.plurals": {
-    "message": "مقالة واحدة|{count} مقالات",
+    "message": "لا مقالات|مقالة واحدة|مقالتان|{count} مقالات|{count} مقالة|{count} مقالة",
     "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.blog.tagTitle": {
-    "message": "{nPosts} موسومة بـ \"{tagName}\"",
+    "message": "{nPosts} بالوسم «{tagName}»",
     "description": "The title of the page for a blog tag"
   },
   "theme.blog.author.pageTitle": {
@@ -415,43 +415,43 @@
     "description": "The title of the page for a blog author"
   },
   "theme.blog.authorsList.pageTitle": {
-    "message": "Authors",
+    "message": "الكتّاب",
     "description": "The title of the authors page"
   },
   "theme.blog.authorsList.viewAll": {
-    "message": "View All Authors",
+    "message": "عرض كل الكتّاب",
     "description": "The label of the link targeting the blog authors page"
   },
   "theme.blog.author.noPosts": {
-    "message": "This author has not written any posts yet.",
+    "message": "لم ينشر هذا الكاتب أي مقال بعد.",
     "description": "The text for authors with 0 blog post"
   },
   "theme.contentVisibility.unlistedBanner.title": {
-    "message": "Unlisted page",
+    "message": "صفحة غير مدرجة",
     "description": "The unlisted content banner title"
   },
   "theme.contentVisibility.unlistedBanner.message": {
-    "message": "This page is unlisted. Search engines will not index it, and only users having a direct link can access it.",
+    "message": "هذه الصفحة غير مدرجة. لن تفهرسها محركات البحث، ولا يصل إليها إلا من لديه رابط مباشر.",
     "description": "The unlisted content banner message"
   },
   "theme.contentVisibility.draftBanner.title": {
-    "message": "Draft page",
+    "message": "صفحة مسودة",
     "description": "The draft content banner title"
   },
   "theme.contentVisibility.draftBanner.message": {
-    "message": "This page is a draft. It will only be visible in dev and be excluded from the production build.",
+    "message": "هذه الصفحة مسودة. تظهر في بيئة التطوير فقط، ولا تدخل في نسخة الإنتاج.",
     "description": "The draft content banner message"
   },
   "theme.docs.DocCard.categoryDescription.plurals": {
-    "message": "{count} مواد",
+    "message": "لا مواد|مادة واحدة|مادتان|{count} مواد|{count} مادة|{count} مادة",
     "description": "The default description for a category card in the generated index about how many items this category includes"
   },
   "theme.ErrorPageContent.tryAgain": {
-    "message": "المُحاولة مجددًا",
+    "message": "المحاولة مجددًا",
     "description": "The label of the button to try again rendering when the React error boundary captures an error"
   },
   "theme.common.skipToMainContent": {
-    "message": "إنتقل إلى المحتوى الرئيسي",
+    "message": "التخطي إلى المحتوى الرئيسي",
     "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
   },
   "theme.tags.tagsPageTitle": {
@@ -459,7 +459,7 @@
     "description": "The title of the tag list page"
   },
   "apps.title": {
-    "message": "احصل على AChat",
+    "message": "الحصول على AChat",
     "description": "AChat docs site string"
   },
   "apps.description": {
@@ -479,7 +479,7 @@
     "description": "AChat docs site string"
   },
   "apps.web.text": {
-    "message": "تحدّث مع من تعرفهم، وانضم إلى المجموعات والغرف المجهولة، وانشر حالة من أي حاسوب.",
+    "message": "الحديث مع معارفك، والانضمام إلى المجموعات والغرف المجهولة، ونشر حالة من أي حاسوب.",
     "description": "AChat docs site string"
   },
   "apps.web.cta": {
@@ -499,7 +499,7 @@
     "description": "AChat docs site string"
   },
   "apps.android.cta": {
-    "message": "احصل عليه من Google Play",
+    "message": "التثبيت من Google Play",
     "description": "AChat docs site string"
   },
   "apps.docs.name": {
@@ -535,7 +535,7 @@
     "description": "AChat docs site string"
   },
   "site.tagline": {
-    "message": "محادثات شخصية ومجموعات ومجتمعات، وغرف مجهولة حين تفضّل ألا تستخدم حسابًا.",
+    "message": "محادثات شخصية ومجموعات ومجتمعات، وغرف مجهولة لمن يفضّل ألا يستخدم حسابًا.",
     "description": "AChat docs site string"
   },
   "sitemap.group.overview": {

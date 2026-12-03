@@ -3,7 +3,7 @@ sidebar_position: 7
 title: SimpleX Chat から AChat へ
 description: SimpleX Chat にはユーザー識別子がまったくありません。AChat はあえてユーザー名を持たせます。選び方、共有の仕方、埋め込めるルームの使い方。2026-11-22 確認。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat チーム
 ---
 
@@ -32,6 +32,6 @@ SimpleX では、連絡先はどれも使い捨てのリンクから始まりま
 | 個人チャットのエンドツーエンド暗号化 | はい | はい（<a href="https://simplex.chat/faq/" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
 | 新しいデバイスで履歴が戻る | 一部 | はい（<a href="https://simplex.chat/faq/" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
 
-AChat では、履歴が戻るのはリンクした端末か復元キーからだけで、それがなければ AChat チームを含め誰も戻せません。AChat には音声通話もビデオ通話もありません。
+AChat では、履歴はリンクした端末か復元キーから戻ります。それがなくても、復元サポートをオフにしていなければ、7 日間の待機のあとに戻せます。AChat には音声通話もビデオ通話もありません。
 
 確認したページに料金の記載はありませんでした。AChat の料金は[料金のページ](https://achat.aoneahsan.com/ja/pricing)に。先方の料金は <a href="https://simplex.chat" target="_blank" rel="noopener noreferrer nofollow">SimpleX Chat のサイト</a> にあります。

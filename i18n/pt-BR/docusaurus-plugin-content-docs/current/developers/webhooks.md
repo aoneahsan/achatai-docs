@@ -4,7 +4,7 @@ title: "Webhooks"
 description: "Webhooks do AChat: adicione um endereço https, escolha eventos e verifique a assinatura Standard Webhooks de cada entrega em Node ou Python. Todos os eventos e seus dados, o cronograma de novas tentativas, pausar e o que desliga um endereço."
 keywords: [webhooks do AChat, Standard Webhooks, assinatura de webhook, verificar webhook-signature, HMAC-SHA256, webhook de pedido de contato]
 last_update:
-  date: 2026-11-21
+  date: 2026-12-03
   author: Equipe do AChat
 ---
 
@@ -63,7 +63,7 @@ webhook-signature: v1,nTT91qcpymGUsm8mf2biKHcRldxftN3Jyd3ZkufNi1g=
 | `message.created` | Chegou uma mensagem numa sala aberta ou canal em que você está | `id`, `chat_id`, `created_at` |
 | `webhook.test` | Você escolheu **Enviar um evento de teste** | `message`: `"Test event"` |
 
-`message.created` dispara só para mensagens de texto e link em salas abertas e canais. Uma mensagem numa conversa direta, num grupo ou numa sala com senha nunca gera evento, porque o AChat não consegue lê-la. Cada `id` corresponde ao registro de mesmo ID na [API](./api.md): busque `/messages/{id}`, `/status/{id}` ou `/contacts/{id}` com uma chave que tenha a permissão.
+`message.created` dispara só para mensagens de texto e link em salas abertas e canais. Uma mensagem numa conversa direta, num grupo ou numa sala com senha nunca gera evento, porque os servidores do AChat não conseguem lê-la. Cada `id` corresponde ao registro de mesmo ID na [API](./api.md): busque `/messages/{id}`, `/status/{id}` ou `/contacts/{id}` com uma chave que tenha a permissão.
 
 Um evento só é registrado enquanto um dos seus endereços o escuta. Adicione o endereço primeiro; mudanças feitas antes de ele existir não são enviadas depois.
 

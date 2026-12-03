@@ -4,13 +4,13 @@ title: Dispositivos y clave de recuperación
 description: Vincula otro dispositivo a tu cuenta de AChat, compara códigos de seguridad, quita un dispositivo perdido y usa tu clave de recuperación para recuperar tu historial.
 keywords: [vincular dispositivo, clave de recuperación, restaurar historial del chat, teléfono perdido, dispositivos de AChat]
 last_update:
-  date: 2026-10-01
+  date: 2026-12-03
   author: Equipo de AChat
 ---
 
 # Dispositivos y clave de recuperación
 
-**Tu historial cifrado vive en los dispositivos que apruebas. Tu clave de recuperación u otro dispositivo vinculado lo recuperan; iniciar sesión con Google por sí solo no puede.** AChat no guarda una copia de las claves de tus mensajes, así que el equipo de AChat no puede restaurar tu historial por ti.
+**Tu historial cifrado vive en los dispositivos que apruebas. Tu clave de recuperación u otro dispositivo vinculado lo recuperan; iniciar sesión con Google por sí solo no puede.** Con la ayuda de recuperación activada, AChat puede restaurarlo tras la verificación en dos pasos y una espera de siete días; si la desactivas, nadie puede.
 
 ## Vincular un dispositivo
 
@@ -33,8 +33,20 @@ Quitar un dispositivo cierra su sesión y hace que dejen de llegarle mensajes nu
 - Puedes sustituirla desde **Cuenta**, luego **Recuperación**. La clave antigua deja de funcionar en cuanto se crea la nueva.
 - Si pierdes la clave mientras aún tienes un dispositivo vinculado, sustitúyela ya.
 
-Sin clave de recuperación ni dispositivo vinculado, nadie puede restaurar tu historial de mensajes, tampoco el equipo de AChat.
+Sin clave de recuperación ni dispositivo vinculado, solo la ayuda de recuperación puede restaurar tu historial de mensajes, y solo mientras esté activada.
+
+## Ayuda de recuperación {#recovery-help}
+
+Si pierdes todos tus dispositivos vinculados y tu clave de recuperación, AChat puede ayudarte a restaurar tu historial de chats después de que inicies sesión, pases la verificación en dos pasos y esperes siete días. El correo de tu cuenta recibe avisos durante el proceso.
+
+La ayuda de recuperación está activada salvo que la desactives. Mientras está activada, el servicio de recuperación de AChat guarda aparte una copia sellada de la clave de tu historial cifrado. Así el servicio puede restaurar esa clave tras las comprobaciones de recuperación.
+
+1. En el dispositivo nuevo, inicia sesión, abre **Cuenta**, luego **Recuperación**, y elige **Solicitar recuperación**. AChat te pide antes la verificación en dos pasos, y que la configures si aún no está activada.
+2. AChat envía un correo a tu cuenta y espera siete días antes de que este dispositivo pueda recibir la clave. Si no fuiste tú, cancela la solicitud desde un dispositivo en el que ya hayas iniciado sesión.
+3. Cuando la solicitud esté lista, pasa de nuevo la verificación en dos pasos en el dispositivo que la hizo y elige **Restaurar historial**. Tus mensajes aparecen a medida que llega su historial cifrado.
+
+Para desactivarla, abre **Cuenta**, luego **Seguridad**, y elige **Desactivar la ayuda de recuperación**. Se elimina la copia sellada de recuperación. Tus dispositivos actuales y tu clave de recuperación siguen funcionando, pero si pierdes ambos, AChat no podrá restaurar tu historial.
 
 ## Cerrar sesión
 
-Cerrar sesión quita tus chats de ese dispositivo. Para volver a leerlos ahí, necesitarás tu clave de recuperación u otro dispositivo vinculado. Los mensajes que aún esperan para enviarse se eliminan para siempre al cerrar sesión.
+Cerrar sesión quita tus chats de ese dispositivo. Para volver a leerlos ahí, necesitarás tu clave de recuperación, otro dispositivo vinculado o, mientras esté activada, la ayuda de recuperación. Los mensajes que aún esperan para enviarse se eliminan para siempre al cerrar sesión.

@@ -39,7 +39,7 @@
     "message": "Tu historial en cada dispositivo"
   },
   "home.feature.devices.body": {
-    "message": "Vincula los dispositivos que apruebes y guarda una clave de recuperación. Si pierdes todos los dispositivos, la clave te devuelve el historial. Iniciar sesión con Google no basta, y AChat no guarda copia de tus claves."
+    "message": "Vincula los dispositivos que apruebes y guarda una clave de recuperación. Si pierdes todos los dispositivos, la clave te devuelve el historial; iniciar sesión con Google no basta. La ayuda de recuperación, activada salvo que la desactives, puede restaurarlo tras una espera de siete días."
   },
   "home.feature.offline.title": {
     "message": "Cuando se cae la conexión"

@@ -3,7 +3,7 @@ sidebar_position: 5
 title: Moving from Threema to AChat
 description: "Threema asks for no phone number or email. AChat accounts use Google sign-in, but anonymous rooms need nothing. What to move and what to keep. Checked 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat team
 ---
 
@@ -35,7 +35,7 @@ Your Threema chats don't come across. AChat doesn't import chats from other apps
 | End-to-end encryption on personal chats | Yes | Not stated on the pages we checked |
 | History comes back on a new device | Partly | Partly (<a href="https://threema.ch/en/faq" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 
-Without a linked device or your recovery key, nobody can restore AChat history, us included. There are no voice or video calls in AChat.
+Without a linked device or your recovery key, only recovery help can restore AChat history, after a seven-day wait, unless you've turned it off. There are no voice or video calls in AChat.
 
 | Plan | Price | Source |
 |---|---|---|

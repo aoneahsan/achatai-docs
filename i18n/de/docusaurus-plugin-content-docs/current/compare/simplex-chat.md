@@ -3,7 +3,7 @@ sidebar_position: 7
 title: Von SimpleX Chat zu AChat wechseln
 description: "SimpleX Chat hat überhaupt keine Benutzerkennungen; AChat gibt dir bewusst einen Benutzernamen. Ihn wählen, teilen und Räume nutzen, die du einbetten kannst. Geprüft am 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -32,6 +32,6 @@ Chats bleiben in SimpleX. AChat importiert nicht aus anderen Apps.
 | Ende-zu-Ende-Verschlüsselung in persönlichen Chats | Ja | Ja (<a href="https://simplex.chat/faq/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
 | Verlauf kommt auf neuem Gerät zurück | Teilweise | Ja (<a href="https://simplex.chat/faq/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
 
-Bei AChat kommt der Verlauf nur über ein verknüpftes Gerät oder deinen Wiederherstellungsschlüssel zurück, und ohne sie kann ihn niemand wiederherstellen, auch nicht das AChat-Team. AChat hat keine Sprach- oder Videoanrufe.
+Bei AChat kommt der Verlauf über ein verknüpftes Gerät oder deinen Wiederherstellungsschlüssel zurück, und ohne sie kann die Wiederherstellungshilfe ihn nach sieben Tagen Wartezeit wiederherstellen, außer du hast sie ausgeschaltet. AChat hat keine Sprach- oder Videoanrufe.
 
 Auf den geprüften Seiten stand kein Preis. Was AChat kostet, steht auf der [Preisseite](https://achat.aoneahsan.com/de/pricing). Die <a href="https://simplex.chat" target="_blank" rel="noopener noreferrer nofollow">Website von SimpleX Chat</a> hat ihre.

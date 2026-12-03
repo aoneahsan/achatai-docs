@@ -3,7 +3,7 @@ sidebar_position: 4
 title: Pasarte de Signal a AChat
 description: "Si vienes de Signal a AChat: empieza en un navegador, guarda la clave de recuperación que Signal no tiene y sigue con Signal para llamar. Comprobado el 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipo de AChat
 ---
 
@@ -32,7 +32,7 @@ Las llamadas se quedan en Signal. Los mensajes antiguos de Signal también, porq
 | Cifrado de extremo a extremo en chats personales | Sí | Sí (<a href="https://signal.org/" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
 | El historial vuelve en un dispositivo nuevo | En parte | En parte (<a href="https://support.signal.org/hc/en-us/articles/360007059752-Backup-and-Restore-Messages" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
 
-Los dos dicen «En parte» por motivos distintos. En AChat significa un dispositivo vinculado o la clave de recuperación. Si pierdes ambos, nadie puede restaurar tu historial, nosotros tampoco.
+Los dos dicen «En parte» por motivos distintos. En AChat significa un dispositivo vinculado o la clave de recuperación. Si pierdes ambos, la ayuda de recuperación puede restaurar tu historial tras una espera de siete días, salvo que la hayas desactivado.
 
 | Plan | Precio | Fuente |
 |---|---|---|

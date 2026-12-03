@@ -3,7 +3,7 @@ sidebar_position: 6
 title: 从 Session 搬到 AChat
 description: Session 不把任何标识符和你绑定，并通过洋葱路由传递消息。什么时候值得加上 AChat 的社区和链接房间，以及怎么做。核对于 2026-11-22。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat 团队
 ---
 
@@ -32,6 +32,6 @@ Session 的内容都不会导入。
 | 个人聊天端到端加密 | 是 | 是（<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
 | 换新设备后记录能找回 | 部分 | 部分（<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
 
-恢复密钥和所有已关联的设备都丢了，你的 AChat 历史谁都无法恢复，包括我们。AChat 没有语音或视频通话。
+恢复密钥和所有已关联的设备都丢了，你的 AChat 历史只有恢复协助能恢复，需要等待七天，前提是你没有关闭它。AChat 没有语音或视频通话。
 
 我们没有找到 Session 可列出的价格。AChat 的在[价格页面](https://achat.aoneahsan.com/zh-Hans/pricing)。请自己到 <a href="https://getsession.org" target="_blank" rel="noopener noreferrer nofollow">Session 网站</a> 核实。

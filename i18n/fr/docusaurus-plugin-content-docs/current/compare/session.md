@@ -3,7 +3,7 @@ sidebar_position: 6
 title: Passer de Session à AChat
 description: "Session ne vous associe aucun identifiant et fait transiter les messages par routage en oignon. Quand les communautés et salons par lien d'AChat valent d'être ajoutés, et comment. Vérifié le 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Équipe AChat
 ---
 
@@ -32,6 +32,6 @@ Rien n'est importé depuis Session.
 | Chiffrement de bout en bout des chats personnels | Oui | Oui (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
 | L'historique revient sur un nouvel appareil | En partie | En partie (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
 
-Perdez la clé de récupération et tous vos appareils associés, et personne ne peut restaurer votre historique AChat, nous compris. AChat n'a pas d'appels vocaux ou vidéo.
+Perdez la clé de récupération et tous vos appareils associés, et seule l'aide à la récupération peut restaurer votre historique AChat, après une attente de sept jours, sauf si vous l'avez désactivée. AChat n'a pas d'appels vocaux ou vidéo.
 
 Nous n'avons pas trouvé de prix à indiquer pour Session. Ceux d'AChat sont sur la [page des tarifs](https://achat.aoneahsan.com/fr/pricing). Vérifiez par vous-même sur le <a href="https://getsession.org" target="_blank" rel="noopener noreferrer nofollow">site de Session</a>.

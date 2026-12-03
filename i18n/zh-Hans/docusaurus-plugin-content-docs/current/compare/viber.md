@@ -3,7 +3,7 @@ sidebar_position: 9
 title: 从 Viber 搬到 AChat
 description: Viber 是免费通话和消息。通话继续用它；把消息搬到不需要手机号的 AChat，或先用链接试一个房间。核对于 2026-11-22。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat 团队
 ---
 
@@ -32,7 +32,7 @@ Viber 的历史不会搬过来。AChat 不导入其他应用的聊天。
 |---|---|---|
 | 换新设备后记录能找回 | 部分 | 部分（<a href="https://www.viber.com/en/faq/" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
 
-对 AChat 来说，“部分”指已关联的设备或恢复密钥。两者都丢了，谁都无法恢复你的历史，包括我们。
+对 AChat 来说，“部分”指已关联的设备或恢复密钥。两者都丢了，只要你没有关闭恢复协助，等待七天后它能恢复你的历史。
 
 | 套餐 | 价格 | 来源 |
 |---|---|---|

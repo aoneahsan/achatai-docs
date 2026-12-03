@@ -4,13 +4,13 @@ title: Geräte und Wiederherstellungsschlüssel
 description: Verknüpfe ein weiteres Gerät mit deinem AChat-Konto, vergleiche Sicherheitscodes, entferne ein verlorenes Gerät und hol deinen Verlauf mit dem Wiederherstellungsschlüssel zurück.
 keywords: [Gerät verknüpfen, Wiederherstellungsschlüssel, Chatverlauf wiederherstellen, Handy verloren, AChat Geräte]
 last_update:
-  date: 2026-10-01
+  date: 2026-12-03
   author: AChat-Team
 ---
 
 # Geräte und Wiederherstellungsschlüssel
 
-**Dein verschlüsselter Verlauf liegt auf den Geräten, die du erlaubst. Dein Wiederherstellungsschlüssel oder ein anderes verknüpftes Gerät holt ihn zurück; die Google-Anmeldung allein kann das nicht.** AChat bewahrt keine Kopie deiner Nachrichtenschlüssel auf, also kann das AChat-Team deinen Verlauf nicht für dich wiederherstellen.
+**Dein verschlüsselter Verlauf liegt auf den Geräten, die du erlaubst. Dein Wiederherstellungsschlüssel oder ein anderes verknüpftes Gerät holt ihn zurück; die Google-Anmeldung allein kann das nicht.** Ist die Wiederherstellungshilfe an, kann AChat ihn nach der Bestätigung in zwei Schritten und sieben Tagen Wartezeit wiederherstellen; schaltest du sie aus, kann es niemand.
 
 ## Ein Gerät verknüpfen
 
@@ -33,8 +33,20 @@ Ein Gerät zu entfernen meldet es ab, und neue Nachrichten erreichen es nicht me
 - Du kannst ihn unter **Konto**, dann **Wiederherstellung**, ersetzen. Der alte Schlüssel funktioniert nicht mehr, sobald der neue erstellt ist.
 - Verlierst du den Schlüssel, solange du noch ein verknüpftes Gerät hast, ersetze ihn jetzt.
 
-Ohne Wiederherstellungsschlüssel und ohne verknüpftes Gerät kann niemand deinen Nachrichtenverlauf wiederherstellen, auch nicht das AChat-Team.
+Ohne Wiederherstellungsschlüssel und ohne verknüpftes Gerät kann nur die Wiederherstellungshilfe deinen Nachrichtenverlauf wiederherstellen, und nur, solange sie an ist.
+
+## Wiederherstellungshilfe {#recovery-help}
+
+Wenn du alle verknüpften Geräte und deinen Wiederherstellungsschlüssel verlierst, kann AChat helfen, deinen Chatverlauf wiederherzustellen, nachdem du dich angemeldet, die Bestätigung in zwei Schritten bestanden und sieben Tage gewartet hast. Die E-Mail-Adresse deines Kontos bekommt dabei Hinweise.
+
+Die Wiederherstellungshilfe ist an, solange du sie nicht ausschaltest. Solange sie an ist, bewahrt der Wiederherstellungsdienst von AChat eine separat versiegelte Kopie des Schlüssels zu deinem verschlüsselten Verlauf auf. So kann der Dienst diesen Schlüssel nach den Wiederherstellungsprüfungen zurückgeben.
+
+1. Melde dich auf dem neuen Gerät an, öffne **Konto**, dann **Wiederherstellung**, und wähle **Wiederherstellung anfordern**. AChat fragt zuerst nach der Bestätigung in zwei Schritten und, falls sie noch nicht an ist, danach, sie einzurichten.
+2. AChat schreibt deinem Konto eine E-Mail und wartet dann sieben Tage, bevor dieses Gerät den Schlüssel bekommen kann. Wenn du das nicht warst, brich die Anfrage auf einem Gerät ab, auf dem du schon angemeldet bist.
+3. Wenn die Anfrage bereit ist, bestehe die Bestätigung in zwei Schritten erneut auf dem Gerät, das gefragt hat, und wähle **Verlauf wiederherstellen**. Deine Nachrichten erscheinen, während ihr verschlüsselter Verlauf hereingeholt wird.
+
+Zum Ausschalten öffne **Konto**, dann **Sicherheit**, und wähle **Wiederherstellungshilfe ausschalten**. Die versiegelte Wiederherstellungskopie wird entfernt. Deine aktuellen Geräte und dein Wiederherstellungsschlüssel funktionieren weiter, aber wenn du beides verlierst, kann AChat deinen Verlauf nicht wiederherstellen.
 
 ## Abmelden
 
-Abmelden entfernt deine Chats von diesem Gerät. Um sie dort wieder zu lesen, brauchst du deinen Wiederherstellungsschlüssel oder ein anderes verknüpftes Gerät. Nachrichten, die noch auf das Senden warten, werden beim Abmelden endgültig entfernt.
+Abmelden entfernt deine Chats von diesem Gerät. Um sie dort wieder zu lesen, brauchst du deinen Wiederherstellungsschlüssel, ein anderes verknüpftes Gerät oder, solange sie an ist, die Wiederherstellungshilfe. Nachrichten, die noch auf das Senden warten, werden beim Abmelden endgültig entfernt.

@@ -4,7 +4,7 @@ title: Modelo de segurança e criptografia
 description: O que a criptografia de ponta a ponta do AChat cobre e o que não cobre, como chaves, dispositivos vinculados e a chave de recuperação se encaixam, e os limites que nenhum app consegue tirar.
 keywords: [segurança do AChat, modelo de criptografia de ponta a ponta, chave de recuperação, dispositivos vinculados, modelo de ameaças]
 last_update:
-  date: 2026-11-21
+  date: 2026-12-03
   author: Equipe do AChat
 ---
 
@@ -16,7 +16,7 @@ last_update:
 
 - As mensagens dessas conversas só podem ser lidas nos dispositivos das pessoas que estão nelas.
 - O AChat guarda essas mensagens num formato que nem os servidores nem os administradores conseguem ler.
-- O AChat não guarda cópia das chaves das suas mensagens, então não consegue ler nem restaurar seu histórico.
+- Com a ajuda de recuperação desativada, o AChat não guarda cópia da chave do seu histórico, então não consegue ler nem restaurar seu histórico. Com ela ativada (o padrão), o serviço de recuperação dele guarda uma cópia selada e consegue restaurá-lo depois das verificações de recuperação.
 - As notificações push mostram o nome da conversa ou de quem enviou, nunca o texto da mensagem.
 - A busca olha só para as mensagens que já estão no seu dispositivo.
 - Outros apps também não conseguem lê-las. Uma chave de acesso, um assistente de IA ou um webhook vê o nome e os membros de uma conversa criptografada, nunca as mensagens. Veja [AChat para desenvolvedores](/developers#what-other-apps-can-reach).
@@ -26,7 +26,7 @@ last_update:
 - **Dispositivos vinculados** guardam, cada um, as suas chaves. Aprovar um dispositivo deixa ele ler suas conversas, com o histórico, e enviar mensagens como você. Compare os códigos de segurança para conferir o vínculo.
 - **Remover um dispositivo** faz as mensagens novas pararem de chegar nele e o desconecta. O que ele já guardou continua nele.
 - **Os grupos ganham chaves novas** quando os membros mudam, então quem saiu não lê as mensagens novas.
-- **A chave de recuperação** fica com você. Só o login com o Google não restaura seu histórico. Perca a chave e todos os dispositivos vinculados, e ninguém consegue restaurá-lo.
+- **A chave de recuperação** fica com você. Só o login com o Google não restaura seu histórico. Perca a chave e todos os dispositivos vinculados, e só a ajuda de recuperação consegue restaurá-lo, enquanto estiver ativada.
 
 ## Senhas de sala
 

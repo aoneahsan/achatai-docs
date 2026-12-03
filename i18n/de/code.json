@@ -39,7 +39,7 @@
     "message": "Dein Verlauf auf jedem Gerät"
   },
   "home.feature.devices.body": {
-    "message": "Verknüpfe die Geräte, die du freigibst, und bewahre einen Wiederherstellungsschlüssel auf. Verlierst du alle Geräte, bringt der Schlüssel deinen Verlauf zurück. Die Google-Anmeldung allein kann das nicht, und AChat hat keine Kopie deiner Schlüssel."
+    "message": "Verknüpfe die Geräte, die du freigibst, und bewahre einen Wiederherstellungsschlüssel auf. Verlierst du alle Geräte, bringt der Schlüssel deinen Verlauf zurück; die Google-Anmeldung allein kann das nicht. Die Wiederherstellungshilfe ist an, solange du sie nicht ausschaltest, und kann ihn nach sieben Tagen Wartezeit wiederherstellen."
   },
   "home.feature.offline.title": {
     "message": "Wenn die Verbindung abbricht"

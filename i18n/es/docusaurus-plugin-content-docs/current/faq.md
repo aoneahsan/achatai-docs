@@ -4,7 +4,7 @@ title: Preguntas frecuentes
 description: Respuestas directas sobre AChat — cuentas, cifrado, salas anónimas, cuánto duran los mensajes, planes, historial de ubicación, eliminar la cuenta y plataformas.
 keywords: ['preguntas frecuentes AChat', '¿AChat está cifrado?', 'preguntas sobre chat anónimo', 'planes de AChat', 'eliminar cuenta de AChat']
 last_update:
-  date: 2026-11-27
+  date: 2026-12-03
   author: Equipo de AChat
 ---
 
@@ -32,7 +32,7 @@ Los chats personales y los grupos guardan su historial hasta que alguien lo borr
 
 ## ¿Y si pierdo todos mis dispositivos?
 
-Tu clave de recuperación u otro dispositivo vinculado te devuelve el historial. Iniciar sesión con Google no basta, y el equipo de AChat tampoco puede, porque AChat no guarda copia de las claves de tus mensajes. Consulta [Dispositivos y clave de recuperación](/features/devices-and-recovery).
+Tu clave de recuperación u otro dispositivo vinculado te devuelve el historial. Iniciar sesión con Google no basta. Si pierdes ambos, la ayuda de recuperación puede devolvértelo tras la verificación en dos pasos y una espera de siete días, salvo que la hayas desactivado. Consulta [Dispositivos y clave de recuperación](/features/devices-and-recovery).
 
 ## ¿Puedo borrar un mensaje?
 

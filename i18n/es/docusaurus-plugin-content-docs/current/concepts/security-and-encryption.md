@@ -4,7 +4,7 @@ title: Modelo de seguridad y cifrado
 description: Qué cubre el cifrado de extremo a extremo de AChat y qué no, cómo encajan las claves, los dispositivos vinculados y la clave de recuperación, y los límites que ninguna app puede quitar.
 keywords: [seguridad de AChat, modelo de cifrado de extremo a extremo, clave de recuperación, dispositivos vinculados, modelo de amenazas]
 last_update:
-  date: 2026-11-21
+  date: 2026-12-03
   author: Equipo de AChat
 ---
 
@@ -16,7 +16,7 @@ last_update:
 
 - Los mensajes de esos chats solo se pueden leer en los dispositivos de las personas que están en ellos.
 - AChat los guarda de una forma que ni sus servidores ni sus administradores pueden leer.
-- AChat no guarda copia de las claves de tus mensajes, así que no puede leer ni recuperar tu historial.
+- Con la ayuda de recuperación desactivada, AChat no guarda copia de la clave de tu historial, así que no puede leer ni recuperar tu historial. Con ella activada (la opción predeterminada), su servicio de recuperación guarda una copia sellada y puede restaurarlo tras las comprobaciones de recuperación.
 - Las notificaciones push llevan el nombre del chat o de quien envía, nunca el texto del mensaje.
 - La búsqueda solo mira los mensajes que ya están en tu dispositivo.
 - Otras apps tampoco pueden leerlos. Una clave de acceso, un asistente de IA o un webhook ve el nombre y los miembros de un chat cifrado, nunca sus mensajes. Consulta [AChat para desarrolladores](/developers#what-other-apps-can-reach).
@@ -26,7 +26,7 @@ last_update:
 - **Los dispositivos vinculados** guardan cada uno tus claves. Aprobar un dispositivo le permite leer tus chats, con el historial, y enviar mensajes en tu nombre. Compara los códigos de seguridad para comprobar un vínculo.
 - **Quitar un dispositivo** hace que dejen de llegarle mensajes nuevos y cierra su sesión. Lo que ya guardó se queda en él.
 - **Los grupos reciben claves nuevas** cuando cambian sus miembros, así que quienes se fueron no pueden leer los mensajes nuevos.
-- **La clave de recuperación** la guardas tú. Iniciar sesión con Google no basta para recuperar tu historial. Si pierdes la clave y todos tus dispositivos vinculados, nadie puede recuperarlo.
+- **La clave de recuperación** la guardas tú. Iniciar sesión con Google no basta para recuperar tu historial. Si pierdes la clave y todos tus dispositivos vinculados, solo la ayuda de recuperación puede recuperarlo, mientras esté activada.
 
 ## Contraseñas de sala
 

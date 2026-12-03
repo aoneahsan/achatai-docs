@@ -9,16 +9,16 @@ last_update:
 
 # الانتقال من Snapdrop إلى AChat
 
-**Snapdrop نقل ملفات دون حساب، بتخزين من LimeWire، حتى 4 غيغابايت في كل نقل دون حساب.** الملفات الكبيرة دون تسجيل هي نقطة قوته. أما AChat فلحين تريد رسائل إلى جانب الملفات، وكلمة مرور على الغرفة.
+**Snapdrop نقل ملفات دون حساب، بتخزين من LimeWire، حتى 4 غيغابايت في كل نقل.** الملفات الكبيرة دون تسجيل هي نقطة قوته. أما AChat فحين تلزم الرسائل إلى جانب الملفات، وكلمة مرور على الغرفة.
 
 تم التحقق في 2026-11-22. المقارنة في [AChat وSnapdrop](https://achat.aoneahsan.com/ar/compare/snapdrop).
 
 ## ملفات، مع كلمات عنها
 
-1. قبل نقل عملية كبيرة، تحقق من حجم الملف الذي تسمح به خطتك في AChat. يعرضه AChat قبل أن ترفق ([مشاركة الملفات](/features/file-sharing)). وما فوقه، يبقى Snapdrop هو الأداة.
-2. افتح AChat على الجهاز المرسِل وابدأ غرفة، دون حاجة إلى حساب ([الغرف المجهولة](/features/anonymous-chats)).
-3. ضع عليها كلمة مرور ([كلمات المرور والتشفير](/features/passwords-and-encryption)).
-4. أرسل الملفات، واكتب في الغرفة نفسها الغرض من كل منها.
+1. قبل أي نقل كبير، التحقق من حجم الملف الذي تسمح به خطتك في AChat؛ فهو يظهر قبل الإرفاق ([مشاركة الملفات](/features/file-sharing)). وما فوقه، يبقى Snapdrop هو الأداة.
+2. فتح AChat على الجهاز المرسِل وبدء غرفة، دون حاجة إلى حساب ([الغرف المجهولة](/features/anonymous-chats)).
+3. وضع كلمة مرور عليها ([كلمات المرور والتشفير](/features/passwords-and-encryption)).
+4. إرسال الملفات، وكتابة الغرض من كل منها في الغرفة نفسها.
 5. يفتح الشخص على الجهاز الآخر الرابط، ويدخل كلمة المرور، وينزّل الملفات، ويمكنه الرد إن نقص شيء.
 
 ## كيف يتقابلان
@@ -36,4 +36,4 @@ last_update:
 |---|---|---|
 | Free | مجاني | <a href="https://snapdrop.net/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-لخطط AChat، راجع [صفحة الأسعار](https://achat.aoneahsan.com/ar/pricing). وتحقق من Snapdrop في <a href="https://snapdrop.net/" target="_blank" rel="noopener noreferrer nofollow">موقع Snapdrop</a>.
+خطط AChat في [صفحة الأسعار](https://achat.aoneahsan.com/ar/pricing). وتفاصيل Snapdrop قابلة للتحقق في <a href="https://snapdrop.net/" target="_blank" rel="noopener noreferrer nofollow">موقع Snapdrop</a>.

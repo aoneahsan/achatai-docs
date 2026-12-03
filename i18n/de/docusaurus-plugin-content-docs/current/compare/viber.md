@@ -3,7 +3,7 @@ sidebar_position: 9
 title: Von Viber zu AChat wechseln
 description: "Viber steht für kostenlose Anrufe und Nachrichten. Behalte es für Anrufe; zieh deine Nachrichten ohne Telefonnummer zu AChat um, oder probier erst einen Raum per Link. Geprüft am 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -32,7 +32,7 @@ So wie wir sie gelesen haben, sagten die Seiten von Viber weder, ob man sich ohn
 |---|---|---|
 | Verlauf kommt auf neuem Gerät zurück | Teilweise | Teilweise (<a href="https://www.viber.com/en/faq/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
 
-Bei AChat heißt „teilweise“: ein verknüpftes Gerät oder der Wiederherstellungsschlüssel. Verlierst du beides, kann niemand deinen Verlauf wiederherstellen, auch wir nicht.
+Bei AChat heißt „teilweise“: ein verknüpftes Gerät oder der Wiederherstellungsschlüssel. Verlierst du beides, kann die Wiederherstellungshilfe deinen Verlauf nach sieben Tagen Wartezeit wiederherstellen, außer du hast sie ausgeschaltet.
 
 | Tarif | Preis | Quelle |
 |---|---|---|

@@ -3,7 +3,7 @@ sidebar_position: 4
 title: 从 Signal 搬到 AChat
 description: Signal 用户搬到 AChat：从浏览器开始，保存 Signal 没有的恢复密钥，通话继续用 Signal。核对于 2026-11-22。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat 团队
 ---
 
@@ -32,7 +32,7 @@ last_update:
 | 个人聊天端到端加密 | 是 | 是（<a href="https://signal.org/" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
 | 换新设备后记录能找回 | 部分 | 部分（<a href="https://support.signal.org/hc/en-us/articles/360007059752-Backup-and-Restore-Messages" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
 
-两边都写“部分”，原因不同。在 AChat 上，它指已关联的设备或恢复密钥。两者都丢了，谁都无法恢复你的历史，包括我们。
+两边都写“部分”，原因不同。在 AChat 上，它指已关联的设备或恢复密钥。两者都丢了，只要你没有关闭恢复协助，等待七天后它能恢复你的历史。
 
 | 套餐 | 价格 | 来源 |
 |---|---|---|

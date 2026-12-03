@@ -4,7 +4,7 @@ title: "Webhooks"
 description: "AChat-Webhooks: Füge eine https-Adresse hinzu, wähle Ereignisse und prüfe die Standard-Webhooks-Signatur jeder Zustellung in Node oder Python. Jedes Ereignis und seine Daten, der Wiederholungsplan, Pausieren und was eine Adresse abschaltet."
 keywords: [AChat Webhooks, Standard Webhooks, Webhook-Signatur, webhook-signature prüfen, HMAC-SHA256, Webhook für Kontaktanfragen]
 last_update:
-  date: 2026-11-21
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -63,7 +63,7 @@ webhook-signature: v1,nTT91qcpymGUsm8mf2biKHcRldxftN3Jyd3ZkufNi1g=
 | `message.created` | In einem offenen Raum oder Kanal, in dem du bist, kam eine Nachricht an | `id`, `chat_id`, `created_at` |
 | `webhook.test` | Du hast **Test-Ereignis senden** gewählt | `message`: `"Test event"` |
 
-`message.created` löst nur bei Text- und Link-Nachrichten in offenen Räumen und Kanälen aus. Eine Nachricht in einem Direktchat, einer Gruppe oder einem Raum mit Passwort erzeugt nie ein Ereignis, weil AChat sie nicht lesen kann. Jede `id` passt zum Eintrag mit derselben ID in der [API](./api.md): Hol `/messages/{id}`, `/status/{id}` oder `/contacts/{id}` mit einem Schlüssel, der die Berechtigung hat.
+`message.created` löst nur bei Text- und Link-Nachrichten in offenen Räumen und Kanälen aus. Eine Nachricht in einem Direktchat, einer Gruppe oder einem Raum mit Passwort erzeugt nie ein Ereignis, weil die Server von AChat sie nicht lesen können. Jede `id` passt zum Eintrag mit derselben ID in der [API](./api.md): Hol `/messages/{id}`, `/status/{id}` oder `/contacts/{id}` mit einem Schlüssel, der die Berechtigung hat.
 
 Ein Ereignis wird nur aufgezeichnet, solange eine deiner Adressen darauf hört. Füge zuerst die Adresse hinzu; Änderungen von vor ihrer Existenz werden nicht nachträglich gesendet.
 

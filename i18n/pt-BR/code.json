@@ -39,7 +39,7 @@
     "message": "Seu histórico em todo dispositivo"
   },
   "home.feature.devices.body": {
-    "message": "Vincule os dispositivos que você aprovar e guarde uma chave de recuperação. Se você perder todos os dispositivos, a chave traz seu histórico de volta. Só entrar com o Google não traz, e o AChat não guarda cópia das suas chaves."
+    "message": "Vincule os dispositivos que você aprovar e guarde uma chave de recuperação. Se você perder todos os dispositivos, a chave traz seu histórico de volta; só entrar com o Google não traz. A ajuda de recuperação, ativada a não ser que você a desative, consegue restaurá-lo depois de uma espera de sete dias."
   },
   "home.feature.offline.title": {
     "message": "Quando a conexão cai"

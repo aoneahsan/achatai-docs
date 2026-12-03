@@ -4,7 +4,7 @@ title: "AChat API"
 description: "AChat کا REST API: بیس URL، Authorization ہیڈر، جواب کا ڈھانچہ، ایرر کوڈز، کرسر سے صفحات اور حدیں، پھر ہر ریسورس چلتی curl مثال کے ساتھ، آپ کی پروفائل اور اسٹیٹس پوسٹس سے کھلے روم کے پیغامات تک۔"
 keywords: [AChat API, AChat REST API, achat_pat, AChat OpenAPI, AChat curl, اسٹیٹس API, بلاک فہرست API]
 last_update:
-  date: 2026-11-27
+  date: 2026-12-03
   author: AChat ٹیم
 ---
 
@@ -212,7 +212,7 @@ curl -s "$ACHAT_API/contacts?limit=50" -H "Authorization: Bearer $ACHAT_KEY"
 | `id`، `created_at` | |
 | `kind` | `direct`، `group`، `anonymous_room` یا `channel` |
 | `title`، `topic` | چیٹ میں نہ ہو تو `null` |
-| `end_to_end` | `true` جب پیغامات اینڈ ٹو اینڈ انکرپٹڈ ہیں اور یہاں کبھی پڑھے نہیں جا سکتے |
+| `end_to_end` | `true` جب پیغامات اینڈ ٹو اینڈ انکرپٹڈ ہیں، اس لیے API انہیں نہیں پڑھ سکتا |
 | `has_password` | پاس ورڈ والے روم کے لیے `true` |
 | `last_message_at`، `joined_at` | نہ ہو تو `null` |
 

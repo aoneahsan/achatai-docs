@@ -4,7 +4,7 @@ title: Mots de passe et chiffrement
 description: 'Quelles discussions AChat sont chiffrées de bout en bout, ce que protège le mot de passe d''un salon, et les limites : les salons ouverts, les communautés et les statuts ne sont pas chiffrés de bout en bout.'
 keywords: ['discussion chiffrée de bout en bout', 'mot de passe de salon', 'discussion de groupe chiffrée', 'chiffrement AChat']
 last_update:
-  date: 2026-10-01
+  date: 2026-12-03
   author: Équipe AChat
 ---
 
@@ -23,7 +23,7 @@ last_update:
 | Communautés et leurs canaux | Non |
 | Statuts | Non. Les serveurs d'AChat peuvent les lire ; des règles d'accès limitent qui d'autre voit chacun d'eux |
 
-AChat stocke les messages chiffrés de bout en bout sous une forme que ni ses serveurs ni ses administrateurs ne peuvent lire. AChat ne garde aucune copie des clés de tes messages.
+AChat stocke les messages chiffrés de bout en bout sous une forme que ni ses serveurs ni ses administrateurs ne peuvent lire. L'aide à la récupération est la seule exception, tant qu'elle est activée : sa copie scellée de la clé de ton historique peut restaurer ton historique.
 
 ## Mots de passe de salon
 

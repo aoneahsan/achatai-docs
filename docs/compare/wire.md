@@ -3,7 +3,7 @@ sidebar_position: 10
 title: Moving from Wire to AChat
 description: "Wire is priced per person for business teams. If you used it for friends and family, here's how that circle moves to AChat. Checked 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat team
 ---
 
@@ -33,7 +33,7 @@ Wire's pricing page confirms end-to-end encryption. It doesn't say whether you c
 |---|---|---|
 | End-to-end encryption on personal chats | Yes | Yes (<a href="https://wire.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 
-AChat never asks for a phone number. Its history returns through a linked device or your recovery key, and without either nobody can restore it, including us. AChat has no voice or video calls.
+AChat never asks for a phone number. Its history returns through a linked device or your recovery key, and without either recovery help can restore it after a seven-day wait, unless you've turned it off. AChat has no voice or video calls.
 
 | Plan | Price | Source |
 |---|---|---|

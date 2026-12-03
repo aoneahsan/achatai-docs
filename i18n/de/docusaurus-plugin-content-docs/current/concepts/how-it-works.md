@@ -4,7 +4,7 @@ title: So funktioniert AChat
 description: Die zwei Identitäten in AChat — ein Konto und ein anonymer Anzeigename —, welche Chatarten es gibt, wo Nachrichten liegen und wie lange alles bleibt.
 keywords: [wie AChat funktioniert, anonymer Chat oder mit Konto, Aufbewahrung von Chats, Suche auf dem Gerät, Nachrichten offline]
 last_update:
-  date: 2026-12-02
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -26,7 +26,7 @@ last_update:
 
 - **Auf den Servern von AChat:** die Nachrichten jedes Chats, damit jedes Gerät sie abrufen kann. Ende-zu-Ende-verschlüsselte Nachrichten liegen dort in einer Form, die weder die Server noch die Administratoren von AChat lesen können.
 - **Auf deinen Geräten:** Chats und Dateien, die du geöffnet hast, damit sie mit Verbindung schneller laden, dazu ein Postausgang mit Nachrichten, die auf den Versand warten. Die Suche läuft hier, über das, was das Gerät hat.
-- **Deine Schlüssel:** auf deinen verknüpften Geräten, und mit deinem Wiederherstellungsschlüssel zurückzuholen. AChat hat keine Kopie.
+- **Deine Schlüssel:** auf deinen verknüpften Geräten, und mit deinem Wiederherstellungsschlüssel zurückzuholen. Ist die Wiederherstellungshilfe an, bewahrt der Wiederherstellungsdienst von AChat außerdem eine versiegelte Kopie deines Verlaufsschlüssels auf.
 
 ## Wie lange etwas bleibt
 

@@ -4,7 +4,7 @@ title: Schnellstart
 description: Starte dein erstes Gespräch in AChat, mit einem Freund über den Benutzernamen oder in einem anonymen Raum über einen Link, und bewahre deinen Wiederherstellungsschlüssel auf.
 keywords: [Chat starten, AChat Schnellstart, Kontakt per Benutzername hinzufügen, anonymen Raum erstellen, Wiederherstellungsschlüssel]
 last_update:
-  date: 2026-12-02
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -16,7 +16,7 @@ last_update:
 
 1. Öffne [achat.aoneahsan.com](https://achat.aoneahsan.com/de), wähle **Konto verwenden**, dann **Weiter mit Google**.
 2. Wähl einen Benutzernamen. Darüber finden dich Freunde.
-3. Bewahre deinen **Wiederherstellungsschlüssel** auf, wenn AChat ihn zeigt. Er ist der einzige Weg zurück zu deinem Verlauf, wenn du alle Geräte verlierst, und AChat zeigt ihn nur einmal. Siehe [Geräte und Wiederherstellungsschlüssel](/features/devices-and-recovery).
+3. Bewahre deinen **Wiederherstellungsschlüssel** auf, wenn AChat ihn zeigt. Er bringt deinen Verlauf zurück, wenn du alle Geräte verlierst, und AChat zeigt ihn nur einmal. Die Wiederherstellungshilfe ist der andere Weg zurück, nach sieben Tagen Wartezeit. Siehe [Geräte und Wiederherstellungsschlüssel](/features/devices-and-recovery).
 4. Öffne **Kontakte** und füge jemanden über Benutzernamen, Einladungslink oder QR-Code hinzu.
 5. Sobald die Person annimmt, öffne den Chat und schick eine Nachricht.
 

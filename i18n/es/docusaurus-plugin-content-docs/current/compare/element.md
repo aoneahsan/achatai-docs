@@ -3,7 +3,7 @@ sidebar_position: 8
 title: Pasarte de Element a AChat
 description: "Element es chat para organizaciones; AChat es para ti y la gente con la que mantienes el contacto. Quién debería quedarse y cómo se muda un círculo personal. Comprobado el 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipo de AChat
 ---
 
@@ -31,7 +31,7 @@ Leímos la página de precios de Element. Dice que puedes registrarte sin númer
 |---|---|---|
 | Registro sin número de teléfono | Sí | Sí (<a href="https://element.io/en/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
 
-En AChat, los chats personales tienen cifrado de extremo a extremo. Un dispositivo vinculado o tu clave de recuperación te devuelven el historial, y sin ellos nadie puede restaurarlo, nosotros tampoco. No hay llamadas de voz ni de vídeo.
+En AChat, los chats personales tienen cifrado de extremo a extremo. Un dispositivo vinculado o tu clave de recuperación te devuelven el historial, y sin ellos la ayuda de recuperación puede restaurarlo tras una espera de siete días, salvo que la hayas desactivado. No hay llamadas de voz ni de vídeo.
 
 | Plan | Precio | Fuente |
 |---|---|---|

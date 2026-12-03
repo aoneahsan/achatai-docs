@@ -3,7 +3,7 @@ sidebar_position: 2
 title: Von WhatsApp zu AChat wechseln
 description: "Von WhatsApp zu AChat: Dort sind deine Kontakte Telefonnummern, hier Benutzernamen, also kommt jede Person per Einladungslink. Geprüft am 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -31,6 +31,6 @@ Auf WhatsApp findet dich jeder, der deine Nummer hat. Auf AChat findet dich niem
 | Ende-zu-Ende-Verschlüsselung in persönlichen Chats | Ja | Auf den geprüften Seiten nicht angegeben |
 | Verlauf kommt auf neuem Gerät zurück | Teilweise | Teilweise (<a href="https://faq.whatsapp.com/481135090640375" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
 
-„Teilweise“ heißt bei uns: Ein anderes verknüpftes Gerät oder dein Wiederherstellungsschlüssel bringt deinen verschlüsselten Verlauf zurück. Verlierst du beides, kann ihn niemand wiederherstellen, auch wir nicht.
+„Teilweise“ heißt bei uns: Ein anderes verknüpftes Gerät oder dein Wiederherstellungsschlüssel bringt deinen verschlüsselten Verlauf zurück. Verlierst du beides, kann die Wiederherstellungshilfe ihn nach sieben Tagen Wartezeit wiederherstellen, außer du hast sie ausgeschaltet.
 
 Einen Preis zum Auflisten haben wir nicht gefunden. Tarife und Preise von AChat: die [Preisseite](https://achat.aoneahsan.com/de/pricing). Um all das zu prüfen, öffne die <a href="https://www.whatsapp.com" target="_blank" rel="noopener noreferrer nofollow">Website von WhatsApp</a>.

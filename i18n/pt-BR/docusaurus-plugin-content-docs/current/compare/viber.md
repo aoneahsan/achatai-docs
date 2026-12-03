@@ -3,7 +3,7 @@ sidebar_position: 9
 title: Do Viber para o AChat
 description: "O Viber é chamadas e mensagens grátis. Fique com ele para ligações; leve as mensagens para o AChat sem número de telefone, ou teste antes uma sala por link. Conferido em 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipe do AChat
 ---
 
@@ -32,7 +32,7 @@ Pelo que lemos, as páginas do Viber não diziam se dá para se cadastrar sem n�
 |---|---|---|
 | O histórico volta em um dispositivo novo | Em parte | Em parte (<a href="https://www.viber.com/en/faq/" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
 
-No AChat, "em parte" quer dizer um aparelho vinculado ou a chave de recuperação. Perdeu os dois, ninguém consegue restaurar o seu histórico, nem nós.
+No AChat, "em parte" quer dizer um aparelho vinculado ou a chave de recuperação. Perdeu os dois, a ajuda de recuperação consegue restaurar o seu histórico depois de uma espera de sete dias, a não ser que você a tenha desativado.
 
 | Plano | Preço | Fonte |
 |---|---|---|

@@ -3,7 +3,7 @@ sidebar_position: 10
 title: Do Wire para o AChat
 description: "O Wire cobra por pessoa de equipes de empresas. Se você usava com amigos e família, veja como esse círculo vem para o AChat. Conferido em 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipe do AChat
 ---
 
@@ -33,7 +33,7 @@ A página de preços do Wire confirma a criptografia de ponta a ponta. Ela não 
 |---|---|---|
 | Criptografia de ponta a ponta nas conversas pessoais | Sim | Sim (<a href="https://wire.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
 
-O AChat nunca pede número de telefone. O histórico volta por um aparelho vinculado ou pela sua chave de recuperação, e sem nenhum dos dois ninguém consegue restaurar, nem nós. O AChat não tem chamadas de voz nem de vídeo.
+O AChat nunca pede número de telefone. O histórico volta por um aparelho vinculado ou pela sua chave de recuperação, e sem nenhum dos dois a ajuda de recuperação consegue restaurá-lo depois de uma espera de sete dias, a não ser que você a tenha desativado. O AChat não tem chamadas de voz nem de vídeo.
 
 | Plano | Preço | Fonte |
 |---|---|---|

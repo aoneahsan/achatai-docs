@@ -9,19 +9,19 @@ last_update:
 
 # الانتقال من Pastebin إلى AChat
 
-**يتيح لك Pastebin لصق نص ومشاركة الرابط، مع كلمة مرور وخيار الحذف بعد القراءة. أما رفع الملفات فميزة PRO.** للنص الطويل الذي يجب أن يبقى على عنوان واحد لأشهر، Pastebin هو المكان الأفضل. واستخدم AChat حين تحتاج إلى إرسال ملفات أيضًا، أو تريد ردًا من الطرف الآخر.
+**يتيح لك Pastebin لصق نص ومشاركة الرابط، مع كلمة مرور وخيار الحذف بعد القراءة. أما رفع الملفات فميزة PRO.** للنص الطويل الذي يجب أن يبقى على عنوان واحد لأشهر، Pastebin هو المكان الأفضل. أما AChat فحين يلزم إرسال ملفات أيضًا، أو انتظار رد من الطرف الآخر.
 
 آخر تحقق في 2026-11-22. صفحة المقارنة جنبًا إلى جنب: [AChat وPastebin](https://achat.aoneahsan.com/ar/compare/pastebin).
 
-## اعرف أولًا كم يدوم
+## مدة البقاء أولًا
 
-الفرق الكبير هو الوقت. يحذف AChat كل رسالة في الغرفة بعد عدد محدد من الأيام، 10 افتراضيًا. خطّط لذلك قبل أن تلصق شيئًا ستحتاجه الشهر القادم.
+الفرق الكبير هو الوقت. يحذف AChat كل رسالة في الغرفة بعد عدد محدد من الأيام، 10 افتراضيًا. والتخطيط لذلك يسبق لصق أي شيء سيلزمك الشهر القادم.
 
-1. اختر **المتابعة بهوية مجهولة** و**إنشاء غرفة** ([الغرف المجهولة](/features/anonymous-chats)).
-2. أضف كلمة مرور إن لم تكن اللصقة لكل من لديه الرابط ([كلمات المرور والتشفير](/features/passwords-and-encryption)).
-3. الصق النص. وأرفق بجانبه ملف السجل أو لقطة الشاشة ([مشاركة الملفات](/features/file-sharing)).
-4. أرسل الرابط. من يفتحه يستطيع الرد مباشرة تحت لصقتك.
-5. تحتاجها مدة أطول؟ سجّل الدخول و[احتفظ بالغرفة](/features/keep-chats-and-accounts) حتى تاريخ تسمح به خطتك.
+1. اختيار **المتابعة بهوية مجهولة** و**إنشاء غرفة** ([الغرف المجهولة](/features/anonymous-chats)).
+2. إضافة كلمة مرور إن لم تكن اللصقة لكل من لديه الرابط ([كلمات المرور والتشفير](/features/passwords-and-encryption)).
+3. لصق النص، وإرفاق ملف السجل أو لقطة الشاشة بجانبه ([مشاركة الملفات](/features/file-sharing)).
+4. إرسال الرابط. من يفتحه يستطيع الرد مباشرة تحت لصقتك.
+5. لمدة أطول: تسجيل الدخول و[الاحتفاظ بالغرفة](/features/keep-chats-and-accounts) حتى تاريخ تسمح به خطتك.
 
 ## جنبًا إلى جنب
 
@@ -39,4 +39,4 @@ last_update:
 | زائر أو مجاني | مجاني | <a href="https://pastebin.com/pro" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 | PRO | غير مذكور | <a href="https://pastebin.com/pro" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-أسعار AChat في [صفحة الأسعار](https://achat.aoneahsan.com/ar/pricing). وتحقق من Pastebin في <a href="https://pastebin.com/" target="_blank" rel="noopener noreferrer nofollow">موقع Pastebin</a>.
+أسعار AChat في [صفحة الأسعار](https://achat.aoneahsan.com/ar/pricing). وتفاصيل Pastebin قابلة للتحقق في <a href="https://pastebin.com/" target="_blank" rel="noopener noreferrer nofollow">موقع Pastebin</a>.

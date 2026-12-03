@@ -9,19 +9,19 @@ last_update:
 
 # الانتقال من Bitwarden Send إلى AChat
 
-**يشارك Bitwarden Send الملفات وكلمات المرور من Bitwarden، بتشفير من الطرف إلى الطرف وتحكّم في مدة بقاء كل Send.** إن كنت تستخدم Bitwarden بالفعل، فاستمر مع Send. أما AChat فيسد الفجوة حين لا يوجد مدير كلمات مرور على الجهاز الذي أمامك.
+**يشارك Bitwarden Send الملفات وكلمات المرور من Bitwarden، بتشفير من الطرف إلى الطرف وتحكّم في مدة بقاء كل Send.** وإن كان Bitwarden مستخدمًا لديك بالفعل، فالأفضل الاستمرار مع Send. أما AChat فيسد الفجوة حين لا يوجد مدير كلمات مرور على الجهاز الذي أمامك.
 
-تم التحقق في 2026-11-22. راجع [AChat وBitwarden Send](https://achat.aoneahsan.com/ar/compare/bitwarden-send) للمقارنة جنبًا إلى جنب.
+تم التحقق في 2026-11-22. والمقارنة جنبًا إلى جنب في [AChat وBitwarden Send](https://achat.aoneahsan.com/ar/compare/bitwarden-send).
 
 ## على جهاز ليس عليه خزنتك
 
 حاسوب محمول مستعار، أو حاسوب في مكتبة، أو جهاز عميل: هناك لا يمكنك، أو لا ينبغي لك، تسجيل الدخول إلى مدير كلمات المرور.
 
-1. في متصفح ذلك الجهاز، افتح AChat واختر **المتابعة بهوية مجهولة**. لا تكتب أي بيانات حساب ([الغرف المجهولة](/features/anonymous-chats)).
-2. انضم إلى الغرفة التي أنشأتها سابقًا من جهازك، أو أنشئ واحدة الآن وافتح رابطها على هاتفك.
-3. تأكد أن للغرفة كلمة مرور ([كلمات المرور والتشفير](/features/passwords-and-encryption)).
-4. انقل ما تحتاجه، نصًا أو ملفًا ([مشاركة الملفات](/features/file-sharing))، وانسخه.
-5. احذف الرسائل قبل أن تغادر. وأغلق علامة التبويب أيضًا.
+1. في متصفح ذلك الجهاز، فتح AChat واختيار **المتابعة بهوية مجهولة**، دون كتابة أي بيانات حساب ([الغرف المجهولة](/features/anonymous-chats)).
+2. الانضمام إلى الغرفة التي أنشأتها سابقًا من جهازك، أو إنشاء واحدة الآن وفتح رابطها على هاتفك.
+3. التأكد من أن للغرفة كلمة مرور ([كلمات المرور والتشفير](/features/passwords-and-encryption)).
+4. نقل ما يلزمك، نصًا أو ملفًا ([مشاركة الملفات](/features/file-sharing))، ونسخه.
+5. حذف الرسائل قبل المغادرة، وإغلاق علامة التبويب أيضًا.
 
 ## ما قالته صفحة Bitwarden
 
@@ -33,4 +33,4 @@ last_update:
 
 في AChat، لا يحتاج الشخص في الطرف الآخر إلى حساب ويستطيع الرد، ويمكن أن تكون للغرفة كلمة مرور. والهوية المجهولة تعني دون حساب، لا الخفاء: فالجهاز ما زال يتصل بخوادم AChat.
 
-لم يُذكر سعر في الصفحة التي راجعناها. تكلفة AChat في [صفحة الأسعار](https://achat.aoneahsan.com/ar/pricing). وتحقق من Bitwarden Send في <a href="https://bitwarden.com/products/send/" target="_blank" rel="noopener noreferrer nofollow">موقع Bitwarden Send</a>.
+لم يُذكر سعر في الصفحة التي راجعناها. تكلفة AChat في [صفحة الأسعار](https://achat.aoneahsan.com/ar/pricing). وتفاصيل Bitwarden Send قابلة للتحقق في <a href="https://bitwarden.com/products/send/" target="_blank" rel="noopener noreferrer nofollow">موقع Bitwarden Send</a>.

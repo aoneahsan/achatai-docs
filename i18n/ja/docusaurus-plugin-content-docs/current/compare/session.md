@@ -3,7 +3,7 @@ sidebar_position: 6
 title: Session から AChat へ
 description: Session はあなたに結びつく識別子を持たず、オニオンルーティングでメッセージを送ります。AChat のコミュニティやリンクのルームを加える価値があるときと、その方法。2026-11-22 確認。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat チーム
 ---
 
@@ -32,6 +32,6 @@ Session からは何も取り込まれません。
 | 個人チャットのエンドツーエンド暗号化 | はい | はい（<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
 | 新しいデバイスで履歴が戻る | 一部 | 一部（<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
 
-復元キーとリンクしたすべての端末をなくすと、私たちを含め誰も AChat の履歴を戻せません。AChat には音声通話もビデオ通話もありません。
+復元キーとリンクしたすべての端末をなくすと、AChat の履歴を戻せるのは復元サポートだけです。オフにしていなければ、7 日間の待機のあとに戻せます。AChat には音声通話もビデオ通話もありません。
 
 Session の掲載できる料金は見つかりませんでした。AChat の料金は[料金のページ](https://achat.aoneahsan.com/ja/pricing)に。<a href="https://getsession.org" target="_blank" rel="noopener noreferrer nofollow">Session のサイト</a> でご自身で確かめてください。

@@ -3,7 +3,7 @@ sidebar_position: 10
 title: 从 Wire 搬到 AChat
 description: Wire 按人数向企业团队收费。如果你用它和亲友联系，这里是这个圈子搬到 AChat 的方法。核对于 2026-11-22。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat 团队
 ---
 
@@ -33,7 +33,7 @@ Wire 的价格页面确认了端到端加密。它没有说明能否不用手机
 |---|---|---|
 | 个人聊天端到端加密 | 是 | 是（<a href="https://wire.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
 
-AChat 从不要手机号。它的历史通过已关联的设备或恢复密钥回来，两者都没有时谁都无法恢复，包括我们。AChat 没有语音或视频通话。
+AChat 从不要手机号。它的历史通过已关联的设备或恢复密钥回来；两者都没有时，只要你没有关闭恢复协助，等待七天后也能恢复。AChat 没有语音或视频通话。
 
 | 套餐 | 价格 | 来源 |
 |---|---|---|

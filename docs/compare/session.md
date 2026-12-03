@@ -3,7 +3,7 @@ sidebar_position: 6
 title: Moving from Session to AChat
 description: "Session ties no identifier to you and routes messages through onion routing. When AChat's communities and link rooms are worth adding, and how. Checked 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat team
 ---
 
@@ -32,6 +32,6 @@ Nothing imports from Session.
 | End-to-end encryption on personal chats | Yes | Yes (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 | History comes back on a new device | Partly | Partly (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 
-Lose the recovery key and every linked device, and your AChat history can't be restored by anyone, including us. AChat has no voice or video calls.
+Lose the recovery key and every linked device, and only recovery help can restore your AChat history, after a seven-day wait, unless you've turned it off. AChat has no voice or video calls.
 
 We found no price to list for Session. AChat's are on the [pricing page](https://achat.aoneahsan.com/pricing). Check it yourself on the <a href="https://getsession.org" target="_blank" rel="noopener noreferrer nofollow">Session website</a>.

@@ -3,7 +3,7 @@ sidebar_position: 7
 title: 从 SimpleX Chat 搬到 AChat
 description: SimpleX Chat 完全没有用户标识符；AChat 有意给你一个用户名。怎么选、怎么分享，以及如何使用可以嵌入的房间。核对于 2026-11-22。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat 团队
 ---
 
@@ -32,6 +32,6 @@ last_update:
 | 个人聊天端到端加密 | 是 | 是（<a href="https://simplex.chat/faq/" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
 | 换新设备后记录能找回 | 部分 | 是（<a href="https://simplex.chat/faq/" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
 
-在 AChat 上，历史只能通过已关联的设备或恢复密钥回来，没有它们谁都无法恢复，包括 AChat 团队。AChat 没有语音或视频通话。
+在 AChat 上，历史通过已关联的设备或恢复密钥回来；没有它们时，只要你没有关闭恢复协助，等待七天后也能恢复。AChat 没有语音或视频通话。
 
 我们查看的页面上没有列出价格。AChat 的费用在[价格页面](https://achat.aoneahsan.com/zh-Hans/pricing)。<a href="https://simplex.chat" target="_blank" rel="noopener noreferrer nofollow">SimpleX Chat 网站</a> 上有他们的。

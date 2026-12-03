@@ -3,7 +3,7 @@ sidebar_position: 4
 title: Moving from Signal to AChat
 description: "Signal users moving to AChat: start in a browser, save the recovery key Signal doesn't have, and keep Signal for calls. Checked 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat team
 ---
 
@@ -32,7 +32,7 @@ Calls stay on Signal. Old Signal messages stay there too, since AChat doesn't im
 | End-to-end encryption on personal chats | Yes | Yes (<a href="https://signal.org/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 | History comes back on a new device | Partly | Partly (<a href="https://support.signal.org/hc/en-us/articles/360007059752-Backup-and-Restore-Messages" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 
-Both say "Partly" for different reasons. On AChat, it means a linked device or the recovery key. Lose both, and nobody can restore your history, including us.
+Both say "Partly" for different reasons. On AChat, it means a linked device or the recovery key. Lose both, and recovery help can restore your history after a seven-day wait, unless you've turned it off.
 
 | Plan | Price | Source |
 |---|---|---|

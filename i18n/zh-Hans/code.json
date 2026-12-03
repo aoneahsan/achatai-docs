@@ -39,7 +39,7 @@
     "message": "每台设备上都有你的记录"
   },
   "home.feature.devices.body": {
-    "message": "关联你认可的设备，并保存好恢复密钥。如果所有设备都丢了，密钥能找回你的记录。只靠 Google 登录做不到，AChat 也不保存你的密钥。"
+    "message": "关联你认可的设备，并保存好恢复密钥。如果所有设备都丢了，密钥能找回你的记录；只靠 Google 登录做不到。恢复协助默认开启，除非你关闭它，等待七天后也能恢复记录。"
   },
   "home.feature.offline.title": {
     "message": "断网的时候"

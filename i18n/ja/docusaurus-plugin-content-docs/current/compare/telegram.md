@@ -3,7 +3,7 @@ sidebar_position: 3
 title: Telegram から AChat へ
 description: Telegram から AChat へ：必要になる前に使う端末をすべてリンクし、復元キーを保存し、連絡先からグループを作り直します。2026-11-22 確認。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat チーム
 ---
 
@@ -33,7 +33,7 @@ Telegram の履歴は Telegram に残ります。AChat はほかのアプリの�
 | 個人チャットのエンドツーエンド暗号化 | はい | 一部（<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
 | 新しいデバイスで履歴が戻る | 一部 | はい（<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
 
-その「一部」がトレードオフです。リンクしたほかの端末か復元キーがあれば履歴は戻ります。どちらもなければ、AChat チームを含め誰も復元できません。AChat には音声通話もビデオ通話もありません。
+その「一部」がトレードオフです。リンクしたほかの端末か復元キーがあれば履歴は戻ります。どちらもなくても、復元サポートをオフにしていなければ、7 日間の待機のあとに復元できます。AChat には音声通話もビデオ通話もありません。
 
 | プラン | 料金 | 出典 |
 |---|---|---|

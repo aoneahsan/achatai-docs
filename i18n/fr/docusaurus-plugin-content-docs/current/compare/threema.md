@@ -3,7 +3,7 @@ sidebar_position: 5
 title: Passer de Threema à AChat
 description: "Threema ne demande ni numéro de téléphone ni e-mail. Les comptes AChat se connectent avec Google, mais les salons anonymes ne demandent rien. Ce qu'il faut déplacer et ce qu'il faut garder. Vérifié le 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Équipe AChat
 ---
 
@@ -35,7 +35,7 @@ Vos discussions Threema ne suivent pas. AChat n'importe pas les discussions d'au
 | Chiffrement de bout en bout des chats personnels | Oui | Non précisé sur les pages consultées |
 | L'historique revient sur un nouvel appareil | En partie | En partie (<a href="https://threema.ch/en/faq" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
 
-Sans appareil associé ni clé de récupération, personne ne peut restaurer l'historique AChat, nous compris. AChat n'a pas d'appels vocaux ou vidéo.
+Sans appareil associé ni clé de récupération, seule l'aide à la récupération peut restaurer l'historique AChat, après une attente de sept jours, sauf si vous l'avez désactivée. AChat n'a pas d'appels vocaux ou vidéo.
 
 | Forfait | Prix | Source |
 |---|---|---|

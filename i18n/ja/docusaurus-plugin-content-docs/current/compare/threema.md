@@ -3,7 +3,7 @@ sidebar_position: 5
 title: Threema から AChat へ
 description: Threema は電話番号もメールも求めません。AChat のアカウントは Google ログインですが、匿名ルームには何も要りません。何を移し、何を残すか。2026-11-22 確認。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat チーム
 ---
 
@@ -35,7 +35,7 @@ Threema のチャットは移りません。AChat はほかのアプリのチャ
 | 個人チャットのエンドツーエンド暗号化 | はい | 確認したページに記載なし |
 | 新しいデバイスで履歴が戻る | 一部 | 一部（<a href="https://threema.ch/en/faq" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
 
-リンクした端末も復元キーもなければ、私たちを含め誰も AChat の履歴を戻せません。AChat には音声通話もビデオ通話もありません。
+リンクした端末も復元キーもなければ、AChat の履歴を戻せるのは復元サポートだけです。オフにしていなければ、7 日間の待機のあとに戻せます。AChat には音声通話もビデオ通話もありません。
 
 | プラン | 料金 | 出典 |
 |---|---|---|

@@ -4,7 +4,7 @@ title: "Webhooks"
 description: "AChat webhooks: add an https address, pick events, and verify each delivery's Standard Webhooks signature in Node or Python. Every event and its payload, the retry schedule, pausing, and what turns an address off."
 keywords: [AChat webhooks, Standard Webhooks, webhook signature, webhook-signature verify, HMAC-SHA256, contact request webhook]
 last_update:
-  date: 2026-11-21
+  date: 2026-12-03
   author: AChat team
 ---
 
@@ -63,7 +63,7 @@ webhook-signature: v1,nTT91qcpymGUsm8mf2biKHcRldxftN3Jyd3ZkufNi1g=
 | `message.created` | A message arrived in an open room or channel you're in | `id`, `chat_id`, `created_at` |
 | `webhook.test` | You chose **Send a test event** | `message`: `"Test event"` |
 
-`message.created` fires for text and link messages in open rooms and channels only. A message in a direct chat, a group or a password room never makes an event, because AChat can't read it. Each `id` matches the record of the same id in the [API](./api.md): fetch `/messages/{id}`, `/status/{id}` or `/contacts/{id}` with a key that has the permission.
+`message.created` fires for text and link messages in open rooms and channels only. A message in a direct chat, a group or a password room never makes an event, because AChat's servers can't read it. Each `id` matches the record of the same id in the [API](./api.md): fetch `/messages/{id}`, `/status/{id}` or `/contacts/{id}` with a key that has the permission.
 
 An event is recorded only while one of your addresses listens for it. Add the address first; changes made before it existed aren't sent later.
 

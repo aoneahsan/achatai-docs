@@ -3,7 +3,7 @@ sidebar_position: 3
 title: 从 Telegram 搬到 AChat
 description: 从 Telegram 换到 AChat：在需要之前就关联好你用的每台设备，保存恢复密钥，再从联系人重建群组。核对于 2026-11-22。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat 团队
 ---
 
@@ -33,7 +33,7 @@ last_update:
 | 个人聊天端到端加密 | 是 | 部分（<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
 | 换新设备后记录能找回 | 部分 | 是（<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
 
-那个“部分”就是取舍所在。另一台已关联的设备或你的恢复密钥能找回历史。两者都没有时，谁都无法恢复，包括 AChat 团队。AChat 也没有语音或视频通话。
+那个“部分”就是取舍所在。另一台已关联的设备或你的恢复密钥能找回历史。两者都没有时，只要你没有关闭恢复协助，等待七天后也能恢复。AChat 也没有语音或视频通话。
 
 | 套餐 | 价格 | 来源 |
 |---|---|---|

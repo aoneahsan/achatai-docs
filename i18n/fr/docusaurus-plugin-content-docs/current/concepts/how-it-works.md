@@ -4,7 +4,7 @@ title: Comment fonctionne AChat
 description: Les deux identités dans AChat — un compte et un pseudo anonyme —, les types de discussion, où vivent les messages et combien de temps chaque chose est gardée.
 keywords: [comment fonctionne AChat, discussion anonyme ou avec compte, durée de conservation, recherche sur l'appareil, messages hors ligne]
 last_update:
-  date: 2026-12-02
+  date: 2026-12-03
   author: Équipe AChat
 ---
 
@@ -26,7 +26,7 @@ last_update:
 
 - **Sur les serveurs d'AChat :** les messages de chaque discussion, pour que chaque appareil puisse les récupérer. Les messages chiffrés de bout en bout sont stockés sous une forme que ni les serveurs ni les administrateurs d'AChat ne peuvent lire.
 - **Sur tes appareils :** les discussions et fichiers que tu as ouverts, pour qu'ils se chargent plus vite avec une connexion, plus une boîte d'envoi des messages en attente. La recherche se fait ici, sur ce que l'appareil contient.
-- **Tes clés :** sur tes appareils associés, et récupérables avec ta clé de récupération. AChat n'en garde aucune copie.
+- **Tes clés :** sur tes appareils associés, et récupérables avec ta clé de récupération. Quand l'aide à la récupération est activée, le service de récupération d'AChat garde aussi une copie scellée de la clé de ton historique.
 
 ## Combien de temps les choses durent
 

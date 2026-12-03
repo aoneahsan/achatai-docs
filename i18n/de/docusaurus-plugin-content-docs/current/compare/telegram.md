@@ -3,7 +3,7 @@ sidebar_position: 3
 title: Von Telegram zu AChat wechseln
 description: "Von Telegram zu AChat: Verknüpfe jedes Gerät, das du nutzt, bevor du es brauchst, speicher den Wiederherstellungsschlüssel und bau Gruppen aus deinen Kontakten neu auf. Geprüft am 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -33,7 +33,7 @@ Dein Telegram-Verlauf bleibt in Telegram. AChat importiert keine Chats aus ander
 | Ende-zu-Ende-Verschlüsselung in persönlichen Chats | Ja | Teilweise (<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
 | Verlauf kommt auf neuem Gerät zurück | Teilweise | Ja (<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
 
-Dieses „Teilweise“ ist der Tausch. Ein anderes verknüpftes Gerät oder dein Wiederherstellungsschlüssel bringt deinen Verlauf zurück. Ohne beides kann ihn niemand wiederherstellen, auch nicht das AChat-Team. AChat hat außerdem keine Sprach- oder Videoanrufe.
+Dieses „Teilweise“ ist der Tausch. Ein anderes verknüpftes Gerät oder dein Wiederherstellungsschlüssel bringt deinen Verlauf zurück. Ohne beides kann die Wiederherstellungshilfe ihn nach sieben Tagen Wartezeit wiederherstellen, außer du hast sie ausgeschaltet. AChat hat außerdem keine Sprach- oder Videoanrufe.
 
 | Tarif | Preis | Quelle |
 |---|---|---|

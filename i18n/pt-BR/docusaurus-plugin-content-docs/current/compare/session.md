@@ -3,7 +3,7 @@ sidebar_position: 6
 title: Do Session para o AChat
 description: "O Session não liga nenhum identificador a você e envia mensagens por roteamento cebola. Quando vale a pena somar as comunidades e as salas por link do AChat, e como. Conferido em 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipe do AChat
 ---
 
@@ -32,6 +32,6 @@ Nada é importado do Session.
 | Criptografia de ponta a ponta nas conversas pessoais | Sim | Sim (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
 | O histórico volta em um dispositivo novo | Em parte | Em parte (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
 
-Perdeu a chave de recuperação e todos os aparelhos vinculados, o seu histórico do AChat não pode ser restaurado por ninguém, nem por nós. O AChat não tem chamadas de voz nem de vídeo.
+Perdeu a chave de recuperação e todos os aparelhos vinculados, só a ajuda de recuperação consegue restaurar o seu histórico do AChat, depois de uma espera de sete dias, a não ser que você a tenha desativado. O AChat não tem chamadas de voz nem de vídeo.
 
 Não encontramos preço para listar do Session. Os do AChat estão na [página de preços](https://achat.aoneahsan.com/pt-BR/pricing). Confira você mesmo no <a href="https://getsession.org" target="_blank" rel="noopener noreferrer nofollow">site do Session</a>.

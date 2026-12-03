@@ -4,7 +4,7 @@ title: "AChat API"
 description: "AChat का REST API: बेस URL, Authorization हेडर, जवाब का ढाँचा, एरर कोड, कर्सर से पेज और सीमाएँ, फिर हर रिसोर्स चलते curl उदाहरण के साथ, आपकी प्रोफ़ाइल और स्टेटस पोस्ट से खुले रूम के मैसेज तक।"
 keywords: [AChat API, AChat REST API, achat_pat, AChat OpenAPI, AChat curl, स्टेटस API, ब्लॉक सूची API]
 last_update:
-  date: 2026-11-27
+  date: 2026-12-03
   author: AChat टीम
 ---
 
@@ -212,7 +212,7 @@ curl -s "$ACHAT_API/contacts?limit=50" -H "Authorization: Bearer $ACHAT_KEY"
 | `id`, `created_at` | |
 | `kind` | `direct`, `group`, `anonymous_room` या `channel` |
 | `title`, `topic` | चैट में न हो तो `null` |
-| `end_to_end` | `true` जब मैसेज एंड-टू-एंड एन्क्रिप्टेड हैं और यहाँ कभी पढ़े नहीं जा सकते |
+| `end_to_end` | `true` जब मैसेज एंड-टू-एंड एन्क्रिप्टेड हैं, इसलिए API उन्हें नहीं पढ़ सकता |
 | `has_password` | पासवर्ड वाले रूम के लिए `true` |
 | `last_message_at`, `joined_at` | न हो तो `null` |
 

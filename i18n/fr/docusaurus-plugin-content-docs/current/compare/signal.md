@@ -3,7 +3,7 @@ sidebar_position: 4
 title: Passer de Signal à AChat
 description: "Pour les utilisateurs de Signal qui passent à AChat : commencez dans un navigateur, enregistrez la clé de récupération que Signal n'a pas, et gardez Signal pour les appels. Vérifié le 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Équipe AChat
 ---
 
@@ -32,7 +32,7 @@ Les appels restent sur Signal. Les anciens messages Signal aussi, puisqu'AChat n
 | Chiffrement de bout en bout des chats personnels | Oui | Oui (<a href="https://signal.org/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
 | L'historique revient sur un nouvel appareil | En partie | En partie (<a href="https://support.signal.org/hc/en-us/articles/360007059752-Backup-and-Restore-Messages" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
 
-Les deux disent « En partie », pour des raisons différentes. Sur AChat, cela veut dire un appareil associé ou la clé de récupération. Perdez les deux, et personne ne peut restaurer votre historique, nous compris.
+Les deux disent « En partie », pour des raisons différentes. Sur AChat, cela veut dire un appareil associé ou la clé de récupération. Perdez les deux, et l'aide à la récupération peut restaurer votre historique après une attente de sept jours, sauf si vous l'avez désactivée.
 
 | Forfait | Prix | Source |
 |---|---|---|

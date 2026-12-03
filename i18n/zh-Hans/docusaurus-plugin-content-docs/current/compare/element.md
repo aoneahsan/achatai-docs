@@ -3,7 +3,7 @@ sidebar_position: 8
 title: 从 Element 搬到 AChat
 description: Element 是面向组织的聊天；AChat 是给你和你常联系的人用的。谁该留下，以及一个私人圈子怎么搬。核对于 2026-11-22。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat 团队
 ---
 
@@ -31,7 +31,7 @@ Element 的消息历史留在 Element。AChat 不导入其他应用的聊天。
 |---|---|---|
 | 不用手机号注册 | 是 | 是（<a href="https://element.io/en/pricing" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
 
-在 AChat 上，私人聊天是端到端加密的。已关联的设备或恢复密钥能找回你的历史，没有它们谁都无法恢复，包括我们。没有语音或视频通话。
+在 AChat 上，私人聊天是端到端加密的。已关联的设备或恢复密钥能找回你的历史；没有它们时，只要你没有关闭恢复协助，等待七天后也能恢复。没有语音或视频通话。
 
 | 套餐 | 价格 | 来源 |
 |---|---|---|

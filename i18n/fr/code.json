@@ -39,7 +39,7 @@
     "message": "Ton historique sur chaque appareil"
   },
   "home.feature.devices.body": {
-    "message": "Associe les appareils que tu approuves et garde une clé de récupération. Si tu perds tous tes appareils, la clé ramène ton historique. La connexion Google seule ne le peut pas, et AChat ne garde aucune copie de tes clés."
+    "message": "Associe les appareils que tu approuves et garde une clé de récupération. Si tu perds tous tes appareils, la clé ramène ton historique ; la connexion Google seule ne le peut pas. L'aide à la récupération, activée sauf si tu la désactives, peut le restaurer après une attente de sept jours."
   },
   "home.feature.offline.title": {
     "message": "Quand la connexion tombe"

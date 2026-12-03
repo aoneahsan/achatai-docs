@@ -3,7 +3,7 @@ sidebar_position: 7
 title: SimpleX Chat سے AChat پر آنا
 description: SimpleX Chat میں کوئی یوزر شناخت ہوتی ہی نہیں؛ AChat جان بوجھ کر آپ کو یوزر نیم دیتی ہے۔ اسے چننا، شیئر کرنا، اور ایمبیڈ ہو سکنے والے رومز استعمال کرنا۔ 2026-11-22 کو جانچا گیا۔
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat ٹیم
 ---
 
@@ -32,6 +32,6 @@ SimpleX پر ہر کانٹیکٹ ایک بار کے لنک سے شروع ہوت�
 | ذاتی چیٹس میں اینڈ ٹو اینڈ انکرپشن | ہاں | ہاں (<a href="https://simplex.chat/faq/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 | نئی ڈیوائس پر ہسٹری واپس آتی ہے | جزوی | ہاں (<a href="https://simplex.chat/faq/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 
-AChat پر تاریخ صرف منسلک ڈیوائس یا آپ کی ریکوری کی سے لوٹتی ہے، اور ان کے بغیر کوئی اسے بحال نہیں کر سکتا، AChat ٹیم بھی نہیں۔ AChat میں آواز یا ویڈیو کال نہیں۔
+AChat پر تاریخ منسلک ڈیوائس یا آپ کی ریکوری کی سے لوٹتی ہے، اور ان کے بغیر ریکوری مدد سات دن کے انتظار کے بعد اسے بحال کر سکتی ہے، اگر اسے بند نہیں کیا گیا۔ AChat میں آواز یا ویڈیو کال نہیں۔
 
 جو صفحات ہم نے دیکھے ان پر کوئی قیمت درج نہیں تھی۔ AChat کی قیمت [قیمتوں کے صفحے](https://achat.aoneahsan.com/ur/pricing) پر ہے۔ ان کی <a href="https://simplex.chat" target="_blank" rel="noopener noreferrer nofollow">SimpleX Chat کی ویب سائٹ</a> پر ہے۔

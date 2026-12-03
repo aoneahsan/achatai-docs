@@ -4,7 +4,7 @@ title: Security & encryption model
 description: What AChat's end-to-end encryption covers and what it doesn't, how keys, linked devices and the recovery key fit together, and the limits no app can remove.
 keywords: [AChat security, end-to-end encryption model, recovery key, linked devices, threat model]
 last_update:
-  date: 2026-11-21
+  date: 2026-12-03
   author: AChat team
 ---
 
@@ -16,7 +16,7 @@ last_update:
 
 - Messages in those chats can be read only on the devices of the people in them.
 - AChat stores them in a form its servers and administrators can't read.
-- AChat doesn't keep a copy of your message keys, so it can't read or restore your history.
+- With recovery help off, AChat keeps no copy of your history key, so it can't read or restore your history. With it on (the default), its recovery service keeps a sealed copy and can restore it under the recovery checks.
 - Push notifications carry the chat or sender name, never the message text.
 - Search looks only at messages already on your device.
 - Other apps can't read them either. An access key, an AI assistant or a webhook sees an encrypted chat's name and members, never its messages. See [AChat for developers](/developers#what-other-apps-can-reach).
@@ -26,7 +26,7 @@ last_update:
 - **Linked devices** each hold your keys. Approving a device lets it read your chats, history included, and send messages as you. Compare security codes to check a link.
 - **Removing a device** stops new messages reaching it and signs it out. What it already stored stays on it.
 - **Groups get new keys** when their members change, so people who left can't read new messages.
-- **The recovery key** is yours to keep. Google sign-in alone can't restore your history. Lose the key and every linked device, and nobody can restore it.
+- **The recovery key** is yours to keep. Google sign-in alone can't restore your history. Lose the key and every linked device, and only recovery help can, while it's on.
 
 ## Room passwords
 

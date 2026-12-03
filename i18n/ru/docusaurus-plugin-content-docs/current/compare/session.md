@@ -3,7 +3,7 @@ sidebar_position: 6
 title: Переход из Session в AChat
 description: "Session не привязывает к вам никакой идентификатор и передаёт сообщения через луковую маршрутизацию. Когда стоит добавить сообщества и комнаты по ссылке AChat и как это сделать. Проверено 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Команда AChat
 ---
 
@@ -32,6 +32,6 @@ last_update:
 | Сквозное шифрование личных чатов | Да | Да (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">их страница</a>) |
 | История возвращается на новом устройстве | Частично | Частично (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">их страница</a>) |
 
-Потеряете ключ восстановления и все привязанные устройства — историю AChat не восстановит никто, включая нас. В AChat нет голосовых и видеозвонков.
+Потеряете ключ восстановления и все привязанные устройства — историю AChat сможет восстановить только помощь с восстановлением, после семи дней ожидания, если вы её не выключили. В AChat нет голосовых и видеозвонков.
 
 Цены Session, которую можно было бы привести, мы не нашли. Цены AChat — на [странице цен](https://achat.aoneahsan.com/ru/pricing). Проверьте сами на <a href="https://getsession.org" target="_blank" rel="noopener noreferrer nofollow">сайте Session</a>.

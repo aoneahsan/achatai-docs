@@ -3,7 +3,7 @@ sidebar_position: 4
 title: Signal から AChat へ
 description: Signal の人が AChat へ移るとき：ブラウザから始め、Signal にはない復元キーを保存し、通話は Signal で続けます。2026-11-22 確認。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat チーム
 ---
 
@@ -32,7 +32,7 @@ last_update:
 | 個人チャットのエンドツーエンド暗号化 | はい | はい（<a href="https://signal.org/" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
 | 新しいデバイスで履歴が戻る | 一部 | 一部（<a href="https://support.signal.org/hc/en-us/articles/360007059752-Backup-and-Restore-Messages" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
 
-どちらも「一部」ですが、理由が違います。AChat では、リンクした端末か復元キーのことです。両方なくすと、私たちを含め誰も履歴を戻せません。
+どちらも「一部」ですが、理由が違います。AChat では、リンクした端末か復元キーのことです。両方なくしても、復元サポートをオフにしていなければ、7 日間の待機のあとに履歴を戻せます。
 
 | プラン | 料金 | 出典 |
 |---|---|---|

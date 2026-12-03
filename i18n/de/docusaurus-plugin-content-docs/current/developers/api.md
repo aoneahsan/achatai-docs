@@ -4,7 +4,7 @@ title: "Die AChat-API"
 description: "Die REST-API von AChat: die Basis-URL, der Authorization-Header, die Antwortstruktur, Fehlercodes, Cursor-Paginierung und Limits, dann jede Ressource mit einem funktionierenden curl-Beispiel, von deinem Profil und deinen Status-Beiträgen bis zu Nachrichten in offenen Räumen."
 keywords: [AChat API, AChat REST API, achat_pat, AChat OpenAPI, AChat curl, Status-API, Sperrlisten-API]
 last_update:
-  date: 2026-11-27
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -212,7 +212,7 @@ Die Chats, zu denen du gehörst, nur lesbar, mit `chats:read`.
 | `id`, `created_at` | |
 | `kind` | `direct`, `group`, `anonymous_room` oder `channel` |
 | `title`, `topic` | `null`, wenn der Chat keine hat |
-| `end_to_end` | `true`, wenn die Nachrichten Ende-zu-Ende-verschlüsselt und hier nie lesbar sind |
+| `end_to_end` | `true`, wenn die Nachrichten Ende-zu-Ende-verschlüsselt sind, sodass die API sie nicht lesen kann |
 | `has_password` | `true` für einen Raum mit Passwort |
 | `last_message_at`, `joined_at` | `null`, wenn es keine gibt |
 

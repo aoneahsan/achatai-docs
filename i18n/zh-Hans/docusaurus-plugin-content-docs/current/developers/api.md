@@ -4,7 +4,7 @@ title: "AChat API"
 description: "AChat 的 REST API：基础 URL、Authorization 请求头、响应信封、错误码、游标分页和限制，以及每个资源附带可用的 curl 示例，从你的资料、动态到开放房间的消息。"
 keywords: [AChat API, AChat REST API, achat_pat, AChat OpenAPI, AChat curl, 动态 API, 屏蔽名单 API]
 last_update:
-  date: 2026-11-27
+  date: 2026-12-03
   author: AChat 团队
 ---
 
@@ -212,7 +212,7 @@ curl -s "$ACHAT_API/contacts?limit=50" -H "Authorization: Bearer $ACHAT_KEY"
 | `id`、`created_at` | |
 | `kind` | `direct`、`group`、`anonymous_room` 或 `channel` |
 | `title`、`topic` | 聊天没有时为 `null` |
-| `end_to_end` | 消息是端到端加密、在这里永远读不到时为 `true` |
+| `end_to_end` | 消息是端到端加密、API 读不到时为 `true` |
 | `has_password` | 带密码的房间为 `true` |
 | `last_message_at`、`joined_at` | 没有时为 `null` |
 

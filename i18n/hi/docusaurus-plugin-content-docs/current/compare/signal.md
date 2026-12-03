@@ -3,7 +3,7 @@ sidebar_position: 4
 title: Signal से AChat पर आना
 description: 'Signal वाले AChat पर आएँ तो: ब्राउज़र से शुरू करें, वह रिकवरी की सहेजें जो Signal में नहीं है, और कॉल के लिए Signal रखें। 2026-11-22 को जाँचा गया।'
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat टीम
 ---
 
@@ -32,7 +32,7 @@ last_update:
 | निजी चैट में एंड-टू-एंड एन्क्रिप्शन | हाँ | हाँ (<a href="https://signal.org/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
 | नए डिवाइस पर हिस्ट्री वापस आती है | आंशिक | आंशिक (<a href="https://support.signal.org/hc/en-us/articles/360007059752-Backup-and-Restore-Messages" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
 
-दोनों "आंशिक" कहते हैं, अलग-अलग वजहों से। AChat पर इसका मतलब है जुड़ा डिवाइस या रिकवरी की। दोनों खो जाएँ, तो कोई आपका इतिहास वापस नहीं ला सकता, हम भी नहीं।
+दोनों "आंशिक" कहते हैं, अलग-अलग वजहों से। AChat पर इसका मतलब है जुड़ा डिवाइस या रिकवरी की। दोनों खो जाएँ, तो रिकवरी मदद सात दिन के इंतज़ार के बाद आपका इतिहास वापस ला सकती है, अगर उसे बंद नहीं किया गया है।
 
 | प्लान | कीमत | स्रोत |
 |---|---|---|

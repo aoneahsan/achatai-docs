@@ -3,7 +3,7 @@ sidebar_position: 7
 title: SimpleX Chat से AChat पर आना
 description: SimpleX Chat में कोई यूज़र पहचान होती ही नहीं; AChat जान-बूझकर आपको यूज़रनेम देता है। उसे चुनना, शेयर करना, और एम्बेड हो सकने वाले रूम इस्तेमाल करना। 2026-11-22 को जाँचा गया।
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat टीम
 ---
 
@@ -32,6 +32,6 @@ SimpleX पर हर कॉन्टैक्ट एक बार के लि
 | निजी चैट में एंड-टू-एंड एन्क्रिप्शन | हाँ | हाँ (<a href="https://simplex.chat/faq/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
 | नए डिवाइस पर हिस्ट्री वापस आती है | आंशिक | हाँ (<a href="https://simplex.chat/faq/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
 
-AChat पर इतिहास सिर्फ़ जुड़े डिवाइस या आपकी रिकवरी की से लौटता है, और उनके बिना कोई उसे वापस नहीं ला सकता, AChat टीम भी नहीं। AChat में वॉइस या वीडियो कॉल नहीं है।
+AChat पर इतिहास जुड़े डिवाइस या आपकी रिकवरी की से लौटता है, और उनके बिना रिकवरी मदद सात दिन के इंतज़ार के बाद उसे वापस ला सकती है, अगर उसे बंद नहीं किया गया है। AChat में वॉइस या वीडियो कॉल नहीं है।
 
 जो पेज हमने देखे उन पर कोई कीमत नहीं लिखी थी। AChat की कीमत [कीमतों के पेज](https://achat.aoneahsan.com/hi/pricing) पर है। उनकी <a href="https://simplex.chat" target="_blank" rel="noopener noreferrer nofollow">SimpleX Chat की वेबसाइट</a> पर है।

@@ -3,7 +3,7 @@ sidebar_position: 8
 title: Do Element para o AChat
 description: "O Element é chat para organizações; o AChat é para você e as pessoas com quem você mantém contato. Quem deve ficar, e como um círculo pessoal se muda. Conferido em 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipe do AChat
 ---
 
@@ -31,7 +31,7 @@ Lemos a página de preços do Element. Ela diz que dá para se cadastrar sem nú
 |---|---|---|
 | Cadastro sem número de telefone | Sim | Sim (<a href="https://element.io/en/pricing" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
 
-No AChat, as conversas pessoais têm criptografia de ponta a ponta. Um aparelho vinculado ou a sua chave de recuperação traz o histórico de volta, e sem eles ninguém consegue restaurar, nem nós. Não há chamadas de voz nem de vídeo.
+No AChat, as conversas pessoais têm criptografia de ponta a ponta. Um aparelho vinculado ou a sua chave de recuperação traz o histórico de volta, e sem eles a ajuda de recuperação consegue restaurá-lo depois de uma espera de sete dias, a não ser que você a tenha desativado. Não há chamadas de voz nem de vídeo.
 
 | Plano | Preço | Fonte |
 |---|---|---|

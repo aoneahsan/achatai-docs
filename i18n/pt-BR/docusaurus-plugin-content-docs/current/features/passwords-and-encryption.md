@@ -4,7 +4,7 @@ title: Senhas e criptografia
 description: 'Quais conversas do AChat têm criptografia de ponta a ponta, o que a senha de uma sala protege, e os limites: salas abertas, comunidades e status não têm criptografia de ponta a ponta.'
 keywords: ['chat com criptografia de ponta a ponta', 'senha de sala', 'conversa em grupo criptografada', 'criptografia do AChat']
 last_update:
-  date: 2026-10-01
+  date: 2026-12-03
   author: Equipe do AChat
 ---
 
@@ -23,7 +23,7 @@ last_update:
 | Comunidades e seus canais | Não |
 | Status | Não. Os servidores do AChat conseguem ler; regras de acesso limitam quem mais vê cada um |
 
-O AChat guarda mensagens com criptografia de ponta a ponta de um jeito que os servidores e os administradores dele não conseguem ler. O AChat não guarda cópia das chaves das suas mensagens.
+O AChat guarda mensagens com criptografia de ponta a ponta de um jeito que os servidores e os administradores dele não conseguem ler. A ajuda de recuperação é a única exceção, enquanto estiver ativada: a cópia selada da chave do seu histórico pode restaurar o seu histórico.
 
 ## Senhas de sala
 

@@ -4,7 +4,7 @@ title: 常见问题
 description: 关于 AChat 的直接回答：账号、加密、匿名房间、消息保留多久、套餐、位置记录、删除账号和支持的平台。
 keywords: [AChat 常见问题, AChat 加密吗, 匿名聊天问题, AChat 套餐, 删除 AChat 账号]
 last_update:
-  date: 2026-11-27
+  date: 2026-12-03
   author: AChat 团队
 ---
 
@@ -32,7 +32,7 @@ last_update:
 
 ## 所有设备都丢了怎么办？
 
-用恢复密钥或另一台关联的设备就能找回记录。只靠 Google 登录不行，AChat 团队也做不到，因为 AChat 不保存你的消息密钥副本。参见[设备与恢复密钥](/features/devices-and-recovery)。
+用恢复密钥或另一台关联的设备就能找回记录。只靠 Google 登录不行。如果两者都丢了，只要你没有关闭恢复协助，完成两步登录并等待七天后，它也能找回记录。参见[设备与恢复密钥](/features/devices-and-recovery)。
 
 ## 能删除消息吗？
 

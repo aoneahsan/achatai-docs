@@ -3,7 +3,7 @@ sidebar_position: 3
 title: Passer de Telegram à AChat
 description: "De Telegram à AChat : associez chaque appareil que vous utilisez avant d'en avoir besoin, enregistrez la clé de récupération et recréez vos groupes à partir de vos contacts. Vérifié le 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Équipe AChat
 ---
 
@@ -33,7 +33,7 @@ Votre historique Telegram reste dans Telegram. AChat n'importe pas les discussio
 | Chiffrement de bout en bout des chats personnels | Oui | En partie (<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
 | L'historique revient sur un nouvel appareil | En partie | Oui (<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
 
-Ce « En partie », c'est le compromis. Un autre appareil associé ou votre clé de récupération ramène votre historique. Sans l'un ni l'autre, personne ne peut le restaurer, l'équipe AChat comprise. AChat n'a pas non plus d'appels vocaux ou vidéo.
+Ce « En partie », c'est le compromis. Un autre appareil associé ou votre clé de récupération ramène votre historique. Sans l'un ni l'autre, l'aide à la récupération peut le restaurer après une attente de sept jours, sauf si vous l'avez désactivée. AChat n'a pas non plus d'appels vocaux ou vidéo.
 
 | Forfait | Prix | Source |
 |---|---|---|

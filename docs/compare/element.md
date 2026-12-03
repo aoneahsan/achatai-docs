@@ -3,7 +3,7 @@ sidebar_position: 8
 title: Moving from Element to AChat
 description: "Element is chat for organisations; AChat is for you and the people you keep up with. Who should stay, and how a personal circle moves. Checked 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat team
 ---
 
@@ -31,7 +31,7 @@ We read Element's pricing page. It says you can sign up without a phone number. 
 |---|---|---|
 | Sign up without a phone number | Yes | Yes (<a href="https://element.io/en/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 
-On AChat, personal chats are encrypted end to end. A linked device or your recovery key brings your history back, and without them nobody can restore it, including us. There are no voice or video calls.
+On AChat, personal chats are encrypted end to end. A linked device or your recovery key brings your history back, and without them recovery help can restore it after a seven-day wait, unless you've turned it off. There are no voice or video calls.
 
 | Plan | Price | Source |
 |---|---|---|

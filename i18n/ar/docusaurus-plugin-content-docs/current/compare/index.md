@@ -9,9 +9,9 @@ last_update:
 
 # الانتقال إلى AChat من تطبيق آخر
 
-**اختر ما تستخدمه الآن واتبع خطواته.** الحقائق في كل دليل مأخوذة من صفحات المنتج نفسه وتحمل تاريخ تحققنا منها. والمقارنة جنبًا إلى جنب في [مركز المقارنة](https://achat.aoneahsan.com/ar/compare).
+**يكفي اختيار التطبيق الحالي واتباع خطوات دليله.** الحقائق في كل دليل مأخوذة من صفحات المنتج نفسه وتحمل تاريخ تحققنا منها. والمقارنة جنبًا إلى جنب في [مركز المقارنة](https://achat.aoneahsan.com/ar/compare).
 
-## إن كنت تغادر WhatsApp أو تطبيق مراسلة آخر
+## عند مغادرة WhatsApp أو تطبيق مراسلة آخر
 
 - [WhatsApp](/compare/whatsapp)
 - [Telegram](/compare/telegram)
@@ -37,7 +37,7 @@ last_update:
 - [CometChat](/compare/cometchat)
 - [Chatwoot](/compare/chatwoot)
 
-## إن كنت تنقل أشياء بين الأجهزة
+## لنقل الأشياء بين الأجهزة
 
 - [tlk.io](/compare/tlk-io)
 - [Chatzy](/compare/chatzy)

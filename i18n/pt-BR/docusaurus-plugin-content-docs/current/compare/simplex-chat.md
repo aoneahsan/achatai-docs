@@ -3,7 +3,7 @@ sidebar_position: 7
 title: Do SimpleX Chat para o AChat
 description: "O SimpleX Chat não tem nenhum identificador de usuário; o AChat te dá um nome de usuário de propósito. Como escolher, como compartilhar e como usar salas que você pode incorporar. Conferido em 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipe do AChat
 ---
 
@@ -32,6 +32,6 @@ As conversas ficam no SimpleX. O AChat não importa de outros apps.
 | Criptografia de ponta a ponta nas conversas pessoais | Sim | Sim (<a href="https://simplex.chat/faq/" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
 | O histórico volta em um dispositivo novo | Em parte | Sim (<a href="https://simplex.chat/faq/" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
 
-No AChat, o histórico só volta por um aparelho vinculado ou pela sua chave de recuperação, e ninguém consegue restaurar sem eles, nem a equipe do AChat. O AChat não tem chamadas de voz nem de vídeo.
+No AChat, o histórico volta por um aparelho vinculado ou pela sua chave de recuperação, e sem eles a ajuda de recuperação consegue restaurá-lo depois de uma espera de sete dias, a não ser que você a tenha desativado. O AChat não tem chamadas de voz nem de vídeo.
 
 Não havia preço nas páginas que conferimos. Quanto custa o AChat está na [página de preços](https://achat.aoneahsan.com/pt-BR/pricing). O <a href="https://simplex.chat" target="_blank" rel="noopener noreferrer nofollow">site do SimpleX Chat</a> tem o deles.

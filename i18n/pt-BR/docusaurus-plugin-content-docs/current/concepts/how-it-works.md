@@ -4,7 +4,7 @@ title: Como o AChat funciona
 description: As duas identidades no AChat — uma conta e um nome de exibição anônimo —, os tipos de conversa, onde as mensagens ficam e por quanto tempo cada coisa é guardada.
 keywords: [como o AChat funciona, conversa anônima ou com conta, tempo de guarda das conversas, busca no dispositivo, mensagens offline]
 last_update:
-  date: 2026-12-02
+  date: 2026-12-03
   author: Equipe do AChat
 ---
 
@@ -26,7 +26,7 @@ last_update:
 
 - **Nos servidores do AChat:** as mensagens de todas as conversas, para que cada dispositivo consiga buscá-las. Mensagens com criptografia de ponta a ponta ficam guardadas num formato que nem os servidores nem os administradores do AChat conseguem ler.
 - **Nos seus dispositivos:** conversas e arquivos que você já abriu, para carregarem mais rápido quando há conexão, mais uma caixa de saída com mensagens esperando envio. A busca roda aqui, no que o dispositivo tem.
-- **Suas chaves:** nos seus dispositivos vinculados, e recuperáveis com a sua chave de recuperação. O AChat não guarda cópia.
+- **Suas chaves:** nos seus dispositivos vinculados, e recuperáveis com a sua chave de recuperação. Com a ajuda de recuperação ativada, o serviço de recuperação do AChat também guarda uma cópia selada da chave do seu histórico.
 
 ## Quanto tempo as coisas duram
 

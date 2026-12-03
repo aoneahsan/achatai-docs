@@ -3,7 +3,7 @@ sidebar_position: 9
 title: Moving from Viber to AChat
 description: "Viber is free calls and messages. Keep it for calls; move your messaging to AChat without a phone number, or try a room by link first. Checked 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat team
 ---
 
@@ -32,7 +32,7 @@ Viber's pages, as we read them, didn't say whether you can sign up without a pho
 |---|---|---|
 | History comes back on a new device | Partly | Partly (<a href="https://www.viber.com/en/faq/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 
-For AChat, "partly" means a linked device or the recovery key. Lose both, and nobody can restore your history, including us.
+For AChat, "partly" means a linked device or the recovery key. Lose both, and recovery help can restore your history after a seven-day wait, unless you've turned it off.
 
 | Plan | Price | Source |
 |---|---|---|

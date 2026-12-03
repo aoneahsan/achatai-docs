@@ -3,7 +3,7 @@ sidebar_position: 5
 title: Pasarte de Threema a AChat
 description: "Threema no pide número de teléfono ni correo. Las cuentas de AChat inician sesión con Google, pero las salas anónimas no necesitan nada. Qué llevarte y qué mantener. Comprobado el 2026-11-22."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipo de AChat
 ---
 
@@ -35,7 +35,7 @@ Tus chats de Threema no se traen. AChat no importa chats de otras apps.
 | Cifrado de extremo a extremo en chats personales | Sí | No se indica en las páginas que revisamos |
 | El historial vuelve en un dispositivo nuevo | En parte | En parte (<a href="https://threema.ch/en/faq" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
 
-Sin un dispositivo vinculado ni tu clave de recuperación, nadie puede restaurar el historial de AChat, nosotros tampoco. AChat no tiene llamadas de voz ni de vídeo.
+Sin un dispositivo vinculado ni tu clave de recuperación, solo la ayuda de recuperación puede restaurar el historial de AChat, tras una espera de siete días, salvo que la hayas desactivado. AChat no tiene llamadas de voz ni de vídeo.
 
 | Plan | Precio | Fuente |
 |---|---|---|
