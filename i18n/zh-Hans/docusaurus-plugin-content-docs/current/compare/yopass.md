@@ -1,9 +1,9 @@
 ---
 sidebar_position: 25
 title: 从 Yopass 搬到 AChat
-description: Yopass 生成在浏览器里加密、查看后自毁的一次性机密链接。AChat 让对话一直开着，直到你处理完。核对于 2026-11-22。
+description: Yopass 生成在浏览器里加密、查看后自毁的一次性机密链接。AChat 让对话一直开着，直到你处理完。核对于 2026-12-03。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat 团队
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Yopass 生成一次性机密链接，在你的浏览器里加密，开源，可免费自行托管。** 如果机密应该在查看一次后自毁，或者你想自己托管这个工具，就留在 Yopass；AChat 不能自行托管。AChat 适合一段一直开着、直到你处理完的对话。
 
-核对于 2026-11-22。对比见 [AChat 与 Yopass](https://achat.aoneahsan.com/zh-Hans/compare/yopass)。
+核对于 2026-12-03。对比见 [AChat 与 Yopass](https://achat.aoneahsan.com/zh-Hans/compare/yopass)。
 
 ## 让对话一直开着
 
@@ -35,6 +35,6 @@ AChat 房间不需要账号，可以设密码，对方也能回复。没有密�
 | 套餐 | 价格 | 来源 |
 |---|---|---|
 | 开源版 | 免费 | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a> |
-| Business License | 每年 €149 | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a> |
+| Business License | 每年 €349 | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a> |
 
 AChat 自己的套餐见[价格页面](https://achat.aoneahsan.com/zh-Hans/pricing)。Yopass 的在 <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">Yopass 网站</a>。

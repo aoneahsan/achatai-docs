@@ -1,9 +1,9 @@
 ---
 sidebar_position: 18
 title: Von Sendbird zu AChat wechseln
-description: "Sendbird ist In-App-Chat, abgerechnet nach monatlich aktiven Nutzern, mit kostenloser Testphase und ohne kostenlosen Tarif. Wann ein kostenloser AChat-Raum auf einer Seite reicht. Geprüft am 2026-11-22."
+description: "Sendbird ist In-App-Chat, abgerechnet nach monatlich aktiven Nutzern, mit kostenloser Testphase und ohne kostenlosen Tarif. Wann ein kostenloser AChat-Raum auf einer Seite reicht. Geprüft am 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Sendbird ist In-App-Chat, abgerechnet nach monatlich aktiven Nutzern, mit kostenloser Testphase.** Ist Chat Teil deines eigenen Produkts und hast du ein Budget dafür, ist Sendbird dafür gebaut. AChat passt zu einer kleineren Aufgabe: einem Raum auf einer Seite, wenn du für den Start lieber nichts zahlen willst.
 
-Zuletzt geprüft am 2026-11-22. Der ganze Vergleich steht unter [AChat und Sendbird](https://achat.aoneahsan.com/de/compare/sendbird).
+Zuletzt geprüft am 2026-12-03. Der ganze Vergleich steht unter [AChat und Sendbird](https://achat.aoneahsan.com/de/compare/sendbird).
 
 ## Bevor die Testphase zur Rechnung wird
 
@@ -25,11 +25,12 @@ Die Tarife von Sendbird beginnen bei 349 $ pro Monat bei jährlicher Abrechnung.
 
 ## Sendbird laut seiner Preisseite
 
-Ihre Preisseite sagt, dass es keinen kostenlosen Tarif ohne Enddatum gibt. Die geprüften Seiten sagten nicht, ob Sendbird einen fertigen Chat zum Einfügen in eine Seite oder eine Version für eigene Server anbietet, deshalb fehlen diese Zeilen.
+Ihre Preisseite sagt, dass es keinen kostenlosen Tarif ohne Enddatum gibt und dass Sendbird einen fertigen Chat zum Einfügen in eine Seite anbietet. Die geprüften Seiten sagten nicht, ob es eine Version für eigene Server gibt, deshalb fehlt diese Zeile.
 
 | Funktion | AChat | Sendbird |
 |---|---|---|
 | Kostenloser Tarif ohne Enddatum | Ja | Nein (<a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
+| Fertiger Chat zum Einfügen in eine Seite | Ja | Ja (<a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
 
 AChat gibt es nur gehostet, und sein Widget ist ein fertiger Raum, weder SDK noch Agenten-Postfach.
 

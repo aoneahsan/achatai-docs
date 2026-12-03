@@ -1,9 +1,9 @@
 ---
 sidebar_position: 25
 title: Moving from Yopass to AChat
-description: "Yopass makes one-time secret links encrypted in your browser and self-destructing after viewing. AChat keeps a conversation open until you're done. Checked 2026-11-22."
+description: "Yopass makes one-time secret links encrypted in your browser and self-destructing after viewing. AChat keeps a conversation open until you're done. Checked 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Yopass makes one-time secret links, encrypted in your browser, open source and free to self-host.** If the secret should destroy itself after one view, or you want to host the tool yourself, stay with Yopass; AChat can't be self-hosted. AChat is for a conversation that stays open until you're done with it.
 
-Checked 2026-11-22. See [AChat and Yopass](https://achat.aoneahsan.com/compare/yopass) for the comparison.
+Checked 2026-12-03. See [AChat and Yopass](https://achat.aoneahsan.com/compare/yopass) for the comparison.
 
 ## Keeping the thread open
 
@@ -35,6 +35,6 @@ AChat rooms need no account, take a password, and let the other side reply. With
 | Plan | Price | Source |
 |---|---|---|
 | Open source | Free | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
-| Business License | €149 a year | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
+| Business License | €349 a year | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
 For AChat's own plans, see the [pricing page](https://achat.aoneahsan.com/pricing). Yopass's are on the <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">Yopass website</a>.

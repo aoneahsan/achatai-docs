@@ -1,9 +1,9 @@
 ---
 sidebar_position: 25
 title: Yopass から AChat へ
-description: Yopass はブラウザで暗号化され、閲覧後に消える使い捨ての秘密リンクを作ります。AChat は、片付くまで会話を開いたままにします。2026-11-22 確認。
+description: Yopass はブラウザで暗号化され、閲覧後に消える使い捨ての秘密リンクを作ります。AChat は、片付くまで会話を開いたままにします。2026-12-03 確認。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat チーム
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Yopass は使い捨ての秘密リンクを作るツールで、ブラウザ内で暗号化され、オープンソースで、無料でセルフホストできます。** 秘密を一度見たら消すべきなら、あるいはツールを自分でホストしたいなら、Yopass のままで。AChat はセルフホストできません。AChat は、片付くまで開いたままの会話のためのものです。
 
-2026-11-22 確認。比較は [AChat と Yopass](https://achat.aoneahsan.com/ja/compare/yopass) をご覧ください。
+2026-12-03 確認。比較は [AChat と Yopass](https://achat.aoneahsan.com/ja/compare/yopass) をご覧ください。
 
 ## やり取りを開いたままにする
 
@@ -35,6 +35,6 @@ AChat のルームはアカウント不要で、パスワードを付けられ�
 | プラン | 料金 | 出典 |
 |---|---|---|
 | オープンソース版 | 無料 | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a> |
-| Business License | 年 €149 | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a> |
+| Business License | 年 €349 | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a> |
 
 AChat のプランは[料金のページ](https://achat.aoneahsan.com/ja/pricing)を。Yopass のものは <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">Yopass のサイト</a> にあります。

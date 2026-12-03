@@ -1,9 +1,9 @@
 ---
 sidebar_position: 17
 title: Stream Chat から AChat へ
-description: Stream Chat は開発者が自分のアプリにチャットを組み込むためのもので、月間アクティブユーザー 1,000 人まで無料。AChat は開発者なしで貼るだけのスニペットです。2026-11-22 確認。
+description: Stream Chat は開発者が自分のアプリにチャットを組み込むためのもので、月間アクティブユーザー 1,000 人まで無料。AChat は開発者なしで貼るだけのスニペットです。2026-12-03 確認。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat チーム
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Stream Chat は開発者がアプリに組み込むためのチャットで、月間アクティブユーザー 1,000 人まで無料です。** 開発者が自社製品にチャットを組み込み、すべての部分を管理したいなら、Stream は合った種類の道具です。AChat は逆の取引です。スニペットを貼れば動くチャットがあり、開発者は関わりません。
 
-2026-11-22 確認。並べた比較は [AChat と Stream Chat](https://achat.aoneahsan.com/ja/compare/stream-chat) にあります。
+2026-12-03 確認。並べた比較は [AChat と Stream Chat](https://achat.aoneahsan.com/ja/compare/stream-chat) にあります。
 
 ## SDK が仕事に対して大きすぎたとき
 

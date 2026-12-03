@@ -1,9 +1,9 @@
 ---
 sidebar_position: 27
 title: Wormhole から AChat へ
-description: Wormhole は最大 10 GB の大きなファイルを、期限付きのリンクでエンドツーエンド暗号化して送ります。AChat は、パスワードと小さなファイルを、そのまわりの会話と一緒に送るためのものです。2026-11-22 確認。
+description: Wormhole は最大 10 GB の大きなファイルを、期限付きのリンクでエンドツーエンド暗号化して送ります。AChat は、パスワードと小さなファイルを、そのまわりの会話と一緒に送るためのものです。2026-12-03 確認。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat チーム
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Wormhole は、期限切れになるリンクでファイルを共有します。エンドツーエンド暗号化で、最大 10 GB です。** 大きなファイルは Wormhole に置きましょう。AChat は、同じ場所で話もしたいときや、パスワードと小さなファイルを一緒に送りたいときのためのものです。
 
-2026-11-22 確認。比較は [AChat と Wormhole](https://achat.aoneahsan.com/ja/compare/wormhole) にあります。
+2026-12-03 確認。比較は [AChat と Wormhole](https://achat.aoneahsan.com/ja/compare/wormhole) にあります。
 
 ## 大きいものはあちら、小さいものはこちら
 

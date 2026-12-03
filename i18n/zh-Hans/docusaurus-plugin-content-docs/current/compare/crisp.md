@@ -1,9 +1,9 @@
 ---
 sidebar_position: 13
 title: 从 Crisp 搬到 AChat
-description: Crisp 是处理客户消息的共享收件箱，按工作区计价。AChat 是你页面上的一个开放房间，不用数席位。核对于 2026-11-22。
+description: Crisp 是处理客户消息的共享收件箱，按工作区计价。AChat 是你页面上的一个开放房间，不用数席位。核对于 2026-12-03。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat 团队
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Crisp 是处理客户消息的共享收件箱，按工作区计价。** 如果一个团队要在同一个收件箱里回答客户，那是 Crisp 的活，AChat 不做。AChat 给你的是页面上的一个开放房间，不用数席位。
 
-核对于 2026-11-22。并排对比见 [AChat 与 Crisp](https://achat.aoneahsan.com/zh-Hans/compare/crisp)。
+核对于 2026-12-03。并排对比见 [AChat 与 Crisp](https://achat.aoneahsan.com/zh-Hans/compare/crisp)。
 
 ## 当收件箱超出了你的需要
 

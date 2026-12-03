@@ -1,9 +1,9 @@
 ---
 sidebar_position: 26
 title: Von Pastebin zu AChat wechseln
-description: "Pastebin hält einen Paste monatelang unter einer Adresse; Datei-Uploads sind PRO. AChat-Räume nehmen Dateien und Antworten, aber Nachrichten laufen ab, wenn der Raum nicht behalten wird. Geprüft am 2026-11-22."
+description: "Pastebin hält einen Paste monatelang unter einer Adresse; Datei-Uploads sind PRO. AChat-Räume nehmen Dateien und Antworten, aber Nachrichten laufen ab, wenn der Raum nicht behalten wird. Geprüft am 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Pastebin lässt dich Text einfügen und den Link teilen, mit Passwort und einer Option „nach dem Lesen löschen“. Dateien hochladen ist eine PRO-Funktion.** Für einen langen Text, der monatelang unter einer Adresse liegen soll, ist Pastebin der bessere Ort. Nimm AChat, wenn du auch Dateien schicken musst oder eine Antwort von der anderen Seite willst.
 
-Zuletzt geprüft am 2026-11-22. Die Vergleichsseite: [AChat und Pastebin](https://achat.aoneahsan.com/de/compare/pastebin).
+Zuletzt geprüft am 2026-12-03. Die Vergleichsseite: [AChat und Pastebin](https://achat.aoneahsan.com/de/compare/pastebin).
 
 ## Wisse zuerst, wie lange es hält
 

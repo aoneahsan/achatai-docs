@@ -1,9 +1,9 @@
 ---
 sidebar_position: 20
 title: الانتقال من CometChat إلى AChat
-description: "CometChat للمطورين الذين يضيفون الدردشة إلى تطبيقهم، مجاني حتى 100 مستخدم على Build. أما AChat فمقتطف يتحدث فيه الزوار دون حساب. تم التحقق في 2026-11-22."
+description: "CometChat للمطورين الذين يضيفون الدردشة إلى تطبيقهم، مجاني حتى 100 مستخدم على Build. أما AChat فمقتطف يتحدث فيه الزوار دون حساب. تم التحقق في 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: فريق AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **CometChat دردشة للمطورين، مجانية حتى 100 مستخدم على خطة Build.** إن كان مطوروك يضيفون الدردشة إلى تطبيقك، فالبقاء عليه أنسب. أما AChat فلمن يفضّل لصق مقتطف وترك الزوار يتحدثون دون حساب.
 
-آخر تحقق في 2026-11-22. جنبًا إلى جنب: [AChat وCometChat](https://achat.aoneahsan.com/ar/compare/cometchat).
+آخر تحقق في 2026-12-03. جنبًا إلى جنب: [AChat وCometChat](https://achat.aoneahsan.com/ar/compare/cometchat).
 
 ## بعد حدّ المئة مستخدم
 
@@ -25,11 +25,13 @@ last_update:
 
 ## صفحات CometChat
 
-تؤكد صفحة أسعار CometChat وجود خطة مجانية بلا تاريخ انتهاء. لم تذكر الصفحات التي راجعناها إن كان يقدّم دردشة جاهزة تضاف إلى الصفحة، ولا إن كان يمكن تشغيله على خوادمك، لذا حُذف هذان السطران.
+تؤكد صفحة أسعار CometChat وجود خطة مجانية بلا تاريخ انتهاء، ودردشة جاهزة تضاف إلى الصفحة. أما التشغيل على خوادمك فإضافة للنشر المحلي ضمن Enterprise، لذا وضعنا له «جزئيًا».
 
 | الميزة | AChat | CometChat |
 |---|---|---|
 | خطة مجانية بلا تاريخ انتهاء | نعم | نعم (<a href="https://www.cometchat.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| دردشة جاهزة تضاف إلى الصفحة | نعم | نعم (<a href="https://www.cometchat.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| التشغيل على خوادمك | لا | جزئيًا (<a href="https://www.cometchat.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 
 يعمل AChat مستضافًا فقط. أداته غرفة جاهزة، لا صندوق وارد للوكلاء ولا SDK.
 

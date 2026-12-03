@@ -3,7 +3,7 @@ sidebar_position: 1
 title: Mudando para o AChat a partir de outro app
 description: Guias passo a passo para mudar para o AChat a partir de 30 mensageiros, widgets de chat e ferramentas de envio, cada um com a data em que foi conferido.
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipe do AChat
 ---
 

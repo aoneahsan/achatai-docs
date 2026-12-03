@@ -1,9 +1,9 @@
 ---
 sidebar_position: 27
 title: 从 Wormhole 搬到 AChat
-description: Wormhole 通过会过期的链接发送最大 10 GB 的大文件，端到端加密。AChat 适合一个密码加一个小文件，再围绕它们聊几句。核对于 2026-11-22。
+description: Wormhole 通过会过期的链接发送最大 10 GB 的大文件，端到端加密。AChat 适合一个密码加一个小文件，再围绕它们聊几句。核对于 2026-12-03。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat 团队
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Wormhole 用会过期的链接分享文件，端到端加密，最大 10 GB。** 大文件就该放在 Wormhole。AChat 适合你还想在同一个地方交谈，或需要把一个密码和一个小文件一起发出去的时候。
 
-核对于 2026-11-22。对比在 [AChat 与 Wormhole](https://achat.aoneahsan.com/zh-Hans/compare/wormhole)。
+核对于 2026-12-03。对比在 [AChat 与 Wormhole](https://achat.aoneahsan.com/zh-Hans/compare/wormhole)。
 
 ## 大文件放那边，小的放这边
 

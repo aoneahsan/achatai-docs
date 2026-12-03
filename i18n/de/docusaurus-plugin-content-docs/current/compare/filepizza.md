@@ -1,9 +1,9 @@
 ---
 sidebar_position: 30
 title: Von FilePizza zu AChat wechseln
-description: "FilePizza schickt eine Datei direkt von einem Browser zum anderen, solange beide offen sind. AChat hält sie in einem Raum bereit, bis die andere Seite online kommt. Geprüft am 2026-11-22."
+description: "FilePizza schickt eine Datei direkt von einem Browser zum anderen, solange beide offen sind. AChat hält sie in einem Raum bereit, bis die andere Seite online kommt. Geprüft am 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **FilePizza überträgt Dateien direkt von Gerät zu Gerät in deinem Browser.** Soll eine Datei direkt von einem Browser zum anderen gehen, nimm es. AChat ist für den Fall, dass die andere Seite nicht im selben Moment online ist.
 
-Zuletzt geprüft am 2026-11-22. Der ganze Vergleich: [AChat und FilePizza](https://achat.aoneahsan.com/de/compare/filepizza).
+Zuletzt geprüft am 2026-12-03. Der ganze Vergleich: [AChat und FilePizza](https://achat.aoneahsan.com/de/compare/filepizza).
 
 ## Für später hinterlegen
 
@@ -25,12 +25,13 @@ Eine Übertragung von Browser zu Browser braucht beide Enden gleichzeitig. Ein A
 
 ## Was die Seite von FilePizza sagte
 
-Die Seite von FilePizza bestätigt Dateien, was wir für Text und Dateien als „teilweise“ markiert haben. Ob ein Konto nötig ist, ob man ein Passwort setzen kann oder ob die andere Seite antworten kann, stand dort nicht, deshalb fehlen diese Zeilen.
+Die Seite von FilePizza bestätigt Dateien, was wir für Text und Dateien als „teilweise“ markiert haben. Sie bestätigt auch ein optionales Passwort für einen Upload. Ob ein Konto nötig ist oder ob die andere Seite antworten kann, stand dort nicht, deshalb fehlen diese Zeilen.
 
 | Funktion | AChat | FilePizza |
 |---|---|---|
 | Text und Dateien senden | Ja | Teilweise (<a href="https://github.com/kern/filepizza" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
+| Schutz per Passwort | Ja | Ja (<a href="https://github.com/kern/filepizza" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
 
-AChat deckt alle drei ab: kein Konto, ein optionales Passwort und Antworten. Einen Raum ohne Passwort kann jeder mit dem Link lesen.
+AChat hat alle drei: kein Konto, ein optionales Passwort und Antworten. Einen Raum ohne Passwort kann jeder mit dem Link lesen.
 
 Einen Preis zum Auflisten haben wir nicht gefunden. Die Preise von AChat stehen auf der [Preisseite](https://achat.aoneahsan.com/de/pricing). Um FilePizza zu prüfen, öffne die <a href="https://file.pizza/" target="_blank" rel="noopener noreferrer nofollow">Website von FilePizza</a>.

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 19
 title: Pasarte de TalkJS a AChat
-description: "TalkJS es una interfaz de chat ya hecha, ligada a tus propias cuentas de usuario, gratis en modo de desarrollo. AChat se publica con el plan gratuito para visitantes sin cuenta. Comprobado el 2026-11-22."
+description: "TalkJS es una interfaz de chat ya hecha, ligada a tus propias cuentas de usuario, gratis en modo de desarrollo. AChat se publica con el plan gratuito para visitantes sin cuenta. Comprobado el 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipo de AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **TalkJS es una interfaz de chat ya hecha para añadir a tu producto, gratis en modo de desarrollo.** Cuando el chat va dentro de tu propio producto y está ligado a tus propias cuentas de usuario, TalkJS encaja mejor. AChat se publica con el plan gratuito, y los visitantes que lo usan no necesitan cuenta en absoluto.
 
-Comprobado el 2026-11-22. La página de comparación es [AChat y TalkJS](https://achat.aoneahsan.com/es/compare/talkjs).
+Comprobado el 2026-12-03. La página de comparación es [AChat y TalkJS](https://achat.aoneahsan.com/es/compare/talkjs).
 
 ## Del modo de desarrollo a una sala publicada
 
@@ -29,7 +29,7 @@ TalkJS es gratis mientras construyes en modo de desarrollo. Si lo que prototipas
 |---|---|---|
 | Plan gratuito sin fecha de fin | Sí | En parte (<a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
 | Chat ya hecho para añadir a una página | Sí | Sí (<a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
-| Ejecutar en tus servidores | No | No se indica en las páginas que revisamos |
+| Ejecutar en tus servidores | No | En parte (<a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
 
 El widget de AChat muestra una sala anónima o un canal abierto de comunidad. No es un SDK para desarrolladores, y cualquiera en la página puede leer la sala salvo que tenga contraseña.
 

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 26
 title: Pasarte de Pastebin a AChat
-description: "Pastebin guarda un pegado en una misma dirección durante meses; subir archivos es de PRO. Las salas de AChat admiten archivos y respuestas, pero los mensajes caducan salvo que se conserve la sala. Comprobado el 2026-11-22."
+description: "Pastebin guarda un pegado en una misma dirección durante meses; subir archivos es de PRO. Las salas de AChat admiten archivos y respuestas, pero los mensajes caducan salvo que se conserve la sala. Comprobado el 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipo de AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Pastebin te deja pegar texto y compartir el enlace, con contraseña y una opción de borrar tras leer. Subir archivos es una función PRO.** Para un texto largo que debe estar en una misma dirección durante meses, Pastebin es mejor sitio. Usa AChat cuando también necesites enviar archivos, o quieras una respuesta de la otra parte.
 
-Última comprobación el 2026-11-22. La página lado a lado: [AChat y Pastebin](https://achat.aoneahsan.com/es/compare/pastebin).
+Última comprobación el 2026-12-03. La página lado a lado: [AChat y Pastebin](https://achat.aoneahsan.com/es/compare/pastebin).
 
 ## Antes, sabe cuánto dura
 

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 14
 title: Passer de Tidio à AChat
-description: "Tidio répond aux clients avec son agent IA Lyro et facture au nombre de conversations. AChat est un salon où les visiteurs se parlent entre eux. Vérifié le 2026-11-22."
+description: "Tidio répond aux clients avec son agent IA Lyro et facture au nombre de conversations. AChat est un salon où les visiteurs se parlent entre eux. Vérifié le 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Équipe AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Tidio est un chat client avec un agent IA appelé Lyro, facturé au nombre de conversations.** Si vous voulez un agent qui répond aux clients, c'est Tidio. AChat s'adresse aux pages où l'on vient se parler entre soi, quand vous ne voulez pas compter les conversations.
 
-Dernière vérification le 2026-11-22. Comparaison complète : [AChat et Tidio](https://achat.aoneahsan.com/fr/compare/tidio).
+Dernière vérification le 2026-12-03. Comparaison complète : [AChat et Tidio](https://achat.aoneahsan.com/fr/compare/tidio).
 
 ## Remplacer un bot qui répond par un salon
 

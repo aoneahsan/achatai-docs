@@ -1,7 +1,7 @@
 ---
 sidebar_position: 9
 title: Passer de Viber à AChat
-description: "Viber, ce sont des appels et des messages gratuits. Gardez-le pour les appels ; déplacez vos messages vers AChat sans numéro de téléphone, ou essayez d'abord un salon par lien. Vérifié le 2026-11-22."
+description: "Viber, ce sont des appels et des messages gratuits. Gardez-le pour les appels ; déplacez vos messages vers AChat sans numéro de téléphone, ou essayez d'abord un salon par lien. Vérifié le 2026-12-03."
 last_update:
   date: 2026-12-03
   author: Équipe AChat
@@ -11,7 +11,7 @@ last_update:
 
 **Viber vous offre des appels et des messages gratuits, avec des discussions synchronisées entre vos appareils.** Si les appels comptent autant que l'écrit, gardez Viber : AChat ne fait pas d'appels du tout. On y déplace sa messagerie quand on préfère laisser le numéro de téléphone en dehors, ou qu'on veut un salon que tout le monde peut rejoindre par un lien.
 
-Dernière vérification le 2026-11-22. Voir [AChat et Viber](https://achat.aoneahsan.com/fr/compare/viber) pour la comparaison.
+Dernière vérification le 2026-12-03. Voir [AChat et Viber](https://achat.aoneahsan.com/fr/compare/viber) pour la comparaison.
 
 ## Utiliser les deux
 
@@ -26,16 +26,16 @@ L'historique Viber ne suit pas. AChat n'importe pas les discussions d'autres app
 
 ## Ce que disent les pages de Viber
 
-Telles que nous les avons lues, les pages de Viber ne disaient ni si l'on peut s'inscrire sans numéro de téléphone, ni si les discussions personnelles sont chiffrées de bout en bout. Ces lignes ont été retirées.
-
 | Fonctionnalité | AChat | Viber |
 |---|---|---|
-| L'historique revient sur un nouvel appareil | En partie | En partie (<a href="https://www.viber.com/en/faq/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
+| Inscription sans numéro de téléphone | Oui | Non (<a href="https://help.viber.com/hc/en-us/articles/8843920458653-Solve-activation-and-registration-issues" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
+| Chiffrement de bout en bout des chats personnels | Oui | Oui (<a href="https://help.viber.com/hc/en-us/articles/9046626798237-Protecting-your-privacy-on-Viber" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
+| L'historique revient sur un nouvel appareil | En partie | En partie (<a href="https://help.viber.com/hc/en-us/articles/9173576528413-Back-up-and-restore-your-chat-history" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
 
 Pour AChat, « en partie » signifie un appareil associé ou la clé de récupération. Perdez les deux, et l'aide à la récupération peut restaurer votre historique après une attente de sept jours, sauf si vous l'avez désactivée.
 
 | Forfait | Prix | Source |
 |---|---|---|
-| Appels et messages | Gratuit | <a href="https://www.viber.com/en/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Appels et messages | Gratuit | <a href="https://help.viber.com/hc/en-us/articles/8805819863837-Is-Rakuten-Viber-free" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
 Les prix d'AChat sont sur sa [page des tarifs](https://achat.aoneahsan.com/fr/pricing). Pour vérifier Viber, consultez le <a href="https://www.viber.com" target="_blank" rel="noopener noreferrer nofollow">site de Viber</a>.

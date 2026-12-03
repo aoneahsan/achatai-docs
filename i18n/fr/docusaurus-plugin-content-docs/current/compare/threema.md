@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: Passer de Threema à AChat
-description: "Threema ne demande ni numéro de téléphone ni e-mail. Les comptes AChat se connectent avec Google, mais les salons anonymes ne demandent rien. Ce qu'il faut déplacer et ce qu'il faut garder. Vérifié le 2026-11-22."
+description: "Threema ne demande ni numéro de téléphone ni e-mail. Les comptes AChat se connectent avec Google, mais les salons anonymes ne demandent rien. Ce qu'il faut déplacer et ce qu'il faut garder. Vérifié le 2026-12-03."
 last_update:
   date: 2026-12-03
   author: Équipe AChat
@@ -11,7 +11,7 @@ last_update:
 
 **Threema ne demande ni numéro de téléphone ni e-mail, et sauvegarde séparément votre identifiant et vos discussions.** Si ne donner aucune donnée personnelle à l'inscription est la raison de votre choix, gardez-le. Un compte AChat se connecte avec Google, il n'est donc pas aussi dépouillé. Ce qu'AChat ajoute, ce sont des salons que n'importe qui peut rejoindre par lien, et une discussion à placer sur un site web.
 
-Vérifié le 2026-11-22. Voir [AChat et Threema](https://achat.aoneahsan.com/fr/compare/threema) pour la comparaison côte à côte.
+Vérifié le 2026-12-03. Voir [AChat et Threema](https://achat.aoneahsan.com/fr/compare/threema) pour la comparaison côte à côte.
 
 ## Deux façons d'entrer
 
@@ -31,14 +31,14 @@ Vos discussions Threema ne suivent pas. AChat n'importe pas les discussions d'au
 
 | Fonctionnalité | AChat | Threema |
 |---|---|---|
-| Inscription sans numéro de téléphone | Oui | Oui (<a href="https://threema.ch/en" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
-| Chiffrement de bout en bout des chats personnels | Oui | Non précisé sur les pages consultées |
-| L'historique revient sur un nouvel appareil | En partie | En partie (<a href="https://threema.ch/en/faq" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
+| Inscription sans numéro de téléphone | Oui | Oui (<a href="https://web.archive.org/web/20261202202543/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
+| Chiffrement de bout en bout des chats personnels | Oui | Oui (<a href="https://web.archive.org/web/20261202202543/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
+| L'historique revient sur un nouvel appareil | En partie | En partie (<a href="https://web.archive.org/web/20261125193852/https://threema.com/en/faq/features" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
 
 Sans appareil associé ni clé de récupération, seule l'aide à la récupération peut restaurer l'historique AChat, après une attente de sept jours, sauf si vous l'avez désactivée. AChat n'a pas d'appels vocaux ou vidéo.
 
 | Forfait | Prix | Source |
 |---|---|---|
-| Threema Private | Non précisé | <a href="https://threema.ch/en" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Threema Private | 6,00 en paiement unique, en CHF, EUR ou USD ; varie selon la boutique d'applications et le pays | <a href="https://web.archive.org/web/20261126142340/https://threema.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
 Les prix d'AChat sont sur la [page des tarifs](https://achat.aoneahsan.com/fr/pricing). Pour ceux de Threema, rendez-vous sur le <a href="https://threema.ch/en" target="_blank" rel="noopener noreferrer nofollow">site de Threema</a>.

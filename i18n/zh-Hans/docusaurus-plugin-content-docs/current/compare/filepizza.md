@@ -1,9 +1,9 @@
 ---
 sidebar_position: 30
 title: 从 FilePizza 搬到 AChat
-description: FilePizza 在两个浏览器都开着时把文件直接从一个发到另一个。AChat 把文件留在房间里，等对方上线。核对于 2026-11-22。
+description: FilePizza 在两个浏览器都开着时把文件直接从一个发到另一个。AChat 把文件留在房间里，等对方上线。核对于 2026-12-03。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat 团队
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **FilePizza 在你的浏览器里做点对点文件传输。** 想让文件从一个浏览器直接到另一个浏览器时，就用它。AChat 适合对方不会在同一时刻在线的时候。
 
-最后核对于 2026-11-22。完整对比：[AChat 与 FilePizza](https://achat.aoneahsan.com/zh-Hans/compare/filepizza)。
+最后核对于 2026-12-03。完整对比：[AChat 与 FilePizza](https://achat.aoneahsan.com/zh-Hans/compare/filepizza)。
 
 ## 留着以后取
 
@@ -25,11 +25,12 @@ last_update:
 
 ## FilePizza 的页面怎么说
 
-FilePizza 的页面确认能发文件，所以我们把“文字和文件”标为“部分”。它没有说明是否需要账号、能否加密码、对方能否回复，所以这几行已略去。
+FilePizza 的页面确认能发文件，所以我们把“文字和文件”标为“部分”。它也确认上传时可以选择加密码。它没有说明是否需要账号、对方能否回复，所以这两行已略去。
 
 | 功能 | AChat | FilePizza |
 |---|---|---|
 | 文字和文件都能发 | 是 | 部分（<a href="https://github.com/kern/filepizza" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
+| 可用密码保护 | 是 | 是（<a href="https://github.com/kern/filepizza" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
 
 这三项 AChat 都有：不需要账号、可选密码、可以回复。没有密码的房间，任何拿到链接的人都能读。
 

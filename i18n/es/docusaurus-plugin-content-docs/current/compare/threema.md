@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: Pasarte de Threema a AChat
-description: "Threema no pide número de teléfono ni correo. Las cuentas de AChat inician sesión con Google, pero las salas anónimas no necesitan nada. Qué llevarte y qué mantener. Comprobado el 2026-11-22."
+description: "Threema no pide número de teléfono ni correo. Las cuentas de AChat inician sesión con Google, pero las salas anónimas no necesitan nada. Qué llevarte y qué mantener. Comprobado el 2026-12-03."
 last_update:
   date: 2026-12-03
   author: Equipo de AChat
@@ -11,7 +11,7 @@ last_update:
 
 **Threema no pide número de teléfono ni correo, y hace copias de tu ID y de tus chats por separado.** Si no dar ningún dato personal al registrarte es la razón por la que lo elegiste, quédatelo. Una cuenta de AChat inicia sesión con Google, así que no es tan anónima. Lo que añade AChat son salas a las que cualquiera puede unirse por enlace, y un chat que puedes poner en una web.
 
-Comprobado el 2026-11-22. Consulta [AChat y Threema](https://achat.aoneahsan.com/es/compare/threema) para verlos lado a lado.
+Comprobado el 2026-12-03. Consulta [AChat y Threema](https://achat.aoneahsan.com/es/compare/threema) para verlos lado a lado.
 
 ## Dos formas de entrar
 
@@ -31,14 +31,14 @@ Tus chats de Threema no se traen. AChat no importa chats de otras apps.
 
 | Función | AChat | Threema |
 |---|---|---|
-| Registro sin número de teléfono | Sí | Sí (<a href="https://threema.ch/en" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
-| Cifrado de extremo a extremo en chats personales | Sí | No se indica en las páginas que revisamos |
-| El historial vuelve en un dispositivo nuevo | En parte | En parte (<a href="https://threema.ch/en/faq" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
+| Registro sin número de teléfono | Sí | Sí (<a href="https://web.archive.org/web/20261202202543/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
+| Cifrado de extremo a extremo en chats personales | Sí | Sí (<a href="https://web.archive.org/web/20261202202543/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
+| El historial vuelve en un dispositivo nuevo | En parte | En parte (<a href="https://web.archive.org/web/20261125193852/https://threema.com/en/faq/features" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
 
 Sin un dispositivo vinculado ni tu clave de recuperación, solo la ayuda de recuperación puede restaurar el historial de AChat, tras una espera de siete días, salvo que la hayas desactivado. AChat no tiene llamadas de voz ni de vídeo.
 
 | Plan | Precio | Fuente |
 |---|---|---|
-| Threema Private | No se indica | <a href="https://threema.ch/en" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
+| Threema Private | 6,00 en un solo pago, en CHF, EUR o USD; varía según la tienda de apps y el país | <a href="https://web.archive.org/web/20261126142340/https://threema.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 
 Los precios de AChat están en la [página de precios](https://achat.aoneahsan.com/es/pricing). Para los de Threema, ve a la <a href="https://threema.ch/en" target="_blank" rel="noopener noreferrer nofollow">web de Threema</a>.

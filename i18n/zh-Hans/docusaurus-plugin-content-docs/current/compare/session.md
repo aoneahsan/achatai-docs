@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: 从 Session 搬到 AChat
-description: Session 不把任何标识符和你绑定，并通过洋葱路由传递消息。什么时候值得加上 AChat 的社区和链接房间，以及怎么做。核对于 2026-11-22。
+description: Session 不把任何标识符和你绑定，并通过洋葱路由传递消息。什么时候值得加上 AChat 的社区和链接房间，以及怎么做。核对于 2026-12-03。
 last_update:
   date: 2026-12-03
   author: AChat 团队
@@ -11,7 +11,7 @@ last_update:
 
 **Session 创建账号时不绑定任何属于你的标识符，通过洋葱路由发送消息，并在新设备上用恢复密码找回你的 Account ID。** 对那些在意这一点的对话，继续用 Session。AChat 账号用 Google 登录。加上 AChat 的理由是带频道和话题的社区，以及大家凭链接加入的房间。
 
-核对于 2026-11-22。并排对比：[AChat 与 Session](https://achat.aoneahsan.com/zh-Hans/compare/session)。
+核对于 2026-12-03。并排对比：[AChat 与 Session](https://achat.aoneahsan.com/zh-Hans/compare/session)。
 
 ## 带什么过来，留下什么
 

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 15
 title: Intercom から AChat へ
-description: Intercom は席数課金で AI エージェント Fin のいるサポートデスク。AChat はページに置くルーム。残るべき人と、ルームが置き換えられるもの。2026-11-22 確認。
+description: Intercom は席数課金で AI エージェント Fin のいるサポートデスク。AChat はページに置くルーム。残るべき人と、ルームが置き換えられるもの。2026-12-03 確認。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat チーム
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Intercom は席数で料金が決まるカスタマーサービスのソフトウェアで、AI エージェントの Fin は成果ごとに課金されます。** AI に先に答えさせたいサポートチームは Intercom に残るべきです。AChat はそのどれも置き換えません。AChat が出せるのはページ上のルームで、そもそもサポートデスクが要らなかった場合のためのものです。
 
-2026-11-22 確認。比較は [AChat と Intercom](https://achat.aoneahsan.com/ja/compare/intercom) をご覧ください。
+2026-12-03 確認。比較は [AChat と Intercom](https://achat.aoneahsan.com/ja/compare/intercom) をご覧ください。
 
 ## ルームで足りる場所
 

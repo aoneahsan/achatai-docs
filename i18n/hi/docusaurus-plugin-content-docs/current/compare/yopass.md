@@ -1,9 +1,9 @@
 ---
 sidebar_position: 25
 title: Yopass से AChat पर आना
-description: Yopass आपके ब्राउज़र में एन्क्रिप्ट होने वाले, देखने के बाद ख़ुद मिट जाने वाले एक बार के सीक्रेट लिंक बनाता है। AChat बातचीत को तब तक खुला रखता है जब तक काम न हो। 2026-11-22 को जाँचा गया।
+description: Yopass आपके ब्राउज़र में एन्क्रिप्ट होने वाले, देखने के बाद ख़ुद मिट जाने वाले एक बार के सीक्रेट लिंक बनाता है। AChat बातचीत को तब तक खुला रखता है जब तक काम न हो। 2026-12-03 को जाँचा गया।
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat टीम
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Yopass एक बार के सीक्रेट लिंक बनाता है, जो आपके ब्राउज़र में एन्क्रिप्ट होते हैं; यह ओपन सोर्स है और मुफ़्त में सेल्फ़-होस्ट हो सकता है।** अगर राज़ को एक बार देखने के बाद ख़ुद मिट जाना चाहिए, या आप टूल ख़ुद होस्ट करना चाहते हैं, तो Yopass पर रहें; AChat सेल्फ़-होस्ट नहीं हो सकता। AChat ऐसी बातचीत के लिए है जो तब तक खुली रहे जब तक आपका काम न हो जाए।
 
-2026-11-22 को जाँचा गया। तुलना के लिए [AChat और Yopass](https://achat.aoneahsan.com/hi/compare/yopass) देखें।
+2026-12-03 को जाँचा गया। तुलना के लिए [AChat और Yopass](https://achat.aoneahsan.com/hi/compare/yopass) देखें।
 
 ## बातचीत खुली रखना
 
@@ -35,6 +35,6 @@ AChat रूम को अकाउंट नहीं चाहिए, उन�
 | प्लान | कीमत | स्रोत |
 |---|---|---|
 | ओपन सोर्स | मुफ़्त | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
-| Business License | €149 प्रति वर्ष | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
+| Business License | €349 प्रति वर्ष | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
 
 AChat के अपने प्लान [कीमतों के पेज](https://achat.aoneahsan.com/hi/pricing) पर देखें। Yopass के <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">Yopass की वेबसाइट</a> पर हैं।

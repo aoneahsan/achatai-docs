@@ -1,7 +1,7 @@
 ---
 sidebar_position: 9
 title: الانتقال من Viber إلى AChat
-description: "Viber مكالمات ورسائل مجانية. إبقاؤه للمكالمات، ونقل مراسلتك إلى AChat دون رقم هاتف، أو تجربة غرفة برابط أولًا. تم التحقق في 2026-11-22."
+description: "Viber مكالمات ورسائل مجانية. إبقاؤه للمكالمات، ونقل مراسلتك إلى AChat دون رقم هاتف، أو تجربة غرفة برابط أولًا. تم التحقق في 2026-12-03."
 last_update:
   date: 2026-12-03
   author: فريق AChat
@@ -11,7 +11,7 @@ last_update:
 
 **يمنحك Viber مكالمات ورسائل مجانية، مع محادثات متزامنة بين أجهزتك.** حين تكون المكالمات بأهمية الكتابة، يبقى Viber ضروريًا؛ فـ AChat لا يُجري مكالمات إطلاقًا. ينقل الناس مراسلتهم حين يفضّلون إبعاد رقم الهاتف عنها، أو يريدون غرفة يستطيع أي شخص الانضمام إليها من رابط.
 
-آخر تحقق في 2026-11-22. والمقارنة في [AChat وViber](https://achat.aoneahsan.com/ar/compare/viber).
+آخر تحقق في 2026-12-03. والمقارنة في [AChat وViber](https://achat.aoneahsan.com/ar/compare/viber).
 
 ## استخدام الاثنين
 
@@ -26,16 +26,16 @@ last_update:
 
 ## حقائق من صفحات Viber
 
-كما قرأناها، لم تذكر صفحات Viber إن كان التسجيل ممكنًا دون رقم هاتف، ولا إن كانت المحادثات الشخصية مشفّرة من الطرف إلى الطرف. حُذف هذان السطران.
-
 | الميزة | AChat | Viber |
 |---|---|---|
-| يعود السجل على جهاز جديد | جزئيًا | جزئيًا (<a href="https://www.viber.com/en/faq/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| التسجيل بلا رقم هاتف | نعم | لا (<a href="https://help.viber.com/hc/en-us/articles/8843920458653-Solve-activation-and-registration-issues" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| تشفير تام بين الطرفين في المحادثات الشخصية | نعم | نعم (<a href="https://help.viber.com/hc/en-us/articles/9046626798237-Protecting-your-privacy-on-Viber" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| يعود السجل على جهاز جديد | جزئيًا | جزئيًا (<a href="https://help.viber.com/hc/en-us/articles/9173576528413-Back-up-and-restore-your-chat-history" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 
 في AChat تعني «جزئيًا» جهازًا مرتبطًا أو مفتاح الاسترداد. وإن فقدت الاثنين، تستطيع مساعدة الاسترداد استعادة سجلّك بعد انتظار سبعة أيام، ما لم تكن قد أُوقفت.
 
 | الخطة | السعر | المصدر |
 |---|---|---|
-| المكالمات والرسائل | مجاني | <a href="https://www.viber.com/en/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| المكالمات والرسائل | مجاني | <a href="https://help.viber.com/hc/en-us/articles/8805819863837-Is-Rakuten-Viber-free" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
 أسعار AChat في [صفحة الأسعار](https://achat.aoneahsan.com/ar/pricing). والتحقق من Viber في <a href="https://www.viber.com" target="_blank" rel="noopener noreferrer nofollow">موقع Viber</a>.

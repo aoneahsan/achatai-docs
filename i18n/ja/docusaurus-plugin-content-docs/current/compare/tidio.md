@@ -1,9 +1,9 @@
 ---
 sidebar_position: 14
 title: Tidio から AChat へ
-description: Tidio は AI エージェント Lyro で顧客に答え、会話数で料金が決まります。AChat は訪問者どうしが話すルームです。2026-11-22 確認。
+description: Tidio は AI エージェント Lyro で顧客に答え、会話数で料金が決まります。AChat は訪問者どうしが話すルームです。2026-12-03 確認。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat チーム
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Tidio は Lyro という AI エージェントのいる顧客チャットで、会話数で料金が決まります。** 顧客に答えるエージェントが欲しいなら、それは Tidio です。AChat は、人が互いに話しに来るページ向けで、会話数を数えたくないときのものです。
 
-最終確認 2026-11-22。比較の全体：[AChat と Tidio](https://achat.aoneahsan.com/ja/compare/tidio)。
+最終確認 2026-12-03。比較の全体：[AChat と Tidio](https://achat.aoneahsan.com/ja/compare/tidio)。
 
 ## 応答ボットをルームに替える
 

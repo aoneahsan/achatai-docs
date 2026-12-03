@@ -1,9 +1,9 @@
 ---
 sidebar_position: 26
 title: 从 Pastebin 搬到 AChat
-description: Pastebin 把一段粘贴内容在同一个地址保存数月；上传文件是 PRO 功能。AChat 房间能放文件和回复，但除非保留房间，否则消息会过期。核对于 2026-11-22。
+description: Pastebin 把一段粘贴内容在同一个地址保存数月；上传文件是 PRO 功能。AChat 房间能放文件和回复，但除非保留房间，否则消息会过期。核对于 2026-12-03。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat 团队
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Pastebin 让你粘贴文字并分享链接，可加密码，也有阅后即焚选项。上传文件是 PRO 功能。** 对于应该在同一个地址放上几个月的长文本，Pastebin 是更好的去处。当你还需要发文件，或希望对方回复时，就用 AChat。
 
-最后核对于 2026-11-22。并排对比页面：[AChat 与 Pastebin](https://achat.aoneahsan.com/zh-Hans/compare/pastebin)。
+最后核对于 2026-12-03。并排对比页面：[AChat 与 Pastebin](https://achat.aoneahsan.com/zh-Hans/compare/pastebin)。
 
 ## 先弄清它能保存多久
 

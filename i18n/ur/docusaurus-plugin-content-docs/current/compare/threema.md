@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: Threema سے AChat پر آنا
-description: Threema نہ فون نمبر مانگتا ہے نہ ای میل۔ AChat اکاؤنٹس Google سائن اِن استعمال کرتے ہیں، لیکن گمنام رومز کو کچھ نہیں چاہیے۔ کیا لائیں اور کیا رکھیں۔ 2026-11-22 کو جانچا گیا۔
+description: Threema نہ فون نمبر مانگتا ہے نہ ای میل۔ AChat اکاؤنٹس Google سائن اِن استعمال کرتے ہیں، لیکن گمنام رومز کو کچھ نہیں چاہیے۔ کیا لائیں اور کیا رکھیں۔ 2026-12-03 کو جانچا گیا۔
 last_update:
   date: 2026-12-03
   author: AChat ٹیم
@@ -11,7 +11,7 @@ last_update:
 
 **Threema نہ فون نمبر مانگتا ہے نہ ای میل، اور آپ کی ID اور چیٹس کا بیک اپ الگ الگ کرتا ہے۔** اگر سائن اپ پر کوئی ذاتی ڈیٹا نہ دینا ہی آپ کی پسند کی وجہ ہے، تو اسے رکھیں۔ AChat اکاؤنٹ Google سے سائن اِن کرتا ہے، اس لیے وہ اتنا خالی نہیں۔ AChat جو جوڑتی ہے، وہ ہیں ایسے رومز جن میں کوئی بھی لنک سے شامل ہو سکتا ہے، اور ایسی چیٹ جسے آپ ویب سائٹ پر لگا سکتے ہیں۔
 
-2026-11-22 کو جانچا گیا۔ آمنے سامنے کے لیے [AChat اور Threema](https://achat.aoneahsan.com/ur/compare/threema) دیکھیں۔
+2026-12-03 کو جانچا گیا۔ آمنے سامنے کے لیے [AChat اور Threema](https://achat.aoneahsan.com/ur/compare/threema) دیکھیں۔
 
 ## اندر آنے کے دو طریقے
 
@@ -31,14 +31,14 @@ last_update:
 
 | فیچر | AChat | Threema |
 |---|---|---|
-| فون نمبر کے بغیر سائن اپ | ہاں | ہاں (<a href="https://threema.ch/en" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| ذاتی چیٹس میں اینڈ ٹو اینڈ انکرپشن | ہاں | جو صفحات ہم نے دیکھے ان پر درج نہیں |
-| نئی ڈیوائس پر ہسٹری واپس آتی ہے | جزوی | جزوی (<a href="https://threema.ch/en/faq" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| فون نمبر کے بغیر سائن اپ | ہاں | ہاں (<a href="https://web.archive.org/web/20261202202543/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| ذاتی چیٹس میں اینڈ ٹو اینڈ انکرپشن | ہاں | ہاں (<a href="https://web.archive.org/web/20261202202543/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| نئی ڈیوائس پر ہسٹری واپس آتی ہے | جزوی | جزوی (<a href="https://web.archive.org/web/20261125193852/https://threema.com/en/faq/features" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 
 منسلک ڈیوائس یا ریکوری کی کے بغیر صرف ریکوری مدد AChat تاریخ بحال کر سکتی ہے، سات دن کے انتظار کے بعد، اگر اسے بند نہیں کیا گیا۔ AChat میں آواز یا ویڈیو کال نہیں۔
 
 | پلان | قیمت | ماخذ |
 |---|---|---|
-| Threema Private | درج نہیں | <a href="https://threema.ch/en" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Threema Private | 6.00 ایک بار، CHF، EUR یا USD میں؛ ایپ اسٹور اور ملک کے حساب سے مختلف | <a href="https://web.archive.org/web/20261126142340/https://threema.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
 AChat کی قیمتیں [قیمتوں کے صفحے](https://achat.aoneahsan.com/ur/pricing) پر ہیں۔ Threema کی کے لیے <a href="https://threema.ch/en" target="_blank" rel="noopener noreferrer nofollow">Threema کی ویب سائٹ</a> پر جائیں۔

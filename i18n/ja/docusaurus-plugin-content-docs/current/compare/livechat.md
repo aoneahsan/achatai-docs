@@ -1,9 +1,9 @@
 ---
 sidebar_position: 16
 title: LiveChat から AChat へ
-description: LiveChat は 14 日間の試用後にユーザー単位で課金され、担当者が訪問者に一人ずつ答えるためのものです。AChat なら今日から無料のルームをページに置けます。2026-11-22 確認。
+description: LiveChat は 14 日間の試用後にユーザー単位で課金され、担当者が訪問者に一人ずつ答えるためのものです。AChat なら今日から無料のルームをページに置けます。2026-12-03 確認。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat チーム
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **LiveChat はユーザー単位で料金がかかるライブチャットで、14 日間の試用があります。** 担当者が訪問者に一人ずつ答えるために作られています。サイトがそういう運用なら、そのまま使ってください。AChat は、期限切れになる試用なしで、今日から無料でページに置けるものが欲しいときのためのものです。
 
-最終確認 2026-11-22。並べた比較のページ：[AChat と LiveChat](https://achat.aoneahsan.com/ja/compare/livechat)。
+最終確認 2026-12-03。並べた比較のページ：[AChat と LiveChat](https://achat.aoneahsan.com/ja/compare/livechat)。
 
 ## 試用期間が終わりそうなら
 
@@ -23,9 +23,13 @@ LiveChat の試用を始めてみたら、訪問者には担当者がまった�
 4. 訪問者は表示名を選んで話します。待ち行列がないので、誰も並びません。
 5. パスワードを付ければ、渡した人だけがルームを読めます。
 
-## LiveChat のページに書かれていなかったこと
+## LiveChat のページに書かれていること
 
-私たちが読んだ LiveChat のページには、期限のない無料プラン、ページに置ける既製のチャット、自分のサーバーで運用できる版があるかどうかが書かれていませんでした。そのため機能の表はありません。<a href="https://www.livechat.com" target="_blank" rel="noopener noreferrer nofollow">LiveChat のサイト</a> でご確認ください。
+私たちが読んだ LiveChat のページには、期限のない無料プランや、自分のサーバーで運用できる版があるかどうかが書かれていなかったので、その行は省いています。ページに置ける既製のチャットは、料金ページで明記されています。<a href="https://www.livechat.com" target="_blank" rel="noopener noreferrer nofollow">LiveChat のサイト</a> でご確認ください。
+
+| 機能 | AChat | LiveChat |
+|---|---|---|
+| ページに置ける既製のチャット | はい | はい（<a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
 
 AChat には無料プランと既製のウィジェットがあり、ホスト型のみです。ウィジェットは担当者用の受信箱でも開発者向け SDK でもありません。
 

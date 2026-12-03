@@ -1,9 +1,9 @@
 ---
 sidebar_position: 25
 title: الانتقال من Yopass إلى AChat
-description: "ينشئ Yopass روابط سرية لمرة واحدة، مشفّرة في متصفحك وتتلف نفسها بعد المشاهدة. أما AChat فيُبقي المحادثة مفتوحة حتى تنتهي. تم التحقق في 2026-11-22."
+description: "ينشئ Yopass روابط سرية لمرة واحدة، مشفّرة في متصفحك وتتلف نفسها بعد المشاهدة. أما AChat فيُبقي المحادثة مفتوحة حتى تنتهي. تم التحقق في 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: فريق AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **ينشئ Yopass روابط سرية لمرة واحدة، تُشفَّر في متصفحك، وهو مفتوح المصدر ومجاني للاستضافة الذاتية.** إن كان يجب أن يتلف السرّ نفسه بعد مشاهدة واحدة، أو كانت استضافة الأداة بنفسك مطلوبة، فالبقاء على Yopass أنسب؛ فلا يمكن استضافة AChat ذاتيًا. أما AChat فلمحادثة تبقى مفتوحة حتى انتهاء الأمر.
 
-تم التحقق في 2026-11-22. والمقارنة في [AChat وYopass](https://achat.aoneahsan.com/ar/compare/yopass).
+تم التحقق في 2026-12-03. والمقارنة في [AChat وYopass](https://achat.aoneahsan.com/ar/compare/yopass).
 
 ## إبقاء المحادثة مفتوحة
 
@@ -35,6 +35,6 @@ last_update:
 | الخطة | السعر | المصدر |
 |---|---|---|
 | مفتوح المصدر | مجاني | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Business License | 149 € سنويًا | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Business License | 349 € سنويًا | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
 خطط AChat في [صفحة الأسعار](https://achat.aoneahsan.com/ar/pricing). وخطط Yopass في <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">موقع Yopass</a>.

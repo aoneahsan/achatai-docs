@@ -1,9 +1,9 @@
 ---
 sidebar_position: 14
 title: 从 Tidio 搬到 AChat
-description: Tidio 用它的 AI 客服 Lyro 回答客户，按对话数计价。AChat 是一个访客彼此交谈的房间。核对于 2026-11-22。
+description: Tidio 用它的 AI 客服 Lyro 回答客户，按对话数计价。AChat 是一个访客彼此交谈的房间。核对于 2026-12-03。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat 团队
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Tidio 是带 AI 客服 Lyro 的客户聊天，按对话数计价。** 如果你想要一个客服来回答客户，那是 Tidio。AChat 适合人们来彼此交谈的页面，而且你不想去数对话数。
 
-最后核对于 2026-11-22。完整对比：[AChat 与 Tidio](https://achat.aoneahsan.com/zh-Hans/compare/tidio)。
+最后核对于 2026-12-03。完整对比：[AChat 与 Tidio](https://achat.aoneahsan.com/zh-Hans/compare/tidio)。
 
 ## 把回答机器人换成一个房间
 

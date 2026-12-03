@@ -1,9 +1,9 @@
 ---
 sidebar_position: 24
 title: الانتقال من One-Time Secret إلى AChat
-description: "One-Time Secret رابط يختفي بعد قراءة واحدة. أما AChat فلإرسال أكثر من شيء، أو حين يحتاج الطرف الآخر إلى الرد. تم التحقق في 2026-11-22."
+description: "One-Time Secret رابط يختفي بعد قراءة واحدة. أما AChat فلإرسال أكثر من شيء، أو حين يحتاج الطرف الآخر إلى الرد. تم التحقق في 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: فريق AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **يمنحك One-Time Secret رابطًا لمرة واحدة لسرّ ما، مع مدة صلاحية وعبارة مرور اختيارية.** كلمة المرور التي يجب أن تختفي بعد قراءة واحدة مكانها هناك. أما AChat فمكانه حين يكون هناك أكثر من شيء لإرساله، أو يحتاج الطرف الآخر إلى الرد.
 
-آخر تحقق في 2026-11-22. المقارنة الكاملة: [AChat وOne-Time Secret](https://achat.aoneahsan.com/ar/compare/one-time-secret).
+آخر تحقق في 2026-12-03. المقارنة الكاملة: [AChat وOne-Time Secret](https://achat.aoneahsan.com/ar/compare/one-time-secret).
 
 ## حين لا تكفي قراءة واحدة
 
@@ -34,6 +34,8 @@ last_update:
 
 | الخطة | السعر | المصدر |
 |---|---|---|
-| للأفراد والفرق | مجاني | <a href="https://onetimesecret.com/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Basic | مجاني | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Identity Plus | 35 € شهريًا، بفوترة شهرية | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Team Plus | 125 € شهريًا، بفوترة شهرية | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
 تكلفة AChat في [صفحة الأسعار](https://achat.aoneahsan.com/ar/pricing). وأسعارهم قابلة للتحقق في <a href="https://onetimesecret.com/" target="_blank" rel="noopener noreferrer nofollow">موقع One-Time Secret</a>.

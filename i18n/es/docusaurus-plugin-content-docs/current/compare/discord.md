@@ -1,9 +1,9 @@
 ---
 sidebar_position: 11
 title: Pasarte de Discord a AChat
-description: "Llevar un servidor de Discord a una comunidad de AChat: canales, hilos, visitantes sin cuenta y un canal en tu web. La voz se queda en Discord. Comprobado el 2026-11-22."
+description: "Llevar un servidor de Discord a una comunidad de AChat: canales, hilos, visitantes sin cuenta y un canal en tu web. La voz se queda en Discord. Comprobado el 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipo de AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Discord es chat de comunidad, con Nitro como mejora de pago para cosas como subidas más grandes.** Una comunidad grande que vive en los canales de voz pertenece a Discord; AChat no tiene voz. AChat encaja con una comunidad que debe dejar entrar a visitantes sin cuenta, o con quien quiere sus chats a solas cifrados de extremo a extremo.
 
-Última comprobación el 2026-11-22. Lado a lado: [AChat y Discord](https://achat.aoneahsan.com/es/compare/discord).
+Última comprobación el 2026-12-03. Lado a lado: [AChat y Discord](https://achat.aoneahsan.com/es/compare/discord).
 
 ## De servidor a comunidad
 

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 19
 title: TalkJS से AChat पर आना
-description: TalkJS आपके अपने यूज़र अकाउंट से जुड़ा तैयार चैट UI है, डेवलपमेंट मोड में मुफ़्त। AChat बिना अकाउंट वाले विज़िटर के लिए फ़्री प्लान पर लाइव होता है। 2026-11-22 को जाँचा गया।
+description: TalkJS आपके अपने यूज़र अकाउंट से जुड़ा तैयार चैट UI है, डेवलपमेंट मोड में मुफ़्त। AChat बिना अकाउंट वाले विज़िटर के लिए फ़्री प्लान पर लाइव होता है। 2026-12-03 को जाँचा गया।
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat टीम
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **TalkJS आपके प्रोडक्ट में जोड़ने के लिए तैयार चैट UI है, डेवलपमेंट मोड में मुफ़्त।** जब चैट आपके अपने प्रोडक्ट के अंदर हो और आपके अपने यूज़र अकाउंट से जुड़ी हो, तो TalkJS ज़्यादा क़रीब बैठता है। AChat फ़्री प्लान पर लाइव होता है, और उसे इस्तेमाल करने वाले विज़िटर को अकाउंट की ज़रूरत ही नहीं।
 
-2026-11-22 को जाँचा गया। तुलना का पेज [AChat और TalkJS](https://achat.aoneahsan.com/hi/compare/talkjs) है।
+2026-12-03 को जाँचा गया। तुलना का पेज [AChat और TalkJS](https://achat.aoneahsan.com/hi/compare/talkjs) है।
 
 ## डेवलपमेंट मोड से लाइव रूम तक
 
@@ -29,7 +29,7 @@ last_update:
 |---|---|---|
 | बिना समय-सीमा का फ़्री प्लान | हाँ | आंशिक (<a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
 | पेज पर लगाने लायक तैयार चैट | हाँ | हाँ (<a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
-| अपने सर्वर पर चलाएँ | नहीं | जो पेज हमने देखे उन पर नहीं लिखा |
+| अपने सर्वर पर चलाएँ | नहीं | आंशिक (<a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
 
 AChat विजेट एक गुमनाम रूम या खुला कम्युनिटी चैनल दिखाता है। यह डेवलपर SDK नहीं है, और पासवर्ड न हो तो पेज पर मौजूद कोई भी रूम पढ़ सकता है।
 

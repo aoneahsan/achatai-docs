@@ -1,9 +1,9 @@
 ---
 sidebar_position: 13
 title: Crisp から AChat へ
-description: Crisp は顧客メッセージの共有受信箱で、ワークスペース単位の料金です。AChat はページに置く開かれたルームで、席数を数える必要はありません。2026-11-22 確認。
+description: Crisp は顧客メッセージの共有受信箱で、ワークスペース単位の料金です。AChat はページに置く開かれたルームで、席数を数える必要はありません。2026-12-03 確認。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat チーム
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Crisp は顧客メッセージのための共有受信箱で、ワークスペース単位で料金がかかります。** チームが 1 つの受信箱から顧客に答えるなら、それは Crisp の仕事で、AChat はしません。AChat がくれるのはページ上の開かれたルームで、席数を数える必要はありません。
 
-2026-11-22 確認。並べた比較は [AChat と Crisp](https://achat.aoneahsan.com/ja/compare/crisp) にあります。
+2026-12-03 確認。並べた比較は [AChat と Crisp](https://achat.aoneahsan.com/ja/compare/crisp) にあります。
 
 ## 受信箱が必要以上だったとき
 

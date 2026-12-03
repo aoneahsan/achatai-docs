@@ -1,9 +1,9 @@
 ---
 sidebar_position: 22
 title: 从 tlk.io 搬到 AChat
-description: tlk.io 是一个网址就能进的免注册聊天室。AChat 房间也一样，还多了密码、文件和保留房间的办法。核对于 2026-11-22。
+description: tlk.io 是一个网址就能进的免注册聊天室。AChat 房间也一样，还多了密码、文件和保留房间的办法。核对于 2026-12-03。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat 团队
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **tlk.io 是一个网址上的网页聊天室，不用注册，可以嵌到你自己的网站上。** 对于一个用完即弃、不用先读任何东西的房间，它很难被超越。AChat 房间的开始方式一样，在你需要时走得更远：密码、文件，或有人保留房间。
 
-最后核对于 2026-11-22。并排对比：[AChat 与 tlk.io](https://achat.aoneahsan.com/zh-Hans/compare/tlk-io)。
+最后核对于 2026-12-03。并排对比：[AChat 与 tlk.io](https://achat.aoneahsan.com/zh-Hans/compare/tlk-io)。
 
 ## 同样的习惯，多一个选择
 

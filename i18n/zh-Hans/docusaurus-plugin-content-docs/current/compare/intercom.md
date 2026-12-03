@@ -1,9 +1,9 @@
 ---
 sidebar_position: 15
 title: 从 Intercom 搬到 AChat
-description: Intercom 是按席位计价、带 AI 客服 Fin 的客服系统。AChat 是页面上的一个房间。谁该留下，以及一个房间能替代什么。核对于 2026-11-22。
+description: Intercom 是按席位计价、带 AI 客服 Fin 的客服系统。AChat 是页面上的一个房间。谁该留下，以及一个房间能替代什么。核对于 2026-12-03。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat 团队
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Intercom 是按席位计价的客服软件，它的 AI 客服 Fin 按结果收费。** 想让 AI 先回答的客服团队应该留在 Intercom。AChat 不能替代其中任何一项。它提供的是页面上的一个房间，适合你本来就不需要客服台的时候。
 
-核对于 2026-11-22。对比见 [AChat 与 Intercom](https://achat.aoneahsan.com/zh-Hans/compare/intercom)。
+核对于 2026-12-03。对比见 [AChat 与 Intercom](https://achat.aoneahsan.com/zh-Hans/compare/intercom)。
 
 ## 一个房间就够的地方
 

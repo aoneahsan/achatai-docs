@@ -1,9 +1,9 @@
 ---
 sidebar_position: 24
 title: 从 One-Time Secret 搬到 AChat
-description: One-Time Secret 是读一次就消失的链接。AChat 适合你要发不止一样东西，或对方需要回复的时候。核对于 2026-11-22。
+description: One-Time Secret 是读一次就消失的链接。AChat 适合你要发不止一样东西，或对方需要回复的时候。核对于 2026-12-03。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat 团队
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **One-Time Secret 为一条机密给你一个一次性链接，带有效期和可选的口令。** 读一次就该消失的密码就该放在那里。当要发的不止一样，或对方需要回答时，就用 AChat。
 
-最后核对于 2026-11-22。完整对比：[AChat 与 One-Time Secret](https://achat.aoneahsan.com/zh-Hans/compare/one-time-secret)。
+最后核对于 2026-12-03。完整对比：[AChat 与 One-Time Secret](https://achat.aoneahsan.com/zh-Hans/compare/one-time-secret)。
 
 ## 当读一次不够时
 
@@ -34,6 +34,8 @@ One-Time Secret 的页面确认有口令选项。我们没找到关于是否需�
 
 | 套餐 | 价格 | 来源 |
 |---|---|---|
-| 个人和团队 | 免费 | <a href="https://onetimesecret.com/" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a> |
+| Basic | 免费 | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a> |
+| Identity Plus | 每月 €35，按月计费 | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a> |
+| Team Plus | 每月 €125，按月计费 | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a> |
 
 AChat 的费用在[价格页面](https://achat.aoneahsan.com/zh-Hans/pricing)。要核对他们的，请打开 <a href="https://onetimesecret.com/" target="_blank" rel="noopener noreferrer nofollow">One-Time Secret 网站</a>。

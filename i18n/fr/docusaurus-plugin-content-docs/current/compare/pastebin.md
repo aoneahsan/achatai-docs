@@ -1,9 +1,9 @@
 ---
 sidebar_position: 26
 title: Passer de Pastebin à AChat
-description: "Pastebin garde un texte collé à la même adresse pendant des mois ; l'envoi de fichiers est PRO. Les salons AChat acceptent fichiers et réponses, mais les messages expirent sauf si le salon est gardé. Vérifié le 2026-11-22."
+description: "Pastebin garde un texte collé à la même adresse pendant des mois ; l'envoi de fichiers est PRO. Les salons AChat acceptent fichiers et réponses, mais les messages expirent sauf si le salon est gardé. Vérifié le 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Équipe AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Pastebin vous permet de coller du texte et de partager le lien, avec un mot de passe et une option de destruction après lecture. L'envoi de fichiers est une fonction PRO.** Pour un long texte qui doit rester à la même adresse pendant des mois, Pastebin est un meilleur endroit. Utilisez AChat quand vous devez aussi envoyer des fichiers, ou attendez une réponse de l'autre côté.
 
-Dernière vérification le 2026-11-22. La page côte à côte : [AChat et Pastebin](https://achat.aoneahsan.com/fr/compare/pastebin).
+Dernière vérification le 2026-12-03. La page côte à côte : [AChat et Pastebin](https://achat.aoneahsan.com/fr/compare/pastebin).
 
 ## Sachez d'abord combien de temps cela dure
 

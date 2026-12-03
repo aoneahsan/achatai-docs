@@ -1,9 +1,9 @@
 ---
 sidebar_position: 17
 title: Do Stream Chat para o AChat
-description: "O Stream Chat é para desenvolvedores que colocam chat no próprio app, grátis até 1.000 usuários ativos por mês. O AChat é um snippet que você cola sem desenvolvedores. Conferido em 2026-11-22."
+description: "O Stream Chat é para desenvolvedores que colocam chat no próprio app, grátis até 1.000 usuários ativos por mês. O AChat é um snippet que você cola sem desenvolvedores. Conferido em 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipe do AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **O Stream Chat é chat para desenvolvedores colocarem nos próprios apps, grátis até 1.000 usuários ativos por mês.** Se os seus desenvolvedores estão colocando chat no seu próprio produto e querem controlar cada parte, o Stream é o tipo certo de ferramenta. O AChat é a troca oposta: você cola um snippet e tem um chat funcionando, sem desenvolvedores envolvidos.
 
-Conferido em 2026-11-22. O lado a lado está em [AChat e Stream Chat](https://achat.aoneahsan.com/pt-BR/compare/stream-chat).
+Conferido em 2026-12-03. O lado a lado está em [AChat e Stream Chat](https://achat.aoneahsan.com/pt-BR/compare/stream-chat).
 
 ## Quando o SDK era maior que o trabalho
 

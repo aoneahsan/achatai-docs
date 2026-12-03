@@ -1,9 +1,9 @@
 ---
 sidebar_position: 27
 title: Do Wormhole para o AChat
-description: "O Wormhole envia arquivos grandes, até 10 GB, com criptografia de ponta a ponta por um link que expira. O AChat é para uma senha e um arquivo pequeno com uma conversa em volta. Conferido em 2026-11-22."
+description: "O Wormhole envia arquivos grandes, até 10 GB, com criptografia de ponta a ponta por um link que expira. O AChat é para uma senha e um arquivo pequeno com uma conversa em volta. Conferido em 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipe do AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **O Wormhole compartilha arquivos com criptografia de ponta a ponta, até 10 GB, por um link que expira.** Arquivos grandes ficam no Wormhole. O AChat é para quando você também quer conversar no mesmo lugar, ou precisa mandar uma senha e um arquivo pequeno juntos.
 
-Conferido em 2026-11-22. A comparação está em [AChat e Wormhole](https://achat.aoneahsan.com/pt-BR/compare/wormhole).
+Conferido em 2026-12-03. A comparação está em [AChat e Wormhole](https://achat.aoneahsan.com/pt-BR/compare/wormhole).
 
 ## Arquivos grandes lá, pequenos aqui
 

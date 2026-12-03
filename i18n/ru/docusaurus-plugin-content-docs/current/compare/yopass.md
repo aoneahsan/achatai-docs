@@ -1,9 +1,9 @@
 ---
 sidebar_position: 25
 title: Переход из Yopass в AChat
-description: "Yopass создаёт одноразовые секретные ссылки, зашифрованные в браузере и самоуничтожающиеся после просмотра. AChat держит разговор открытым, пока вы не закончите. Проверено 2026-11-22."
+description: "Yopass создаёт одноразовые секретные ссылки, зашифрованные в браузере и самоуничтожающиеся после просмотра. AChat держит разговор открытым, пока вы не закончите. Проверено 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Команда AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Yopass создаёт одноразовые секретные ссылки, зашифрованные в вашем браузере; он с открытым кодом, и его можно бесплатно развернуть у себя.** Если секрет должен уничтожиться после одного просмотра или вы хотите сами хостить инструмент, оставайтесь с Yopass: AChat нельзя развернуть у себя. AChat — для разговора, который остаётся открытым, пока вы не закончите.
 
-Проверено 2026-11-22. Сравнение — на странице [AChat и Yopass](https://achat.aoneahsan.com/ru/compare/yopass).
+Проверено 2026-12-03. Сравнение — на странице [AChat и Yopass](https://achat.aoneahsan.com/ru/compare/yopass).
 
 ## Не закрывать разговор
 
@@ -35,6 +35,6 @@ last_update:
 | Тариф | Цена | Источник |
 |---|---|---|
 | С открытым кодом | Бесплатно | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Business License | 149 € в год | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Business License | 349 € в год | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
 
 Тарифы AChat — на [странице цен](https://achat.aoneahsan.com/ru/pricing). Тарифы Yopass — на <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">сайте Yopass</a>.

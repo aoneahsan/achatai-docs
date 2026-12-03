@@ -1,9 +1,9 @@
 ---
 sidebar_position: 13
 title: Pasarte de Crisp a AChat
-description: "Crisp es una bandeja compartida para mensajes de clientes, con precio por espacio de trabajo. AChat es una sala abierta en tu página, sin puestos que contar. Comprobado el 2026-11-22."
+description: "Crisp es una bandeja compartida para mensajes de clientes, con precio por espacio de trabajo. AChat es una sala abierta en tu página, sin puestos que contar. Comprobado el 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipo de AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Crisp es una bandeja compartida para mensajes de clientes, con precio por espacio de trabajo.** Si un equipo atiende a clientes desde una bandeja, ese es el trabajo de Crisp, y AChat no lo hace. AChat te da una sala abierta en tu página, sin puestos que contar.
 
-Comprobado el 2026-11-22. La comparación lado a lado está en [AChat y Crisp](https://achat.aoneahsan.com/es/compare/crisp).
+Comprobado el 2026-12-03. La comparación lado a lado está en [AChat y Crisp](https://achat.aoneahsan.com/es/compare/crisp).
 
 ## Cuando la bandeja era más de lo que necesitabas
 

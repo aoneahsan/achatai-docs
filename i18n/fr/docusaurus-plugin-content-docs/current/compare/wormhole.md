@@ -1,9 +1,9 @@
 ---
 sidebar_position: 27
 title: Passer de Wormhole à AChat
-description: "Wormhole envoie de gros fichiers, jusqu'à 10 Go, chiffrés de bout en bout, par un lien qui expire. AChat sert pour un mot de passe et un petit fichier, avec une conversation autour. Vérifié le 2026-11-22."
+description: "Wormhole envoie de gros fichiers, jusqu'à 10 Go, chiffrés de bout en bout, par un lien qui expire. AChat sert pour un mot de passe et un petit fichier, avec une conversation autour. Vérifié le 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Équipe AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Wormhole partage des fichiers chiffrés de bout en bout, jusqu'à 10 Go, par un lien qui expire.** Les gros fichiers ont leur place sur Wormhole. AChat sert quand vous voulez aussi discuter au même endroit, ou envoyer ensemble un mot de passe et un petit fichier.
 
-Vérifié le 2026-11-22. La comparaison est sur [AChat et Wormhole](https://achat.aoneahsan.com/fr/compare/wormhole).
+Vérifié le 2026-12-03. La comparaison est sur [AChat et Wormhole](https://achat.aoneahsan.com/fr/compare/wormhole).
 
 ## Les gros là-bas, les petits ici
 

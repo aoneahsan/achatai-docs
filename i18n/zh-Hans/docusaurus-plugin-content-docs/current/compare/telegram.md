@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: 从 Telegram 搬到 AChat
-description: 从 Telegram 换到 AChat：在需要之前就关联好你用的每台设备，保存恢复密钥，再从联系人重建群组。核对于 2026-11-22。
+description: 从 Telegram 换到 AChat：在需要之前就关联好你用的每台设备，保存恢复密钥，再从联系人重建群组。核对于 2026-12-03。
 last_update:
   date: 2026-12-03
   author: AChat 团队
@@ -11,7 +11,7 @@ last_update:
 
 **Telegram 是云端消息应用：你用手机号登录，聊天在每台设备上都在。** 端到端加密只有秘密聊天才有。如果“到处都有”对你比这更重要，Telegram 更合适。AChat 默认对私人聊天和私密群组做端到端加密，从不要求手机号。代价是你的历史跟着设备走，而不是跟着云端走。
 
-核对于 2026-11-22。并排对比页面是 [AChat 与 Telegram](https://achat.aoneahsan.com/zh-Hans/compare/telegram)。
+核对于 2026-12-03。并排对比页面是 [AChat 与 Telegram](https://achat.aoneahsan.com/zh-Hans/compare/telegram)。
 
 ## 发第一条消息之前
 
@@ -29,15 +29,15 @@ last_update:
 
 | 功能 | AChat | Telegram |
 |---|---|---|
-| 不用手机号注册 | 是 | 否（<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
-| 个人聊天端到端加密 | 是 | 部分（<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
-| 换新设备后记录能找回 | 部分 | 是（<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
+| 不用手机号注册 | 是 | 否（<a href="https://web.archive.org/web/20261203014243/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
+| 个人聊天端到端加密 | 是 | 部分（<a href="https://web.archive.org/web/20261203014243/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
+| 换新设备后记录能找回 | 部分 | 是（<a href="https://web.archive.org/web/20261203014243/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
 
 那个“部分”就是取舍所在。另一台已关联的设备或你的恢复密钥能找回历史。两者都没有时，只要你没有关闭恢复协助，等待七天后也能恢复。AChat 也没有语音或视频通话。
 
 | 套餐 | 价格 | 来源 |
 |---|---|---|
-| 私人消息 | 免费 | <a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a> |
-| Premium | 未说明 | <a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a> |
+| 私人消息 | 免费 | <a href="https://web.archive.org/web/20261203014243/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a> |
+| Premium | 未说明 | <a href="https://web.archive.org/web/20261201150930/https://telegram.org/faq_premium" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a> |
 
 我们这边的价格在[价格页面](https://achat.aoneahsan.com/zh-Hans/pricing)。<a href="https://telegram.org" target="_blank" rel="noopener noreferrer nofollow">Telegram 网站</a> 上有他们目前的答案。

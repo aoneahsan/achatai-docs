@@ -1,9 +1,9 @@
 ---
 sidebar_position: 24
 title: Von One-Time Secret zu AChat wechseln
-description: "One-Time Secret ist ein Link, der nach einmaligem Lesen verschwindet. AChat ist für den Fall, dass du mehr als eine Sache schickst oder die andere Seite antworten muss. Geprüft am 2026-11-22."
+description: "One-Time Secret ist ein Link, der nach einmaligem Lesen verschwindet. AChat ist für den Fall, dass du mehr als eine Sache schickst oder die andere Seite antworten muss. Geprüft am 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **One-Time Secret gibt dir einen Einmal-Link für ein Geheimnis, mit Ablaufzeit und optionaler Passphrase.** Ein Passwort, das nach einmaligem Lesen verschwinden soll, gehört dorthin. Greif zu AChat, wenn mehr als eine Sache zu schicken ist oder die andere Seite antworten muss.
 
-Zuletzt geprüft am 2026-11-22. Der ganze Vergleich: [AChat und One-Time Secret](https://achat.aoneahsan.com/de/compare/one-time-secret).
+Zuletzt geprüft am 2026-12-03. Der ganze Vergleich: [AChat und One-Time Secret](https://achat.aoneahsan.com/de/compare/one-time-secret).
 
 ## Wenn einmal Lesen nicht reicht
 
@@ -34,6 +34,8 @@ Bei AChat braucht nichts davon ein Konto: Räume nehmen Text und Dateien, und di
 
 | Tarif | Preis | Quelle |
 |---|---|---|
-| Einzelne und Teams | Kostenlos | <a href="https://onetimesecret.com/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Basic | Kostenlos | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Identity Plus | 35 € pro Monat, monatliche Abrechnung | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Team Plus | 125 € pro Monat, monatliche Abrechnung | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
 
 Was AChat kostet, steht auf der [Preisseite](https://achat.aoneahsan.com/de/pricing). Um ihre Preise zu prüfen, öffne die <a href="https://onetimesecret.com/" target="_blank" rel="noopener noreferrer nofollow">Website von One-Time Secret</a>.

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 16
 title: Passer de LiveChat à AChat
-description: "LiveChat est facturé par utilisateur après un essai de 14 jours, pour des agents qui répondent aux visiteurs un par un. AChat, c'est un salon gratuit sur votre page dès aujourd'hui. Vérifié le 2026-11-22."
+description: "LiveChat est facturé par utilisateur après un essai de 14 jours, pour des agents qui répondent aux visiteurs un par un. AChat, c'est un salon gratuit sur votre page dès aujourd'hui. Vérifié le 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Équipe AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **LiveChat est un chat en direct facturé par utilisateur, avec un essai de 14 jours.** Il est conçu pour des agents qui répondent aux visiteurs un par un. Si votre site fonctionne ainsi, gardez-le. AChat sert à avoir quelque chose de gratuit sur votre page dès aujourd'hui, sans essai qui expire.
 
-Dernière vérification le 2026-11-22. La page côte à côte : [AChat et LiveChat](https://achat.aoneahsan.com/fr/compare/livechat).
+Dernière vérification le 2026-12-03. La page côte à côte : [AChat et LiveChat](https://achat.aoneahsan.com/fr/compare/livechat).
 
 ## Si votre essai touche à sa fin
 
@@ -23,9 +23,13 @@ Vous avez peut-être lancé un essai LiveChat et constaté que les visiteurs n'a
 4. Les visiteurs choisissent un nom affiché et discutent. Personne n'attend dans une file, puisqu'il n'y en a pas.
 5. Un mot de passe réserve la lecture du salon aux personnes à qui vous le donnez.
 
-## Ce que les pages de LiveChat ne disaient pas
+## Ce que disent les pages de LiveChat
 
-Les pages LiveChat que nous avons lues n'indiquaient pas s'il existe une offre gratuite sans date de fin, un chat prêt à ajouter à une page ou une version à héberger sur vos serveurs. Il n'y a donc pas de tableau. Vérifiez sur le <a href="https://www.livechat.com" target="_blank" rel="noopener noreferrer nofollow">site de LiveChat</a>.
+Les pages LiveChat que nous avons lues n'indiquaient pas s'il existe une offre gratuite sans date de fin ou une version à héberger sur vos serveurs : ces lignes ont donc été retirées. Leur page des tarifs confirme en revanche un chat prêt à ajouter à une page. Vérifiez sur le <a href="https://www.livechat.com" target="_blank" rel="noopener noreferrer nofollow">site de LiveChat</a>.
+
+| Fonctionnalité | AChat | LiveChat |
+|---|---|---|
+| Chat prêt à ajouter à une page | Oui | Oui (<a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
 
 AChat a une offre gratuite et un widget prêt à l'emploi, en version hébergée uniquement. Le widget n'est ni une boîte de réception d'agents, ni un SDK pour développeurs.
 

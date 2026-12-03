@@ -1,9 +1,9 @@
 ---
 sidebar_position: 12
 title: Do tawk.to para o AChat
-description: "O tawk.to é um chat de suporte grátis com central de ajuda e tickets. O AChat coloca uma sala na sua página onde os visitantes conversam entre si. Quando cada um serve. Conferido em 2026-11-22."
+description: "O tawk.to é um chat de suporte grátis com central de ajuda e tickets. O AChat coloca uma sala na sua página onde os visitantes conversam entre si. Quando cada um serve. Conferido em 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipe do AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **O tawk.to é chat ao vivo grátis para sites; pagando, a marca dele some.** Se a sua equipe responde clientes e quer uma central de ajuda e tickets junto, o tawk.to faz isso e o AChat não. O widget do AChat é uma sala. Os visitantes conversam entre si ali, sem esperar alguém da equipe de suporte.
 
-Última conferência em 2026-11-22. O lado a lado está em [AChat e tawk.to](https://achat.aoneahsan.com/pt-BR/compare/tawk-to).
+Última conferência em 2026-12-03. O lado a lado está em [AChat e tawk.to](https://achat.aoneahsan.com/pt-BR/compare/tawk-to).
 
 ## Substituto ou um segundo widget?
 

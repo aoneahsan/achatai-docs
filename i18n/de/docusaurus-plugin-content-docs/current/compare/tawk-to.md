@@ -1,9 +1,9 @@
 ---
 sidebar_position: 12
 title: Von tawk.to zu AChat wechseln
-description: "tawk.to ist ein kostenloser Support-Chat mit Hilfecenter und Tickets. AChat stellt einen Raum auf deine Seite, in dem Besucher miteinander reden. Wann was passt. Geprüft am 2026-11-22."
+description: "tawk.to ist ein kostenloser Support-Chat mit Hilfecenter und Tickets. AChat stellt einen Raum auf deine Seite, in dem Besucher miteinander reden. Wann was passt. Geprüft am 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **tawk.to ist kostenloser Live-Chat für Websites; wer zahlt, entfernt das Branding.** Beantwortet dein Team Kunden und will Hilfecenter und Tickets dazu, macht das tawk.to und AChat nicht. Das Widget von AChat ist ein Raum. Besucher reden dort miteinander, ohne auf jemanden vom Support zu warten.
 
-Zuletzt geprüft am 2026-11-22. Der direkte Vergleich steht unter [AChat und tawk.to](https://achat.aoneahsan.com/de/compare/tawk-to).
+Zuletzt geprüft am 2026-12-03. Der direkte Vergleich steht unter [AChat und tawk.to](https://achat.aoneahsan.com/de/compare/tawk-to).
 
 ## Ersatz oder zweites Widget?
 

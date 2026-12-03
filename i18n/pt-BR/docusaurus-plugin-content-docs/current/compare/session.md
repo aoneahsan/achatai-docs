@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: Do Session para o AChat
-description: "O Session não liga nenhum identificador a você e envia mensagens por roteamento cebola. Quando vale a pena somar as comunidades e as salas por link do AChat, e como. Conferido em 2026-11-22."
+description: "O Session não liga nenhum identificador a você e envia mensagens por roteamento cebola. Quando vale a pena somar as comunidades e as salas por link do AChat, e como. Conferido em 2026-12-03."
 last_update:
   date: 2026-12-03
   author: Equipe do AChat
@@ -11,7 +11,7 @@ last_update:
 
 **O Session cria a sua conta sem nenhum identificador ligado a você, manda as mensagens por roteamento cebola e restaura o seu Account ID num aparelho novo a partir de uma senha de recuperação.** Para as conversas em que isso importa, fique no Session. Uma conta do AChat entra com o Google. Os motivos para somar o AChat são comunidades com canais e conversas paralelas, e salas em que as pessoas entram por um link.
 
-Conferido em 2026-11-22. Lado a lado: [AChat e Session](https://achat.aoneahsan.com/pt-BR/compare/session).
+Conferido em 2026-12-03. Lado a lado: [AChat e Session](https://achat.aoneahsan.com/pt-BR/compare/session).
 
 ## O que trazer, e o que deixar
 

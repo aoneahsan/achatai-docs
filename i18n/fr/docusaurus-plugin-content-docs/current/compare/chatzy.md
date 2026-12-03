@@ -1,9 +1,9 @@
 ---
 sidebar_position: 23
 title: Passer de Chatzy à AChat
-description: "Chatzy propose des salons privés pour les invités, avec ses propres contrôles d'entrée. Les salons AChat ajoutent des fichiers et un mot de passe qui chiffre les messages. Vérifié le 2026-11-22."
+description: "Chatzy propose des salons privés pour les invités, avec ses propres contrôles d'entrée. Les salons AChat ajoutent des fichiers et un mot de passe qui chiffre les messages. Vérifié le 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Équipe AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Chatzy propose des salons de discussion privés et gratuits pour les personnes que vous invitez, sans inscription.** Si vous comptez sur ses propres contrôles pour décider qui entre, continuez à les utiliser. La réponse d'AChat à « qui entre » est un mot de passe, et ce mot de passe chiffre aussi les messages du salon. Les salons AChat acceptent aussi les fichiers.
 
-Vérifié le 2026-11-22. Comparaison sur [AChat et Chatzy](https://achat.aoneahsan.com/fr/compare/chatzy).
+Vérifié le 2026-12-03. Comparaison sur [AChat et Chatzy](https://achat.aoneahsan.com/fr/compare/chatzy).
 
 ## Recréer un salon privé
 

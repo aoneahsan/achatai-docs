@@ -1,17 +1,17 @@
 ---
 sidebar_position: 29
 title: Snapdrop から AChat へ
-description: Snapdrop は LimeWire が保管し、アカウントなしで 1 回につき最大 4 GB を送れます。AChat はファイルの横にメッセージを、ルームにパスワードを加えます。2026-11-22 確認。
+description: Snapdrop は LimeWire が保管し、アカウントなしでファイルを送れます。スマートフォンへは約 500 MB、パソコンへは数 GB、共有リンクなら最大 10 GB です。AChat はファイルの横にメッセージを、ルームにパスワードを加えます。2026-12-03 確認。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat チーム
 ---
 
 # Snapdrop から AChat へ
 
-**Snapdrop はアカウント不要のファイル転送で、LimeWire が保管し、アカウントなしで 1 回最大 4 GB です。** 登録なしで大きなファイルを送れるのが強みです。AChat は、ファイルに加えてメッセージも送りたいときや、ルームにパスワードを付けたいときのためのものです。
+**Snapdrop はアカウント不要のファイル転送で、LimeWire が保管し、スマートフォンへは約 500 MB、パソコンへは数 GB、共有リンクならアカウントなしで最大 10 GB です。** 登録なしで大きなファイルを送れるのが強みです。AChat は、ファイルに加えてメッセージも送りたいときや、ルームにパスワードを付けたいときのためのものです。
 
-2026-11-22 確認。比較は [AChat と Snapdrop](https://achat.aoneahsan.com/ja/compare/snapdrop) にあります。
+2026-12-03 確認。比較は [AChat と Snapdrop](https://achat.aoneahsan.com/ja/compare/snapdrop) にあります。
 
 ## ファイルと、それについての一言
 

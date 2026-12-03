@@ -1,9 +1,9 @@
 ---
 sidebar_position: 22
 title: Pasarte de tlk.io a AChat
-description: "tlk.io es una sala de chat sin registro en una URL. Las salas de AChat funcionan igual y añaden contraseña, archivos y una forma de conservar la sala. Comprobado el 2026-11-22."
+description: "tlk.io es una sala de chat sin registro en una URL. Las salas de AChat funcionan igual y añaden contraseña, archivos y una forma de conservar la sala. Comprobado el 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipo de AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **tlk.io es una sala de chat web en una URL, sin registro, que puedes integrar en tu propia web.** Para una sala de usar y tirar sin nada que leer antes, es difícil de superar. Las salas de AChat empiezan igual y llegan más lejos cuando lo necesitas: una contraseña, archivos o alguien que conserve la sala.
 
-Última comprobación el 2026-11-22. Lado a lado: [AChat y tlk.io](https://achat.aoneahsan.com/es/compare/tlk-io).
+Última comprobación el 2026-12-03. Lado a lado: [AChat y tlk.io](https://achat.aoneahsan.com/es/compare/tlk-io).
 
 ## La misma costumbre, una opción más
 

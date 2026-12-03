@@ -1,9 +1,9 @@
 ---
 sidebar_position: 15
 title: Von Intercom zu AChat wechseln
-description: "Intercom ist ein Support-Desk mit Preisen pro Platz und dem KI-Agenten Fin. AChat ist ein Raum auf einer Seite. Wer bleiben sollte und was ein Raum ersetzt. Geprüft am 2026-11-22."
+description: "Intercom ist ein Support-Desk mit Preisen pro Platz und dem KI-Agenten Fin. AChat ist ein Raum auf einer Seite. Wer bleiben sollte und was ein Raum ersetzt. Geprüft am 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Intercom ist Kundenservice-Software mit Preisen pro Platz, und sein KI-Agent Fin wird pro Ergebnis berechnet.** Ein Support-Team, das zuerst die KI antworten lassen will, sollte bei Intercom bleiben. AChat ersetzt nichts davon. Was es bietet, ist ein Raum auf einer Seite, für den Fall, dass du nie einen Support-Desk gebraucht hast.
 
-Geprüft am 2026-11-22. Den Vergleich gibt es unter [AChat und Intercom](https://achat.aoneahsan.com/de/compare/intercom).
+Geprüft am 2026-12-03. Den Vergleich gibt es unter [AChat und Intercom](https://achat.aoneahsan.com/de/compare/intercom).
 
 ## Wo ein Raum genügt
 

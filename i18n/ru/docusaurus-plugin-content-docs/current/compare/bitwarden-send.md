@@ -1,9 +1,9 @@
 ---
 sidebar_position: 31
 title: Переход из Bitwarden Send в AChat
-description: "Bitwarden Send делится файлами и паролями из хранилища Bitwarden. AChat — для компьютера, где нет менеджера паролей. Проверено 2026-11-22."
+description: "Bitwarden Send делится файлами и паролями из хранилища Bitwarden. AChat — для компьютера, где нет менеджера паролей. Проверено 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Команда AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Bitwarden Send делится файлами и паролями из Bitwarden со сквозным шифрованием и позволяет решать, сколько живёт каждый Send.** Если вы уже пользуетесь Bitwarden, продолжайте пользоваться Send. AChat закрывает пробел, когда на компьютере перед вами нет менеджера паролей.
 
-Проверено 2026-11-22. Сравнение рядом — на странице [AChat и Bitwarden Send](https://achat.aoneahsan.com/ru/compare/bitwarden-send).
+Проверено 2026-12-03. Сравнение рядом — на странице [AChat и Bitwarden Send](https://achat.aoneahsan.com/ru/compare/bitwarden-send).
 
 ## На компьютере без вашего хранилища
 
@@ -25,11 +25,13 @@ last_update:
 
 ## Что сказано на странице Bitwarden
 
-Страница Bitwarden подтверждает, что Send передаёт текст и файлы. Нужен ли получателю аккаунт, можно ли добавить пароль и может ли другая сторона ответить, там не сказано, поэтому эти строки убраны.
+Страница Bitwarden подтверждает, что Send передаёт текст и файлы и его можно защитить паролем. Получателю аккаунт не нужен, но отправитель входит в Bitwarden, поэтому мы отметили это как «частично». Может ли другая сторона ответить, там не сказано, поэтому эта строка убрана.
 
 | Возможность | AChat | Bitwarden Send |
 |---|---|---|
+| Аккаунт не нужен | Да | Частично (<a href="https://bitwarden.com/products/send/" target="_blank" rel="noopener noreferrer nofollow">их страница</a>) |
 | Можно отправлять и текст, и файлы | Да | Да (<a href="https://bitwarden.com/products/send/" target="_blank" rel="noopener noreferrer nofollow">их страница</a>) |
+| Можно защитить паролем | Да | Да (<a href="https://bitwarden.com/products/send/" target="_blank" rel="noopener noreferrer nofollow">их страница</a>) |
 
 В AChat человеку на другой стороне не нужен аккаунт, он может ответить, а у комнаты может быть пароль. Анонимно значит без аккаунта, а не невидимо: компьютер всё равно подключается к серверам AChat.
 

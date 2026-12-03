@@ -1,9 +1,9 @@
 ---
 sidebar_position: 25
 title: Von Yopass zu AChat wechseln
-description: "Yopass erstellt Einmal-Geheimlinks, im Browser verschlüsselt und nach dem Ansehen selbstzerstörend. AChat hält ein Gespräch offen, bis du fertig bist. Geprüft am 2026-11-22."
+description: "Yopass erstellt Einmal-Geheimlinks, im Browser verschlüsselt und nach dem Ansehen selbstzerstörend. AChat hält ein Gespräch offen, bis du fertig bist. Geprüft am 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Yopass erstellt Einmal-Geheimlinks, in deinem Browser verschlüsselt, Open Source und kostenlos selbst zu hosten.** Soll sich das Geheimnis nach einmaligem Ansehen selbst zerstören oder willst du das Werkzeug selbst hosten, bleib bei Yopass; AChat lässt sich nicht selbst hosten. AChat ist für ein Gespräch, das offen bleibt, bis du fertig bist.
 
-Geprüft am 2026-11-22. Den Vergleich gibt es unter [AChat und Yopass](https://achat.aoneahsan.com/de/compare/yopass).
+Geprüft am 2026-12-03. Den Vergleich gibt es unter [AChat und Yopass](https://achat.aoneahsan.com/de/compare/yopass).
 
 ## Das Gespräch offen halten
 
@@ -35,6 +35,6 @@ AChat-Räume brauchen kein Konto, nehmen ein Passwort und lassen die andere Seit
 | Tarif | Preis | Quelle |
 |---|---|---|
 | Open Source | Kostenlos | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
-| Business License | 149 € pro Jahr | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Business License | 349 € pro Jahr | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
 
 Die Tarife von AChat findest du auf der [Preisseite](https://achat.aoneahsan.com/de/pricing). Die von Yopass stehen auf der <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">Website von Yopass</a>.

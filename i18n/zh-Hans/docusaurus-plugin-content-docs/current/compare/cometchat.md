@@ -1,9 +1,9 @@
 ---
 sidebar_position: 20
 title: 从 CometChat 搬到 AChat
-description: CometChat 供开发者在自己的应用里加入聊天，Build 套餐最多 100 位用户免费。AChat 是一段代码，访客不用账号就能交谈。核对于 2026-11-22。
+description: CometChat 供开发者在自己的应用里加入聊天，Build 套餐最多 100 位用户免费。AChat 是一段代码，访客不用账号就能交谈。核对于 2026-12-03。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat 团队
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **CometChat 是给开发者用的聊天，Build 套餐最多 100 位用户免费。** 如果你的开发者在给你自己的应用加聊天，那就留着它。AChat 适合你更想贴一段代码、让访客不用账号就交谈的时候。
 
-最后核对于 2026-11-22。并排对比：[AChat 与 CometChat](https://achat.aoneahsan.com/zh-Hans/compare/cometchat)。
+最后核对于 2026-12-03。并排对比：[AChat 与 CometChat](https://achat.aoneahsan.com/zh-Hans/compare/cometchat)。
 
 ## 超过 100 位用户之后
 
@@ -25,11 +25,13 @@ Build 套餐最多覆盖 100 位用户。如果你在它上面做的其实是一
 
 ## CometChat 的页面
 
-CometChat 的价格页面确认有一个没有截止日期的免费套餐。我们查看的页面没有说明它是否提供可直接加到页面的现成聊天，或能否在自己的服务器上运行，所以这两行已略去。
+CometChat 的价格页面确认有一个没有截止日期的免费套餐，也有可直接加到页面的现成聊天。在自己的服务器上运行是 Enterprise 的本地部署附加项，所以我们标为“部分”。
 
 | 功能 | AChat | CometChat |
 |---|---|---|
 | 没有截止日期的免费套餐 | 是 | 是（<a href="https://www.cometchat.com/pricing" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
+| 可直接加到页面的现成聊天 | 是 | 是（<a href="https://www.cometchat.com/pricing" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
+| 可在自己的服务器上运行 | 否 | 部分（<a href="https://www.cometchat.com/pricing" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
 
 AChat 只提供托管版本。它的小组件是现成的房间，不是客服收件箱，也不是 SDK。
 

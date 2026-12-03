@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: Session から AChat へ
-description: Session はあなたに結びつく識別子を持たず、オニオンルーティングでメッセージを送ります。AChat のコミュニティやリンクのルームを加える価値があるときと、その方法。2026-11-22 確認。
+description: Session はあなたに結びつく識別子を持たず、オニオンルーティングでメッセージを送ります。AChat のコミュニティやリンクのルームを加える価値があるときと、その方法。2026-12-03 確認。
 last_update:
   date: 2026-12-03
   author: AChat チーム
@@ -11,7 +11,7 @@ last_update:
 
 **Session はあなたに結びつく識別子なしでアカウントを作り、オニオンルーティングでメッセージを送り、新しい端末ではリカバリーパスワードから Account ID を戻します。** それが大事な会話は、Session のままで。AChat のアカウントは Google でログインします。AChat を加える理由は、チャンネルとスレッドのあるコミュニティと、リンクから参加できるルームです。
 
-2026-11-22 確認。並べた比較：[AChat と Session](https://achat.aoneahsan.com/ja/compare/session)。
+2026-12-03 確認。並べた比較：[AChat と Session](https://achat.aoneahsan.com/ja/compare/session)。
 
 ## 持ってくるもの、残すもの
 

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: Passer de Session à AChat
-description: "Session ne vous associe aucun identifiant et fait transiter les messages par routage en oignon. Quand les communautés et salons par lien d'AChat valent d'être ajoutés, et comment. Vérifié le 2026-11-22."
+description: "Session ne vous associe aucun identifiant et fait transiter les messages par routage en oignon. Quand les communautés et salons par lien d'AChat valent d'être ajoutés, et comment. Vérifié le 2026-12-03."
 last_update:
   date: 2026-12-03
   author: Équipe AChat
@@ -11,7 +11,7 @@ last_update:
 
 **Session crée votre compte sans aucun identifiant lié à vous, fait passer les messages par routage en oignon et restaure votre Account ID sur un nouvel appareil grâce à un mot de passe de récupération.** Pour les conversations où cela compte, restez sur Session. Un compte AChat se connecte avec Google. Les raisons d'ajouter AChat sont les communautés avec canaux et fils, et les salons que l'on rejoint par un lien.
 
-Vérifié le 2026-11-22. Côte à côte : [AChat et Session](https://achat.aoneahsan.com/fr/compare/session).
+Vérifié le 2026-12-03. Côte à côte : [AChat et Session](https://achat.aoneahsan.com/fr/compare/session).
 
 ## Ce qu'il faut apporter, et ce qu'il faut laisser
 

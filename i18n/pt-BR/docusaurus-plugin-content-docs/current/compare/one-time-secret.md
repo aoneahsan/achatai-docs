@@ -1,9 +1,9 @@
 ---
 sidebar_position: 24
 title: Do One-Time Secret para o AChat
-description: "O One-Time Secret é um link que some depois de uma leitura. O AChat é para quando você manda mais de uma coisa, ou o outro lado precisa responder. Conferido em 2026-11-22."
+description: "O One-Time Secret é um link que some depois de uma leitura. O AChat é para quando você manda mais de uma coisa, ou o outro lado precisa responder. Conferido em 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipe do AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **O One-Time Secret te dá um link de uso único para um segredo, com prazo e uma frase-senha opcional.** Uma senha que deve sumir depois de uma leitura fica bem lá. Recorra ao AChat quando houver mais de uma coisa para mandar, ou quando o outro lado precisar responder.
 
-Última conferência em 2026-11-22. A comparação completa: [AChat e One-Time Secret](https://achat.aoneahsan.com/pt-BR/compare/one-time-secret).
+Última conferência em 2026-12-03. A comparação completa: [AChat e One-Time Secret](https://achat.aoneahsan.com/pt-BR/compare/one-time-secret).
 
 ## Quando uma leitura não basta
 
@@ -34,6 +34,8 @@ No AChat, nada disso precisa de conta: as salas aceitam texto e arquivos, e o ou
 
 | Plano | Preço | Fonte |
 |---|---|---|
-| Pessoas e equipes | Grátis | <a href="https://onetimesecret.com/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Basic | Grátis | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Identity Plus | € 35 por mês, cobrança mensal | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Team Plus | € 125 por mês, cobrança mensal | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
 
 Quanto custa o AChat está na [página de preços](https://achat.aoneahsan.com/pt-BR/pricing). Para conferir os deles, abra o <a href="https://onetimesecret.com/" target="_blank" rel="noopener noreferrer nofollow">site do One-Time Secret</a>.

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 30
 title: FilePizza から AChat へ
-description: FilePizza は、両方のブラウザが開いているあいだにファイルを直接送ります。AChat は、相手がオンラインになるまでファイルをルームに置いておきます。2026-11-22 確認。
+description: FilePizza は、両方のブラウザが開いているあいだにファイルを直接送ります。AChat は、相手がオンラインになるまでファイルをルームに置いておきます。2026-12-03 確認。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat チーム
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **FilePizza はブラウザ内でピアツーピアのファイル転送を行います。** ファイルをブラウザからブラウザへ直接送りたいなら、それを使いましょう。AChat は、相手が同じ瞬間にオンラインでないときのためのものです。
 
-最終確認 2026-11-22。比較の全体：[AChat と FilePizza](https://achat.aoneahsan.com/ja/compare/filepizza)。
+最終確認 2026-12-03。比較の全体：[AChat と FilePizza](https://achat.aoneahsan.com/ja/compare/filepizza)。
 
 ## 後で受け取れるように置いておく
 
@@ -25,11 +25,12 @@ last_update:
 
 ## FilePizza のページに書かれていたこと
 
-FilePizza のページはファイルを扱うことを明記しているので、テキストとファイルは「一部」としました。アカウントが必要か、パスワードを付けられるか、相手が返信できるかは書かれていなかったので、その行は省いています。
+FilePizza のページはファイルを扱うことを明記しているので、テキストとファイルは「一部」としました。アップロードに任意でパスワードを付けられることも明記しています。アカウントが必要か、相手が返信できるかは書かれていなかったので、その行は省いています。
 
 | 機能 | AChat | FilePizza |
 |---|---|---|
 | テキストもファイルも送れる | はい | 一部（<a href="https://github.com/kern/filepizza" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
+| パスワードで保護 | はい | はい（<a href="https://github.com/kern/filepizza" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
 
 AChat は 3 つともそろっています。アカウント不要、任意のパスワード、そして返信です。パスワードのないルームは、リンクを持つ誰でも読めます。
 

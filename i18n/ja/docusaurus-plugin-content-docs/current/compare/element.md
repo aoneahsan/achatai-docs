@@ -1,7 +1,7 @@
 ---
 sidebar_position: 8
 title: Element から AChat へ
-description: Element は組織向けのチャット、AChat はあなたと連絡を取り合う人たちのためのもの。残るべき人と、個人的な輪の移し方。2026-11-22 確認。
+description: Element は組織向けのチャット、AChat はあなたと連絡を取り合う人たちのためのもの。残るべき人と、個人的な輪の移し方。2026-12-03 確認。
 last_update:
   date: 2026-12-03
   author: AChat チーム
@@ -11,7 +11,7 @@ last_update:
 
 **Element は組織にチャットを販売しています。無料の Community 版に加え、席数またはデプロイ単位で価格が決まる Enterprise と Sovereign があります。** 組織のチャットを運用していて自前のデプロイが欲しいなら、このページは当てはまりません。AChat は自分のサーバーでは動かせません。これは別のケース、つまり Element で友人や家族と連絡を取っていて、何も設定せずにブラウザから始めたい人のためのものです。
 
-2026-11-22 確認。全体の比較は [AChat と Element](https://achat.aoneahsan.com/ja/compare/element)。
+2026-12-03 確認。全体の比較は [AChat と Element](https://achat.aoneahsan.com/ja/compare/element)。
 
 ## 個人的な輪を移す
 
@@ -25,13 +25,14 @@ Element のメッセージ履歴は Element に残ります。AChat はほかの
 
 ## Element の料金ページに書かれていること
 
-Element の料金ページを読みました。電話番号なしで登録できると書かれています。個人チャットのエンドツーエンド暗号化や、新しい端末で履歴が戻るかについてはどちらとも書かれていなかったので、その行は省いています。
+Element の料金ページを読みました。電話番号なしで登録できること、そして Element が標準でエンドツーエンド暗号化されていることが書かれています。新しい端末で履歴が戻るかについてはどちらとも書かれていなかったので、その行は省いています。
 
 | 機能 | AChat | Element |
 |---|---|---|
 | 電話番号なしで登録 | はい | はい（<a href="https://element.io/en/pricing" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
+| 個人チャットのエンドツーエンド暗号化 | はい | はい（<a href="https://element.io/en/pricing" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
 
-AChat では、個人チャットはエンドツーエンド暗号化されます。リンクした端末か復元キーで履歴は戻り、それがなくても、復元サポートをオフにしていなければ 7 日間の待機のあとに戻せます。音声通話もビデオ通話もありません。
+AChat では、リンクした端末か復元キーで履歴は戻り、それがなくても、復元サポートをオフにしていなければ 7 日間の待機のあとに戻せます。音声通話もビデオ通話もありません。
 
 | プラン | 料金 | 出典 |
 |---|---|---|

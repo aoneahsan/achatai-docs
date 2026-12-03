@@ -1,9 +1,9 @@
 ---
 sidebar_position: 28
 title: Passer de PairDrop à AChat
-description: "PairDrop envoie des fichiers de pair à pair tant que les deux machines sont allumées. AChat garde le message jusqu'à ce que l'autre machine se connecte. Vérifié le 2026-11-22."
+description: "PairDrop envoie des fichiers de pair à pair tant que les deux machines sont allumées. AChat garde le message jusqu'à ce que l'autre machine se connecte. Vérifié le 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Équipe AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **PairDrop envoie fichiers et texte de pair à pair sur votre réseau local, ou par internet via des appareils associés et des salons publics temporaires.** Quand les deux machines sont allumées en même temps, c'est la voie directe. AChat aide quand l'autre machine se connecte plus tard et que le message doit encore l'attendre.
 
-Dernière vérification le 2026-11-22. Côte à côte : [AChat et PairDrop](https://achat.aoneahsan.com/fr/compare/pairdrop).
+Dernière vérification le 2026-12-03. Côte à côte : [AChat et PairDrop](https://achat.aoneahsan.com/fr/compare/pairdrop).
 
 ## Quand l'autre machine n'est pas encore allumée
 

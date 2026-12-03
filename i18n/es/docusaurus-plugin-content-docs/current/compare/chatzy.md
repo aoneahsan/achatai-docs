@@ -1,9 +1,9 @@
 ---
 sidebar_position: 23
 title: Pasarte de Chatzy a AChat
-description: "Chatzy ofrece salas privadas para invitados con sus propios controles de entrada. Las salas de AChat añaden archivos y una contraseña que cifra los mensajes. Comprobado el 2026-11-22."
+description: "Chatzy ofrece salas privadas para invitados con sus propios controles de entrada. Las salas de AChat añaden archivos y una contraseña que cifra los mensajes. Comprobado el 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipo de AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Chatzy ofrece salas de chat privadas y gratuitas para las personas que invitas, sin registro.** Si dependes de sus propios controles para decidir quién entra, sigue usándolos. La respuesta de AChat a «quién entra» es una contraseña, y esa contraseña además cifra los mensajes de la sala. Las salas de AChat también admiten archivos.
 
-Comprobado el 2026-11-22. Comparado en [AChat y Chatzy](https://achat.aoneahsan.com/es/compare/chatzy).
+Comprobado el 2026-12-03. Comparado en [AChat y Chatzy](https://achat.aoneahsan.com/es/compare/chatzy).
 
 ## Recrear una sala privada
 

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: Von Telegram zu AChat wechseln
-description: "Von Telegram zu AChat: Verknüpfe jedes Gerät, das du nutzt, bevor du es brauchst, speicher den Wiederherstellungsschlüssel und bau Gruppen aus deinen Kontakten neu auf. Geprüft am 2026-11-22."
+description: "Von Telegram zu AChat: Verknüpfe jedes Gerät, das du nutzt, bevor du es brauchst, speicher den Wiederherstellungsschlüssel und bau Gruppen aus deinen Kontakten neu auf. Geprüft am 2026-12-03."
 last_update:
   date: 2026-12-03
   author: AChat-Team
@@ -11,7 +11,7 @@ last_update:
 
 **Telegram ist ein Cloud-Messenger: Du meldest dich mit deiner Telefonnummer an, und deine Chats sind einfach auf jedem Gerät da.** Ende-zu-Ende-Verschlüsselung gibt es nur in geheimen Chats. Ist dir wichtiger, alles überall zu haben, passt Telegram. AChat verschlüsselt persönliche Chats und private Gruppen standardmäßig Ende-zu-Ende und fragt nie nach einer Telefonnummer. Der Preis: Dein Verlauf folgt deinen Geräten, nicht einer Cloud.
 
-Geprüft am 2026-11-22. Der direkte Vergleich steht unter [AChat und Telegram](https://achat.aoneahsan.com/de/compare/telegram).
+Geprüft am 2026-12-03. Der direkte Vergleich steht unter [AChat und Telegram](https://achat.aoneahsan.com/de/compare/telegram).
 
 ## Vor deiner ersten Nachricht
 
@@ -29,15 +29,15 @@ Dein Telegram-Verlauf bleibt in Telegram. AChat importiert keine Chats aus ander
 
 | Funktion | AChat | Telegram |
 |---|---|---|
-| Anmeldung ohne Telefonnummer | Ja | Nein (<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
-| Ende-zu-Ende-Verschlüsselung in persönlichen Chats | Ja | Teilweise (<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
-| Verlauf kommt auf neuem Gerät zurück | Teilweise | Ja (<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
+| Anmeldung ohne Telefonnummer | Ja | Nein (<a href="https://web.archive.org/web/20261203014243/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
+| Ende-zu-Ende-Verschlüsselung in persönlichen Chats | Ja | Teilweise (<a href="https://web.archive.org/web/20261203014243/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
+| Verlauf kommt auf neuem Gerät zurück | Teilweise | Ja (<a href="https://web.archive.org/web/20261203014243/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
 
 Dieses „Teilweise“ ist der Tausch. Ein anderes verknüpftes Gerät oder dein Wiederherstellungsschlüssel bringt deinen Verlauf zurück. Ohne beides kann die Wiederherstellungshilfe ihn nach sieben Tagen Wartezeit wiederherstellen, außer du hast sie ausgeschaltet. AChat hat außerdem keine Sprach- oder Videoanrufe.
 
 | Tarif | Preis | Quelle |
 |---|---|---|
-| Private Nachrichten | Kostenlos | <a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
-| Premium | Nicht angegeben | <a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Private Nachrichten | Kostenlos | <a href="https://web.archive.org/web/20261203014243/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Premium | Nicht angegeben | <a href="https://web.archive.org/web/20261201150930/https://telegram.org/faq_premium" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
 
 Unsere Seite steht auf der [Preisseite](https://achat.aoneahsan.com/de/pricing). Die aktuellen Antworten hat die <a href="https://telegram.org" target="_blank" rel="noopener noreferrer nofollow">Website von Telegram</a>.

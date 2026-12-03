@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: Von Session zu AChat wechseln
-description: "Session verknüpft keine Kennung mit dir und leitet Nachrichten per Onion-Routing. Wann sich die Communities und Link-Räume von AChat lohnen, und wie. Geprüft am 2026-11-22."
+description: "Session verknüpft keine Kennung mit dir und leitet Nachrichten per Onion-Routing. Wann sich die Communities und Link-Räume von AChat lohnen, und wie. Geprüft am 2026-12-03."
 last_update:
   date: 2026-12-03
   author: AChat-Team
@@ -11,7 +11,7 @@ last_update:
 
 **Session legt dein Konto ohne eine mit dir verknüpfte Kennung an, schickt Nachrichten per Onion-Routing und stellt deine Account ID auf einem neuen Gerät über ein Wiederherstellungspasswort wieder her.** Für Gespräche, bei denen das zählt, bleib bei Session. Ein AChat-Konto meldet sich mit Google an. Gründe, AChat dazuzunehmen, sind Communities mit Kanälen und Threads und Räume, denen man per Link beitritt.
 
-Geprüft am 2026-11-22. Nebeneinander: [AChat und Session](https://achat.aoneahsan.com/de/compare/session).
+Geprüft am 2026-12-03. Nebeneinander: [AChat und Session](https://achat.aoneahsan.com/de/compare/session).
 
 ## Was mitkommt und was bleibt
 

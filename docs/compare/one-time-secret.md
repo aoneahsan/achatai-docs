@@ -1,9 +1,9 @@
 ---
 sidebar_position: 24
 title: Moving from One-Time Secret to AChat
-description: "One-Time Secret is a link that vanishes after one read. AChat is for when you send more than one thing, or the other side needs to reply. Checked 2026-11-22."
+description: "One-Time Secret is a link that vanishes after one read. AChat is for when you send more than one thing, or the other side needs to reply. Checked 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **One-Time Secret gives you a one-time link for a secret, with an expiry and an optional passphrase.** A password that should vanish after one read belongs there. Reach for AChat when there's more than one thing to send, or the other side needs to answer.
 
-Last checked 2026-11-22. The full comparison: [AChat and One-Time Secret](https://achat.aoneahsan.com/compare/one-time-secret).
+Last checked 2026-12-03. The full comparison: [AChat and One-Time Secret](https://achat.aoneahsan.com/compare/one-time-secret).
 
 ## When one read isn't enough
 
@@ -34,6 +34,8 @@ On AChat, none of those needs an account: rooms take text and files, and the oth
 
 | Plan | Price | Source |
 |---|---|---|
-| Individuals and teams | Free | <a href="https://onetimesecret.com/" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
+| Basic | Free | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
+| Identity Plus | €35 a month, billed monthly | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
+| Team Plus | €125 a month, billed monthly | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
 What AChat costs is on the [pricing page](https://achat.aoneahsan.com/pricing). To check theirs, open the <a href="https://onetimesecret.com/" target="_blank" rel="noopener noreferrer nofollow">One-Time Secret website</a>.

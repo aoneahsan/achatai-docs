@@ -1,9 +1,9 @@
 ---
 sidebar_position: 31
 title: Bitwarden Send から AChat へ
-description: Bitwarden Send は Bitwarden の保管庫からファイルとパスワードを共有します。AChat は、パスワードマネージャーのないマシンのためのものです。2026-11-22 確認。
+description: Bitwarden Send は Bitwarden の保管庫からファイルとパスワードを共有します。AChat は、パスワードマネージャーのないマシンのためのものです。2026-12-03 確認。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat チーム
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Bitwarden Send は Bitwarden からファイルとパスワードを共有します。エンドツーエンド暗号化で、各 Send をどれだけ残すかを決められます。** すでに Bitwarden を使っているなら、Send を使い続けてください。AChat が埋めるのは、目の前のマシンにパスワードマネージャーがないという隙間です。
 
-2026-11-22 確認。並べた比較は [AChat と Bitwarden Send](https://achat.aoneahsan.com/ja/compare/bitwarden-send) をご覧ください。
+2026-12-03 確認。並べた比較は [AChat と Bitwarden Send](https://achat.aoneahsan.com/ja/compare/bitwarden-send) をご覧ください。
 
 ## 保管庫のないマシンで
 
@@ -25,11 +25,13 @@ last_update:
 
 ## Bitwarden のページに書かれていたこと
 
-Bitwarden のページは、Send がテキストとファイルを扱うことを明記しています。受け取る人にアカウントが必要か、パスワードを付けられるか、相手が返信できるかは書かれていなかったので、その行は省いています。
+Bitwarden のページは、Send がテキストとファイルを扱い、パスワードで保護できることを明記しています。受け取る人にアカウントは要りませんが、送る人は Bitwarden にログインするので、「一部」としました。相手が返信できるかは書かれていなかったので、その行は省いています。
 
 | 機能 | AChat | Bitwarden Send |
 |---|---|---|
+| アカウント不要 | はい | 一部（<a href="https://bitwarden.com/products/send/" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
 | テキストもファイルも送れる | はい | はい（<a href="https://bitwarden.com/products/send/" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
+| パスワードで保護 | はい | はい（<a href="https://bitwarden.com/products/send/" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
 
 AChat では、相手側の人にアカウントは要らず、返信もでき、ルームにはパスワードを付けられます。匿名はアカウント不要という意味で、見えないという意味ではありません。そのマシンは AChat のサーバーに接続しています。
 

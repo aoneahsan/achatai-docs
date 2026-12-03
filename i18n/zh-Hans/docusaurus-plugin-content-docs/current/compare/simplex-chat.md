@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: 从 SimpleX Chat 搬到 AChat
-description: SimpleX Chat 完全没有用户标识符；AChat 有意给你一个用户名。怎么选、怎么分享，以及如何使用可以嵌入的房间。核对于 2026-11-22。
+description: SimpleX Chat 完全没有用户标识符；AChat 有意给你一个用户名。怎么选、怎么分享，以及如何使用可以嵌入的房间。核对于 2026-12-03。
 last_update:
   date: 2026-12-03
   author: AChat 团队
@@ -11,7 +11,7 @@ last_update:
 
 **SimpleX Chat 完全没有用户标识符，连随机的都没有。** 如果这正是你看重的，这里没有什么能胜过它。AChat 有意走了另一条路：别人通过用户名找到你。在此之上，还有可以凭链接分享或放到网站上的匿名房间。
 
-最后核对于 2026-11-22。完整对比：[AChat 与 SimpleX Chat](https://achat.aoneahsan.com/zh-Hans/compare/simplex-chat)。
+最后核对于 2026-12-03。完整对比：[AChat 与 SimpleX Chat](https://achat.aoneahsan.com/zh-Hans/compare/simplex-chat)。
 
 ## 选一个你愿意被人找到的名字
 

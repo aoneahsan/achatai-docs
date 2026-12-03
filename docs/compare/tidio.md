@@ -1,9 +1,9 @@
 ---
 sidebar_position: 14
 title: Moving from Tidio to AChat
-description: "Tidio answers customers with its AI agent Lyro and prices by conversations. AChat is a room where visitors talk to each other. Checked 2026-11-22."
+description: "Tidio answers customers with its AI agent Lyro and prices by conversations. AChat is a room where visitors talk to each other. Checked 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Tidio is customer chat with an AI agent called Lyro, priced by conversations.** If you want an agent answering customers, that's Tidio. AChat is for pages where people come to talk to each other, and you don't want to count conversations.
 
-Last checked 2026-11-22. Full comparison: [AChat and Tidio](https://achat.aoneahsan.com/compare/tidio).
+Last checked 2026-12-03. Full comparison: [AChat and Tidio](https://achat.aoneahsan.com/compare/tidio).
 
 ## Swapping an answering bot for a room
 

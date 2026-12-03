@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: Pasarte de Session a AChat
-description: "Session no vincula ningún identificador a ti y envía los mensajes por enrutamiento cebolla. Cuándo merece la pena sumar las comunidades y las salas por enlace de AChat, y cómo. Comprobado el 2026-11-22."
+description: "Session no vincula ningún identificador a ti y envía los mensajes por enrutamiento cebolla. Cuándo merece la pena sumar las comunidades y las salas por enlace de AChat, y cómo. Comprobado el 2026-12-03."
 last_update:
   date: 2026-12-03
   author: Equipo de AChat
@@ -11,7 +11,7 @@ last_update:
 
 **Session crea tu cuenta sin ningún identificador vinculado a ti, envía los mensajes por enrutamiento cebolla y recupera tu Account ID en un dispositivo nuevo con una contraseña de recuperación.** Para las conversaciones en las que eso importa, quédate en Session. Una cuenta de AChat inicia sesión con Google. Los motivos para sumar AChat son las comunidades con canales e hilos, y las salas a las que la gente se une desde un enlace.
 
-Comprobado el 2026-11-22. Lado a lado: [AChat y Session](https://achat.aoneahsan.com/es/compare/session).
+Comprobado el 2026-12-03. Lado a lado: [AChat y Session](https://achat.aoneahsan.com/es/compare/session).
 
 ## Qué traer y qué dejar
 

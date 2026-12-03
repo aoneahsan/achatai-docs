@@ -1,9 +1,9 @@
 ---
 sidebar_position: 13
 title: Von Crisp zu AChat wechseln
-description: "Crisp ist ein gemeinsames Postfach für Kundennachrichten, bepreist pro Workspace. AChat ist ein offener Raum auf deiner Seite, ohne Plätze zu zählen. Geprüft am 2026-11-22."
+description: "Crisp ist ein gemeinsames Postfach für Kundennachrichten, bepreist pro Workspace. AChat ist ein offener Raum auf deiner Seite, ohne Plätze zu zählen. Geprüft am 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Crisp ist ein gemeinsames Postfach für Kundennachrichten, bepreist pro Workspace.** Beantwortet ein Team Kunden aus einem Postfach, ist das die Aufgabe von Crisp, und AChat macht das nicht. AChat gibt dir einen offenen Raum auf deiner Seite, ohne Plätze zu zählen.
 
-Geprüft am 2026-11-22. Der direkte Vergleich steht unter [AChat und Crisp](https://achat.aoneahsan.com/de/compare/crisp).
+Geprüft am 2026-12-03. Der direkte Vergleich steht unter [AChat und Crisp](https://achat.aoneahsan.com/de/compare/crisp).
 
 ## Wenn das Postfach mehr war, als du brauchtest
 

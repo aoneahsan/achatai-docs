@@ -1,9 +1,9 @@
 ---
 sidebar_position: 21
 title: Do Chatwoot para o AChat
-description: "O Chatwoot é suporte de código aberto que você hospeda por conta própria ou paga por atendente. O AChat não roda nada do seu lado e deixa os visitantes conversarem entre si. Conferido em 2026-11-22."
+description: "O Chatwoot é suporte de código aberto que você hospeda por conta própria ou paga por atendente. O AChat não roda nada do seu lado e deixa os visitantes conversarem entre si. Conferido em 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipe do AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **O Chatwoot é uma plataforma de suporte ao cliente de código aberto que você pode hospedar por conta própria, ou pagar por atendente.** Rodar o suporte nos seus próprios servidores é um bom motivo para ficar; o AChat não pode ser auto-hospedado. Ele é para quando você não quer rodar nada, e os seus visitantes estão conversando entre si, e não com atendentes.
 
-Conferido em 2026-11-22. Veja [AChat e Chatwoot](https://achat.aoneahsan.com/pt-BR/compare/chatwoot) para a comparação.
+Conferido em 2026-12-03. Veja [AChat e Chatwoot](https://achat.aoneahsan.com/pt-BR/compare/chatwoot) para a comparação.
 
 ## Aposentando uma instância auto-hospedada
 

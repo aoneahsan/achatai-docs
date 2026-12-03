@@ -1,7 +1,7 @@
 ---
 sidebar_position: 9
 title: Viber से AChat पर आना
-description: Viber मुफ़्त कॉल और मैसेज है। कॉल के लिए उसे रखें; मैसेजिंग बिना फ़ोन नंबर AChat पर ले आएँ, या पहले लिंक से एक रूम आज़माएँ। 2026-11-22 को जाँचा गया।
+description: Viber मुफ़्त कॉल और मैसेज है। कॉल के लिए उसे रखें; मैसेजिंग बिना फ़ोन नंबर AChat पर ले आएँ, या पहले लिंक से एक रूम आज़माएँ। 2026-12-03 को जाँचा गया।
 last_update:
   date: 2026-12-03
   author: AChat टीम
@@ -11,7 +11,7 @@ last_update:
 
 **Viber आपको मुफ़्त कॉल और मैसेज देता है, और चैट आपके डिवाइस के बीच सिंक रहती हैं।** जब कॉल उतनी ही ज़रूरी हों जितना लिखना, Viber रखें; AChat कॉल करता ही नहीं। लोग अपनी मैसेजिंग तब लाते हैं जब वे फ़ोन नंबर को इससे बाहर रखना चाहते हैं, या ऐसा रूम चाहते हैं जिसमें कोई भी लिंक से जुड़ सके।
 
-आख़िरी बार 2026-11-22 को जाँचा गया। तुलना के लिए [AChat और Viber](https://achat.aoneahsan.com/hi/compare/viber) देखें।
+आख़िरी बार 2026-12-03 को जाँचा गया। तुलना के लिए [AChat और Viber](https://achat.aoneahsan.com/hi/compare/viber) देखें।
 
 ## दोनों साथ चलाना
 
@@ -26,16 +26,16 @@ Viber का इतिहास साथ नहीं आता। AChat दू
 
 ## Viber के पेजों से तथ्य
 
-जैसा हमने पढ़ा, Viber के पेजों ने न यह बताया कि बिना फ़ोन नंबर साइन अप हो सकता है या नहीं, न यह कि निजी चैट एंड-टू-एंड एन्क्रिप्टेड हैं या नहीं। वे पंक्तियाँ छोड़ दी गई हैं।
-
 | फ़ीचर | AChat | Viber |
 |---|---|---|
-| नए डिवाइस पर हिस्ट्री वापस आती है | आंशिक | आंशिक (<a href="https://www.viber.com/en/faq/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| बिना फ़ोन नंबर के साइन अप | हाँ | नहीं (<a href="https://help.viber.com/hc/en-us/articles/8843920458653-Solve-activation-and-registration-issues" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| निजी चैट में एंड-टू-एंड एन्क्रिप्शन | हाँ | हाँ (<a href="https://help.viber.com/hc/en-us/articles/9046626798237-Protecting-your-privacy-on-Viber" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| नए डिवाइस पर हिस्ट्री वापस आती है | आंशिक | आंशिक (<a href="https://help.viber.com/hc/en-us/articles/9173576528413-Back-up-and-restore-your-chat-history" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
 
 AChat के लिए "आंशिक" का मतलब है जुड़ा डिवाइस या रिकवरी की। दोनों खो जाएँ, तो रिकवरी मदद सात दिन के इंतज़ार के बाद आपका इतिहास वापस ला सकती है, अगर उसे बंद नहीं किया गया है।
 
 | प्लान | कीमत | स्रोत |
 |---|---|---|
-| कॉल और मैसेज | मुफ़्त | <a href="https://www.viber.com/en/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
+| कॉल और मैसेज | मुफ़्त | <a href="https://help.viber.com/hc/en-us/articles/8805819863837-Is-Rakuten-Viber-free" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
 
 AChat की कीमतें उसके [कीमतों के पेज](https://achat.aoneahsan.com/hi/pricing) पर हैं। Viber जाँचने के लिए <a href="https://www.viber.com" target="_blank" rel="noopener noreferrer nofollow">Viber की वेबसाइट</a> देखें।

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: 从 Threema 搬到 AChat
-description: Threema 不要手机号也不要邮箱。AChat 账号用 Google 登录，但匿名房间什么都不要。哪些要搬，哪些该留。核对于 2026-11-22。
+description: Threema 不要手机号也不要邮箱。AChat 账号用 Google 登录，但匿名房间什么都不要。哪些要搬，哪些该留。核对于 2026-12-03。
 last_update:
   date: 2026-12-03
   author: AChat 团队
@@ -11,7 +11,7 @@ last_update:
 
 **Threema 不要手机号也不要邮箱，并分别备份你的 ID 和聊天。** 如果注册时不交出任何个人数据是你选择它的原因，那就留着它。AChat 账号用 Google 登录，所以没那么“空白”。AChat 多出来的是任何人凭链接就能加入的房间，以及可以放到网站上的聊天。
 
-核对于 2026-11-22。并排对比见 [AChat 与 Threema](https://achat.aoneahsan.com/zh-Hans/compare/threema)。
+核对于 2026-12-03。并排对比见 [AChat 与 Threema](https://achat.aoneahsan.com/zh-Hans/compare/threema)。
 
 ## 两种进入方式
 
@@ -31,14 +31,14 @@ last_update:
 
 | 功能 | AChat | Threema |
 |---|---|---|
-| 不用手机号注册 | 是 | 是（<a href="https://threema.ch/en" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
-| 个人聊天端到端加密 | 是 | 我们查看的页面上没有说明 |
-| 换新设备后记录能找回 | 部分 | 部分（<a href="https://threema.ch/en/faq" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
+| 不用手机号注册 | 是 | 是（<a href="https://web.archive.org/web/20261202202543/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
+| 个人聊天端到端加密 | 是 | 是（<a href="https://web.archive.org/web/20261202202543/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
+| 换新设备后记录能找回 | 部分 | 部分（<a href="https://web.archive.org/web/20261125193852/https://threema.com/en/faq/features" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
 
 没有已关联的设备或恢复密钥时，只有恢复协助能恢复 AChat 的历史，需要等待七天，前提是你没有关闭它。AChat 里没有语音或视频通话。
 
 | 套餐 | 价格 | 来源 |
 |---|---|---|
-| Threema Private | 未说明 | <a href="https://threema.ch/en" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a> |
+| Threema Private | 一次性 6.00（CHF、EUR 或 USD），因应用商店和国家而异 | <a href="https://web.archive.org/web/20261126142340/https://threema.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a> |
 
 AChat 的价格在[价格页面](https://achat.aoneahsan.com/zh-Hans/pricing)。Threema 的请去 <a href="https://threema.ch/en" target="_blank" rel="noopener noreferrer nofollow">Threema 网站</a>。

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 26
 title: Do Pastebin para o AChat
-description: "O Pastebin guarda um paste no mesmo endereço por meses; upload de arquivos é PRO. As salas do AChat aceitam arquivos e respostas, mas as mensagens expiram a menos que a sala seja mantida. Conferido em 2026-11-22."
+description: "O Pastebin guarda um paste no mesmo endereço por meses; upload de arquivos é PRO. As salas do AChat aceitam arquivos e respostas, mas as mensagens expiram a menos que a sala seja mantida. Conferido em 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipe do AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **O Pastebin deixa você colar texto e compartilhar o link, com senha e uma opção de apagar depois de lido. Enviar arquivos é um recurso PRO.** Para um texto longo que deve ficar no mesmo endereço por meses, o Pastebin é a casa melhor. Use o AChat quando precisar mandar arquivos também, ou quiser uma resposta do outro lado.
 
-Última conferência em 2026-11-22. A página lado a lado: [AChat e Pastebin](https://achat.aoneahsan.com/pt-BR/compare/pastebin).
+Última conferência em 2026-12-03. A página lado a lado: [AChat e Pastebin](https://achat.aoneahsan.com/pt-BR/compare/pastebin).
 
 ## Saiba primeiro quanto tempo dura
 

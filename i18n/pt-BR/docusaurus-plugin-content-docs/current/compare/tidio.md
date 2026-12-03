@@ -1,9 +1,9 @@
 ---
 sidebar_position: 14
 title: Do Tidio para o AChat
-description: "O Tidio responde clientes com o agente de IA Lyro e cobra por conversas. O AChat é uma sala onde os visitantes conversam entre si. Conferido em 2026-11-22."
+description: "O Tidio responde clientes com o agente de IA Lyro e cobra por conversas. O AChat é uma sala onde os visitantes conversam entre si. Conferido em 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipe do AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **O Tidio é chat com clientes com um agente de IA chamado Lyro, cobrado por conversas.** Se você quer um agente respondendo clientes, isso é o Tidio. O AChat é para páginas onde as pessoas vêm conversar entre si, e você não quer contar conversas.
 
-Última conferência em 2026-11-22. Comparação completa: [AChat e Tidio](https://achat.aoneahsan.com/pt-BR/compare/tidio).
+Última conferência em 2026-12-03. Comparação completa: [AChat e Tidio](https://achat.aoneahsan.com/pt-BR/compare/tidio).
 
 ## Trocando um bot que responde por uma sala
 

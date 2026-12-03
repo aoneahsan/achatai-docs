@@ -1,9 +1,9 @@
 ---
 sidebar_position: 31
 title: Pasarte de Bitwarden Send a AChat
-description: "Bitwarden Send comparte archivos y contraseñas desde tu caja fuerte de Bitwarden. AChat es para el equipo donde no hay gestor de contraseñas. Comprobado el 2026-11-22."
+description: "Bitwarden Send comparte archivos y contraseñas desde tu caja fuerte de Bitwarden. AChat es para el equipo donde no hay gestor de contraseñas. Comprobado el 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipo de AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Bitwarden Send comparte archivos y contraseñas desde Bitwarden, con cifrado de extremo a extremo y control de cuánto dura cada Send.** Si ya usas Bitwarden, sigue usando Send. AChat cubre el hueco cuando no hay gestor de contraseñas en el equipo que tienes delante.
 
-Comprobado el 2026-11-22. Consulta [AChat y Bitwarden Send](https://achat.aoneahsan.com/es/compare/bitwarden-send) para verlos lado a lado.
+Comprobado el 2026-12-03. Consulta [AChat y Bitwarden Send](https://achat.aoneahsan.com/es/compare/bitwarden-send) para verlos lado a lado.
 
 ## En un equipo sin tu caja fuerte
 
@@ -25,11 +25,13 @@ Un portátil prestado, un ordenador de biblioteca, el PC de un cliente: ahí no 
 
 ## Lo que decía la página de Bitwarden
 
-La página de Bitwarden confirma que Send admite texto y archivos. No decía si quien recibe necesita cuenta, si se puede poner contraseña ni si la otra parte puede responder, así que esas filas quedan fuera.
+La página de Bitwarden confirma que Send admite texto y archivos, y que se puede proteger con contraseña. Quien recibe no necesita cuenta, pero quien envía inicia sesión en Bitwarden, así que lo hemos marcado «en parte». No decía si la otra parte puede responder, así que esa fila queda fuera.
 
 | Función | AChat | Bitwarden Send |
 |---|---|---|
+| Sin cuenta | Sí | En parte (<a href="https://bitwarden.com/products/send/" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
 | Enviar texto y archivos | Sí | Sí (<a href="https://bitwarden.com/products/send/" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
+| Protección con contraseña | Sí | Sí (<a href="https://bitwarden.com/products/send/" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
 
 En AChat, la persona del otro lado no necesita cuenta y puede responder, y la sala puede tener contraseña. Anónimo significa sin cuenta, no invisible: el equipo sigue conectándose a los servidores de AChat.
 

@@ -1,17 +1,17 @@
 ---
 sidebar_position: 29
 title: Moving from Snapdrop to AChat
-description: "Snapdrop, stored by LimeWire, sends up to 4 GB per transfer with no account. AChat adds messages alongside files and a password on the room. Checked 2026-11-22."
+description: "Snapdrop, stored by LimeWire, sends files with no account: about 500 MB to a phone, a few GB to a computer, or up to 10 GB by share link. AChat adds messages alongside files and a password on the room. Checked 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat team
 ---
 
 # Moving from Snapdrop to AChat
 
-**Snapdrop is file transfer with no account, stored by LimeWire, up to 4 GB per transfer without one.** Large files with no sign-up are its strength. AChat is for when you want messages as well as files, and a password on the room.
+**Snapdrop is file transfer with no account, stored by LimeWire: about 500 MB to a phone, a few GB to a computer, and up to 10 GB by share link without one.** Large files with no sign-up are its strength. AChat is for when you want messages as well as files, and a password on the room.
 
-Checked 2026-11-22. Compared on [AChat and Snapdrop](https://achat.aoneahsan.com/compare/snapdrop).
+Checked 2026-12-03. Compared on [AChat and Snapdrop](https://achat.aoneahsan.com/compare/snapdrop).
 
 ## Files with something to say about them
 

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 11
 title: 从 Discord 搬到 AChat
-description: 把 Discord 服务器搬成 AChat 社区：频道、话题、无需账号的访客，以及放在你网站上的频道。语音留在 Discord。核对于 2026-11-22。
+description: 把 Discord 服务器搬成 AChat 社区：频道、话题、无需账号的访客，以及放在你网站上的频道。语音留在 Discord。核对于 2026-12-03。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat 团队
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Discord 是社区聊天，Nitro 是付费升级，用于更大的上传等。** 活在语音频道里的大型社区属于 Discord；AChat 没有语音。AChat 适合应该让访客不用账号就能进来的社区，或希望一对一聊天端到端加密的人。
 
-最后核对于 2026-11-22。并排对比：[AChat 与 Discord](https://achat.aoneahsan.com/zh-Hans/compare/discord)。
+最后核对于 2026-12-03。并排对比：[AChat 与 Discord](https://achat.aoneahsan.com/zh-Hans/compare/discord)。
 
 ## 从服务器到社区
 

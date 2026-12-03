@@ -1,9 +1,9 @@
 ---
 sidebar_position: 11
 title: Von Discord zu AChat wechseln
-description: "Einen Discord-Server in eine AChat-Community umziehen: Kanäle, Threads, Besucher ohne Konto und ein Kanal auf deiner Website. Sprache bleibt bei Discord. Geprüft am 2026-11-22."
+description: "Einen Discord-Server in eine AChat-Community umziehen: Kanäle, Threads, Besucher ohne Konto und ein Kanal auf deiner Website. Sprache bleibt bei Discord. Geprüft am 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Discord ist Community-Chat, mit Nitro als bezahltem Upgrade für Dinge wie größere Uploads.** Eine große Community, die in Sprachkanälen lebt, gehört zu Discord; AChat hat keine Sprache. AChat passt zu einer Community, die Besucher ohne Konto hereinlassen soll, oder zu Leuten, die ihre Chats unter vier Augen Ende-zu-Ende-verschlüsselt wollen.
 
-Zuletzt geprüft am 2026-11-22. Nebeneinander: [AChat und Discord](https://achat.aoneahsan.com/de/compare/discord).
+Zuletzt geprüft am 2026-12-03. Nebeneinander: [AChat und Discord](https://achat.aoneahsan.com/de/compare/discord).
 
 ## Vom Server zur Community
 

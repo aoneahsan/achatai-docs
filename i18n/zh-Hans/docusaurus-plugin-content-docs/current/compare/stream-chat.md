@@ -1,9 +1,9 @@
 ---
 sidebar_position: 17
 title: 从 Stream Chat 搬到 AChat
-description: Stream Chat 供开发者把聊天做进自己的应用，月活 1,000 以内免费。AChat 是一段粘贴即用的代码，不需要开发者。核对于 2026-11-22。
+description: Stream Chat 供开发者把聊天做进自己的应用，月活 1,000 以内免费。AChat 是一段粘贴即用的代码，不需要开发者。核对于 2026-12-03。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat 团队
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Stream Chat 是供开发者做进自己应用里的聊天，月活跃用户 1,000 以内免费。** 如果你的开发者要把聊天做进你自己的产品，并想掌控每个部分，Stream 就是那类合适的工具。AChat 是相反的取舍：你贴一段代码就有能用的聊天，不需要开发者参与。
 
-核对于 2026-11-22。并排对比在 [AChat 与 Stream Chat](https://achat.aoneahsan.com/zh-Hans/compare/stream-chat)。
+核对于 2026-12-03。并排对比在 [AChat 与 Stream Chat](https://achat.aoneahsan.com/zh-Hans/compare/stream-chat)。
 
 ## 当 SDK 超出了这件事的需要
 

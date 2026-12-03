@@ -3,7 +3,7 @@ sidebar_position: 1
 title: किसी दूसरे ऐप से AChat पर आना
 description: 30 मैसेंजर, चैट विजेट और शेयरिंग टूल से AChat पर आने की चरण-दर-चरण गाइड, हर एक जाँच की तारीख़ के साथ।
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat टीम
 ---
 

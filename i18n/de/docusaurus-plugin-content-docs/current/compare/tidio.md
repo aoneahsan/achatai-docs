@@ -1,9 +1,9 @@
 ---
 sidebar_position: 14
 title: Von Tidio zu AChat wechseln
-description: "Tidio beantwortet Kunden mit seinem KI-Agenten Lyro und rechnet nach Unterhaltungen ab. AChat ist ein Raum, in dem Besucher miteinander reden. Geprüft am 2026-11-22."
+description: "Tidio beantwortet Kunden mit seinem KI-Agenten Lyro und rechnet nach Unterhaltungen ab. AChat ist ein Raum, in dem Besucher miteinander reden. Geprüft am 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Tidio ist Kunden-Chat mit einem KI-Agenten namens Lyro, abgerechnet nach Unterhaltungen.** Willst du einen Agenten, der Kunden antwortet, ist das Tidio. AChat ist für Seiten, auf die Leute kommen, um miteinander zu reden, und wenn du keine Unterhaltungen zählen willst.
 
-Zuletzt geprüft am 2026-11-22. Der ganze Vergleich: [AChat und Tidio](https://achat.aoneahsan.com/de/compare/tidio).
+Zuletzt geprüft am 2026-12-03. Der ganze Vergleich: [AChat und Tidio](https://achat.aoneahsan.com/de/compare/tidio).
 
 ## Einen Antwort-Bot gegen einen Raum tauschen
 

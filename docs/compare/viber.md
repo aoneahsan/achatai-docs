@@ -1,7 +1,7 @@
 ---
 sidebar_position: 9
 title: Moving from Viber to AChat
-description: "Viber is free calls and messages. Keep it for calls; move your messaging to AChat without a phone number, or try a room by link first. Checked 2026-11-22."
+description: "Viber is free calls and messages. Keep it for calls; move your messaging to AChat without a phone number, or try a room by link first. Checked 2026-12-03."
 last_update:
   date: 2026-12-03
   author: AChat team
@@ -11,7 +11,7 @@ last_update:
 
 **Viber gives you free calls and messages, with chats synced between your devices.** When calls matter as much as texting, keep Viber; AChat doesn't do calls at all. People move their messaging when they'd rather leave the phone number out of it, or want a room anyone can join from a link.
 
-Last checked 2026-11-22. See [AChat and Viber](https://achat.aoneahsan.com/compare/viber) for the comparison.
+Last checked 2026-12-03. See [AChat and Viber](https://achat.aoneahsan.com/compare/viber) for the comparison.
 
 ## Running both
 
@@ -26,16 +26,16 @@ Viber's history doesn't come across. AChat doesn't import chats from other apps.
 
 ## Facts from Viber's pages
 
-Viber's pages, as we read them, didn't say whether you can sign up without a phone number or whether personal chats are encrypted end to end. Those rows are left out.
-
 | Feature | AChat | Viber |
 |---|---|---|
-| History comes back on a new device | Partly | Partly (<a href="https://www.viber.com/en/faq/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
+| Sign up without a phone number | Yes | No (<a href="https://help.viber.com/hc/en-us/articles/8843920458653-Solve-activation-and-registration-issues" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
+| End-to-end encryption on personal chats | Yes | Yes (<a href="https://help.viber.com/hc/en-us/articles/9046626798237-Protecting-your-privacy-on-Viber" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
+| History comes back on a new device | Partly | Partly (<a href="https://help.viber.com/hc/en-us/articles/9173576528413-Back-up-and-restore-your-chat-history" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 
 For AChat, "partly" means a linked device or the recovery key. Lose both, and recovery help can restore your history after a seven-day wait, unless you've turned it off.
 
 | Plan | Price | Source |
 |---|---|---|
-| Calls and messages | Free | <a href="https://www.viber.com/en/" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
+| Calls and messages | Free | <a href="https://help.viber.com/hc/en-us/articles/8805819863837-Is-Rakuten-Viber-free" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
 AChat's prices sit on its [pricing page](https://achat.aoneahsan.com/pricing). To check Viber, see the <a href="https://www.viber.com" target="_blank" rel="noopener noreferrer nofollow">Viber website</a>.

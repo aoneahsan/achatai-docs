@@ -1,7 +1,7 @@
 ---
 sidebar_position: 9
 title: Переход из Viber в AChat
-description: "Viber — это бесплатные звонки и сообщения. Оставьте его для звонков, а переписку перенесите в AChat без номера телефона или сначала попробуйте комнату по ссылке. Проверено 2026-11-22."
+description: "Viber — это бесплатные звонки и сообщения. Оставьте его для звонков, а переписку перенесите в AChat без номера телефона или сначала попробуйте комнату по ссылке. Проверено 2026-12-03."
 last_update:
   date: 2026-12-03
   author: Команда AChat
@@ -11,7 +11,7 @@ last_update:
 
 **Viber даёт бесплатные звонки и сообщения, а чаты синхронизируются между вашими устройствами.** Если звонки важны не меньше переписки, оставьте Viber: AChat звонков не делает вовсе. Переписку переносят, когда хотят не впутывать номер телефона или нужна комната, в которую любой может войти по ссылке.
 
-Последняя проверка 2026-11-22. Сравнение — на странице [AChat и Viber](https://achat.aoneahsan.com/ru/compare/viber).
+Последняя проверка 2026-12-03. Сравнение — на странице [AChat и Viber](https://achat.aoneahsan.com/ru/compare/viber).
 
 ## Пользоваться обоими
 
@@ -26,16 +26,16 @@ Viber остаётся на телефоне для звонков. Перепи
 
 ## Факты со страниц Viber
 
-На страницах Viber, как мы их прочитали, не сказано, можно ли зарегистрироваться без номера телефона и защищены ли личные чаты сквозным шифрованием. Эти строки убраны.
-
 | Возможность | AChat | Viber |
 |---|---|---|
-| История возвращается на новом устройстве | Частично | Частично (<a href="https://www.viber.com/en/faq/" target="_blank" rel="noopener noreferrer nofollow">их страница</a>) |
+| Регистрация без номера телефона | Да | Нет (<a href="https://help.viber.com/hc/en-us/articles/8843920458653-Solve-activation-and-registration-issues" target="_blank" rel="noopener noreferrer nofollow">их страница</a>) |
+| Сквозное шифрование личных чатов | Да | Да (<a href="https://help.viber.com/hc/en-us/articles/9046626798237-Protecting-your-privacy-on-Viber" target="_blank" rel="noopener noreferrer nofollow">их страница</a>) |
+| История возвращается на новом устройстве | Частично | Частично (<a href="https://help.viber.com/hc/en-us/articles/9173576528413-Back-up-and-restore-your-chat-history" target="_blank" rel="noopener noreferrer nofollow">их страница</a>) |
 
 Для AChat «частично» значит: привязанное устройство или ключ восстановления. Потеряете и то и другое — историю может восстановить помощь с восстановлением после семи дней ожидания, если вы её не выключили.
 
 | Тариф | Цена | Источник |
 |---|---|---|
-| Звонки и сообщения | Бесплатно | <a href="https://www.viber.com/en/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Звонки и сообщения | Бесплатно | <a href="https://help.viber.com/hc/en-us/articles/8805819863837-Is-Rakuten-Viber-free" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
 
 Цены AChat — на его [странице цен](https://achat.aoneahsan.com/ru/pricing). Чтобы проверить Viber, загляните на <a href="https://www.viber.com" target="_blank" rel="noopener noreferrer nofollow">сайт Viber</a>.

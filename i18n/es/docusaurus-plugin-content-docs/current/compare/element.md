@@ -1,7 +1,7 @@
 ---
 sidebar_position: 8
 title: Pasarte de Element a AChat
-description: "Element es chat para organizaciones; AChat es para ti y la gente con la que mantienes el contacto. Quién debería quedarse y cómo se muda un círculo personal. Comprobado el 2026-11-22."
+description: "Element es chat para organizaciones; AChat es para ti y la gente con la que mantienes el contacto. Quién debería quedarse y cómo se muda un círculo personal. Comprobado el 2026-12-03."
 last_update:
   date: 2026-12-03
   author: Equipo de AChat
@@ -11,7 +11,7 @@ last_update:
 
 **Element vende chat a organizaciones: una edición Community gratuita, más las opciones Enterprise y Sovereign con precio por puesto o por despliegue.** Si llevas el chat de una organización y quieres tu propio despliegue, esta página no es para ti; AChat no se puede ejecutar en tus propios servidores. Es para el otro caso, cuando usabas Element para hablar con amigos y familia y prefieres empezar en un navegador sin configurar nada.
 
-Comprobado el 2026-11-22. La comparación completa está en [AChat y Element](https://achat.aoneahsan.com/es/compare/element).
+Comprobado el 2026-12-03. La comparación completa está en [AChat y Element](https://achat.aoneahsan.com/es/compare/element).
 
 ## Mudar un círculo personal
 
@@ -25,13 +25,14 @@ El historial de mensajes de Element se queda en Element. AChat no importa chats 
 
 ## Lo que dice la página de precios de Element
 
-Leímos la página de precios de Element. Dice que puedes registrarte sin número de teléfono. No decía nada sobre el cifrado de extremo a extremo en chats personales ni sobre recuperar el historial en un dispositivo nuevo, así que hemos dejado fuera esas filas.
+Leímos la página de precios de Element. Dice que puedes registrarte sin número de teléfono y que Element tiene cifrado de extremo a extremo por defecto. No decía nada sobre recuperar el historial en un dispositivo nuevo, así que hemos dejado fuera esa fila.
 
 | Función | AChat | Element |
 |---|---|---|
 | Registro sin número de teléfono | Sí | Sí (<a href="https://element.io/en/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
+| Cifrado de extremo a extremo en chats personales | Sí | Sí (<a href="https://element.io/en/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
 
-En AChat, los chats personales tienen cifrado de extremo a extremo. Un dispositivo vinculado o tu clave de recuperación te devuelven el historial, y sin ellos la ayuda de recuperación puede restaurarlo tras una espera de siete días, salvo que la hayas desactivado. No hay llamadas de voz ni de vídeo.
+En AChat, un dispositivo vinculado o tu clave de recuperación te devuelven el historial, y sin ellos la ayuda de recuperación puede restaurarlo tras una espera de siete días, salvo que la hayas desactivado. No hay llamadas de voz ni de vídeo.
 
 | Plan | Precio | Fuente |
 |---|---|---|

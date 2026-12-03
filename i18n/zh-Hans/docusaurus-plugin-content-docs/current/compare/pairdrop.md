@@ -1,9 +1,9 @@
 ---
 sidebar_position: 28
 title: 从 PairDrop 搬到 AChat
-description: PairDrop 在两台机器都开着时点对点发送文件。AChat 会把消息留着，直到另一台机器上线。核对于 2026-11-22。
+description: PairDrop 在两台机器都开着时点对点发送文件。AChat 会把消息留着，直到另一台机器上线。核对于 2026-12-03。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat 团队
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **PairDrop 在你的局域网里点对点发送文件和文字，或通过已配对的设备和临时公共房间经互联网发送。** 两台机器同时开着时，它是最直接的路。当另一台机器晚些才上线、而消息仍得在那里等着时，AChat 能帮上忙。
 
-最后核对于 2026-11-22。并排对比：[AChat 与 PairDrop](https://achat.aoneahsan.com/zh-Hans/compare/pairdrop)。
+最后核对于 2026-12-03。并排对比：[AChat 与 PairDrop](https://achat.aoneahsan.com/zh-Hans/compare/pairdrop)。
 
 ## 当另一台机器还没开机时
 

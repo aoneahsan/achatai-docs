@@ -1,9 +1,9 @@
 ---
 sidebar_position: 23
 title: 从 Chatzy 搬到 AChat
-description: Chatzy 为受邀的人提供私密房间，有自己的进入控制。AChat 房间多了文件，以及一个会加密消息的密码。核对于 2026-11-22。
+description: Chatzy 为受邀的人提供私密房间，有自己的进入控制。AChat 房间多了文件，以及一个会加密消息的密码。核对于 2026-12-03。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat 团队
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Chatzy 为你邀请的人提供免费私密聊天室，不用注册。** 如果你依赖它自己的控制来决定谁能进来，就继续用它。AChat 对“谁能进来”的回答是密码，而这个密码同时会加密房间的消息。AChat 房间也能放文件。
 
-核对于 2026-11-22。对比见 [AChat 与 Chatzy](https://achat.aoneahsan.com/zh-Hans/compare/chatzy)。
+核对于 2026-12-03。对比见 [AChat 与 Chatzy](https://achat.aoneahsan.com/zh-Hans/compare/chatzy)。
 
 ## 重建一个私密房间
 

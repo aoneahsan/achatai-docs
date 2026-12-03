@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: Telegram से AChat पर आना
-description: 'Telegram छोड़कर AChat पर: ज़रूरत से पहले अपने हर डिवाइस को जोड़ें, रिकवरी की सहेजें, और कॉन्टैक्ट से ग्रुप फिर बनाएँ। 2026-11-22 को जाँचा गया।'
+description: 'Telegram छोड़कर AChat पर: ज़रूरत से पहले अपने हर डिवाइस को जोड़ें, रिकवरी की सहेजें, और कॉन्टैक्ट से ग्रुप फिर बनाएँ। 2026-12-03 को जाँचा गया।'
 last_update:
   date: 2026-12-03
   author: AChat टीम
@@ -11,7 +11,7 @@ last_update:
 
 **Telegram एक क्लाउड मैसेंजर है: आप फ़ोन नंबर से साइन इन करते हैं, और आपकी चैट हर डिवाइस पर बस मौजूद होती हैं।** एंड-टू-एंड एन्क्रिप्शन सिर्फ़ सीक्रेट चैट में आता है। अगर हर जगह सब कुछ होना आपके लिए इससे ज़्यादा मायने रखता है, तो Telegram ठीक है। AChat निजी चैट और प्राइवेट ग्रुप को डिफ़ॉल्ट रूप से एंड-टू-एंड एन्क्रिप्ट करता है और कभी फ़ोन नंबर नहीं माँगता। क़ीमत यह है कि आपका इतिहास आपके डिवाइस के साथ चलता है, क्लाउड के साथ नहीं।
 
-2026-11-22 को जाँचा गया। आमने-सामने का पेज [AChat और Telegram](https://achat.aoneahsan.com/hi/compare/telegram) है।
+2026-12-03 को जाँचा गया। आमने-सामने का पेज [AChat और Telegram](https://achat.aoneahsan.com/hi/compare/telegram) है।
 
 ## पहले मैसेज से पहले
 
@@ -29,15 +29,15 @@ last_update:
 
 | फ़ीचर | AChat | Telegram |
 |---|---|---|
-| बिना फ़ोन नंबर के साइन अप | हाँ | नहीं (<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
-| निजी चैट में एंड-टू-एंड एन्क्रिप्शन | हाँ | आंशिक (<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
-| नए डिवाइस पर हिस्ट्री वापस आती है | आंशिक | हाँ (<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| बिना फ़ोन नंबर के साइन अप | हाँ | नहीं (<a href="https://web.archive.org/web/20261203014243/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| निजी चैट में एंड-टू-एंड एन्क्रिप्शन | हाँ | आंशिक (<a href="https://web.archive.org/web/20261203014243/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| नए डिवाइस पर हिस्ट्री वापस आती है | आंशिक | हाँ (<a href="https://web.archive.org/web/20261203014243/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
 
 वह "आंशिक" ही सौदा है। कोई दूसरा जुड़ा डिवाइस या आपकी रिकवरी की आपका इतिहास वापस लाती है। दोनों के बिना रिकवरी मदद सात दिन के इंतज़ार के बाद उसे वापस ला सकती है, अगर उसे बंद नहीं किया गया है। AChat में वॉइस या वीडियो कॉल भी नहीं है।
 
 | प्लान | कीमत | स्रोत |
 |---|---|---|
-| निजी मैसेजिंग | मुफ़्त | <a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
-| Premium | नहीं बताया | <a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
+| निजी मैसेजिंग | मुफ़्त | <a href="https://web.archive.org/web/20261203014243/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
+| Premium | नहीं बताया | <a href="https://web.archive.org/web/20261201150930/https://telegram.org/faq_premium" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
 
 हमारी तरफ़ की कीमतें [कीमतों के पेज](https://achat.aoneahsan.com/hi/pricing) पर हैं। उनके मौजूदा जवाब <a href="https://telegram.org" target="_blank" rel="noopener noreferrer nofollow">Telegram की वेबसाइट</a> पर हैं।

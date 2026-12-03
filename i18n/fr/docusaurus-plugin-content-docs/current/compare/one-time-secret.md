@@ -1,9 +1,9 @@
 ---
 sidebar_position: 24
 title: Passer de One-Time Secret à AChat
-description: "One-Time Secret, c'est un lien qui disparaît après une lecture. AChat sert quand vous envoyez plus d'une chose, ou que l'autre côté doit répondre. Vérifié le 2026-11-22."
+description: "One-Time Secret, c'est un lien qui disparaît après une lecture. AChat sert quand vous envoyez plus d'une chose, ou que l'autre côté doit répondre. Vérifié le 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Équipe AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **One-Time Secret vous donne un lien à usage unique pour un secret, avec une expiration et une phrase secrète facultative.** Un mot de passe qui doit disparaître après une lecture y a sa place. Prenez AChat quand il y a plus d'une chose à envoyer, ou que l'autre côté doit répondre.
 
-Dernière vérification le 2026-11-22. La comparaison complète : [AChat et One-Time Secret](https://achat.aoneahsan.com/fr/compare/one-time-secret).
+Dernière vérification le 2026-12-03. La comparaison complète : [AChat et One-Time Secret](https://achat.aoneahsan.com/fr/compare/one-time-secret).
 
 ## Quand une lecture ne suffit pas
 
@@ -34,6 +34,8 @@ Sur AChat, rien de tout cela ne demande de compte : les salons acceptent texte
 
 | Forfait | Prix | Source |
 |---|---|---|
-| Particuliers et équipes | Gratuit | <a href="https://onetimesecret.com/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Basic | Gratuit | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Identity Plus | 35 € par mois, facturation mensuelle | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Team Plus | 125 € par mois, facturation mensuelle | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
 Ce que coûte AChat est sur la [page des tarifs](https://achat.aoneahsan.com/fr/pricing). Pour vérifier les leurs, ouvrez le <a href="https://onetimesecret.com/" target="_blank" rel="noopener noreferrer nofollow">site de One-Time Secret</a>.

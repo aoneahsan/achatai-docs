@@ -1,9 +1,9 @@
 ---
 sidebar_position: 22
 title: Passer de tlk.io à AChat
-description: "tlk.io est un salon de discussion sans inscription à une adresse. Les salons AChat fonctionnent de la même façon, avec en plus un mot de passe, des fichiers et un moyen de garder le salon. Vérifié le 2026-11-22."
+description: "tlk.io est un salon de discussion sans inscription à une adresse. Les salons AChat fonctionnent de la même façon, avec en plus un mot de passe, des fichiers et un moyen de garder le salon. Vérifié le 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Équipe AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **tlk.io est un salon de discussion web à une adresse, sans inscription, à intégrer sur votre propre site.** Pour un salon jetable sans rien à lire d'abord, il est difficile à battre. Les salons AChat démarrent de la même façon et vont plus loin quand il le faut : un mot de passe, des fichiers, ou quelqu'un qui garde le salon.
 
-Dernière vérification le 2026-11-22. Côte à côte : [AChat et tlk.io](https://achat.aoneahsan.com/fr/compare/tlk-io).
+Dernière vérification le 2026-12-03. Côte à côte : [AChat et tlk.io](https://achat.aoneahsan.com/fr/compare/tlk-io).
 
 ## La même habitude, un choix de plus
 

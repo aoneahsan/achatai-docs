@@ -1,9 +1,9 @@
 ---
 sidebar_position: 31
 title: Bitwarden Send سے AChat پر آنا
-description: Bitwarden Send آپ کے Bitwarden والٹ سے فائلیں اور پاس ورڈ شیئر کرتا ہے۔ AChat اس مشین کے لیے ہے جہاں کوئی پاس ورڈ مینیجر نہیں۔ 2026-11-22 کو جانچا گیا۔
+description: Bitwarden Send آپ کے Bitwarden والٹ سے فائلیں اور پاس ورڈ شیئر کرتا ہے۔ AChat اس مشین کے لیے ہے جہاں کوئی پاس ورڈ مینیجر نہیں۔ 2026-12-03 کو جانچا گیا۔
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat ٹیم
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Bitwarden Send، Bitwarden سے فائلیں اور پاس ورڈ شیئر کرتا ہے، اینڈ ٹو اینڈ انکرپشن کے ساتھ اور یہ طے کرنے کی سہولت کے ساتھ کہ ہر Send کتنی دیر رہے۔** اگر آپ پہلے سے Bitwarden استعمال کرتے ہیں، تو Send ہی استعمال کرتے رہیں۔ AChat وہ کمی پوری کرتی ہے جہاں سامنے والی مشین پر کوئی پاس ورڈ مینیجر نہیں۔
 
-2026-11-22 کو جانچا گیا۔ آمنے سامنے کے لیے [AChat اور Bitwarden Send](https://achat.aoneahsan.com/ur/compare/bitwarden-send) دیکھیں۔
+2026-12-03 کو جانچا گیا۔ آمنے سامنے کے لیے [AChat اور Bitwarden Send](https://achat.aoneahsan.com/ur/compare/bitwarden-send) دیکھیں۔
 
 ## ایسی مشین پر جہاں آپ کا والٹ نہیں
 
@@ -25,11 +25,13 @@ last_update:
 
 ## Bitwarden کے صفحے نے کیا کہا
 
-Bitwarden کا صفحہ تصدیق کرتا ہے کہ Send متن اور فائلیں لے جاتا ہے۔ اس نے یہ نہیں بتایا کہ وصول کرنے والے کو اکاؤنٹ چاہیے یا نہیں، پاس ورڈ شامل ہو سکتا ہے یا نہیں، یا دوسری طرف جواب دے سکتی ہے یا نہیں، اس لیے وہ قطاریں چھوڑ دی گئی ہیں۔
+Bitwarden کا صفحہ تصدیق کرتا ہے کہ Send متن اور فائلیں لے جاتا ہے اور اسے پاس ورڈ سے محفوظ کیا جا سکتا ہے۔ وصول کرنے والے کو اکاؤنٹ نہیں چاہیے، مگر بھیجنے والے کو Bitwarden میں سائن اِن کرنا ہوتا ہے، اس لیے ہم نے اسے "جزوی" لکھا ہے۔ اس نے یہ نہیں بتایا کہ دوسری طرف جواب دے سکتی ہے یا نہیں، اس لیے وہ قطار چھوڑ دی گئی ہے۔
 
 | فیچر | AChat | Bitwarden Send |
 |---|---|---|
+| اکاؤنٹ کی ضرورت نہیں | ہاں | جزوی (<a href="https://bitwarden.com/products/send/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 | متن اور فائلیں دونوں بھیجیں | ہاں | ہاں (<a href="https://bitwarden.com/products/send/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| پاس ورڈ سے محفوظ کریں | ہاں | ہاں (<a href="https://bitwarden.com/products/send/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 
 AChat پر دوسرے سرے والے فرد کو اکاؤنٹ نہیں چاہیے اور وہ جواب لکھ سکتا ہے، اور روم میں پاس ورڈ رکھا جا سکتا ہے۔ گمنام کا مطلب ہے بغیر اکاؤنٹ، غائب نہیں: مشین پھر بھی AChat کے سرورز سے جڑتی ہے۔
 

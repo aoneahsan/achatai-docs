@@ -1,9 +1,9 @@
 ---
 sidebar_position: 25
 title: Passer de Yopass à AChat
-description: "Yopass crée des liens secrets à usage unique, chiffrés dans votre navigateur et autodétruits après lecture. AChat garde la conversation ouverte jusqu'à ce que vous ayez fini. Vérifié le 2026-11-22."
+description: "Yopass crée des liens secrets à usage unique, chiffrés dans votre navigateur et autodétruits après lecture. AChat garde la conversation ouverte jusqu'à ce que vous ayez fini. Vérifié le 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Équipe AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Yopass crée des liens secrets à usage unique, chiffrés dans votre navigateur, open source et gratuits à héberger vous-même.** Si le secret doit s'autodétruire après une lecture, ou si vous voulez héberger l'outil vous-même, restez sur Yopass : AChat ne s'auto-héberge pas. AChat sert à une conversation qui reste ouverte jusqu'à ce que vous ayez fini.
 
-Vérifié le 2026-11-22. Voir [AChat et Yopass](https://achat.aoneahsan.com/fr/compare/yopass) pour la comparaison.
+Vérifié le 2026-12-03. Voir [AChat et Yopass](https://achat.aoneahsan.com/fr/compare/yopass) pour la comparaison.
 
 ## Garder l'échange ouvert
 
@@ -35,6 +35,6 @@ Les salons AChat ne demandent aucun compte, acceptent un mot de passe et laissen
 | Forfait | Prix | Source |
 |---|---|---|
 | Open source | Gratuit | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
-| Business License | 149 € par an | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Business License | 349 € par an | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
 Pour les forfaits d'AChat, consultez la [page des tarifs](https://achat.aoneahsan.com/fr/pricing). Ceux de Yopass sont sur le <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">site de Yopass</a>.

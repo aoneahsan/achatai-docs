@@ -1,9 +1,9 @@
 ---
 sidebar_position: 21
 title: Von Chatwoot zu AChat wechseln
-description: "Chatwoot ist Open-Source-Support, den du selbst hostest oder pro Agent bezahlst. AChat betreibt nichts auf deiner Seite und lässt Besucher miteinander reden. Geprüft am 2026-11-22."
+description: "Chatwoot ist Open-Source-Support, den du selbst hostest oder pro Agent bezahlst. AChat betreibt nichts auf deiner Seite und lässt Besucher miteinander reden. Geprüft am 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Chatwoot ist eine Open-Source-Plattform für Kundensupport, die du selbst hosten oder pro Agent bezahlen kannst.** Support auf eigenen Servern zu betreiben ist ein guter Grund zu bleiben; AChat lässt sich nicht selbst hosten. Es ist für den Fall, dass du nichts betreiben willst und deine Besucher miteinander statt mit Agenten reden.
 
-Geprüft am 2026-11-22. Den Vergleich gibt es unter [AChat und Chatwoot](https://achat.aoneahsan.com/de/compare/chatwoot).
+Geprüft am 2026-12-03. Den Vergleich gibt es unter [AChat und Chatwoot](https://achat.aoneahsan.com/de/compare/chatwoot).
 
 ## Eine selbst gehostete Instanz abschalten
 

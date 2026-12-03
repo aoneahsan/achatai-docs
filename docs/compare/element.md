@@ -1,7 +1,7 @@
 ---
 sidebar_position: 8
 title: Moving from Element to AChat
-description: "Element is chat for organisations; AChat is for you and the people you keep up with. Who should stay, and how a personal circle moves. Checked 2026-11-22."
+description: "Element is chat for organisations; AChat is for you and the people you keep up with. Who should stay, and how a personal circle moves. Checked 2026-12-03."
 last_update:
   date: 2026-12-03
   author: AChat team
@@ -11,7 +11,7 @@ last_update:
 
 **Element sells chat to organisations: a free Community edition, plus Enterprise and Sovereign options priced by seat or by deployment.** If you're running chat for an organisation and want your own deployment, this page isn't your move; AChat can't be run on your own servers. It's for the other case, where you used Element to keep up with friends and family and would rather start in a browser with nothing to set up.
 
-Checked 2026-11-22. Compared in full on [AChat and Element](https://achat.aoneahsan.com/compare/element).
+Checked 2026-12-03. Compared in full on [AChat and Element](https://achat.aoneahsan.com/compare/element).
 
 ## Moving a personal circle
 
@@ -25,13 +25,14 @@ Element's message history stays with Element. AChat doesn't import chats from ot
 
 ## What Element's pricing page says
 
-We read Element's pricing page. It says you can sign up without a phone number. It said nothing either way about end-to-end encryption on personal chats or getting history back on a new device, so we've left those rows out.
+We read Element's pricing page. It says you can sign up without a phone number, and that Element is end-to-end encrypted by default. It said nothing either way about getting history back on a new device, so we've left that row out.
 
 | Feature | AChat | Element |
 |---|---|---|
 | Sign up without a phone number | Yes | Yes (<a href="https://element.io/en/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
+| End-to-end encryption on personal chats | Yes | Yes (<a href="https://element.io/en/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 
-On AChat, personal chats are encrypted end to end. A linked device or your recovery key brings your history back, and without them recovery help can restore it after a seven-day wait, unless you've turned it off. There are no voice or video calls.
+On AChat, a linked device or your recovery key brings your history back, and without them recovery help can restore it after a seven-day wait, unless you've turned it off. There are no voice or video calls.
 
 | Plan | Price | Source |
 |---|---|---|

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 20
 title: Pasarte de CometChat a AChat
-description: "CometChat es para desarrolladores que añaden chat a su propia app, gratis hasta 100 usuarios en Build. AChat es un fragmento donde los visitantes hablan sin cuenta. Comprobado el 2026-11-22."
+description: "CometChat es para desarrolladores que añaden chat a su propia app, gratis hasta 100 usuarios en Build. AChat es un fragmento donde los visitantes hablan sin cuenta. Comprobado el 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipo de AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **CometChat es chat para desarrolladores, gratis hasta 100 usuarios en su plan Build.** Si tus desarrolladores están añadiendo chat a tu propia app, quédate con él. AChat es para cuando prefieres pegar un fragmento y dejar que los visitantes hablen sin cuenta.
 
-Última comprobación el 2026-11-22. Lado a lado: [AChat y CometChat](https://achat.aoneahsan.com/es/compare/cometchat).
+Última comprobación el 2026-12-03. Lado a lado: [AChat y CometChat](https://achat.aoneahsan.com/es/compare/cometchat).
 
 ## Pasada la línea de los 100 usuarios
 
@@ -25,11 +25,13 @@ El plan Build cubre hasta 100 usuarios. Si lo que construiste sobre él es en re
 
 ## Las páginas de CometChat
 
-La página de precios de CometChat confirma un plan gratuito sin fecha de fin. Las páginas que revisamos no decían si ofrece un chat ya hecho para añadir a una página ni si puedes ejecutarlo en tus servidores, así que esas filas quedan fuera.
+La página de precios de CometChat confirma un plan gratuito sin fecha de fin y un chat ya hecho para añadir a una página. Ejecutarlo en tus servidores es un complemento de Enterprise para instalación local, que hemos marcado «en parte».
 
 | Función | AChat | CometChat |
 |---|---|---|
 | Plan gratuito sin fecha de fin | Sí | Sí (<a href="https://www.cometchat.com/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
+| Chat ya hecho para añadir a una página | Sí | Sí (<a href="https://www.cometchat.com/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
+| Ejecutar en tus servidores | No | En parte (<a href="https://www.cometchat.com/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
 
 AChat solo funciona alojado por nosotros. Su widget es una sala ya hecha, no una bandeja de agentes ni un SDK.
 

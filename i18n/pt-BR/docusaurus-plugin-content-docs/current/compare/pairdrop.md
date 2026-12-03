@@ -1,9 +1,9 @@
 ---
 sidebar_position: 28
 title: Do PairDrop para o AChat
-description: "O PairDrop envia arquivos ponto a ponto enquanto os dois computadores estão ligados. O AChat guarda a mensagem até o outro computador ficar on-line. Conferido em 2026-11-22."
+description: "O PairDrop envia arquivos ponto a ponto enquanto os dois computadores estão ligados. O AChat guarda a mensagem até o outro computador ficar on-line. Conferido em 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipe do AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **O PairDrop envia arquivos e texto ponto a ponto na sua rede local, ou pela internet através de aparelhos pareados e salas públicas temporárias.** Quando os dois computadores estão ligados ao mesmo tempo, é o caminho direto. O AChat ajuda quando o outro computador só fica on-line depois e a mensagem ainda precisa estar lá.
 
-Última conferência em 2026-11-22. Lado a lado: [AChat e PairDrop](https://achat.aoneahsan.com/pt-BR/compare/pairdrop).
+Última conferência em 2026-12-03. Lado a lado: [AChat e PairDrop](https://achat.aoneahsan.com/pt-BR/compare/pairdrop).
 
 ## Quando o outro computador ainda não está ligado
 

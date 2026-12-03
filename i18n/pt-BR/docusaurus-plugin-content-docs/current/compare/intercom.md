@@ -1,9 +1,9 @@
 ---
 sidebar_position: 15
 title: Do Intercom para o AChat
-description: "O Intercom é um help desk cobrado por assento, com o agente de IA Fin. O AChat é uma sala numa página. Quem deve ficar, e o que uma sala substitui. Conferido em 2026-11-22."
+description: "O Intercom é um help desk cobrado por assento, com o agente de IA Fin. O AChat é uma sala numa página. Quem deve ficar, e o que uma sala substitui. Conferido em 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipe do AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **O Intercom é software de atendimento ao cliente cobrado por assento, com o agente de IA Fin cobrado por resultado.** Uma equipe de suporte que quer a IA respondendo primeiro deve ficar no Intercom. O AChat não substitui nada disso. O que ele oferece é uma sala numa página, para quando você nunca precisou de um help desk.
 
-Conferido em 2026-11-22. Veja [AChat e Intercom](https://achat.aoneahsan.com/pt-BR/compare/intercom) para a comparação.
+Conferido em 2026-12-03. Veja [AChat e Intercom](https://achat.aoneahsan.com/pt-BR/compare/intercom) para a comparação.
 
 ## Onde uma sala basta
 

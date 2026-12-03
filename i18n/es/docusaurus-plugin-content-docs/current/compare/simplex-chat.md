@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: Pasarte de SimpleX Chat a AChat
-description: "SimpleX Chat no tiene ningún identificador de usuario; AChat te da un nombre de usuario a propósito. Cómo elegirlo, compartirlo y usar salas que puedes incrustar. Comprobado el 2026-11-22."
+description: "SimpleX Chat no tiene ningún identificador de usuario; AChat te da un nombre de usuario a propósito. Cómo elegirlo, compartirlo y usar salas que puedes incrustar. Comprobado el 2026-12-03."
 last_update:
   date: 2026-12-03
   author: Equipo de AChat
@@ -11,7 +11,7 @@ last_update:
 
 **SimpleX Chat no tiene ningún identificador de usuario, ni siquiera aleatorio.** Si para ti esa es la gracia, nada de aquí lo supera. AChat va en sentido contrario a propósito: la gente te encuentra por un nombre de usuario. Encima vienen las salas anónimas que puedes compartir por enlace o poner en una web.
 
-Última comprobación el 2026-11-22. La comparación completa: [AChat y SimpleX Chat](https://achat.aoneahsan.com/es/compare/simplex-chat).
+Última comprobación el 2026-12-03. La comparación completa: [AChat y SimpleX Chat](https://achat.aoneahsan.com/es/compare/simplex-chat).
 
 ## Elegir un nombre por el que no te importe que te encuentren
 

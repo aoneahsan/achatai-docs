@@ -1,9 +1,9 @@
 ---
 sidebar_position: 24
 title: One-Time Secret から AChat へ
-description: One-Time Secret は一度読むと消えるリンク。AChat は、送るものが 1 つではないときや、相手の返信が必要なときのためのものです。2026-11-22 確認。
+description: One-Time Secret は一度読むと消えるリンク。AChat は、送るものが 1 つではないときや、相手の返信が必要なときのためのものです。2026-12-03 確認。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat チーム
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **One-Time Secret は、秘密 1 つに使い捨てのリンクを発行します。有効期限と任意のパスフレーズ付きです。** 一度読んだら消えるべきパスワードは、そちらに置きましょう。送るものが複数あるときや、相手が返事をする必要があるときは AChat を使います。
 
-最終確認 2026-11-22。比較の全体：[AChat と One-Time Secret](https://achat.aoneahsan.com/ja/compare/one-time-secret)。
+最終確認 2026-12-03。比較の全体：[AChat と One-Time Secret](https://achat.aoneahsan.com/ja/compare/one-time-secret)。
 
 ## 一度読むだけでは足りないとき
 
@@ -34,6 +34,8 @@ AChat ではどれもアカウント不要です。ルームはテキストも�
 
 | プラン | 料金 | 出典 |
 |---|---|---|
-| 個人とチーム | 無料 | <a href="https://onetimesecret.com/" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a> |
+| Basic | 無料 | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a> |
+| Identity Plus | 月 €35（月払い） | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a> |
+| Team Plus | 月 €125（月払い） | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a> |
 
 AChat の料金は[料金のページ](https://achat.aoneahsan.com/ja/pricing)にあります。先方の料金は <a href="https://onetimesecret.com/" target="_blank" rel="noopener noreferrer nofollow">One-Time Secret のサイト</a> でご確認ください。

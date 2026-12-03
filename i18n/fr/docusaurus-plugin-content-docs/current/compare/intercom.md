@@ -1,9 +1,9 @@
 ---
 sidebar_position: 15
 title: Passer d'Intercom à AChat
-description: "Intercom est un service d'assistance facturé au poste, avec son agent IA Fin. AChat est un salon sur une page. Qui devrait rester, et ce qu'un salon remplace. Vérifié le 2026-11-22."
+description: "Intercom est un service d'assistance facturé au poste, avec son agent IA Fin. AChat est un salon sur une page. Qui devrait rester, et ce qu'un salon remplace. Vérifié le 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Équipe AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Intercom est un logiciel de service client facturé au poste, avec son agent IA Fin facturé au résultat.** Une équipe d'assistance qui veut que l'IA réponde en premier devrait rester sur Intercom. AChat ne remplace rien de tout cela. Ce qu'il propose, c'est un salon sur une page, pour le cas où vous n'avez jamais eu besoin d'un service d'assistance.
 
-Vérifié le 2026-11-22. Voir [AChat et Intercom](https://achat.aoneahsan.com/fr/compare/intercom) pour la comparaison.
+Vérifié le 2026-12-03. Voir [AChat et Intercom](https://achat.aoneahsan.com/fr/compare/intercom) pour la comparaison.
 
 ## Là où un salon suffit
 

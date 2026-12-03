@@ -3,7 +3,7 @@ sidebar_position: 1
 title: Von einer anderen App zu AChat wechseln
 description: Schritt-für-Schritt-Anleitungen für den Wechsel zu AChat von 30 Messengern, Chat-Widgets und Tools zum Teilen, jede mit dem Datum ihrer Prüfung.
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat-Team
 ---
 

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 19
 title: TalkJS から AChat へ
-description: TalkJS は自社のユーザーアカウントに結びついた既製のチャット UI で、開発モードでは無料。AChat はアカウントのない訪問者向けに無料プランで公開できます。2026-11-22 確認。
+description: TalkJS は自社のユーザーアカウントに結びついた既製のチャット UI で、開発モードでは無料。AChat はアカウントのない訪問者向けに無料プランで公開できます。2026-12-03 確認。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat チーム
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **TalkJS は製品に追加できる既製のチャット UI で、開発モードでは無料で使えます。** チャットが自社製品の中にあり、自社のユーザーアカウントと結びついているなら、TalkJS のほうが合っています。AChat は無料プランで公開でき、使う訪問者にアカウントはまったく要りません。
 
-2026-11-22 確認。比較のページは [AChat と TalkJS](https://achat.aoneahsan.com/ja/compare/talkjs) です。
+2026-12-03 確認。比較のページは [AChat と TalkJS](https://achat.aoneahsan.com/ja/compare/talkjs) です。
 
 ## 開発モードから公開ルームへ
 
@@ -29,7 +29,7 @@ TalkJS は開発モードで作っているあいだは無料です。試作し�
 |---|---|---|
 | 期限のない無料プラン | はい | 一部（<a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
 | ページに置ける既製のチャット | はい | はい（<a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
-| 自分のサーバーで運用 | いいえ | 確認したページに記載なし |
+| 自分のサーバーで運用 | いいえ | 一部（<a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
 
 AChat のウィジェットは匿名ルームかコミュニティの公開チャンネルを表示します。開発者向け SDK ではなく、パスワードがなければページにいる誰でもルームを読めます。
 

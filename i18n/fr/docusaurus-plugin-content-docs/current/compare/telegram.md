@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: Passer de Telegram à AChat
-description: "De Telegram à AChat : associez chaque appareil que vous utilisez avant d'en avoir besoin, enregistrez la clé de récupération et recréez vos groupes à partir de vos contacts. Vérifié le 2026-11-22."
+description: "De Telegram à AChat : associez chaque appareil que vous utilisez avant d'en avoir besoin, enregistrez la clé de récupération et recréez vos groupes à partir de vos contacts. Vérifié le 2026-12-03."
 last_update:
   date: 2026-12-03
   author: Équipe AChat
@@ -11,7 +11,7 @@ last_update:
 
 **Telegram est une messagerie dans le cloud : vous vous connectez avec votre numéro de téléphone, et vos discussions sont tout simplement là sur chaque appareil.** Le chiffrement de bout en bout n'existe que dans les discussions secrètes. Si tout avoir partout compte davantage pour vous, Telegram convient. AChat chiffre de bout en bout les discussions personnelles et les groupes privés par défaut et ne demande jamais de numéro de téléphone. La contrepartie : votre historique suit vos appareils, pas un cloud.
 
-Vérifié le 2026-11-22. La comparaison côte à côte est sur [AChat et Telegram](https://achat.aoneahsan.com/fr/compare/telegram).
+Vérifié le 2026-12-03. La comparaison côte à côte est sur [AChat et Telegram](https://achat.aoneahsan.com/fr/compare/telegram).
 
 ## Avant votre premier message
 
@@ -29,15 +29,15 @@ Votre historique Telegram reste dans Telegram. AChat n'importe pas les discussio
 
 | Fonctionnalité | AChat | Telegram |
 |---|---|---|
-| Inscription sans numéro de téléphone | Oui | Non (<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
-| Chiffrement de bout en bout des chats personnels | Oui | En partie (<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
-| L'historique revient sur un nouvel appareil | En partie | Oui (<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
+| Inscription sans numéro de téléphone | Oui | Non (<a href="https://web.archive.org/web/20261203014243/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
+| Chiffrement de bout en bout des chats personnels | Oui | En partie (<a href="https://web.archive.org/web/20261203014243/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
+| L'historique revient sur un nouvel appareil | En partie | Oui (<a href="https://web.archive.org/web/20261203014243/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
 
 Ce « En partie », c'est le compromis. Un autre appareil associé ou votre clé de récupération ramène votre historique. Sans l'un ni l'autre, l'aide à la récupération peut le restaurer après une attente de sept jours, sauf si vous l'avez désactivée. AChat n'a pas non plus d'appels vocaux ou vidéo.
 
 | Forfait | Prix | Source |
 |---|---|---|
-| Messagerie privée | Gratuit | <a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
-| Premium | Non précisé | <a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Messagerie privée | Gratuit | <a href="https://web.archive.org/web/20261203014243/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Premium | Non précisé | <a href="https://web.archive.org/web/20261201150930/https://telegram.org/faq_premium" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
 Notre côté est sur la [page des tarifs](https://achat.aoneahsan.com/fr/pricing). Le <a href="https://telegram.org" target="_blank" rel="noopener noreferrer nofollow">site de Telegram</a> donne leurs réponses actuelles.

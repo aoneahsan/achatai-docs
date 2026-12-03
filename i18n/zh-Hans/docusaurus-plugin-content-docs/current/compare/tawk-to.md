@@ -1,9 +1,9 @@
 ---
 sidebar_position: 12
 title: 从 tawk.to 搬到 AChat
-description: tawk.to 是带帮助中心和工单的免费客服聊天。AChat 在你的页面上放一个房间，让访客彼此交谈。各自适合什么时候。核对于 2026-11-22。
+description: tawk.to 是带帮助中心和工单的免费客服聊天。AChat 在你的页面上放一个房间，让访客彼此交谈。各自适合什么时候。核对于 2026-12-03。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat 团队
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **tawk.to 是给网站用的免费在线聊天；付费可以去掉它的品牌标识。** 如果你的团队要回答客户，还想同时有帮助中心和工单，tawk.to 能做到，AChat 不能。AChat 的小组件是一个房间。访客在那里彼此交谈，不用等客服团队的人。
 
-最后核对于 2026-11-22。并排对比在 [AChat 与 tawk.to](https://achat.aoneahsan.com/zh-Hans/compare/tawk-to)。
+最后核对于 2026-12-03。并排对比在 [AChat 与 tawk.to](https://achat.aoneahsan.com/zh-Hans/compare/tawk-to)。
 
 ## 是替代，还是第二个小组件？
 

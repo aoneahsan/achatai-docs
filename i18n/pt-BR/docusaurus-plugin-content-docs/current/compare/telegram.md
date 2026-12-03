@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: Do Telegram para o AChat
-description: "Saindo do Telegram para o AChat: vincule todos os aparelhos que você usa antes de precisar, salve a chave de recuperação e refaça os grupos a partir dos contatos. Conferido em 2026-11-22."
+description: "Saindo do Telegram para o AChat: vincule todos os aparelhos que você usa antes de precisar, salve a chave de recuperação e refaça os grupos a partir dos contatos. Conferido em 2026-12-03."
 last_update:
   date: 2026-12-03
   author: Equipe do AChat
@@ -11,7 +11,7 @@ last_update:
 
 **O Telegram é um mensageiro na nuvem: você entra com o número de telefone, e as conversas simplesmente estão lá em todo aparelho.** Criptografia de ponta a ponta só vem nos chats secretos. Se ter tudo em todo lugar importa mais para você do que isso, o Telegram serve. O AChat criptografa de ponta a ponta as conversas pessoais e os grupos privados por padrão e nunca pede número de telefone. O preço é que o seu histórico acompanha os seus aparelhos, não uma nuvem.
 
-Conferido em 2026-11-22. A página lado a lado é [AChat e Telegram](https://achat.aoneahsan.com/pt-BR/compare/telegram).
+Conferido em 2026-12-03. A página lado a lado é [AChat e Telegram](https://achat.aoneahsan.com/pt-BR/compare/telegram).
 
 ## Antes da primeira mensagem
 
@@ -29,15 +29,15 @@ O seu histórico do Telegram fica no Telegram. O AChat não importa conversas de
 
 | Recurso | AChat | Telegram |
 |---|---|---|
-| Cadastro sem número de telefone | Sim | Não (<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
-| Criptografia de ponta a ponta nas conversas pessoais | Sim | Em parte (<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
-| O histórico volta em um dispositivo novo | Em parte | Sim (<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
+| Cadastro sem número de telefone | Sim | Não (<a href="https://web.archive.org/web/20261203014243/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
+| Criptografia de ponta a ponta nas conversas pessoais | Sim | Em parte (<a href="https://web.archive.org/web/20261203014243/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
+| O histórico volta em um dispositivo novo | Em parte | Sim (<a href="https://web.archive.org/web/20261203014243/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
 
 Esse "Em parte" é a troca. Outro aparelho vinculado ou a sua chave de recuperação traz o histórico de volta. Sem nenhum dos dois, a ajuda de recuperação consegue restaurá-lo depois de uma espera de sete dias, a não ser que você a tenha desativado. O AChat também não tem chamadas de voz nem de vídeo.
 
 | Plano | Preço | Fonte |
 |---|---|---|
-| Mensagens privadas | Grátis | <a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Premium | Não informado | <a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Mensagens privadas | Grátis | <a href="https://web.archive.org/web/20261203014243/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Premium | Não informado | <a href="https://web.archive.org/web/20261201150930/https://telegram.org/faq_premium" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
 
 O nosso lado está na [página de preços](https://achat.aoneahsan.com/pt-BR/pricing). O <a href="https://telegram.org" target="_blank" rel="noopener noreferrer nofollow">site do Telegram</a> tem as respostas atuais deles.

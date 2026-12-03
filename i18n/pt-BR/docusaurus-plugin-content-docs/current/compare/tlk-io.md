@@ -1,9 +1,9 @@
 ---
 sidebar_position: 22
 title: Do tlk.io para o AChat
-description: "O tlk.io é uma sala de chat sem cadastro num endereço. As salas do AChat funcionam do mesmo jeito e somam senha, arquivos e um jeito de manter a sala. Conferido em 2026-11-22."
+description: "O tlk.io é uma sala de chat sem cadastro num endereço. As salas do AChat funcionam do mesmo jeito e somam senha, arquivos e um jeito de manter a sala. Conferido em 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipe do AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **O tlk.io é uma sala de chat na web num endereço, sem cadastro, que você pode incorporar no seu site.** Para uma sala descartável, sem nada para ler antes, é difícil de bater. As salas do AChat começam do mesmo jeito e vão além quando você precisa: senha, arquivos ou alguém mantendo a sala.
 
-Última conferência em 2026-11-22. Lado a lado: [AChat e tlk.io](https://achat.aoneahsan.com/pt-BR/compare/tlk-io).
+Última conferência em 2026-12-03. Lado a lado: [AChat e tlk.io](https://achat.aoneahsan.com/pt-BR/compare/tlk-io).
 
 ## O mesmo hábito, uma escolha a mais
 

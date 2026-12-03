@@ -1,9 +1,9 @@
 ---
 sidebar_position: 30
 title: Passer de FilePizza à AChat
-description: "FilePizza envoie un fichier directement d'un navigateur à l'autre tant que les deux sont ouverts. AChat le garde dans un salon pour le moment où l'autre côté se connecte. Vérifié le 2026-11-22."
+description: "FilePizza envoie un fichier directement d'un navigateur à l'autre tant que les deux sont ouverts. AChat le garde dans un salon pour le moment où l'autre côté se connecte. Vérifié le 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Équipe AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **FilePizza fait des transferts de fichiers de pair à pair dans votre navigateur.** Quand vous voulez qu'un fichier aille directement d'un navigateur à l'autre, utilisez-le. AChat sert quand l'autre côté ne sera pas connecté au même moment.
 
-Dernière vérification le 2026-11-22. La comparaison complète : [AChat et FilePizza](https://achat.aoneahsan.com/fr/compare/filepizza).
+Dernière vérification le 2026-12-03. La comparaison complète : [AChat et FilePizza](https://achat.aoneahsan.com/fr/compare/filepizza).
 
 ## Le laisser pour plus tard
 
@@ -25,12 +25,13 @@ Un transfert de navigateur à navigateur exige que les deux bouts soient là en 
 
 ## Ce que disait la page de FilePizza
 
-La page de FilePizza confirme les fichiers, que nous avons notés « en partie » pour texte et fichiers. Elle ne disait pas s'il faut un compte, si l'on peut ajouter un mot de passe ni si l'autre côté peut répondre : ces lignes ont donc été retirées.
+La page de FilePizza confirme les fichiers, que nous avons notés « en partie » pour texte et fichiers. Elle confirme aussi un mot de passe facultatif sur un envoi. Elle ne disait pas s'il faut un compte ni si l'autre côté peut répondre : ces lignes ont donc été retirées.
 
 | Fonctionnalité | AChat | FilePizza |
 |---|---|---|
 | Envoi de texte et de fichiers | Oui | En partie (<a href="https://github.com/kern/filepizza" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
+| Protection par mot de passe | Oui | Oui (<a href="https://github.com/kern/filepizza" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
 
-AChat couvre les trois : pas de compte, un mot de passe facultatif et des réponses. Un salon sans mot de passe peut être lu par quiconque a le lien.
+AChat a les trois : pas de compte, un mot de passe facultatif et des réponses. Un salon sans mot de passe peut être lu par quiconque a le lien.
 
 Nous n'avons pas trouvé de prix à indiquer. Les prix d'AChat sont sur sa [page des tarifs](https://achat.aoneahsan.com/fr/pricing). Pour vérifier FilePizza, ouvrez le <a href="https://file.pizza/" target="_blank" rel="noopener noreferrer nofollow">site de FilePizza</a>.

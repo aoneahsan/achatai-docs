@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: Von Threema zu AChat wechseln
-description: "Threema fragt weder nach Telefonnummer noch nach E-Mail. AChat-Konten melden sich mit Google an, anonyme Räume brauchen aber nichts. Was du mitnimmst und was du behältst. Geprüft am 2026-11-22."
+description: "Threema fragt weder nach Telefonnummer noch nach E-Mail. AChat-Konten melden sich mit Google an, anonyme Räume brauchen aber nichts. Was du mitnimmst und was du behältst. Geprüft am 2026-12-03."
 last_update:
   date: 2026-12-03
   author: AChat-Team
@@ -11,7 +11,7 @@ last_update:
 
 **Threema fragt weder nach Telefonnummer noch nach E-Mail und sichert deine ID und deine Chats getrennt.** Wenn es dir genau darum ging, bei der Anmeldung keine persönlichen Daten preiszugeben, behalte es. Ein AChat-Konto meldet sich mit Google an, ist also nicht so nackt. Was AChat dazugibt, sind Räume, denen jeder per Link beitreten kann, und ein Chat, den du auf eine Website stellen kannst.
 
-Geprüft am 2026-11-22. Den direkten Vergleich gibt es unter [AChat und Threema](https://achat.aoneahsan.com/de/compare/threema).
+Geprüft am 2026-12-03. Den direkten Vergleich gibt es unter [AChat und Threema](https://achat.aoneahsan.com/de/compare/threema).
 
 ## Zwei Wege hinein
 
@@ -31,14 +31,14 @@ Deine Threema-Chats kommen nicht mit. AChat importiert keine Chats aus anderen A
 
 | Funktion | AChat | Threema |
 |---|---|---|
-| Anmeldung ohne Telefonnummer | Ja | Ja (<a href="https://threema.ch/en" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
-| Ende-zu-Ende-Verschlüsselung in persönlichen Chats | Ja | Auf den geprüften Seiten nicht angegeben |
-| Verlauf kommt auf neuem Gerät zurück | Teilweise | Teilweise (<a href="https://threema.ch/en/faq" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
+| Anmeldung ohne Telefonnummer | Ja | Ja (<a href="https://web.archive.org/web/20261202202543/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
+| Ende-zu-Ende-Verschlüsselung in persönlichen Chats | Ja | Ja (<a href="https://web.archive.org/web/20261202202543/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
+| Verlauf kommt auf neuem Gerät zurück | Teilweise | Teilweise (<a href="https://web.archive.org/web/20261125193852/https://threema.com/en/faq/features" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
 
 Ohne verknüpftes Gerät oder Wiederherstellungsschlüssel kann nur die Wiederherstellungshilfe den AChat-Verlauf wiederherstellen, nach sieben Tagen Wartezeit, außer du hast sie ausgeschaltet. Sprach- und Videoanrufe gibt es in AChat nicht.
 
 | Tarif | Preis | Quelle |
 |---|---|---|
-| Threema Private | Nicht angegeben | <a href="https://threema.ch/en" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Threema Private | 6,00 einmalig, in CHF, EUR oder USD; je nach App-Store und Land unterschiedlich | <a href="https://web.archive.org/web/20261126142340/https://threema.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
 
 Die Preise von AChat stehen auf der [Preisseite](https://achat.aoneahsan.com/de/pricing). Für die von Threema geh auf die <a href="https://threema.ch/en" target="_blank" rel="noopener noreferrer nofollow">Website von Threema</a>.

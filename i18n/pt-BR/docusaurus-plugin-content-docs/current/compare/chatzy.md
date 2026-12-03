@@ -1,9 +1,9 @@
 ---
 sidebar_position: 23
 title: Do Chatzy para o AChat
-description: "O Chatzy oferece salas privadas para convidados, com controles de entrada próprios. As salas do AChat somam arquivos e uma senha que criptografa as mensagens. Conferido em 2026-11-22."
+description: "O Chatzy oferece salas privadas para convidados, com controles de entrada próprios. As salas do AChat somam arquivos e uma senha que criptografa as mensagens. Conferido em 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipe do AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **O Chatzy oferece salas de chat privadas e grátis para as pessoas que você convida, sem cadastro.** Se você depende dos controles próprios dele para decidir quem entra, continue usando. A resposta do AChat para "quem entra" é uma senha, e essa senha também criptografa as mensagens da sala. As salas do AChat aceitam arquivos também.
 
-Conferido em 2026-11-22. Comparado em [AChat e Chatzy](https://achat.aoneahsan.com/pt-BR/compare/chatzy).
+Conferido em 2026-12-03. Comparado em [AChat e Chatzy](https://achat.aoneahsan.com/pt-BR/compare/chatzy).
 
 ## Recriando uma sala privada
 

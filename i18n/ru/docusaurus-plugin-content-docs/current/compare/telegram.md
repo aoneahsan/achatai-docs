@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: Переход из Telegram в AChat
-description: "Из Telegram в AChat: привяжите все свои устройства заранее, сохраните ключ восстановления и пересоберите группы из контактов. Проверено 2026-11-22."
+description: "Из Telegram в AChat: привяжите все свои устройства заранее, сохраните ключ восстановления и пересоберите группы из контактов. Проверено 2026-12-03."
 last_update:
   date: 2026-12-03
   author: Команда AChat
@@ -11,7 +11,7 @@ last_update:
 
 **Telegram — облачный мессенджер: вы входите по номеру телефона, и чаты просто есть на каждом устройстве.** Сквозное шифрование есть только в секретных чатах. Если вам важнее, чтобы всё было везде, Telegram подходит лучше. AChat по умолчанию шифрует личные чаты и закрытые группы сквозным шифрованием и никогда не просит номер телефона. Цена в том, что история следует за вашими устройствами, а не за облаком.
 
-Проверено 2026-11-22. Сравнение рядом — на странице [AChat и Telegram](https://achat.aoneahsan.com/ru/compare/telegram).
+Проверено 2026-12-03. Сравнение рядом — на странице [AChat и Telegram](https://achat.aoneahsan.com/ru/compare/telegram).
 
 ## До первого сообщения
 
@@ -29,15 +29,15 @@ last_update:
 
 | Возможность | AChat | Telegram |
 |---|---|---|
-| Регистрация без номера телефона | Да | Нет (<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">их страница</a>) |
-| Сквозное шифрование личных чатов | Да | Частично (<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">их страница</a>) |
-| История возвращается на новом устройстве | Частично | Да (<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">их страница</a>) |
+| Регистрация без номера телефона | Да | Нет (<a href="https://web.archive.org/web/20261203014243/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">их страница</a>) |
+| Сквозное шифрование личных чатов | Да | Частично (<a href="https://web.archive.org/web/20261203014243/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">их страница</a>) |
+| История возвращается на новом устройстве | Частично | Да (<a href="https://web.archive.org/web/20261203014243/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">их страница</a>) |
 
 Это «Частично» — и есть компромисс. Другое привязанное устройство или ключ восстановления возвращают историю. Без них её может восстановить помощь с восстановлением после семи дней ожидания, если вы её не выключили. Ещё в AChat нет голосовых и видеозвонков.
 
 | Тариф | Цена | Источник |
 |---|---|---|
-| Личные сообщения | Бесплатно | <a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Premium | Не указано | <a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Личные сообщения | Бесплатно | <a href="https://web.archive.org/web/20261203014243/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Premium | Не указано | <a href="https://web.archive.org/web/20261201150930/https://telegram.org/faq_premium" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
 
 Наши цены — на [странице цен](https://achat.aoneahsan.com/ru/pricing). Актуальные ответы — на <a href="https://telegram.org" target="_blank" rel="noopener noreferrer nofollow">сайте Telegram</a>.

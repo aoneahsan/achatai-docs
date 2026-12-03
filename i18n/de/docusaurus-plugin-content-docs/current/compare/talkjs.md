@@ -1,9 +1,9 @@
 ---
 sidebar_position: 19
 title: Von TalkJS zu AChat wechseln
-description: "TalkJS ist eine fertige Chat-Oberfläche, gebunden an deine eigenen Nutzerkonten, kostenlos im Entwicklungsmodus. AChat geht im kostenlosen Tarif live, für Besucher ohne Konto. Geprüft am 2026-11-22."
+description: "TalkJS ist eine fertige Chat-Oberfläche, gebunden an deine eigenen Nutzerkonten, kostenlos im Entwicklungsmodus. AChat geht im kostenlosen Tarif live, für Besucher ohne Konto. Geprüft am 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **TalkJS ist eine fertige Chat-Oberfläche zum Einbauen in dein Produkt, kostenlos im Entwicklungsmodus.** Gehört der Chat in dein eigenes Produkt und hängt an deinen eigenen Nutzerkonten, passt TalkJS besser. AChat geht im kostenlosen Tarif live, und die Besucher, die es nutzen, brauchen überhaupt kein Konto.
 
-Geprüft am 2026-11-22. Die Vergleichsseite ist [AChat und TalkJS](https://achat.aoneahsan.com/de/compare/talkjs).
+Geprüft am 2026-12-03. Die Vergleichsseite ist [AChat und TalkJS](https://achat.aoneahsan.com/de/compare/talkjs).
 
 ## Vom Entwicklungsmodus zum Live-Raum
 
@@ -29,7 +29,7 @@ TalkJS ist kostenlos, solange du im Entwicklungsmodus baust. War dein Prototyp e
 |---|---|---|
 | Kostenloser Tarif ohne Enddatum | Ja | Teilweise (<a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
 | Fertiger Chat zum Einfügen in eine Seite | Ja | Ja (<a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
-| Auf eigenen Servern betreiben | Nein | Auf den geprüften Seiten nicht angegeben |
+| Auf eigenen Servern betreiben | Nein | Teilweise (<a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
 
 Das Widget von AChat zeigt einen anonymen Raum oder einen offenen Community-Kanal. Es ist kein Entwickler-SDK, und ohne Passwort kann jeder auf der Seite den Raum lesen.
 

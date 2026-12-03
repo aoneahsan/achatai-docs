@@ -1,9 +1,9 @@
 ---
 sidebar_position: 19
 title: 从 TalkJS 搬到 AChat
-description: TalkJS 是与你自己的用户账号绑定的现成聊天界面，开发模式下免费。AChat 用免费套餐上线，面向无需账号的访客。核对于 2026-11-22。
+description: TalkJS 是与你自己的用户账号绑定的现成聊天界面，开发模式下免费。AChat 用免费套餐上线，面向无需账号的访客。核对于 2026-12-03。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat 团队
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **TalkJS 是可以加到你产品里的现成聊天界面，在开发模式下免费使用。** 当聊天属于你自己的产品内部、并与你自己的用户账号绑定时，TalkJS 更贴合。AChat 用免费套餐就能上线，使用它的访客根本不需要账号。
 
-核对于 2026-11-22。对比页面是 [AChat 与 TalkJS](https://achat.aoneahsan.com/zh-Hans/compare/talkjs)。
+核对于 2026-12-03。对比页面是 [AChat 与 TalkJS](https://achat.aoneahsan.com/zh-Hans/compare/talkjs)。
 
 ## 从开发模式到上线的房间
 
@@ -29,7 +29,7 @@ last_update:
 |---|---|---|
 | 没有截止日期的免费套餐 | 是 | 部分（<a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
 | 可直接加到页面的现成聊天 | 是 | 是（<a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
-| 可在自己的服务器上运行 | 否 | 我们查看的页面上没有说明 |
+| 可在自己的服务器上运行 | 否 | 部分（<a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
 
 AChat 小组件显示一个匿名房间或开放的社区频道。它不是开发者 SDK，除非设了密码，页面上的任何人都能读这个房间。
 

@@ -3,7 +3,7 @@ sidebar_position: 1
 title: ほかのアプリから AChat へ
 description: 30 のメッセンジャー、チャットウィジェット、共有ツールから AChat へ移るためのステップごとのガイド。どれも確認した日付つきです。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat チーム
 ---
 

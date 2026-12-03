@@ -3,7 +3,7 @@ sidebar_position: 1
 title: 从其他应用搬到 AChat
 description: 从 30 款消息应用、聊天插件和分享工具搬到 AChat 的分步指南，每篇都写明了核对日期。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat 团队
 ---
 

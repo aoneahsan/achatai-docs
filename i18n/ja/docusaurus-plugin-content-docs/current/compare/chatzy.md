@@ -1,9 +1,9 @@
 ---
 sidebar_position: 23
 title: Chatzy から AChat へ
-description: Chatzy は招待した人向けの非公開ルームを独自の入室管理付きで提供します。AChat のルームはファイルと、メッセージを暗号化するパスワードを加えます。2026-11-22 確認。
+description: Chatzy は招待した人向けの非公開ルームを独自の入室管理付きで提供します。AChat のルームはファイルと、メッセージを暗号化するパスワードを加えます。2026-12-03 確認。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat チーム
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Chatzy は、招待した人のための無料の非公開チャットルームを、登録なしで提供しています。** 誰が入れるかを Chatzy 独自の管理に頼っているなら、そのまま使ってください。「誰が入れるか」に対する AChat の答えはパスワードで、そのパスワードはルームのメッセージの暗号化にも使われます。AChat のルームにはファイルも置けます。
 
-2026-11-22 確認。比較は [AChat と Chatzy](https://achat.aoneahsan.com/ja/compare/chatzy) にあります。
+2026-12-03 確認。比較は [AChat と Chatzy](https://achat.aoneahsan.com/ja/compare/chatzy) にあります。
 
 ## 非公開ルームを作り直す
 

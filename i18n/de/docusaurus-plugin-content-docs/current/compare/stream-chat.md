@@ -1,9 +1,9 @@
 ---
 sidebar_position: 17
 title: Von Stream Chat zu AChat wechseln
-description: "Stream Chat ist für Entwickler, die Chat in ihre eigene App einbauen, kostenlos bis 1.000 monatlich aktive Nutzer. AChat ist ein Snippet zum Einfügen, ohne Entwickler. Geprüft am 2026-11-22."
+description: "Stream Chat ist für Entwickler, die Chat in ihre eigene App einbauen, kostenlos bis 1.000 monatlich aktive Nutzer. AChat ist ein Snippet zum Einfügen, ohne Entwickler. Geprüft am 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Stream Chat ist Chat für Entwickler zum Einbauen in ihre Apps, kostenlos bis 1.000 monatlich aktive Nutzer.** Bauen deine Entwickler Chat in dein eigenes Produkt ein und wollen jeden Teil kontrollieren, ist Stream die richtige Art Werkzeug. AChat ist der umgekehrte Tausch: Du fügst ein Snippet ein und hast einen funktionierenden Chat, ohne Entwickler.
 
-Geprüft am 2026-11-22. Der direkte Vergleich steht unter [AChat und Stream Chat](https://achat.aoneahsan.com/de/compare/stream-chat).
+Geprüft am 2026-12-03. Der direkte Vergleich steht unter [AChat und Stream Chat](https://achat.aoneahsan.com/de/compare/stream-chat).
 
 ## Wenn das SDK größer war als die Aufgabe
 

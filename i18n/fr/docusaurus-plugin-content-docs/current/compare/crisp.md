@@ -1,9 +1,9 @@
 ---
 sidebar_position: 13
 title: Passer de Crisp à AChat
-description: "Crisp est une boîte de réception partagée pour les messages clients, facturée par espace de travail. AChat est un salon ouvert sur votre page, sans postes à compter. Vérifié le 2026-11-22."
+description: "Crisp est une boîte de réception partagée pour les messages clients, facturée par espace de travail. AChat est un salon ouvert sur votre page, sans postes à compter. Vérifié le 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Équipe AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Crisp est une boîte de réception partagée pour les messages clients, facturée par espace de travail.** Si une équipe répond aux clients depuis une seule boîte, c'est le travail de Crisp, et AChat ne le fait pas. AChat vous donne un salon ouvert sur votre page, sans postes à compter.
 
-Vérifié le 2026-11-22. La comparaison côte à côte est sur [AChat et Crisp](https://achat.aoneahsan.com/fr/compare/crisp).
+Vérifié le 2026-12-03. La comparaison côte à côte est sur [AChat et Crisp](https://achat.aoneahsan.com/fr/compare/crisp).
 
 ## Quand la boîte de réception était trop pour vous
 

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 28
 title: PairDrop から AChat へ
-description: PairDrop は両方のマシンが動いているあいだにピアツーピアでファイルを送ります。AChat は、相手のマシンがオンラインになるまでメッセージを預かります。2026-11-22 確認。
+description: PairDrop は両方のマシンが動いているあいだにピアツーピアでファイルを送ります。AChat は、相手のマシンがオンラインになるまでメッセージを預かります。2026-12-03 確認。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat チーム
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **PairDrop は、ローカルネットワーク内でピアツーピアにファイルとテキストを送ります。ペアリングした端末や一時的な公開ルームを通じて、インターネット越しにも送れます。** 両方のマシンが同時に動いているなら、それがいちばん直接的な道です。相手のマシンが後からオンラインになり、そのときまでメッセージが残っていてほしい場合に AChat が役立ちます。
 
-最終確認 2026-11-22。並べた比較：[AChat と PairDrop](https://achat.aoneahsan.com/ja/compare/pairdrop)。
+最終確認 2026-12-03。並べた比較：[AChat と PairDrop](https://achat.aoneahsan.com/ja/compare/pairdrop)。
 
 ## 相手のマシンがまだ動いていないとき
 

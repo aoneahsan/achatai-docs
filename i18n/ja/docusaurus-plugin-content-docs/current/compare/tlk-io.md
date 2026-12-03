@@ -1,9 +1,9 @@
 ---
 sidebar_position: 22
 title: tlk.io から AChat へ
-description: tlk.io は URL ひとつの登録不要チャットルーム。AChat のルームも同じように使えて、パスワード、ファイル、ルームを保持する方法が加わります。2026-11-22 確認。
+description: tlk.io は URL ひとつの登録不要チャットルーム。AChat のルームも同じように使えて、パスワード、ファイル、ルームを保持する方法が加わります。2026-12-03 確認。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat チーム
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **tlk.io は URL ひとつのウェブチャットルームで、登録不要、自分のサイトに埋め込めます。** 先に何も読まずに使い捨てのルームを 1 つ、という用途ならなかなか勝てません。AChat のルームも同じように始まり、必要なときにはもっと先へ進めます。パスワード、ファイル、誰かがルームを保持することです。
 
-最終確認 2026-11-22。並べた比較：[AChat と tlk.io](https://achat.aoneahsan.com/ja/compare/tlk-io)。
+最終確認 2026-12-03。並べた比較：[AChat と tlk.io](https://achat.aoneahsan.com/ja/compare/tlk-io)。
 
 ## 同じ習慣に、選択肢がひとつ増える
 

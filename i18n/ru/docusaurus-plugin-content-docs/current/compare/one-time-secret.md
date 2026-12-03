@@ -1,9 +1,9 @@
 ---
 sidebar_position: 24
 title: Переход из One-Time Secret в AChat
-description: "One-Time Secret — ссылка, которая исчезает после одного прочтения. AChat — для случаев, когда нужно отправить больше одного или собеседнику нужно ответить. Проверено 2026-11-22."
+description: "One-Time Secret — ссылка, которая исчезает после одного прочтения. AChat — для случаев, когда нужно отправить больше одного или собеседнику нужно ответить. Проверено 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Команда AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **One-Time Secret даёт одноразовую ссылку на секрет, со сроком действия и необязательной парольной фразой.** Паролю, который должен исчезнуть после одного прочтения, место там. Берите AChat, когда нужно отправить больше одного или собеседнику нужно ответить.
 
-Последняя проверка 2026-11-22. Полное сравнение: [AChat и One-Time Secret](https://achat.aoneahsan.com/ru/compare/one-time-secret).
+Последняя проверка 2026-12-03. Полное сравнение: [AChat и One-Time Secret](https://achat.aoneahsan.com/ru/compare/one-time-secret).
 
 ## Когда одного прочтения мало
 
@@ -34,6 +34,8 @@ last_update:
 
 | Тариф | Цена | Источник |
 |---|---|---|
-| Для людей и команд | Бесплатно | <a href="https://onetimesecret.com/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Basic | Бесплатно | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Identity Plus | 35 € в месяц при помесячной оплате | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Team Plus | 125 € в месяц при помесячной оплате | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
 
 Сколько стоит AChat — на [странице цен](https://achat.aoneahsan.com/ru/pricing). Чтобы проверить их цены, откройте <a href="https://onetimesecret.com/" target="_blank" rel="noopener noreferrer nofollow">сайт One-Time Secret</a>.

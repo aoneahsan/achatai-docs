@@ -1,7 +1,7 @@
 ---
 sidebar_position: 9
 title: Von Viber zu AChat wechseln
-description: "Viber steht für kostenlose Anrufe und Nachrichten. Behalte es für Anrufe; zieh deine Nachrichten ohne Telefonnummer zu AChat um, oder probier erst einen Raum per Link. Geprüft am 2026-11-22."
+description: "Viber steht für kostenlose Anrufe und Nachrichten. Behalte es für Anrufe; zieh deine Nachrichten ohne Telefonnummer zu AChat um, oder probier erst einen Raum per Link. Geprüft am 2026-12-03."
 last_update:
   date: 2026-12-03
   author: AChat-Team
@@ -11,7 +11,7 @@ last_update:
 
 **Viber gibt dir kostenlose Anrufe und Nachrichten, mit Chats, die zwischen deinen Geräten synchron bleiben.** Sind Anrufe genauso wichtig wie Schreiben, behalte Viber; AChat telefoniert überhaupt nicht. Leute ziehen ihre Nachrichten um, wenn sie die Telefonnummer lieber heraushalten oder einen Raum wollen, dem jeder per Link beitreten kann.
 
-Zuletzt geprüft am 2026-11-22. Den Vergleich gibt es unter [AChat und Viber](https://achat.aoneahsan.com/de/compare/viber).
+Zuletzt geprüft am 2026-12-03. Den Vergleich gibt es unter [AChat und Viber](https://achat.aoneahsan.com/de/compare/viber).
 
 ## Beides nutzen
 
@@ -26,16 +26,16 @@ Der Verlauf von Viber kommt nicht mit. AChat importiert keine Chats aus anderen 
 
 ## Fakten von den Seiten von Viber
 
-So wie wir sie gelesen haben, sagten die Seiten von Viber weder, ob man sich ohne Telefonnummer anmelden kann, noch, ob persönliche Chats Ende-zu-Ende-verschlüsselt sind. Diese Zeilen fehlen deshalb.
-
 | Funktion | AChat | Viber |
 |---|---|---|
-| Verlauf kommt auf neuem Gerät zurück | Teilweise | Teilweise (<a href="https://www.viber.com/en/faq/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
+| Anmeldung ohne Telefonnummer | Ja | Nein (<a href="https://help.viber.com/hc/en-us/articles/8843920458653-Solve-activation-and-registration-issues" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
+| Ende-zu-Ende-Verschlüsselung in persönlichen Chats | Ja | Ja (<a href="https://help.viber.com/hc/en-us/articles/9046626798237-Protecting-your-privacy-on-Viber" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
+| Verlauf kommt auf neuem Gerät zurück | Teilweise | Teilweise (<a href="https://help.viber.com/hc/en-us/articles/9173576528413-Back-up-and-restore-your-chat-history" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
 
 Bei AChat heißt „teilweise“: ein verknüpftes Gerät oder der Wiederherstellungsschlüssel. Verlierst du beides, kann die Wiederherstellungshilfe deinen Verlauf nach sieben Tagen Wartezeit wiederherstellen, außer du hast sie ausgeschaltet.
 
 | Tarif | Preis | Quelle |
 |---|---|---|
-| Anrufe und Nachrichten | Kostenlos | <a href="https://www.viber.com/en/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Anrufe und Nachrichten | Kostenlos | <a href="https://help.viber.com/hc/en-us/articles/8805819863837-Is-Rakuten-Viber-free" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
 
 Die Preise von AChat stehen auf der [Preisseite](https://achat.aoneahsan.com/de/pricing). Um Viber zu prüfen, sieh auf der <a href="https://www.viber.com" target="_blank" rel="noopener noreferrer nofollow">Website von Viber</a> nach.

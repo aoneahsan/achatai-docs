@@ -1,9 +1,9 @@
 ---
 sidebar_position: 19
 title: Do TalkJS para o AChat
-description: "O TalkJS é uma interface de chat pronta, ligada às suas próprias contas de usuário, grátis em modo de desenvolvimento. O AChat entra no ar no plano grátis para visitantes sem conta. Conferido em 2026-11-22."
+description: "O TalkJS é uma interface de chat pronta, ligada às suas próprias contas de usuário, grátis em modo de desenvolvimento. O AChat entra no ar no plano grátis para visitantes sem conta. Conferido em 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipe do AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **O TalkJS é uma interface de chat pronta para adicionar ao seu produto, grátis em modo de desenvolvimento.** Quando o chat pertence ao seu próprio produto e está ligado às suas próprias contas de usuário, o TalkJS encaixa melhor. O AChat entra no ar no plano grátis, e os visitantes que o usam não precisam de conta nenhuma.
 
-Conferido em 2026-11-22. A página de comparação é [AChat e TalkJS](https://achat.aoneahsan.com/pt-BR/compare/talkjs).
+Conferido em 2026-12-03. A página de comparação é [AChat e TalkJS](https://achat.aoneahsan.com/pt-BR/compare/talkjs).
 
 ## Do modo de desenvolvimento a uma sala no ar
 
@@ -29,7 +29,7 @@ O TalkJS é grátis enquanto você constrói em modo de desenvolvimento. Se o qu
 |---|---|---|
 | Plano grátis sem data para acabar | Sim | Em parte (<a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
 | Chat pronto para colocar em uma página | Sim | Sim (<a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
-| Rodar nos seus próprios servidores | Não | Não informado nas páginas que conferimos |
+| Rodar nos seus próprios servidores | Não | Em parte (<a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
 
 O widget do AChat mostra uma sala anônima ou um canal aberto de comunidade. Não é um SDK para desenvolvedores, e qualquer pessoa na página pode ler a sala, a menos que ela tenha senha.
 

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 27
 title: Von Wormhole zu AChat wechseln
-description: "Wormhole schickt große Dateien bis 10 GB Ende-zu-Ende-verschlüsselt über einen ablaufenden Link. AChat ist für ein Passwort und eine kleine Datei mit einem Gespräch drumherum. Geprüft am 2026-11-22."
+description: "Wormhole schickt große Dateien bis 10 GB Ende-zu-Ende-verschlüsselt über einen ablaufenden Link. AChat ist für ein Passwort und eine kleine Datei mit einem Gespräch drumherum. Geprüft am 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Wormhole teilt Dateien Ende-zu-Ende-verschlüsselt, bis 10 GB, über einen Link, der abläuft.** Große Dateien gehören zu Wormhole. AChat ist für den Fall, dass du am selben Ort auch reden willst oder ein Passwort und eine kleine Datei zusammen schicken musst.
 
-Geprüft am 2026-11-22. Der Vergleich steht unter [AChat und Wormhole](https://achat.aoneahsan.com/de/compare/wormhole).
+Geprüft am 2026-12-03. Der Vergleich steht unter [AChat und Wormhole](https://achat.aoneahsan.com/de/compare/wormhole).
 
 ## Große Dateien dort, kleine hier
 

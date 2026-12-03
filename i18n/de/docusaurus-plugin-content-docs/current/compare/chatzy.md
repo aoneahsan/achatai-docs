@@ -1,9 +1,9 @@
 ---
 sidebar_position: 23
 title: Von Chatzy zu AChat wechseln
-description: "Chatzy bietet private Räume für Eingeladene mit eigenen Zugangskontrollen. AChat-Räume bringen Dateien und ein Passwort, das die Nachrichten verschlüsselt. Geprüft am 2026-11-22."
+description: "Chatzy bietet private Räume für Eingeladene mit eigenen Zugangskontrollen. AChat-Räume bringen Dateien und ein Passwort, das die Nachrichten verschlüsselt. Geprüft am 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Chatzy bietet kostenlose private Chaträume für Leute, die du einlädst, ohne Registrierung.** Verlässt du dich auf seine eigenen Kontrollen, wer hereinkommt, nutz sie weiter. Die Antwort von AChat auf „Wer kommt herein?“ ist ein Passwort, und dieses Passwort verschlüsselt auch die Nachrichten des Raums. AChat-Räume nehmen auch Dateien.
 
-Geprüft am 2026-11-22. Verglichen unter [AChat und Chatzy](https://achat.aoneahsan.com/de/compare/chatzy).
+Geprüft am 2026-12-03. Verglichen unter [AChat und Chatzy](https://achat.aoneahsan.com/de/compare/chatzy).
 
 ## Einen privaten Raum neu anlegen
 

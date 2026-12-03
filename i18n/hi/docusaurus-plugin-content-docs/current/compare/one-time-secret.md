@@ -1,9 +1,9 @@
 ---
 sidebar_position: 24
 title: One-Time Secret से AChat पर आना
-description: One-Time Secret एक बार पढ़े जाने पर गायब होने वाला लिंक है। AChat तब के लिए है जब आप एक से ज़्यादा चीज़ भेजें, या दूसरी तरफ़ को जवाब देना हो। 2026-11-22 को जाँचा गया।
+description: One-Time Secret एक बार पढ़े जाने पर गायब होने वाला लिंक है। AChat तब के लिए है जब आप एक से ज़्यादा चीज़ भेजें, या दूसरी तरफ़ को जवाब देना हो। 2026-12-03 को जाँचा गया।
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat टीम
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **One-Time Secret किसी राज़ के लिए एक बार का लिंक देता है, समय-सीमा और वैकल्पिक पासफ़्रेज़ के साथ।** जो पासवर्ड एक बार पढ़ने के बाद गायब हो जाना चाहिए, वह वहीं ठीक है। जब भेजने को एक से ज़्यादा चीज़ हो, या दूसरी तरफ़ को जवाब देना हो, तब AChat लें।
 
-आख़िरी बार 2026-11-22 को जाँचा गया। पूरी तुलना: [AChat और One-Time Secret](https://achat.aoneahsan.com/hi/compare/one-time-secret)।
+आख़िरी बार 2026-12-03 को जाँचा गया। पूरी तुलना: [AChat और One-Time Secret](https://achat.aoneahsan.com/hi/compare/one-time-secret)।
 
 ## जब एक बार पढ़ना काफ़ी न हो
 
@@ -34,6 +34,8 @@ AChat पर इनमें से किसी के लिए अकाउ�
 
 | प्लान | कीमत | स्रोत |
 |---|---|---|
-| व्यक्ति और टीमें | मुफ़्त | <a href="https://onetimesecret.com/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
+| Basic | मुफ़्त | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
+| Identity Plus | €35 प्रति माह, मासिक बिलिंग | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
+| Team Plus | €125 प्रति माह, मासिक बिलिंग | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
 
 AChat की कीमत [कीमतों के पेज](https://achat.aoneahsan.com/hi/pricing) पर है। उनकी जाँचने के लिए <a href="https://onetimesecret.com/" target="_blank" rel="noopener noreferrer nofollow">One-Time Secret की वेबसाइट</a> खोलें।

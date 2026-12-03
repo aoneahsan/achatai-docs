@@ -1,9 +1,9 @@
 ---
 sidebar_position: 28
 title: Pasarte de PairDrop a AChat
-description: "PairDrop envía archivos de igual a igual mientras ambos equipos están encendidos. AChat guarda el mensaje hasta que el otro equipo se conecta. Comprobado el 2026-11-22."
+description: "PairDrop envía archivos de igual a igual mientras ambos equipos están encendidos. AChat guarda el mensaje hasta que el otro equipo se conecta. Comprobado el 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipo de AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **PairDrop envía archivos y texto de igual a igual en tu red local, o por internet mediante dispositivos emparejados y salas públicas temporales.** Cuando los dos equipos están encendidos a la vez, es el camino directo. AChat ayuda cuando el otro equipo se conecta más tarde y el mensaje tiene que seguir ahí.
 
-Última comprobación el 2026-11-22. Lado a lado: [AChat y PairDrop](https://achat.aoneahsan.com/es/compare/pairdrop).
+Última comprobación el 2026-12-03. Lado a lado: [AChat y PairDrop](https://achat.aoneahsan.com/es/compare/pairdrop).
 
 ## Cuando el otro equipo aún no está encendido
 

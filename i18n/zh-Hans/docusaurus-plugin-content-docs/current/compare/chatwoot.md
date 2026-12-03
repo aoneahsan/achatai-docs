@@ -1,9 +1,9 @@
 ---
 sidebar_position: 21
 title: 从 Chatwoot 搬到 AChat
-description: Chatwoot 是开源客服平台，可以自行托管，也可以按客服人数付费。AChat 不需要你那边运行任何东西，让访客彼此交谈。核对于 2026-11-22。
+description: Chatwoot 是开源客服平台，可以自行托管，也可以按客服人数付费。AChat 不需要你那边运行任何东西，让访客彼此交谈。核对于 2026-12-03。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat 团队
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Chatwoot 是开源客服平台，可以自行托管，也可以按客服人数付费。** 在自己的服务器上运行客服是留下的好理由；AChat 不能自行托管。它适合你不想运行任何东西、而且访客是在彼此交谈而不是找客服的时候。
 
-核对于 2026-11-22。对比见 [AChat 与 Chatwoot](https://achat.aoneahsan.com/zh-Hans/compare/chatwoot)。
+核对于 2026-12-03。对比见 [AChat 与 Chatwoot](https://achat.aoneahsan.com/zh-Hans/compare/chatwoot)。
 
 ## 停用一个自行托管的实例
 

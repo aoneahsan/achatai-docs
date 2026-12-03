@@ -1,9 +1,9 @@
 ---
 sidebar_position: 30
 title: الانتقال من FilePizza إلى AChat
-description: "يرسل FilePizza ملفًا مباشرة من متصفح إلى آخر ما دام الاثنان مفتوحين. أما AChat فيحفظه في غرفة إلى أن يتصل الطرف الآخر. تم التحقق في 2026-11-22."
+description: "يرسل FilePizza ملفًا مباشرة من متصفح إلى آخر ما دام الاثنان مفتوحين. أما AChat فيحفظه في غرفة إلى أن يتصل الطرف الآخر. تم التحقق في 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: فريق AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **ينقل FilePizza الملفات مباشرة بين المتصفحات.** وهو الخيار حين يجب أن ينتقل ملف مباشرة من متصفح إلى آخر. أما AChat فحين لا يكون الطرف الآخر متصلًا في اللحظة نفسها.
 
-آخر تحقق في 2026-11-22. المقارنة الكاملة: [AChat وFilePizza](https://achat.aoneahsan.com/ar/compare/filepizza).
+آخر تحقق في 2026-12-03. المقارنة الكاملة: [AChat وFilePizza](https://achat.aoneahsan.com/ar/compare/filepizza).
 
 ## تركه لوقت لاحق
 
@@ -25,12 +25,13 @@ last_update:
 
 ## ما قالته صفحة FilePizza
 
-تؤكد صفحة FilePizza الملفات، فوضعنا للنصوص والملفات «جزئيًا». ولم تذكر إن كان يحتاج إلى حساب، أو يمكن إضافة كلمة مرور، أو يستطيع الطرف الآخر الرد، لذا حُذفت تلك الأسطر.
+تؤكد صفحة FilePizza الملفات، فوضعنا للنصوص والملفات «جزئيًا». وتؤكد أيضًا كلمة مرور اختيارية عند الرفع. ولم تذكر إن كان يحتاج إلى حساب، أو يستطيع الطرف الآخر الرد، لذا حُذف هذان السطران.
 
 | الميزة | AChat | FilePizza |
 |---|---|---|
 | إرسال نصوص وملفات | نعم | جزئيًا (<a href="https://github.com/kern/filepizza" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| الحماية بكلمة مرور | نعم | نعم (<a href="https://github.com/kern/filepizza" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 
-يغطي AChat الثلاثة: دون حساب، وكلمة مرور اختيارية، وردود. وفي الغرفة التي بلا كلمة مرور، يستطيع أي شخص لديه الرابط قراءتها.
+لدى AChat الثلاثة: دون حساب، وكلمة مرور اختيارية، وردود. وفي الغرفة التي بلا كلمة مرور، يستطيع أي شخص لديه الرابط قراءتها.
 
 لم نجد سعرًا ندرجه. أسعار AChat في [صفحة الأسعار](https://achat.aoneahsan.com/ar/pricing). والتحقق من FilePizza في <a href="https://file.pizza/" target="_blank" rel="noopener noreferrer nofollow">موقع FilePizza</a>.

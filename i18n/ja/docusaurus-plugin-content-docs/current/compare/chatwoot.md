@@ -1,9 +1,9 @@
 ---
 sidebar_position: 21
 title: Chatwoot から AChat へ
-description: Chatwoot はセルフホストするか担当者単位で払うオープンソースのサポート。AChat はあなたの側で何も動かさず、訪問者どうしが話せるようにします。2026-11-22 確認。
+description: Chatwoot はセルフホストするか担当者単位で払うオープンソースのサポート。AChat はあなたの側で何も動かさず、訪問者どうしが話せるようにします。2026-12-03 確認。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat チーム
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Chatwoot はオープンソースのカスタマーサポート基盤で、セルフホストするか、担当者単位で料金を払います。** 自分のサーバーでサポートを運用することは、残る十分な理由です。AChat はセルフホストできません。AChat は、何も運用したくなく、訪問者が担当者ではなく互いに話しているときのためのものです。
 
-2026-11-22 確認。比較は [AChat と Chatwoot](https://achat.aoneahsan.com/ja/compare/chatwoot) をご覧ください。
+2026-12-03 確認。比較は [AChat と Chatwoot](https://achat.aoneahsan.com/ja/compare/chatwoot) をご覧ください。
 
 ## セルフホストのインスタンスを畳む
 

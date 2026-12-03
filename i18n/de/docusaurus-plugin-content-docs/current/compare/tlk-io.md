@@ -1,9 +1,9 @@
 ---
 sidebar_position: 22
 title: Von tlk.io zu AChat wechseln
-description: "tlk.io ist ein Chatraum ohne Anmeldung unter einer Adresse. AChat-Räume funktionieren genauso und bringen ein Passwort, Dateien und eine Möglichkeit, den Raum zu behalten. Geprüft am 2026-11-22."
+description: "tlk.io ist ein Chatraum ohne Anmeldung unter einer Adresse. AChat-Räume funktionieren genauso und bringen ein Passwort, Dateien und eine Möglichkeit, den Raum zu behalten. Geprüft am 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **tlk.io ist ein Web-Chatraum unter einer Adresse, ohne Anmeldung, den du auf deiner eigenen Website einbetten kannst.** Für einen Wegwerf-Raum, bei dem man vorher nichts lesen muss, ist er schwer zu schlagen. AChat-Räume fangen genauso an und gehen weiter, wenn du es brauchst: ein Passwort, Dateien oder jemand, der den Raum behält.
 
-Zuletzt geprüft am 2026-11-22. Nebeneinander: [AChat und tlk.io](https://achat.aoneahsan.com/de/compare/tlk-io).
+Zuletzt geprüft am 2026-12-03. Nebeneinander: [AChat und tlk.io](https://achat.aoneahsan.com/de/compare/tlk-io).
 
 ## Dieselbe Gewohnheit, eine Wahl mehr
 

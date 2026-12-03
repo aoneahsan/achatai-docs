@@ -1,9 +1,9 @@
 ---
 sidebar_position: 11
 title: Do Discord para o AChat
-description: "Levando um servidor do Discord para uma comunidade do AChat: canais, conversas paralelas, visitantes sem conta e um canal no seu site. A voz fica no Discord. Conferido em 2026-11-22."
+description: "Levando um servidor do Discord para uma comunidade do AChat: canais, conversas paralelas, visitantes sem conta e um canal no seu site. A voz fica no Discord. Conferido em 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipe do AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **O Discord é chat de comunidade, com o Nitro como upgrade pago para coisas como uploads maiores.** Uma comunidade grande que vive nos canais de voz pertence ao Discord; o AChat não tem voz. O AChat serve para uma comunidade que deve deixar visitantes entrarem sem conta, ou para quem quer as conversas a dois com criptografia de ponta a ponta.
 
-Última conferência em 2026-11-22. Lado a lado: [AChat e Discord](https://achat.aoneahsan.com/pt-BR/compare/discord).
+Última conferência em 2026-12-03. Lado a lado: [AChat e Discord](https://achat.aoneahsan.com/pt-BR/compare/discord).
 
 ## De servidor para comunidade
 

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 27
 title: Pasarte de Wormhole a AChat
-description: "Wormhole envía archivos grandes, hasta 10 GB, con cifrado de extremo a extremo mediante un enlace que caduca. AChat es para una contraseña y un archivo pequeño con una conversación alrededor. Comprobado el 2026-11-22."
+description: "Wormhole envía archivos grandes, hasta 10 GB, con cifrado de extremo a extremo mediante un enlace que caduca. AChat es para una contraseña y un archivo pequeño con una conversación alrededor. Comprobado el 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipo de AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Wormhole comparte archivos con cifrado de extremo a extremo, hasta 10 GB, mediante un enlace que caduca.** Los archivos grandes van a Wormhole. AChat es para cuando además quieres hablar en el mismo sitio, o necesitas enviar juntos una contraseña y un archivo pequeño.
 
-Comprobado el 2026-11-22. La comparación está en [AChat y Wormhole](https://achat.aoneahsan.com/es/compare/wormhole).
+Comprobado el 2026-12-03. La comparación está en [AChat y Wormhole](https://achat.aoneahsan.com/es/compare/wormhole).
 
 ## Los grandes allí, los pequeños aquí
 

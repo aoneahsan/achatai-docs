@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: SimpleX Chat から AChat へ
-description: SimpleX Chat にはユーザー識別子がまったくありません。AChat はあえてユーザー名を持たせます。選び方、共有の仕方、埋め込めるルームの使い方。2026-11-22 確認。
+description: SimpleX Chat にはユーザー識別子がまったくありません。AChat はあえてユーザー名を持たせます。選び方、共有の仕方、埋め込めるルームの使い方。2026-12-03 確認。
 last_update:
   date: 2026-12-03
   author: AChat チーム
@@ -11,7 +11,7 @@ last_update:
 
 **SimpleX Chat にはユーザー識別子がまったくありません。ランダムなものさえありません。** それが目的なら、ここにそれを超えるものはありません。AChat はあえて逆を行きます。人はユーザー名であなたを見つけます。その上に、リンクで共有したりサイトに置いたりできる匿名ルームがあります。
 
-最終確認 2026-11-22。比較の全体：[AChat と SimpleX Chat](https://achat.aoneahsan.com/ja/compare/simplex-chat)。
+最終確認 2026-12-03。比較の全体：[AChat と SimpleX Chat](https://achat.aoneahsan.com/ja/compare/simplex-chat)。
 
 ## 見つけられてもいい名前を選ぶ
 

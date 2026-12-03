@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: Von SimpleX Chat zu AChat wechseln
-description: "SimpleX Chat hat überhaupt keine Benutzerkennungen; AChat gibt dir bewusst einen Benutzernamen. Ihn wählen, teilen und Räume nutzen, die du einbetten kannst. Geprüft am 2026-11-22."
+description: "SimpleX Chat hat überhaupt keine Benutzerkennungen; AChat gibt dir bewusst einen Benutzernamen. Ihn wählen, teilen und Räume nutzen, die du einbetten kannst. Geprüft am 2026-12-03."
 last_update:
   date: 2026-12-03
   author: AChat-Team
@@ -11,7 +11,7 @@ last_update:
 
 **SimpleX Chat hat überhaupt keine Benutzerkennungen, nicht einmal zufällige.** Wenn genau das für dich zählt, schlägt nichts hier es. AChat geht bewusst den anderen Weg: Leute finden dich über einen Benutzernamen. Dazu kommen anonyme Räume, die du per Link teilen oder auf eine Website stellen kannst.
 
-Zuletzt geprüft am 2026-11-22. Der ganze Vergleich: [AChat und SimpleX Chat](https://achat.aoneahsan.com/de/compare/simplex-chat).
+Zuletzt geprüft am 2026-12-03. Der ganze Vergleich: [AChat und SimpleX Chat](https://achat.aoneahsan.com/de/compare/simplex-chat).
 
 ## Einen Namen wählen, unter dem du gefunden werden willst
 

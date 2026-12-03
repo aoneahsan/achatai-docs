@@ -1,9 +1,9 @@
 ---
 sidebar_position: 26
 title: Pastebin から AChat へ
-description: Pastebin は貼り付けた内容を同じアドレスに何か月も置いておけます。ファイルのアップロードは PRO の機能です。AChat のルームはファイルと返信を受け付けますが、ルームを保持しなければメッセージは期限で消えます。2026-11-22 確認。
+description: Pastebin は貼り付けた内容を同じアドレスに何か月も置いておけます。ファイルのアップロードは PRO の機能です。AChat のルームはファイルと返信を受け付けますが、ルームを保持しなければメッセージは期限で消えます。2026-12-03 確認。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat チーム
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Pastebin はテキストを貼り付けてリンクを共有でき、パスワードと読んだら消える設定があります。ファイルのアップロードは PRO の機能です。** 同じアドレスに何か月も置いておくべき長いテキストなら、Pastebin のほうが向いています。ファイルも送りたいときや、相手からの返事が欲しいときは AChat を使います。
 
-最終確認 2026-11-22。並べた比較のページ：[AChat と Pastebin](https://achat.aoneahsan.com/ja/compare/pastebin)。
+最終確認 2026-12-03。並べた比較のページ：[AChat と Pastebin](https://achat.aoneahsan.com/ja/compare/pastebin)。
 
 ## まず、どれだけ残るかを知る
 

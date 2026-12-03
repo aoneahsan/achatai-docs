@@ -1,9 +1,9 @@
 ---
 sidebar_position: 11
 title: الانتقال من Discord إلى AChat
-description: "نقل خادم Discord إلى مجتمع في AChat: قنوات، وسلاسل ردود، وزوار دون حساب، وقناة على موقعك. يبقى الصوت على Discord. تم التحقق في 2026-11-22."
+description: "نقل خادم Discord إلى مجتمع في AChat: قنوات، وسلاسل ردود، وزوار دون حساب، وقناة على موقعك. يبقى الصوت على Discord. تم التحقق في 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: فريق AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Discord دردشة مجتمعات، وNitro ترقيته المدفوعة لأشياء مثل الرفع الأكبر.** المجتمع الكبير الذي يعيش في القنوات الصوتية مكانه Discord؛ فلا صوت في AChat. يناسب AChat مجتمعًا ينبغي أن يُدخل الزوار دون حساب، أو من يريدون محادثاتهم الثنائية مشفّرة من الطرف إلى الطرف.
 
-آخر تحقق في 2026-11-22. جنبًا إلى جنب: [AChat وDiscord](https://achat.aoneahsan.com/ar/compare/discord).
+آخر تحقق في 2026-12-03. جنبًا إلى جنب: [AChat وDiscord](https://achat.aoneahsan.com/ar/compare/discord).
 
 ## من خادم إلى مجتمع
 

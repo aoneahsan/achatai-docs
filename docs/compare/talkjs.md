@@ -1,9 +1,9 @@
 ---
 sidebar_position: 19
 title: Moving from TalkJS to AChat
-description: "TalkJS is a pre-built chat UI tied to your own user accounts, free in development mode. AChat goes live on a free plan for visitors with no accounts. Checked 2026-11-22."
+description: "TalkJS is a pre-built chat UI tied to your own user accounts, free in development mode. AChat goes live on a free plan for visitors with no accounts. Checked 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **TalkJS is a pre-built chat UI to add to your product, free to use in development mode.** When chat belongs inside your own product and is tied to your own user accounts, TalkJS is the closer fit. AChat goes live on a free plan, and the visitors using it don't need accounts at all.
 
-Checked 2026-11-22. The comparison page is [AChat and TalkJS](https://achat.aoneahsan.com/compare/talkjs).
+Checked 2026-12-03. The comparison page is [AChat and TalkJS](https://achat.aoneahsan.com/compare/talkjs).
 
 ## From development mode to a live room
 
@@ -29,7 +29,7 @@ TalkJS is free while you build in development mode. If what you prototyped was a
 |---|---|---|
 | Free plan with no end date | Yes | Partly (<a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 | Ready-made chat to add to a page | Yes | Yes (<a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
-| Run it on your own servers | No | Not stated on the pages we checked |
+| Run it on your own servers | No | Partly (<a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 
 The AChat widget shows an anonymous room or an open community channel. It isn't a developer SDK, and the room is readable by anyone on the page unless it has a password.
 

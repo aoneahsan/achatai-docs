@@ -1,17 +1,17 @@
 ---
 sidebar_position: 29
 title: 从 Snapdrop 搬到 AChat
-description: Snapdrop 由 LimeWire 存储，不用账号每次最多传 4 GB。AChat 在文件旁边加上消息，并给房间加密码。核对于 2026-11-22。
+description: Snapdrop 由 LimeWire 存储，不用账号就能发文件：发到手机约 500 MB，发到电脑几 GB，用分享链接最多 10 GB。AChat 在文件旁边加上消息，并给房间加密码。核对于 2026-12-03。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat 团队
 ---
 
 # 从 Snapdrop 搬到 AChat
 
-**Snapdrop 是不需要账号的文件传输，由 LimeWire 存储，不登录每次最多 4 GB。** 不用注册就能传大文件是它的长处。AChat 适合你除了文件还想发消息、并想给房间加密码的时候。
+**Snapdrop 是不需要账号的文件传输，由 LimeWire 存储：发到手机约 500 MB，发到电脑几 GB，用分享链接不登录最多 10 GB。** 不用注册就能传大文件是它的长处。AChat 适合你除了文件还想发消息、并想给房间加密码的时候。
 
-核对于 2026-11-22。对比见 [AChat 与 Snapdrop](https://achat.aoneahsan.com/zh-Hans/compare/snapdrop)。
+核对于 2026-12-03。对比见 [AChat 与 Snapdrop](https://achat.aoneahsan.com/zh-Hans/compare/snapdrop)。
 
 ## 文件，加上关于它们的几句话
 

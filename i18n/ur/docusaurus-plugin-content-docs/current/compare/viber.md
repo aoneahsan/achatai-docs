@@ -1,7 +1,7 @@
 ---
 sidebar_position: 9
 title: Viber سے AChat پر آنا
-description: Viber مفت کالز اور پیغامات ہے۔ کالز کے لیے اسے رکھیں؛ پیغام رسانی بغیر فون نمبر AChat پر لے آئیں، یا پہلے لنک سے ایک روم آزمائیں۔ 2026-11-22 کو جانچا گیا۔
+description: Viber مفت کالز اور پیغامات ہے۔ کالز کے لیے اسے رکھیں؛ پیغام رسانی بغیر فون نمبر AChat پر لے آئیں، یا پہلے لنک سے ایک روم آزمائیں۔ 2026-12-03 کو جانچا گیا۔
 last_update:
   date: 2026-12-03
   author: AChat ٹیم
@@ -11,7 +11,7 @@ last_update:
 
 **Viber آپ کو مفت کالز اور پیغامات دیتا ہے، اور چیٹس آپ کی ڈیوائسز کے درمیان سنک رہتی ہیں۔** جب کالز اتنی ہی اہم ہوں جتنا لکھنا، Viber رکھیں؛ AChat کالز کرتی ہی نہیں۔ لوگ اپنی پیغام رسانی تب لاتے ہیں جب وہ فون نمبر کو اس سے باہر رکھنا چاہتے ہیں، یا ایسا روم چاہتے ہیں جس میں کوئی بھی لنک سے شامل ہو سکے۔
 
-آخری بار 2026-11-22 کو جانچا گیا۔ موازنے کے لیے [AChat اور Viber](https://achat.aoneahsan.com/ur/compare/viber) دیکھیں۔
+آخری بار 2026-12-03 کو جانچا گیا۔ موازنے کے لیے [AChat اور Viber](https://achat.aoneahsan.com/ur/compare/viber) دیکھیں۔
 
 ## دونوں ساتھ چلانا
 
@@ -26,16 +26,16 @@ Viber کی تاریخ ساتھ نہیں آتی۔ AChat دوسری ایپس سے 
 
 ## Viber کے صفحات سے حقائق
 
-جیسا ہم نے پڑھا، Viber کے صفحات نے نہ یہ بتایا کہ بغیر فون نمبر سائن اپ ہو سکتا ہے یا نہیں، نہ یہ کہ ذاتی چیٹس اینڈ ٹو اینڈ انکرپٹڈ ہیں یا نہیں۔ وہ قطاریں چھوڑ دی گئی ہیں۔
-
 | فیچر | AChat | Viber |
 |---|---|---|
-| نئی ڈیوائس پر ہسٹری واپس آتی ہے | جزوی | جزوی (<a href="https://www.viber.com/en/faq/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| فون نمبر کے بغیر سائن اپ | ہاں | نہیں (<a href="https://help.viber.com/hc/en-us/articles/8843920458653-Solve-activation-and-registration-issues" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| ذاتی چیٹس میں اینڈ ٹو اینڈ انکرپشن | ہاں | ہاں (<a href="https://help.viber.com/hc/en-us/articles/9046626798237-Protecting-your-privacy-on-Viber" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| نئی ڈیوائس پر ہسٹری واپس آتی ہے | جزوی | جزوی (<a href="https://help.viber.com/hc/en-us/articles/9173576528413-Back-up-and-restore-your-chat-history" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 
 AChat کے لیے "جزوی" کا مطلب ہے منسلک ڈیوائس یا ریکوری کی۔ دونوں کھو جائیں، تو ریکوری مدد سات دن کے انتظار کے بعد آپ کی تاریخ بحال کر سکتی ہے، اگر اسے بند نہیں کیا گیا۔
 
 | پلان | قیمت | ماخذ |
 |---|---|---|
-| کالز اور پیغامات | مفت | <a href="https://www.viber.com/en/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| کالز اور پیغامات | مفت | <a href="https://help.viber.com/hc/en-us/articles/8805819863837-Is-Rakuten-Viber-free" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
 AChat کی قیمتیں اس کے [قیمتوں کے صفحے](https://achat.aoneahsan.com/ur/pricing) پر ہیں۔ Viber جانچنے کے لیے <a href="https://www.viber.com" target="_blank" rel="noopener noreferrer nofollow">Viber کی ویب سائٹ</a> دیکھیں۔

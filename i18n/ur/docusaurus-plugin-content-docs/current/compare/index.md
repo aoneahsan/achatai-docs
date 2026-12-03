@@ -3,7 +3,7 @@ sidebar_position: 1
 title: کسی دوسری ایپ سے AChat پر آنا
 description: 30 میسنجرز، چیٹ ویجیٹس اور شیئرنگ ٹولز سے AChat پر آنے کی مرحلہ وار گائیڈز، ہر ایک جانچ کی تاریخ کے ساتھ۔
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat ٹیم
 ---
 

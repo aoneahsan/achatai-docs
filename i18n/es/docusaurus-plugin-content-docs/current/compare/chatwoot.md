@@ -1,9 +1,9 @@
 ---
 sidebar_position: 21
 title: Pasarte de Chatwoot a AChat
-description: "Chatwoot es soporte de código abierto que alojas por tu cuenta o pagas por agente. AChat no ejecuta nada de tu lado y deja que los visitantes hablen entre sí. Comprobado el 2026-11-22."
+description: "Chatwoot es soporte de código abierto que alojas por tu cuenta o pagas por agente. AChat no ejecuta nada de tu lado y deja que los visitantes hablen entre sí. Comprobado el 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipo de AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Chatwoot es una plataforma de atención al cliente de código abierto que puedes alojar por tu cuenta, o pagar por agente.** Llevar el soporte en tus propios servidores es una buena razón para quedarte; AChat no se puede alojar por tu cuenta. Es para cuando no quieres ejecutar nada, y tus visitantes hablan entre sí en lugar de con agentes.
 
-Comprobado el 2026-11-22. Consulta [AChat y Chatwoot](https://achat.aoneahsan.com/es/compare/chatwoot) para la comparación.
+Comprobado el 2026-12-03. Consulta [AChat y Chatwoot](https://achat.aoneahsan.com/es/compare/chatwoot) para la comparación.
 
 ## Retirar una instancia propia
 

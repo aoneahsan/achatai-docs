@@ -1,9 +1,9 @@
 ---
 sidebar_position: 28
 title: Von PairDrop zu AChat wechseln
-description: "PairDrop schickt Dateien direkt von Gerät zu Gerät, solange beide Rechner an sind. AChat hält die Nachricht, bis der andere Rechner online kommt. Geprüft am 2026-11-22."
+description: "PairDrop schickt Dateien direkt von Gerät zu Gerät, solange beide Rechner an sind. AChat hält die Nachricht, bis der andere Rechner online kommt. Geprüft am 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat-Team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **PairDrop schickt Dateien und Text direkt von Gerät zu Gerät im lokalen Netz, oder übers Internet über gekoppelte Geräte und vorübergehende öffentliche Räume.** Sind beide Rechner gleichzeitig an, ist das der direkte Weg. AChat hilft, wenn der andere Rechner erst später online kommt und die Nachricht dann noch da sein muss.
 
-Zuletzt geprüft am 2026-11-22. Nebeneinander: [AChat und PairDrop](https://achat.aoneahsan.com/de/compare/pairdrop).
+Zuletzt geprüft am 2026-12-03. Nebeneinander: [AChat und PairDrop](https://achat.aoneahsan.com/de/compare/pairdrop).
 
 ## Wenn der andere Rechner noch aus ist
 

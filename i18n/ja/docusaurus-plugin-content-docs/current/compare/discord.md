@@ -1,9 +1,9 @@
 ---
 sidebar_position: 11
 title: Discord から AChat へ
-description: Discord のサーバーを AChat のコミュニティへ：チャンネル、スレッド、アカウントなしの訪問者、サイトに置けるチャンネル。ボイスは Discord に。2026-11-22 確認。
+description: Discord のサーバーを AChat のコミュニティへ：チャンネル、スレッド、アカウントなしの訪問者、サイトに置けるチャンネル。ボイスは Discord に。2026-12-03 確認。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat チーム
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Discord はコミュニティのチャットで、大きなアップロードなどのための有料アップグレードが Nitro です。** ボイスチャンネルで成り立っている大きなコミュニティは Discord が合っています。AChat にはボイスがありません。AChat が合うのは、訪問者をアカウントなしで迎えたいコミュニティや、1 対 1 のチャットをエンドツーエンド暗号化したい人です。
 
-最終確認 2026-11-22。並べた比較：[AChat と Discord](https://achat.aoneahsan.com/ja/compare/discord)。
+最終確認 2026-12-03。並べた比較：[AChat と Discord](https://achat.aoneahsan.com/ja/compare/discord)。
 
 ## サーバーからコミュニティへ
 

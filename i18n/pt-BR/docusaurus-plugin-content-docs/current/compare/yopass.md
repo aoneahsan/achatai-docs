@@ -1,9 +1,9 @@
 ---
 sidebar_position: 25
 title: Do Yopass para o AChat
-description: "O Yopass cria links secretos de uso único, criptografados no navegador e que se apagam depois de vistos. O AChat mantém a conversa aberta até você terminar. Conferido em 2026-11-22."
+description: "O Yopass cria links secretos de uso único, criptografados no navegador e que se apagam depois de vistos. O AChat mantém a conversa aberta até você terminar. Conferido em 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Equipe do AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **O Yopass cria links secretos de uso único, criptografados no seu navegador, de código aberto e grátis para hospedar por conta própria.** Se o segredo deve se apagar depois de uma visualização, ou você quer hospedar a ferramenta, fique com o Yopass; o AChat não pode ser auto-hospedado. O AChat é para uma conversa que fica aberta até você terminar.
 
-Conferido em 2026-11-22. Veja [AChat e Yopass](https://achat.aoneahsan.com/pt-BR/compare/yopass) para a comparação.
+Conferido em 2026-12-03. Veja [AChat e Yopass](https://achat.aoneahsan.com/pt-BR/compare/yopass) para a comparação.
 
 ## Mantendo a conversa aberta
 
@@ -35,6 +35,6 @@ As salas do AChat não precisam de conta, aceitam senha e deixam o outro lado re
 | Plano | Preço | Fonte |
 |---|---|---|
 | Código aberto | Grátis | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Business License | € 149 por ano | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Business License | € 349 por ano | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
 
 Para os planos do AChat, veja a [página de preços](https://achat.aoneahsan.com/pt-BR/pricing). Os do Yopass estão no <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">site do Yopass</a>.

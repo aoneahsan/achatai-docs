@@ -1,9 +1,9 @@
 ---
 sidebar_position: 18
 title: Sendbird から AChat へ
-description: Sendbird は月間アクティブユーザーで料金が決まるアプリ内チャットで、無料トライアルはあっても無料プランはありません。ページに無料の AChat ルームを置けば足りる場合。2026-11-22 確認。
+description: Sendbird は月間アクティブユーザーで料金が決まるアプリ内チャットで、無料トライアルはあっても無料プランはありません。ページに無料の AChat ルームを置けば足りる場合。2026-12-03 確認。
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: AChat チーム
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Sendbird は月間アクティブユーザーで料金が決まるアプリ内チャットで、無料トライアルがあります。** チャットが自社製品の一部で、そのための予算があるなら、Sendbird はそのために作られています。AChat はもっと小さな要望向けです。ページにルームを 1 つ置き、始めるのにお金を払いたくない場合です。
 
-最終確認 2026-11-22。全体の比較は [AChat と Sendbird](https://achat.aoneahsan.com/ja/compare/sendbird)。
+最終確認 2026-12-03。全体の比較は [AChat と Sendbird](https://achat.aoneahsan.com/ja/compare/sendbird)。
 
 ## トライアルが請求に変わる前に
 
@@ -25,11 +25,12 @@ Sendbird のプランは年払いで月 $349 からです。トライアルで�
 
 ## Sendbird の料金ページによると
 
-料金ページには、期限のない無料プランはないと書かれています。確認したページには、ページに置ける既製のチャットや、自分のサーバーで運用できる版があるかは書かれていなかったので、その行は載せていません。
+料金ページには、期限のない無料プランはないこと、そして Sendbird にはページに置ける既製のチャットがあることが書かれています。確認したページには、自分のサーバーで運用できる版があるかは書かれていなかったので、その行は載せていません。
 
 | 機能 | AChat | Sendbird |
 |---|---|---|
 | 期限のない無料プラン | はい | いいえ（<a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
+| ページに置ける既製のチャット | はい | はい（<a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
 
 AChat はホスト型のみで、ウィジェットは既製のルームです。SDK でも担当者用の受信箱でもありません。
 

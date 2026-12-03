@@ -1,9 +1,9 @@
 ---
 sidebar_position: 20
 title: Passer de CometChat à AChat
-description: "CometChat s'adresse aux développeurs qui ajoutent le chat à leur propre app, gratuit jusqu'à 100 utilisateurs avec Build. AChat est un extrait où les visiteurs discutent sans compte. Vérifié le 2026-11-22."
+description: "CometChat s'adresse aux développeurs qui ajoutent le chat à leur propre app, gratuit jusqu'à 100 utilisateurs avec Build. AChat est un extrait où les visiteurs discutent sans compte. Vérifié le 2026-12-03."
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Équipe AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **CometChat est un chat pour développeurs, gratuit jusqu'à 100 utilisateurs avec son offre Build.** Si vos développeurs ajoutent le chat à votre propre app, restez dessus. AChat sert quand vous préférez coller un extrait et laisser les visiteurs discuter sans compte.
 
-Dernière vérification le 2026-11-22. Côte à côte : [AChat et CometChat](https://achat.aoneahsan.com/fr/compare/cometchat).
+Dernière vérification le 2026-12-03. Côte à côte : [AChat et CometChat](https://achat.aoneahsan.com/fr/compare/cometchat).
 
 ## Au-delà de 100 utilisateurs
 
@@ -25,11 +25,13 @@ L'offre Build couvre jusqu'à 100 utilisateurs. Si ce que vous avez construit de
 
 ## Les pages de CometChat
 
-La page des tarifs de CometChat confirme une offre gratuite sans date de fin. Les pages consultées ne disaient pas s'il propose un chat prêt à ajouter à une page, ni s'il peut être hébergé sur vos serveurs : ces lignes ont donc été retirées.
+La page des tarifs de CometChat confirme une offre gratuite sans date de fin et un chat prêt à ajouter à une page. L'hébergement sur vos serveurs passe par un module complémentaire Enterprise de déploiement sur site, que nous avons noté « en partie ».
 
 | Fonctionnalité | AChat | CometChat |
 |---|---|---|
 | Offre gratuite sans date de fin | Oui | Oui (<a href="https://www.cometchat.com/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
+| Chat prêt à ajouter à une page | Oui | Oui (<a href="https://www.cometchat.com/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
+| Hébergement sur vos serveurs | Non | En partie (<a href="https://www.cometchat.com/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
 
 AChat ne fonctionne qu'en version hébergée. Son widget est un salon prêt à l'emploi, ni boîte de réception d'agents, ni SDK.
 

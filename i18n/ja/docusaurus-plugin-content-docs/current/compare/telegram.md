@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: Telegram から AChat へ
-description: Telegram から AChat へ：必要になる前に使う端末をすべてリンクし、復元キーを保存し、連絡先からグループを作り直します。2026-11-22 確認。
+description: Telegram から AChat へ：必要になる前に使う端末をすべてリンクし、復元キーを保存し、連絡先からグループを作り直します。2026-12-03 確認。
 last_update:
   date: 2026-12-03
   author: AChat チーム
@@ -11,7 +11,7 @@ last_update:
 
 **Telegram はクラウド型のメッセンジャーです。電話番号でログインすれば、チャットはどの端末にもそのままあります。** エンドツーエンド暗号化はシークレットチャットだけです。どこでも全部あることのほうが大事なら、Telegram が合っています。AChat は個人チャットとプライベートグループを標準でエンドツーエンド暗号化し、電話番号を求めることはありません。その代わり、履歴はクラウドではなく端末についていきます。
 
-2026-11-22 確認。並べた比較は [AChat と Telegram](https://achat.aoneahsan.com/ja/compare/telegram) にあります。
+2026-12-03 確認。並べた比較は [AChat と Telegram](https://achat.aoneahsan.com/ja/compare/telegram) にあります。
 
 ## 最初のメッセージの前に
 
@@ -29,15 +29,15 @@ Telegram の履歴は Telegram に残ります。AChat はほかのアプリの�
 
 | 機能 | AChat | Telegram |
 |---|---|---|
-| 電話番号なしで登録 | はい | いいえ（<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
-| 個人チャットのエンドツーエンド暗号化 | はい | 一部（<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
-| 新しいデバイスで履歴が戻る | 一部 | はい（<a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
+| 電話番号なしで登録 | はい | いいえ（<a href="https://web.archive.org/web/20261203014243/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
+| 個人チャットのエンドツーエンド暗号化 | はい | 一部（<a href="https://web.archive.org/web/20261203014243/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
+| 新しいデバイスで履歴が戻る | 一部 | はい（<a href="https://web.archive.org/web/20261203014243/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
 
 その「一部」がトレードオフです。リンクしたほかの端末か復元キーがあれば履歴は戻ります。どちらもなくても、復元サポートをオフにしていなければ、7 日間の待機のあとに復元できます。AChat には音声通話もビデオ通話もありません。
 
 | プラン | 料金 | 出典 |
 |---|---|---|
-| 個人メッセージ | 無料 | <a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a> |
-| Premium | 記載なし | <a href="https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a> |
+| 個人メッセージ | 無料 | <a href="https://web.archive.org/web/20261203014243/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a> |
+| Premium | 記載なし | <a href="https://web.archive.org/web/20261201150930/https://telegram.org/faq_premium" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a> |
 
 こちらの料金は[料金のページ](https://achat.aoneahsan.com/ja/pricing)にあります。最新の答えは <a href="https://telegram.org" target="_blank" rel="noopener noreferrer nofollow">Telegram のサイト</a> にあります。

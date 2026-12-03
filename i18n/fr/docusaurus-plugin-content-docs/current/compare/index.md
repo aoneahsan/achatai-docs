@@ -3,7 +3,7 @@ sidebar_position: 1
 title: Passer à AChat depuis une autre app
 description: Des guides pas à pas pour passer à AChat depuis 30 messageries, widgets de chat et outils de partage, chacun avec sa date de vérification.
 last_update:
-  date: 2026-11-22
+  date: 2026-12-03
   author: Équipe AChat
 ---
 
