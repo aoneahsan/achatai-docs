@@ -1,11 +1,11 @@
 # AChat (Anonymous Chat AI) Docs — robots.txt
 # Maintained by Ahsan Mahmood (https://aoneahsan.com)
-# Last updated: 2026-06-23
+# Last updated: 2026-12-02
 #
 # Public crawl policy for https://achat-docs.aoneahsan.com. We allow every
 # reputable search-engine and AI bot we know about, and block scraper bots that
-# don't bring traffic. The Sitemap directive at the bottom lets crawlers
-# discover the URL space without spidering.
+# don't bring traffic. The Sitemap lines at the bottom name the English sitemap
+# and one per language, so crawlers find every locale without spidering.
 
 # --- Search engines (full crawl allowed) -------------------------------------
 
@@ -28,6 +28,10 @@ User-agent: Baiduspider
 Allow: /
 
 User-agent: Slurp
+Allow: /
+
+# Petal Search (Huawei)
+User-agent: PetalBot
 Allow: /
 
 # --- AI / answer-engine bots (citation surface — keep allowed) ---------------
@@ -118,9 +122,6 @@ Disallow: /
 User-agent: BLEXBot
 Disallow: /
 
-User-agent: PetalBot
-Disallow: /
-
 User-agent: serpstatbot
 Disallow: /
 
@@ -135,3 +136,13 @@ Allow: /
 # --- Sitemap discovery ------------------------------------------------------
 
 Sitemap: https://achat-docs.aoneahsan.com/sitemap.xml
+Sitemap: https://achat-docs.aoneahsan.com/zh-Hans/sitemap.xml
+Sitemap: https://achat-docs.aoneahsan.com/hi/sitemap.xml
+Sitemap: https://achat-docs.aoneahsan.com/es/sitemap.xml
+Sitemap: https://achat-docs.aoneahsan.com/ar/sitemap.xml
+Sitemap: https://achat-docs.aoneahsan.com/fr/sitemap.xml
+Sitemap: https://achat-docs.aoneahsan.com/pt-BR/sitemap.xml
+Sitemap: https://achat-docs.aoneahsan.com/ru/sitemap.xml
+Sitemap: https://achat-docs.aoneahsan.com/ja/sitemap.xml
+Sitemap: https://achat-docs.aoneahsan.com/ur/sitemap.xml
+Sitemap: https://achat-docs.aoneahsan.com/de/sitemap.xml
