@@ -16,8 +16,31 @@
 .heroTagline {
   font-size: clamp(1rem, 2vw, 1.25rem);
   max-width: 720px;
-  margin: 0 auto 2rem;
+  margin: 0 auto 1.25rem;
   color: var(--ifm-color-emphasis-700);
+}
+
+/* SEO-DOCS-HOME: the lead names the guides a newcomer looks for, each one a link, and the encryption limit beside them.
+   On a phone it reads from the start edge like body text; from Infima's desktop edge its four lines sit centred under
+   the tagline. A link inside the sentence keeps its text height (WCAG 2.5.8's inline exception). */
+.heroLead {
+  max-width: 42rem;
+  margin: 0 auto 2rem;
+  font-size: 1rem;
+  line-height: 1.65;
+  text-align: start;
+  text-wrap: pretty;
+  color: var(--ifm-color-emphasis-800);
+}
+.heroLead a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+@media (min-width: 997px) {
+  .heroLead {
+    font-size: 1.0625rem;
+    text-align: center;
+  }
 }
 
 .buttons {
@@ -64,6 +87,19 @@
   }
 }
 
+/* Every device: a tablet gets its own layout instead of the phone's single stack. From 40rem the six cards sit two to a
+   row, so a card's lines stay short; from Infima's 997 px edge, three. */
+@media (min-width: 40rem) {
+  .featuresWrap :global(.row) > :global(.col.col--4) {
+    --ifm-col-width: 50%;
+  }
+}
+@media (min-width: 997px) {
+  .featuresWrap :global(.row) > :global(.col.col--4) {
+    --ifm-col-width: calc(100% / 3);
+  }
+}
+
 /* RED-DOCS-04: the six feature cards use a large screen's width. Their container grows in two steps instead of stopping
    at 1,320 px, and from 150rem all six sit in one row. */
 @media (min-width: 100rem) {
@@ -75,7 +111,7 @@
   .featuresWrap > :global(.container) {
     max-width: 120rem;
   }
-  .featuresWrap :global(.col.col--4) {
+  .featuresWrap :global(.row) > :global(.col.col--4) {
     --ifm-col-width: calc(100% / 6);
   }
 }

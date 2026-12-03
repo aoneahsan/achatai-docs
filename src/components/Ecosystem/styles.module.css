@@ -79,7 +79,10 @@
   gap: 0.85rem;
   padding: 1.1rem;
   border-radius: var(--ifm-card-border-radius);
-  background: var(--ifm-background-color);
+  /* The surface token, never --ifm-background-color: Infima leaves that one transparent in light mode, which put the
+     card's dark text straight on the violet band (1.72:1). The surface is white in light mode and the dark surface in
+     dark mode, like the home cards. */
+  background: var(--ifm-background-surface-color);
   color: var(--ifm-font-color-base);
   min-width: 0;
 }

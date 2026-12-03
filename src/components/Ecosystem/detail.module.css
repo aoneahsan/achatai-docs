@@ -6,7 +6,7 @@
 .back { display: inline-flex; align-items: center; min-height: 2.75rem; margin-block-end: 1rem; font-weight: 650; }
 .navLinks { display: flex; overflow-x: auto; gap: .25rem; padding-block-end: .5rem; }
 .navLink { flex: none; display: flex; align-items: center; min-height: 2.75rem; padding: .35rem .65rem; border-radius: var(--ifm-card-border-radius); text-decoration: none; }
-.navLink[aria-current='page'] { background: var(--ifm-color-emphasis-200); font-weight: 700; }
+.navLink[aria-current='page'] { background: var(--ifm-color-emphasis-200); color: var(--ifm-font-color-base); font-weight: 700; }
 .detail { min-width: 0; padding: clamp(1.25rem, 3vw, 3rem); border: 1px solid var(--ifm-color-emphasis-300); border-radius: var(--ifm-card-border-radius); background: var(--ifm-background-surface-color); }
 .hero { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem; margin-block-end: 1.5rem; }
 .hero h1 { margin: 0; font-size: clamp(2rem, 5vw, 3.25rem); line-height: 1.1; }
@@ -18,5 +18,5 @@
 .question h2 { font-size: clamp(1.15rem, 2vw, 1.4rem); margin-block-end: .5rem; }
 .question p { margin: 0; }
 .actions { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; margin-block-start: 1.5rem; }
-.actions :global(.button) { min-height: 2.75rem; display: inline-flex; align-items: center; }
+.actions a { min-height: 2.75rem; display: inline-flex; align-items: center; }
 @media (min-width: 48.0625rem) { .layout { display: grid; grid-template-columns: minmax(12rem, 17rem) minmax(0, 1fr); gap: clamp(1rem, 3vw, 3rem); } .nav { position: sticky; top: calc(var(--ifm-navbar-height) + 1rem); align-self: start; max-height: calc(100vh - var(--ifm-navbar-height) - 2rem); overflow-y: auto; margin-block-end: 0; } .navLinks { display: grid; gap: .15rem; overflow-x: visible; padding-block-end: 0; } }

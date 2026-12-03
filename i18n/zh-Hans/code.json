@@ -68,6 +68,24 @@
   "home.allApps": {
     "message": "所有应用 →"
   },
+  "home.lead": {
+    "message": "AChat 团队为应用的每个部分写了指南：{chat}、{room}、{devices}，以及{plans}。每一页都在功能旁边写明它的限制：私人聊天、私密群组和设了密码的房间是{encrypted}的；社区、开放房间和动态不是。"
+  },
+  "home.lead.chat": {
+    "message": "怎样开始私人聊天"
+  },
+  "home.lead.room": {
+    "message": "怎样创建匿名房间"
+  },
+  "home.lead.devices": {
+    "message": "怎样关联另一台设备而不丢失记录"
+  },
+  "home.lead.plans": {
+    "message": "每种套餐包含什么"
+  },
+  "home.lead.encrypted": {
+    "message": "端到端加密"
+  },
   "home.meta.title": {
     "message": "{title}：私人聊天、群组、社区和匿名房间"
   },

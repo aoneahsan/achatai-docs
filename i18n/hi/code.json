@@ -68,6 +68,24 @@
   "home.allApps": {
     "message": "सभी ऐप →"
   },
+  "home.lead": {
+    "message": "ऐप के हर हिस्से के लिए AChat टीम की गाइड: {chat}, {room}, {devices}, और {plans}। हर पेज हर फ़ीचर के साथ उसकी सीमा भी बताता है: निजी चैट, प्राइवेट ग्रुप और पासवर्ड वाले रूम {encrypted} हैं; कम्युनिटी, खुले रूम और स्टेटस नहीं।"
+  },
+  "home.lead.chat": {
+    "message": "निजी चैट कैसे शुरू करें"
+  },
+  "home.lead.room": {
+    "message": "गुमनाम रूम कैसे बनाएँ"
+  },
+  "home.lead.devices": {
+    "message": "अपनी हिस्ट्री खोए बिना दूसरा डिवाइस कैसे जोड़ें"
+  },
+  "home.lead.plans": {
+    "message": "हर प्लान में क्या मिलता है"
+  },
+  "home.lead.encrypted": {
+    "message": "एंड-टू-एंड एन्क्रिप्टेड"
+  },
   "home.meta.title": {
     "message": "{title}: निजी चैट, ग्रुप, कम्युनिटी और गुमनाम रूम"
   },

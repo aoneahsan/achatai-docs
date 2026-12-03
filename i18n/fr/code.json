@@ -68,6 +68,24 @@
   "home.allApps": {
     "message": "Toutes les apps →"
   },
+  "home.lead": {
+    "message": "Des guides de l'équipe AChat pour chaque partie de l'app : comment {chat}, {room} ou {devices}, et {plans}. Chaque page indique la limite à côté de la fonctionnalité : les discussions personnelles, les groupes privés et les salons à mot de passe sont {encrypted} ; les communautés, les salons ouverts et les statuts ne le sont pas."
+  },
+  "home.lead.chat": {
+    "message": "démarrer une discussion personnelle"
+  },
+  "home.lead.room": {
+    "message": "créer un salon anonyme"
+  },
+  "home.lead.devices": {
+    "message": "associer un autre appareil sans perdre ton historique"
+  },
+  "home.lead.plans": {
+    "message": "ce que permet chaque forfait"
+  },
+  "home.lead.encrypted": {
+    "message": "chiffrés de bout en bout"
+  },
   "home.meta.title": {
     "message": "{title} : discussions personnelles, groupes, communautés et salons anonymes"
   },

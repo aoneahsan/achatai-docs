@@ -68,6 +68,24 @@
   "home.allApps": {
     "message": "Alle Apps →"
   },
+  "home.lead": {
+    "message": "Anleitungen des AChat-Teams zu jedem Teil der App: wie du {chat}, {room} und {devices}, und {plans}. Jede Seite nennt die Grenze direkt neben der Funktion: Persönliche Chats, private Gruppen und Räume mit Passwort sind {encrypted}; Communities, offene Räume und Status sind es nicht."
+  },
+  "home.lead.chat": {
+    "message": "einen persönlichen Chat startest"
+  },
+  "home.lead.room": {
+    "message": "einen anonymen Raum erstellst"
+  },
+  "home.lead.devices": {
+    "message": "ein weiteres Gerät verknüpfst, ohne deinen Verlauf zu verlieren"
+  },
+  "home.lead.plans": {
+    "message": "was jeder Tarif erlaubt"
+  },
+  "home.lead.encrypted": {
+    "message": "Ende-zu-Ende-verschlüsselt"
+  },
   "home.meta.title": {
     "message": "{title}: persönliche Chats, Gruppen, Communities und anonyme Räume"
   },

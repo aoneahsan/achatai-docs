@@ -30,20 +30,29 @@
   --ac-surface-brand: rgba(124, 58, 237, 0.07);
 }
 
-/* Dark mode — keep brand recognisable, raise contrast on accent */
+/* Dark mode. The page and cards keep Infima's dark surfaces (#1b1b1d, #242526): its html[data-theme='dark'] rule
+   outranks this selector, so a background set here never rendered. The purple is the lighter purple-400, so a link,
+   an active item and a primary button's dark label all clear 4.5:1 on those surfaces (#a855f7 measured 3.9 to 4.35:1,
+   2026-12-03). The ramp steps stay small because a button's hover and pressed fills carry the same dark label. Darkest
+   is the More from Zaions band behind white text, so it stays the deep violet (6.7:1). */
 [data-theme='dark'] {
-  --ifm-color-primary: #a855f7;
-  --ifm-color-primary-dark: #9a3df5;
-  --ifm-color-primary-darker: #9333f4;
+  --ifm-color-primary: #c084fc;
+  --ifm-color-primary-dark: #b874fa;
+  --ifm-color-primary-darker: #b268f9;
   --ifm-color-primary-darkest: #7c1fe0;
-  --ifm-color-primary-light: #b66ff9;
-  --ifm-color-primary-lighter: #c084fc;
-  --ifm-color-primary-lightest: #cfa6fd;
-
-  --ifm-background-color: #0a0a0a;
-  --ifm-background-surface-color: #14101f;
+  --ifm-color-primary-light: #c690fc;
+  --ifm-color-primary-lighter: #cc9cfd;
+  --ifm-color-primary-lightest: #d8b4fe;
 
   --docusaurus-highlighted-code-line-bg: rgba(168, 85, 247, 0.18);
+}
+
+/* The footer is Infima's dark style in both themes, and Infima colours its text and links with --ifm-color-secondary,
+   which this palette makes fuchsia (3.41:1 on #303846). They take Infima's own light grey instead; hover turns them
+   light purple (6.7:1), never the light theme's primary (2.1:1 on this footer). */
+.footer--dark {
+  --ifm-footer-link-color: #ebedf0;
+  --ifm-footer-link-hover-color: #d8b4fe;
 }
 
 /* ---------------------------------------------------------------------------
@@ -116,14 +125,25 @@ html[lang='hi'] {
 }
 
 /* RED-DOCS-02: on a touch screen everything a finger aims at is a 44 px target: the menu button, the brand, the sidebar
-   and the table of contents, breadcrumbs, "Edit this page", footer links, buttons, and the links that start a list item
-   or sit in a table. A link inside a sentence keeps its text height (WCAG 2.5.8's inline exception). */
+   and the table of contents, breadcrumbs, "Edit this page", footer links, the announcement's "Open AChat", buttons, and
+   the links that start a list item or sit in a table. A short label ("FAQ", the home crumb, "Wire" in the comparison
+   table) is 44 px wide as well as tall. A link inside a sentence keeps its text height (WCAG 2.5.8's inline exception). */
 @media (pointer: coarse) {
   .navbar__toggle,
   .theme-announcement-bar .close,
-  .menu__caret {
+  .menu__caret,
+  .footer__link-item,
+  .breadcrumbs__link,
+  .theme-announcement-bar a,
+  .markdown li > a:first-child,
+  .markdown table a {
     min-inline-size: 2.75rem;
     min-block-size: 2.75rem;
+  }
+  .theme-announcement-bar a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
   }
   .navbar__brand,
   .menu__link,

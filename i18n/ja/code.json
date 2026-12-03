@@ -68,6 +68,24 @@
   "home.allApps": {
     "message": "すべてのアプリ →"
   },
+  "home.lead": {
+    "message": "AChat チームによる、アプリの各部分のガイドです。{chat}、{room}、{devices}、{plans}をまとめています。各ページでは、機能のすぐそばにその制限も書いています。個人チャット、非公開グループ、パスワードつきのルームは{encrypted}されますが、コミュニティ、オープンなルーム、ステータスは暗号化されません。"
+  },
+  "home.lead.chat": {
+    "message": "個人チャットの始め方"
+  },
+  "home.lead.room": {
+    "message": "匿名ルームの作り方"
+  },
+  "home.lead.devices": {
+    "message": "履歴を残したまま別のデバイスをリンクする方法"
+  },
+  "home.lead.plans": {
+    "message": "各プランでできること"
+  },
+  "home.lead.encrypted": {
+    "message": "エンドツーエンドで暗号化"
+  },
   "home.meta.title": {
     "message": "{title}：個人チャット、グループ、コミュニティ、匿名ルーム"
   },

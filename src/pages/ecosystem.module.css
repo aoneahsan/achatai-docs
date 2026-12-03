@@ -2,7 +2,7 @@
 .intro { max-width: 70ch; font-size: 1.1rem; }
 .views { display: inline-flex; gap: 0.25rem; padding: 0.25rem; margin-block: 1rem 1.5rem; border-radius: 999px; background: var(--ifm-color-emphasis-200); }
 .view { min-inline-size: 2.75rem; min-block-size: 2.75rem; padding-inline: 1rem; border: 0; border-radius: 999px; background: transparent; color: inherit; font: inherit; cursor: pointer; }
-.view[aria-checked='true'] { background: var(--ifm-background-color); font-weight: 650; box-shadow: var(--ifm-global-shadow-lw); }
+.view[aria-checked='true'] { background: var(--ifm-background-surface-color); font-weight: 650; box-shadow: var(--ifm-global-shadow-lw); }
 .grid { display: grid; gap: 1rem; grid-template-columns: minmax(0, 1fr); padding: 0; list-style: none; }
 @media (min-width: 40rem) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 64rem) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }

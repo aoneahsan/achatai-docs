@@ -68,6 +68,24 @@
   "home.allApps": {
     "message": "Todos os apps →"
   },
+  "home.lead": {
+    "message": "Guias da equipe do AChat para cada parte do app: como {chat}, {room} ou {devices}, e {plans}. Cada página mostra o limite ao lado do recurso: conversas pessoais, grupos privados e salas com senha são {encrypted}; comunidades, salas abertas e status não são."
+  },
+  "home.lead.chat": {
+    "message": "começar uma conversa pessoal"
+  },
+  "home.lead.room": {
+    "message": "criar uma sala anônima"
+  },
+  "home.lead.devices": {
+    "message": "vincular outro dispositivo sem perder seu histórico"
+  },
+  "home.lead.plans": {
+    "message": "o que cada plano permite"
+  },
+  "home.lead.encrypted": {
+    "message": "criptografados de ponta a ponta"
+  },
   "home.meta.title": {
     "message": "{title}: conversas pessoais, grupos, comunidades e salas anônimas"
   },

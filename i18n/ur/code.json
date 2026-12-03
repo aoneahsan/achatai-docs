@@ -68,6 +68,24 @@
   "home.allApps": {
     "message": "تمام ایپس ←"
   },
+  "home.lead": {
+    "message": "ایپ کے ہر حصے کے لیے AChat ٹیم کی گائیڈز: {chat}، {room}، {devices}، اور {plans}۔ ہر صفحہ ہر خصوصیت کے ساتھ اس کی حد بھی بتاتا ہے: ذاتی چیٹس، پرائیویٹ گروپس اور پاس ورڈ والے رومز {encrypted} ہیں؛ کمیونٹیز، کھلے رومز اور اسٹیٹس نہیں۔"
+  },
+  "home.lead.chat": {
+    "message": "ذاتی چیٹ کیسے شروع کریں"
+  },
+  "home.lead.room": {
+    "message": "گمنام روم کیسے بنائیں"
+  },
+  "home.lead.devices": {
+    "message": "اپنی ہسٹری کھوئے بغیر دوسرا ڈیوائس کیسے جوڑیں"
+  },
+  "home.lead.plans": {
+    "message": "ہر پلان میں کیا ملتا ہے"
+  },
+  "home.lead.encrypted": {
+    "message": "اینڈ ٹو اینڈ انکرپٹڈ"
+  },
   "home.meta.title": {
     "message": "{title}: ذاتی چیٹس، گروپس، کمیونٹیز اور گمنام رومز"
   },

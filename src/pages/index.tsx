@@ -3,7 +3,7 @@ import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
-import { translate } from '@docusaurus/Translate';
+import Translate, { translate } from '@docusaurus/Translate';
 
 import { OTHER_PLATFORMS, PRIMARY_PLATFORM } from '@site/src/data/platforms';
 import styles from './index.module.css';
@@ -73,6 +73,42 @@ function HomepageHeader(): ReactNode {
         <h1 className={styles.heroTitle}>{siteConfig.title}</h1>
         <p className={styles.heroTagline}>
           {translate({ id: 'site.tagline', message: siteConfig.tagline })}
+        </p>
+        <p className={styles.heroLead}>
+          <Translate
+            id="home.lead"
+            values={{
+              chat: (
+                <Link to="/features/personal-chats-and-contacts/">
+                  {translate({ id: 'home.lead.chat', message: 'start a personal chat' })}
+                </Link>
+              ),
+              room: (
+                <Link to="/features/anonymous-chats/">
+                  {translate({ id: 'home.lead.room', message: 'create an anonymous room' })}
+                </Link>
+              ),
+              devices: (
+                <Link to="/features/devices-and-recovery/">
+                  {translate({ id: 'home.lead.devices', message: 'link another device and keep your history' })}
+                </Link>
+              ),
+              plans: (
+                <Link to="/features/plans-and-pricing/">
+                  {translate({ id: 'home.lead.plans', message: 'what each plan allows' })}
+                </Link>
+              ),
+              encrypted: (
+                <Link to="/concepts/security-and-encryption/">
+                  {translate({ id: 'home.lead.encrypted', message: 'end-to-end encrypted' })}
+                </Link>
+              ),
+            }}
+          >
+            {
+              "Guides from the AChat team for every part of the app: how to {chat}, {room}, {devices}, and {plans}. Each page names the limit beside the feature: personal chats, private groups and passworded rooms are {encrypted}; communities, open rooms and statuses aren't."
+            }
+          </Translate>
         </p>
         <div className={styles.buttons}>
           <Link

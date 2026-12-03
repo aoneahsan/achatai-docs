@@ -68,6 +68,24 @@
   "home.allApps": {
     "message": "كل التطبيقات ←"
   },
+  "home.lead": {
+    "message": "أدلّة من فريق AChat لكل جزء من التطبيق: كيفية {chat}، و{room}، و{devices}، و{plans}. تذكر كل صفحة الحدّ بجانب الميزة: المحادثات الشخصية والمجموعات الخاصة والغرف المحمية بكلمة مرور {encrypted}؛ أما المجتمعات والغرف المفتوحة والحالات فليست كذلك."
+  },
+  "home.lead.chat": {
+    "message": "بدء محادثة شخصية"
+  },
+  "home.lead.room": {
+    "message": "إنشاء غرفة مجهولة"
+  },
+  "home.lead.devices": {
+    "message": "ربط جهاز آخر مع الاحتفاظ بسجلّك"
+  },
+  "home.lead.plans": {
+    "message": "ما تتيحه كل خطة"
+  },
+  "home.lead.encrypted": {
+    "message": "مشفّرة من الطرف إلى الطرف"
+  },
   "home.meta.title": {
     "message": "{title}: محادثات شخصية ومجموعات ومجتمعات وغرف مجهولة"
   },
