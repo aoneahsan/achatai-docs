@@ -7,6 +7,13 @@
     <language>en</language>
     <atom:link href="https://achat-docs.aoneahsan.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>復元サポート（2026-12-04）</title>
+      <link>https://achat-docs.aoneahsan.com/ja/changelog#復元サポート2026-12-04</link>
+      <guid isPermaLink="false">achat-docs-changelog-復元サポート2026-12-04</guid>
+      <category>Changelog</category>
+      <description>復元キーがなくても履歴を取り戻せます： リンク済みのデバイスと復元キーをすべてなくしても、ログインして 2 段階ログインを完了し、7 日間待てば、AChat がチャットの履歴の復元を手伝えます。詳しくは端末と復元キーをご覧ください。 オフにしない限りオン： オンの間、AChat の復元サービスは暗号化された履歴のキーのコピーを別に封印して保管します。厳格なエンドツーエンド保護にするには「アカウント › セキュリティ」でオフにしてください。コピーは削除されます。 復元サポートより前からあるアカウントには、チャットに控えめなお知らせが一度だけ表示されます。お知らせが表示されるまで、コピーは作られません。</description>
+    </item>
+    <item>
       <title>11 の言語（2026-11-27）</title>
       <link>https://achat-docs.aoneahsan.com/ja/changelog#11-の言語2026-11-27</link>
       <guid isPermaLink="false">achat-docs-changelog-11-の言語2026-11-27</guid>

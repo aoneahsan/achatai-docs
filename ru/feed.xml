@@ -5,8 +5,16 @@
     <link>https://achat-docs.aoneahsan.com/feed</link>
     <description>История выпусков AChat из журнала изменений этой документации. Главный источник — примечания к выпускам в приложении на achat.aoneahsan.com/feed, с датой выхода каждого изменения.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 27 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://achat-docs.aoneahsan.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Помощь с восстановлением</title>
+      <link>https://achat-docs.aoneahsan.com/ru/changelog#помощь-с-восстановлением-2026-12-04</link>
+      <guid isPermaLink="false">achat-docs-changelog-помощь-с-восстановлением-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Changelog</category>
+      <description>История может вернуться и без ключа восстановления: если вы потеряете все привязанные устройства и ключ восстановления, AChat поможет вернуть историю чатов: нужно войти, пройти двухэтапный вход и подождать семь дней. См. Устройства и ключ восстановления. Включена, пока вы её не выключите: пока она включена, служба восстановления AChat хранит отдельно запечатанную копию ключа к вашей зашифрованной истории. Выключите её в разделе «Аккаунт › Безопасность», чтобы включить строгую сквозную защиту, и копия удалится. Аккаунты, созданные до помощи с восстановлением, видят в чатах одно спокойное уведомление, и копия не создаётся, пока оно не будет показано.</description>
+    </item>
     <item>
       <title>Одиннадцать языков</title>
       <link>https://achat-docs.aoneahsan.com/ru/changelog#одиннадцать-языков-2026-11-27</link>

@@ -5,8 +5,16 @@
     <link>https://achat-docs.aoneahsan.com/feed</link>
     <description>O histórico de versões do AChat, a partir do changelog desta documentação. A referência são as notas de versão dentro do app em achat.aoneahsan.com/feed, com a data em que cada mudança chegou.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 27 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://achat-docs.aoneahsan.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ajuda de recuperação</title>
+      <link>https://achat-docs.aoneahsan.com/pt-BR/changelog#ajuda-de-recuperação-2026-12-04</link>
+      <guid isPermaLink="false">achat-docs-changelog-ajuda-de-recuperação-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Changelog</category>
+      <description>Seu histórico pode voltar sem a sua chave de recuperação: se você perder todos os dispositivos vinculados e a sua chave de recuperação, o AChat pode ajudar a restaurar o seu histórico de conversas depois que você entrar, concluir o login em duas etapas e esperar sete dias. Veja Aparelhos e chave de recuperação. Ativada a não ser que você a desative: enquanto ela está ativada, o serviço de recuperação do AChat guarda à parte uma cópia selada da chave do seu histórico criptografado. Desative a ajuda em Conta › Segurança para ter proteção de ponta a ponta rigorosa, e a cópia é removida. Contas anteriores à ajuda de recuperação veem um único aviso discreto em Conversas, e nenhuma cópia é feita antes de ele aparecer.</description>
+    </item>
     <item>
       <title>Onze idiomas</title>
       <link>https://achat-docs.aoneahsan.com/pt-BR/changelog#onze-idiomas-2026-11-27</link>

@@ -5,8 +5,16 @@
     <link>https://achat-docs.aoneahsan.com/feed</link>
     <description>AChat के रिलीज़ का इतिहास, इस डॉक्यूमेंटेशन के चेंजलॉग से। आधिकारिक रिकॉर्ड achat.aoneahsan.com/feed पर ऐप के रिलीज़ नोट्स हैं, जिनमें हर बदलाव के आने की तारीख़ है।</description>
     <language>en</language>
-    <lastBuildDate>Fri, 27 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://achat-docs.aoneahsan.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>रिकवरी मदद</title>
+      <link>https://achat-docs.aoneahsan.com/hi/changelog#रिकवरी-मदद-2026-12-04</link>
+      <guid isPermaLink="false">achat-docs-changelog-रिकवरी-मदद-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Changelog</category>
+      <description>रिकवरी की के बिना भी आपका इतिहास वापस आ सकता है: अगर आपके सारे जुड़े डिवाइस और आपकी रिकवरी की, दोनों खो जाएँ, तो AChat साइन इन, दो-चरण साइन इन और सात दिन के इंतज़ार के बाद आपका चैट इतिहास वापस लाने में मदद कर सकता है। देखें डिवाइस और रिकवरी की। बंद न करने तक चालू: जब तक यह चालू है, AChat की रिकवरी सेवा उस की की एक अलग से सील की हुई कॉपी रखती है जिससे आपका एन्क्रिप्टेड इतिहास खुलता है। कड़ी एंड-टू-एंड सुरक्षा के लिए इसे खाता › सुरक्षा में बंद करें, और कॉपी हटा दी जाती है। रिकवरी मदद से पहले के खातों को चैट में एक बार एक शांत सूचना दिखती है, और उसके दिखने से पहले कोई कॉपी नहीं बनती।</description>
+    </item>
     <item>
       <title>ग्यारह भाषाएँ</title>
       <link>https://achat-docs.aoneahsan.com/hi/changelog#ग्यारह-भाषाएँ-2026-11-27</link>

@@ -5,8 +5,16 @@
     <link>https://achat-docs.aoneahsan.com/feed</link>
     <description>Der Versionsverlauf von AChat, aus dem Änderungsprotokoll dieser Dokumentation. Maßgeblich sind die Versionshinweise in der App unter achat.aoneahsan.com/feed, mit dem Datum jeder Änderung.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 27 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://achat-docs.aoneahsan.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Wiederherstellungshilfe</title>
+      <link>https://achat-docs.aoneahsan.com/de/changelog#wiederherstellungshilfe-2026-12-04</link>
+      <guid isPermaLink="false">achat-docs-changelog-wiederherstellungshilfe-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Changelog</category>
+      <description>Dein Verlauf kann auch ohne Wiederherstellungsschlüssel zurückkommen: Wenn du alle verknüpften Geräte und deinen Wiederherstellungsschlüssel verlierst, kann AChat dir helfen, deinen Chatverlauf wiederherzustellen, nachdem du dich angemeldet, die Bestätigung in zwei Schritten bestanden und sieben Tage gewartet hast. Siehe Geräte und Wiederherstellungsschlüssel. An, solange du sie nicht ausschaltest: Solange sie an ist, bewahrt der Wiederherstellungsdienst von AChat eine separat versiegelte Kopie des Schlüssels zu deinem verschlüsselten Verlauf auf. Schalte sie unter Konto › Sicherheit aus, um strengen Ende-zu-Ende-Schutz zu haben, und die Kopie wird entfernt. Konten von vor der Wiederherstellungshilfe sehen in den Chats einen einzigen, ruhigen Hinweis, und eine Kopie entsteht erst, nachdem er angezeigt wurde.</description>
+    </item>
     <item>
       <title>Elf Sprachen</title>
       <link>https://achat-docs.aoneahsan.com/de/changelog#elf-sprachen-2026-11-27</link>

@@ -5,8 +5,16 @@
     <link>https://achat-docs.aoneahsan.com/feed</link>
     <description>L&apos;historique des versions d&apos;AChat, tiré du journal des modifications de cette documentation. La référence, ce sont les notes de version dans l&apos;app sur achat.aoneahsan.com/feed, avec la date de chaque changement.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 27 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://achat-docs.aoneahsan.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Aide à la récupération</title>
+      <link>https://achat-docs.aoneahsan.com/fr/changelog#aide-à-la-récupération-2026-12-04</link>
+      <guid isPermaLink="false">achat-docs-changelog-aide-à-la-récupération-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Changelog</category>
+      <description>Ton historique peut revenir sans ta clé de récupération : si tu perds tous tes appareils associés et ta clé de récupération, AChat peut t&apos;aider à restaurer l&apos;historique de tes discussions après ta connexion, la vérification en deux étapes et une attente de sept jours. Voir Appareils et clé de récupération. Activée sauf si tu la désactives : tant qu&apos;elle est activée, le service de récupération d&apos;AChat garde à part une copie scellée de la clé de ton historique chiffré. Désactive-la dans Compte › Sécurité pour une protection de bout en bout stricte, et la copie est supprimée. Les comptes antérieurs à l&apos;aide à la récupération voient un seul avis discret dans Discussions, et aucune copie n&apos;est faite avant qu&apos;il ait été affiché.</description>
+    </item>
     <item>
       <title>Onze langues</title>
       <link>https://achat-docs.aoneahsan.com/fr/changelog#onze-langues-2026-11-27</link>

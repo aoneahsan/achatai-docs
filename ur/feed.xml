@@ -5,8 +5,16 @@
     <link>https://achat-docs.aoneahsan.com/feed</link>
     <description>AChat کی ریلیزز کی تاریخ، ان دستاویزات کے تبدیلیوں کے ریکارڈ سے۔ مستند ریکارڈ achat.aoneahsan.com/feed پر ایپ کے ریلیز نوٹس ہیں، جن میں ہر تبدیلی کی تاریخ درج ہے۔</description>
     <language>en</language>
-    <lastBuildDate>Fri, 27 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://achat-docs.aoneahsan.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ریکوری مدد</title>
+      <link>https://achat-docs.aoneahsan.com/ur/changelog#ریکوری-مدد-2026-12-04</link>
+      <guid isPermaLink="false">achat-docs-changelog-ریکوری-مدد-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Changelog</category>
+      <description>ریکوری کی کے بغیر بھی آپ کی ہسٹری واپس آ سکتی ہے: اگر آپ کی ساری منسلک ڈیوائسز اور ریکوری کی، دونوں کھو جائیں تو AChat سائن اِن، دو مرحلہ سائن اِن اور سات دن کے انتظار کے بعد آپ کی چیٹ ہسٹری واپس لانے میں مدد کر سکتا ہے۔ دیکھیں ڈیوائسز اور ریکوری کی۔ بند نہ کرنے تک آن: جب تک یہ آن ہے، AChat کی ریکوری سروس اس کی کی ایک الگ سے سیل کی ہوئی کاپی رکھتی ہے جس سے آپ کی انکرپٹڈ ہسٹری کھلتی ہے۔ سخت اینڈ ٹو اینڈ حفاظت کے لیے اسے اکاؤنٹ › سیکیورٹی میں بند کریں، اور کاپی ہٹا دی جاتی ہے۔ ریکوری مدد سے پہلے کے اکاؤنٹس کو چیٹس میں ایک بار ایک خاموش اطلاع دکھائی دیتی ہے، اور اس کے دکھنے سے پہلے کوئی کاپی نہیں بنتی۔</description>
+    </item>
     <item>
       <title>گیارہ زبانیں</title>
       <link>https://achat-docs.aoneahsan.com/ur/changelog#گیارہ-زبانیں-2026-11-27</link>
