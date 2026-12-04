@@ -32,7 +32,7 @@ last_update:
 | تشفير تام بين الطرفين في المحادثات الشخصية | نعم | نعم (<a href="https://help.viber.com/hc/en-us/articles/9046626798237-Protecting-your-privacy-on-Viber" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 | يعود السجل على جهاز جديد | جزئيًا | جزئيًا (<a href="https://help.viber.com/hc/en-us/articles/9173576528413-Back-up-and-restore-your-chat-history" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 
-في AChat تعني «جزئيًا» جهازًا مرتبطًا أو مفتاح الاسترداد. وإن فقدت الاثنين، تستطيع مساعدة الاسترداد استعادة سجلّك بعد انتظار سبعة أيام، ما لم تكن قد أُوقفت.
+في AChat تعني «جزئيًا» جهازًا مرتبطًا أو مفتاح الاسترداد. وإن فُقد الاثنان، تستطيع مساعدة الاسترداد استعادة سجلّك بعد انتظار سبعة أيام، ما لم تكن قد أُوقفت.
 
 | الخطة | السعر | المصدر |
 |---|---|---|

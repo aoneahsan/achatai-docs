@@ -4,13 +4,19 @@ title: Änderungsprotokoll
 description: Die Versionsgeschichte von AChat – der Neubau, der persönliche Chats, Gruppen, Communities und Status bringt, und die früheren Versionen des anonymen Chats.
 keywords: [AChat Änderungsprotokoll, Versionshinweise, Versionsgeschichte]
 last_update:
-  date: 2026-11-27
+  date: 2026-12-04
   author: AChat-Team
 ---
 
 # Änderungsprotokoll
 
 Maßgeblich sind die [Versionshinweise](https://achat.aoneahsan.com/de/feed) in der App, mit dem Datum, an dem jede Änderung live ging. Ältere Einträge hier beschreiben AChat so, wie es damals war.
+
+## Wiederherstellungshilfe (2026-12-04)
+
+- **Dein Verlauf kann auch ohne Wiederherstellungsschlüssel zurückkommen:** Wenn du alle verknüpften Geräte und deinen Wiederherstellungsschlüssel verlierst, kann AChat dir helfen, deinen Chatverlauf wiederherzustellen, nachdem du dich angemeldet, die Bestätigung in zwei Schritten bestanden und sieben Tage gewartet hast. Siehe [Geräte und Wiederherstellungsschlüssel](./features/devices-and-recovery.md#recovery-help).
+- **An, solange du sie nicht ausschaltest:** Solange sie an ist, bewahrt der Wiederherstellungsdienst von AChat eine separat versiegelte Kopie des Schlüssels zu deinem verschlüsselten Verlauf auf. Schalte sie unter Konto › Sicherheit aus, um strengen Ende-zu-Ende-Schutz zu haben, und die Kopie wird entfernt.
+- **Konten von vor der Wiederherstellungshilfe** sehen in den Chats einen einzigen, ruhigen Hinweis, und eine Kopie entsteht erst, nachdem er angezeigt wurde.
 
 ## Elf Sprachen (2026-11-27)
 

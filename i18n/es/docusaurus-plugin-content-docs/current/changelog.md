@@ -4,13 +4,19 @@ title: Registro de cambios
 description: 'El historial de versiones de AChat: la reconstrucción que añade chats personales, grupos, comunidades y estados, y las versiones anteriores del chat anónimo.'
 keywords: ['registro de cambios de AChat', 'notas de versión', 'historial de versiones']
 last_update:
-  date: 2026-11-27
+  date: 2026-12-04
   author: Equipo de AChat
 ---
 
 # Registro de cambios
 
 Las [notas de versión](https://achat.aoneahsan.com/es/feed) de la app son la referencia, con la fecha en que salió cada cambio. Las entradas más antiguas de aquí describen AChat tal como era entonces.
+
+## Ayuda de recuperación (2026-12-04)
+
+- **Tu historial puede volver sin tu clave de recuperación:** si pierdes todos tus dispositivos vinculados y tu clave de recuperación, AChat puede ayudarte a restaurar tu historial de chats después de que inicies sesión, pases la verificación en dos pasos y esperes siete días. Consulta [Dispositivos y clave de recuperación](./features/devices-and-recovery.md#recovery-help).
+- **Activada salvo que la desactives:** mientras está activada, el servicio de recuperación de AChat guarda aparte una copia sellada de la clave de tu historial cifrado. Desactívala en Cuenta › Seguridad para tener protección de extremo a extremo estricta, y se elimina la copia.
+- **Las cuentas anteriores a la ayuda de recuperación** ven un único aviso discreto en Chats, y no se hace ninguna copia hasta que se ha mostrado.
 
 ## Once idiomas (2026-11-27)
 

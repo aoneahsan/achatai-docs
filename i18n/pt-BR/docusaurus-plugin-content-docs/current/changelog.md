@@ -4,13 +4,19 @@ title: Changelog
 description: 'Histórico de versões do AChat: a reconstrução que trouxe conversas pessoais, grupos, comunidades e status, e as versões anteriores do chat anônimo.'
 keywords: ['changelog do AChat', 'notas de versão', 'histórico de versões']
 last_update:
-  date: 2026-11-27
+  date: 2026-12-04
   author: Equipe do AChat
 ---
 
 # Changelog
 
 As [notas de versão](https://achat.aoneahsan.com/pt-BR/feed) dentro do app são a referência, com a data em que cada mudança foi ao ar. Os registros mais antigos aqui descrevem o AChat como ele era na época.
+
+## Ajuda de recuperação (2026-12-04)
+
+- **Seu histórico pode voltar sem a sua chave de recuperação:** se você perder todos os dispositivos vinculados e a sua chave de recuperação, o AChat pode ajudar a restaurar o seu histórico de conversas depois que você entrar, concluir o login em duas etapas e esperar sete dias. Veja [Aparelhos e chave de recuperação](./features/devices-and-recovery.md#recovery-help).
+- **Ativada a não ser que você a desative:** enquanto ela está ativada, o serviço de recuperação do AChat guarda à parte uma cópia selada da chave do seu histórico criptografado. Desative a ajuda em Conta › Segurança para ter proteção de ponta a ponta rigorosa, e a cópia é removida.
+- **Contas anteriores à ajuda de recuperação** veem um único aviso discreto em Conversas, e nenhuma cópia é feita antes de ele aparecer.
 
 ## Onze idiomas (2026-11-27)
 

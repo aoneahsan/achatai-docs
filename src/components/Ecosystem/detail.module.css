@@ -11,9 +11,10 @@
 .hero { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem; margin-block-end: 1.5rem; }
 .hero h1 { margin: 0; font-size: clamp(2rem, 5vw, 3.25rem); line-height: 1.1; }
 .mark { flex: none; padding: .4rem; border-radius: var(--ifm-card-border-radius); background: var(--ifm-color-emphasis-100); }
-.bridge { max-width: 68ch; font-size: 1.15rem; line-height: 1.55; font-weight: 550; }
-.intro { max-width: 70ch; margin-block-end: 2.5rem; color: var(--ifm-color-emphasis-700); }
-.questions { max-width: 70ch; border-block-start: 1px solid var(--ifm-color-emphasis-300); }
+/* Reading measure: 34em, as the approved dummy round 10 (2026-12-04) sets for this page; a ch cap ran 82-98 characters. */
+.bridge { max-width: 34em; font-size: 1.15rem; line-height: 1.55; font-weight: 550; }
+.intro { max-width: 34em; margin-block-end: 2.5rem; color: var(--ifm-color-emphasis-700); }
+.questions { max-width: 34em; border-block-start: 1px solid var(--ifm-color-emphasis-300); }
 .question { padding-block: 1.4rem; border-block-end: 1px solid var(--ifm-color-emphasis-300); }
 .question h2 { font-size: clamp(1.15rem, 2vw, 1.4rem); margin-block-end: .5rem; }
 .question p { margin: 0; }

@@ -31,6 +31,6 @@ last_update:
 | تشفير تام بين الطرفين في المحادثات الشخصية | نعم | نعم (<a href="https://www.whatsapp.com/privacy" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 | يعود السجل على جهاز جديد | جزئيًا | جزئيًا (<a href="https://faq.whatsapp.com/481135090640375/?locale=en_US" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 
-«جزئيًا» من جهتنا تعني هذا: جهاز مرتبط آخر أو مفتاح الاسترداد يعيد سجلّك المشفّر. وإن فقدت الاثنين، تستطيع مساعدة الاسترداد استعادته بعد انتظار سبعة أيام، ما لم تكن قد أُوقفت.
+«جزئيًا» من جهتنا تعني هذا: جهاز مرتبط آخر أو مفتاح الاسترداد يعيد سجلّك المشفّر. وإن فُقد الاثنان، تستطيع مساعدة الاسترداد استعادته بعد انتظار سبعة أيام، ما لم تكن قد أُوقفت.
 
 لم نجد سعرًا ندرجه. خطط AChat وأسعاره في [صفحة الأسعار](https://achat.aoneahsan.com/ar/pricing). وكل ذلك قابل للتحقق في <a href="https://www.whatsapp.com" target="_blank" rel="noopener noreferrer nofollow">موقع WhatsApp</a>.

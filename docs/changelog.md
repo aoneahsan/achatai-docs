@@ -4,13 +4,19 @@ title: Changelog
 description: AChat release history — the rebuild that adds personal chats, groups, communities and status, and the earlier releases of the anonymous chat.
 keywords: [AChat changelog, release notes, version history]
 last_update:
-  date: 2026-11-27
+  date: 2026-12-04
   author: AChat team
 ---
 
 # Changelog
 
 The in-app [release notes](https://achat.aoneahsan.com/feed) are the authority, with the date each change shipped. Older entries here describe AChat as it was at the time.
+
+## Recovery help (2026-12-04)
+
+- **Your history can come back without your recovery key:** if you lose every linked device and your recovery key, AChat can help restore your chat history after you sign in, pass two-step verification and wait seven days. See [Devices & recovery key](./features/devices-and-recovery.md#recovery-help).
+- **On unless you turn it off:** while it's on, AChat's recovery service keeps a separately sealed copy of the key to your encrypted history. Turn it off in Account › Security for strict end-to-end protection, and the copy is removed.
+- **Accounts from before recovery help** see one quiet notice on Chats, and no copy is made until it has been shown.
 
 ## Eleven languages (2026-11-27)
 

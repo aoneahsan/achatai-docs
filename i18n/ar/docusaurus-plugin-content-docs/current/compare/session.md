@@ -32,6 +32,6 @@ last_update:
 | تشفير تام بين الطرفين في المحادثات الشخصية | نعم | نعم (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 | يعود السجل على جهاز جديد | جزئيًا | جزئيًا (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 
-إن فقدت مفتاح الاسترداد وكل جهاز مرتبط، فلا تستعيد سجلّك في AChat إلا مساعدة الاسترداد، بعد انتظار سبعة أيام، ما لم تكن قد أُوقفت. وليس في AChat مكالمات صوتية أو مرئية.
+إن فُقد مفتاح الاسترداد وكل جهاز مرتبط، فلا تستعيد سجلّك في AChat إلا مساعدة الاسترداد، بعد انتظار سبعة أيام، ما لم تكن قد أُوقفت. وليس في AChat مكالمات صوتية أو مرئية.
 
 لم نجد سعرًا ندرجه لـ Session. أسعار AChat في [صفحة الأسعار](https://achat.aoneahsan.com/ar/pricing). والتحقق متاح في <a href="https://getsession.org" target="_blank" rel="noopener noreferrer nofollow">موقع Session</a>.

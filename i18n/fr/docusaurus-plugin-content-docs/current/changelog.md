@@ -4,13 +4,19 @@ title: Journal des modifications
 description: 'L''historique des versions d''AChat : la refonte qui ajoute les discussions personnelles, les groupes, les communautés et les statuts, et les versions antérieures de la discussion anonyme.'
 keywords: ['journal des modifications AChat', 'notes de version', 'historique des versions']
 last_update:
-  date: 2026-11-27
+  date: 2026-12-04
   author: Équipe AChat
 ---
 
 # Journal des modifications
 
 Les [notes de version](https://achat.aoneahsan.com/fr/feed) dans l'app font foi, avec la date de mise en ligne de chaque changement. Les entrées plus anciennes ici décrivent AChat tel qu'il était à l'époque.
+
+## Aide à la récupération (2026-12-04)
+
+- **Ton historique peut revenir sans ta clé de récupération :** si tu perds tous tes appareils associés et ta clé de récupération, AChat peut t'aider à restaurer l'historique de tes discussions après ta connexion, la vérification en deux étapes et une attente de sept jours. Voir [Appareils et clé de récupération](./features/devices-and-recovery.md#recovery-help).
+- **Activée sauf si tu la désactives :** tant qu'elle est activée, le service de récupération d'AChat garde à part une copie scellée de la clé de ton historique chiffré. Désactive-la dans Compte › Sécurité pour une protection de bout en bout stricte, et la copie est supprimée.
+- **Les comptes antérieurs à l'aide à la récupération** voient un seul avis discret dans Discussions, et aucune copie n'est faite avant qu'il ait été affiché.
 
 ## Onze langues (2026-11-27)
 
