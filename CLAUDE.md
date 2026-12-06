@@ -1,15 +1,17 @@
 # AChat documentation
 
-**Last Updated:** 2026-12-02
+**Last Updated:** 2026-12-07
 
 | Context | Value |
 |---|---|
 | Repository | Public `aoneahsan/achatai-docs` · `main` (live rebuild docs) · `rebuild-release` (retained branch at the same commit) · remote `o` |
 | Product source | The app at `../achat` (the rebuild, live since the W9 cutover) |
 | Stack | Docusaurus 3.10.2 · TypeScript 7.0.2 · Node 26 LTS · Yarn 4.19.0 (`yarn.lock`) |
-| Last optimized | 2026-10-31 |
-| Next routine optimization eligible | 2026-11-30 |
-| Guide bytes | 6,048 B |
+| Last optimized | 2026-12-07 |
+| Next routine optimization eligible | 2027-01-06 |
+| Guide bytes | 6,253 B |
+| Covered subtree | This public documentation repository only; the AChat app has its own guide. |
+| Method | Measured the compact guide, preserved its project clauses and refreshed the exact byte stamp. |
 | Context design | Compact root; page evidence loads on demand. |
 | Mirror | `CLAUDE.md` and `AGENTS.md` are byte-identical. |
 | Fleet record | [workspace context tracker](../../../docs/tracking/project-context-budget-tracker.json) |
