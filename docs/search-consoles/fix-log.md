@@ -4,9 +4,10 @@ Newest first. One section per filed SEO/AEO issue: what was wrong, the root fix,
 proof, what is still pending and the commands that retest it. This folder is excluded from the published site
 (`docusaurus.config.ts`, docs `exclude`). The app keeps its own log in `achat/docs/search-consoles/fix-log.md`.
 
-## achatai-docs#1 — the docs home as a hub of its own · 2026-12-20 · pending deploy
+## achatai-docs#1 — the docs home as a hub of its own · 2026-12-20
 
-Status: built and checked in `build/`, pending deploy. Competitor facts on /compare were last checked 2026-12-03 and were not rechecked here.
+Status: live since 2026-12-20, commit `09df000`, gh-pages `1265c71c`. Rendered at 1440 and 390; live pages match the build; IndexNow 200.
+Competitor facts on /compare were last checked 2026-12-03 and were not rechecked here.
 
 | Box | What was wrong (evidence, live 2026-12-20) | Root fix (file:line) | Contract test | Proof |
 |---|---|---|---|---|
@@ -19,7 +20,7 @@ Plan prices sit in structured data only; no docs page prints them. When a price 
 ### Pending
 | Box | Why not done | Who | Next action |
 |---|---|---|---|
-| Indexing itself | Google decides; nothing here proves it | Owner (console) | After the deploy: live probe, IndexNow, then request indexing again |
+| Indexing itself | Google decides; nothing here proves it | Owner (console) | Request indexing again |
 
 ## achatai-docs#1 — URL-level indexing + AEO fix list · 2026-11-27 · commit 9616c9d (gh-pages 09ce74a)
 
