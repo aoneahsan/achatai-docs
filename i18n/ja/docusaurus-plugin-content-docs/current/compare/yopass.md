@@ -1,9 +1,9 @@
 ---
 sidebar_position: 25
 title: Yopass から AChat へ
-description: Yopass はブラウザで暗号化され、閲覧後に消える使い捨ての秘密リンクを作ります。AChat は、片付くまで会話を開いたままにします。2026-12-03 確認。
+description: Yopass はブラウザで暗号化され、閲覧後に消える使い捨ての秘密リンクを作ります。AChat は、片付くまで会話を開いたままにします。2026-12-20 確認。
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat チーム
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Yopass は使い捨ての秘密リンクを作るツールで、ブラウザ内で暗号化され、オープンソースで、無料でセルフホストできます。** 秘密を一度見たら消すべきなら、あるいはツールを自分でホストしたいなら、Yopass のままで。AChat はセルフホストできません。AChat は、片付くまで開いたままの会話のためのものです。
 
-2026-12-03 確認。比較は [AChat と Yopass](https://achat.aoneahsan.com/ja/compare/yopass) をご覧ください。
+2026-12-20 確認。比較は [AChat と Yopass](https://achat.aoneahsan.com/ja/compare/yopass) をご覧ください。
 
 ## やり取りを開いたままにする
 

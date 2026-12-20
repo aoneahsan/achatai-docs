@@ -1,9 +1,9 @@
 ---
 sidebar_position: 10
 title: Von Wire zu AChat wechseln
-description: "Wire berechnet Business-Teams pro Person. Hast du es mit Freunden und Familie genutzt, zieht dieser Kreis so zu AChat um. Geprüft am 2026-12-03."
+description: "Wire berechnet Business-Teams pro Person. Hast du es mit Freunden und Familie genutzt, zieht dieser Kreis so zu AChat um. Geprüft am 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat-Team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Wire verschlüsselt Nachrichten in jedem Tarif Ende-zu-Ende, berechnet pro Person und ist für Teams bis 5 Personen kostenlos.** Kaufst du für ein Business-Team, ist es für dich gebaut. AChat ist zum Chatten mit Freunden und Familie, dazu anonyme Räume, denen jeder per Link beitreten kann.
 
-Geprüft am 2026-12-03. Die Vergleichsseite ist [AChat und Wire](https://achat.aoneahsan.com/de/compare/wire).
+Geprüft am 2026-12-20. Die Vergleichsseite ist [AChat und Wire](https://achat.aoneahsan.com/de/compare/wire).
 
 ## Von einem kleinen Wire-Team zu AChat
 

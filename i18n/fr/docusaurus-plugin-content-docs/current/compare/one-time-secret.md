@@ -1,9 +1,9 @@
 ---
 sidebar_position: 24
 title: Passer de One-Time Secret à AChat
-description: "One-Time Secret, c'est un lien qui disparaît après une lecture. AChat sert quand vous envoyez plus d'une chose, ou que l'autre côté doit répondre. Vérifié le 2026-12-03."
+description: "One-Time Secret, c'est un lien qui disparaît après une lecture. AChat sert quand vous envoyez plus d'une chose, ou que l'autre côté doit répondre. Vérifié le 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: Équipe AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **One-Time Secret vous donne un lien à usage unique pour un secret, avec une expiration et une phrase secrète facultative.** Un mot de passe qui doit disparaître après une lecture y a sa place. Prenez AChat quand il y a plus d'une chose à envoyer, ou que l'autre côté doit répondre.
 
-Dernière vérification le 2026-12-03. La comparaison complète : [AChat et One-Time Secret](https://achat.aoneahsan.com/fr/compare/one-time-secret).
+Dernière vérification le 2026-12-20. La comparaison complète : [AChat et One-Time Secret](https://achat.aoneahsan.com/fr/compare/one-time-secret).
 
 ## Quand une lecture ne suffit pas
 

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 13
 title: Do Crisp para o AChat
-description: "O Crisp é uma caixa de entrada compartilhada para mensagens de clientes, cobrada por workspace. O AChat é uma sala aberta na sua página, sem assentos para contar. Conferido em 2026-12-03."
+description: "O Crisp é uma caixa de entrada compartilhada para mensagens de clientes, cobrada por workspace. O AChat é uma sala aberta na sua página, sem assentos para contar. Conferido em 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: Equipe do AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **O Crisp é uma caixa de entrada compartilhada para mensagens de clientes, cobrada por workspace.** Se uma equipe responde clientes a partir de uma caixa só, esse é o trabalho do Crisp, e o AChat não faz isso. O AChat te dá uma sala aberta na sua página, sem assentos para contar.
 
-Conferido em 2026-12-03. O lado a lado está em [AChat e Crisp](https://achat.aoneahsan.com/pt-BR/compare/crisp).
+Conferido em 2026-12-20. O lado a lado está em [AChat e Crisp](https://achat.aoneahsan.com/pt-BR/compare/crisp).
 
 ## Quando a caixa de entrada era mais do que você precisava
 

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 10
 title: 从 Wire 搬到 AChat
-description: Wire 按人数向企业团队收费。如果你用它和亲友联系，这里是这个圈子搬到 AChat 的方法。核对于 2026-12-03。
+description: Wire 按人数向企业团队收费。如果你用它和亲友联系，这里是这个圈子搬到 AChat 的方法。核对于 2026-12-20。
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat 团队
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Wire 在每个套餐上都对消息做端到端加密，按人数计价，5 人以内的团队免费。** 如果你在为企业团队采购，它就是为你做的。AChat 是用来和亲友聊天的，外加谁都能凭链接加入的匿名房间。
 
-核对于 2026-12-03。对比页面是 [AChat 与 Wire](https://achat.aoneahsan.com/zh-Hans/compare/wire)。
+核对于 2026-12-20。对比页面是 [AChat 与 Wire](https://achat.aoneahsan.com/zh-Hans/compare/wire)。
 
 ## 从一个小 Wire 团队到 AChat
 

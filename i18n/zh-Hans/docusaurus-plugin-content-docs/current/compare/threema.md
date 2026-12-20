@@ -31,8 +31,8 @@ last_update:
 
 | 功能 | AChat | Threema |
 |---|---|---|
-| 不用手机号注册 | 是 | 是（<a href="https://web.archive.org/web/20261202202543/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
-| 个人聊天端到端加密 | 是 | 是（<a href="https://web.archive.org/web/20261202202543/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
+| 不用手机号注册 | 是 | 是（<a href="https://web.archive.org/web/20261218112823/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
+| 个人聊天端到端加密 | 是 | 是（<a href="https://web.archive.org/web/20261218112823/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
 | 换新设备后记录能找回 | 部分 | 部分（<a href="https://web.archive.org/web/20261125193852/https://threema.com/en/faq/features" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
 
 没有已关联的设备或恢复密钥时，只有恢复协助能恢复 AChat 的历史，需要等待七天，前提是你没有关闭它。AChat 里没有语音或视频通话。

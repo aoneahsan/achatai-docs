@@ -31,8 +31,8 @@ As suas conversas do Threema não vêm junto. O AChat não importa conversas de 
 
 | Recurso | AChat | Threema |
 |---|---|---|
-| Cadastro sem número de telefone | Sim | Sim (<a href="https://web.archive.org/web/20261202202543/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
-| Criptografia de ponta a ponta nas conversas pessoais | Sim | Sim (<a href="https://web.archive.org/web/20261202202543/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
+| Cadastro sem número de telefone | Sim | Sim (<a href="https://web.archive.org/web/20261218112823/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
+| Criptografia de ponta a ponta nas conversas pessoais | Sim | Sim (<a href="https://web.archive.org/web/20261218112823/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
 | O histórico volta em um dispositivo novo | Em parte | Em parte (<a href="https://web.archive.org/web/20261125193852/https://threema.com/en/faq/features" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
 
 Sem um aparelho vinculado ou a sua chave de recuperação, só a ajuda de recuperação consegue restaurar o histórico do AChat, depois de uma espera de sete dias, a não ser que você a tenha desativado. Não há chamadas de voz nem de vídeo no AChat.

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 10
 title: Wire から AChat へ
-description: Wire はビジネスチーム向けに 1 人あたりの料金です。友人や家族との連絡に使っていたなら、その輪を AChat に移す方法はこちら。2026-12-03 確認。
+description: Wire はビジネスチーム向けに 1 人あたりの料金です。友人や家族との連絡に使っていたなら、その輪を AChat に移す方法はこちら。2026-12-20 確認。
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat チーム
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Wire はすべてのプランでメッセージをエンドツーエンド暗号化し、1 人あたりで料金を設定し、5 人までのチームは無料です。** ビジネスチーム向けに買うなら、まさにそのための製品です。AChat は友人や家族とのチャット用で、誰でもリンクで参加できる匿名ルームもあります。
 
-2026-12-03 確認。比較のページは [AChat と Wire](https://achat.aoneahsan.com/ja/compare/wire) です。
+2026-12-20 確認。比較のページは [AChat と Wire](https://achat.aoneahsan.com/ja/compare/wire) です。
 
 ## 小さな Wire チームから AChat へ
 

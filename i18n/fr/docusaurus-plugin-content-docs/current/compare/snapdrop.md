@@ -1,17 +1,17 @@
 ---
 sidebar_position: 29
 title: Passer de Snapdrop à AChat
-description: "Snapdrop, stocké par LimeWire, envoie des fichiers sans compte : environ 500 Mo vers un téléphone, quelques Go vers un ordinateur, ou jusqu'à 10 Go par lien de partage. AChat ajoute des messages à côté des fichiers et un mot de passe sur le salon. Vérifié le 2026-12-03."
+description: "Snapdrop, stocké par LimeWire, envoie des fichiers sans compte : environ 500 Mo vers un téléphone, quelques Go vers un ordinateur, ou jusqu'à 4 Go par lien de partage. AChat ajoute des messages à côté des fichiers et un mot de passe sur le salon. Vérifié le 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: Équipe AChat
 ---
 
 # Passer de Snapdrop à AChat
 
-**Snapdrop est un transfert de fichiers sans compte, stocké par LimeWire : environ 500 Mo vers un téléphone, quelques Go vers un ordinateur et jusqu'à 10 Go par lien de partage sans compte.** Les gros fichiers sans inscription sont son point fort. AChat sert quand vous voulez des messages en plus des fichiers, et un mot de passe sur le salon.
+**Snapdrop est un transfert de fichiers sans compte, stocké par LimeWire : environ 500 Mo vers un téléphone, quelques Go vers un ordinateur et jusqu'à 4 Go par lien de partage sans compte.** Les gros fichiers sans inscription sont son point fort. AChat sert quand vous voulez des messages en plus des fichiers, et un mot de passe sur le salon.
 
-Vérifié le 2026-12-03. Comparaison sur [AChat et Snapdrop](https://achat.aoneahsan.com/fr/compare/snapdrop).
+Vérifié le 2026-12-20. Comparaison sur [AChat et Snapdrop](https://achat.aoneahsan.com/fr/compare/snapdrop).
 
 ## Des fichiers, avec quelques mots à leur sujet
 

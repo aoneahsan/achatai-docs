@@ -31,8 +31,8 @@ Vos discussions Threema ne suivent pas. AChat n'importe pas les discussions d'au
 
 | Fonctionnalité | AChat | Threema |
 |---|---|---|
-| Inscription sans numéro de téléphone | Oui | Oui (<a href="https://web.archive.org/web/20261202202543/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
-| Chiffrement de bout en bout des chats personnels | Oui | Oui (<a href="https://web.archive.org/web/20261202202543/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
+| Inscription sans numéro de téléphone | Oui | Oui (<a href="https://web.archive.org/web/20261218112823/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
+| Chiffrement de bout en bout des chats personnels | Oui | Oui (<a href="https://web.archive.org/web/20261218112823/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
 | L'historique revient sur un nouvel appareil | En partie | En partie (<a href="https://web.archive.org/web/20261125193852/https://threema.com/en/faq/features" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
 
 Sans appareil associé ni clé de récupération, seule l'aide à la récupération peut restaurer l'historique AChat, après une attente de sept jours, sauf si vous l'avez désactivée. AChat n'a pas d'appels vocaux ou vidéo.

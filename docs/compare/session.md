@@ -1,9 +1,9 @@
 ---
 sidebar_position: 6
 title: Moving from Session to AChat
-description: "Session ties no identifier to you and routes messages through onion routing. When AChat's communities and link rooms are worth adding, and how. Checked 2026-12-03."
+description: "Session ties no identifier to you and routes messages through onion routing. When AChat's communities and link rooms are worth adding, and how. Checked 2026-12-18."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-18
   author: AChat team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Session creates your account with no identifier tied to you, sends messages through onion routing, and restores your Account ID on a new device from a recovery password.** For conversations where that matters, stay on Session. An AChat account signs in with Google. The reasons to add AChat are communities with channels and threads, and rooms people join from a link.
 
-Checked 2026-12-03. Side by side: [AChat and Session](https://achat.aoneahsan.com/compare/session).
+Checked 2026-12-18. Side by side: [AChat and Session](https://achat.aoneahsan.com/compare/session).
 
 ## What to bring, and what to leave
 
@@ -28,9 +28,9 @@ Nothing imports from Session.
 
 | Feature | AChat | Session |
 |---|---|---|
-| Sign up without a phone number | Yes | Yes (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
-| End-to-end encryption on personal chats | Yes | Yes (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
-| History comes back on a new device | Partly | Partly (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
+| Sign up without a phone number | Yes | Yes (<a href="https://web.archive.org/web/20261218150318/https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
+| End-to-end encryption on personal chats | Yes | Yes (<a href="https://web.archive.org/web/20261218150318/https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
+| History comes back on a new device | Partly | Partly (<a href="https://web.archive.org/web/20261218150318/https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 
 Lose the recovery key and every linked device, and only recovery help can restore your AChat history, after a seven-day wait, unless you've turned it off. AChat has no voice or video calls.
 

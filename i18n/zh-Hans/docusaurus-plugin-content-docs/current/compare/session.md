@@ -1,9 +1,9 @@
 ---
 sidebar_position: 6
 title: 从 Session 搬到 AChat
-description: Session 不把任何标识符和你绑定，并通过洋葱路由传递消息。什么时候值得加上 AChat 的社区和链接房间，以及怎么做。核对于 2026-12-03。
+description: Session 不把任何标识符和你绑定，并通过洋葱路由传递消息。什么时候值得加上 AChat 的社区和链接房间，以及怎么做。核对于 2026-12-18。
 last_update:
-  date: 2026-12-03
+  date: 2026-12-18
   author: AChat 团队
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Session 创建账号时不绑定任何属于你的标识符，通过洋葱路由发送消息，并在新设备上用恢复密码找回你的 Account ID。** 对那些在意这一点的对话，继续用 Session。AChat 账号用 Google 登录。加上 AChat 的理由是带频道和话题的社区，以及大家凭链接加入的房间。
 
-核对于 2026-12-03。并排对比：[AChat 与 Session](https://achat.aoneahsan.com/zh-Hans/compare/session)。
+核对于 2026-12-18。并排对比：[AChat 与 Session](https://achat.aoneahsan.com/zh-Hans/compare/session)。
 
 ## 带什么过来，留下什么
 
@@ -28,9 +28,9 @@ Session 的内容都不会导入。
 
 | 功能 | AChat | Session |
 |---|---|---|
-| 不用手机号注册 | 是 | 是（<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
-| 个人聊天端到端加密 | 是 | 是（<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
-| 换新设备后记录能找回 | 部分 | 部分（<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
+| 不用手机号注册 | 是 | 是（<a href="https://web.archive.org/web/20261218150318/https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
+| 个人聊天端到端加密 | 是 | 是（<a href="https://web.archive.org/web/20261218150318/https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
+| 换新设备后记录能找回 | 部分 | 部分（<a href="https://web.archive.org/web/20261218150318/https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">他们的页面</a>） |
 
 恢复密钥和所有已关联的设备都丢了，你的 AChat 历史只有恢复协助能恢复，需要等待七天，前提是你没有关闭它。AChat 没有语音或视频通话。
 

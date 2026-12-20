@@ -1,9 +1,9 @@
 ---
 sidebar_position: 31
 title: 从 Bitwarden Send 搬到 AChat
-description: Bitwarden Send 从你的 Bitwarden 密码库分享文件和密码。AChat 适合那台没有密码管理器的电脑。核对于 2026-12-03。
+description: Bitwarden Send 从你的 Bitwarden 密码库分享文件和密码。AChat 适合那台没有密码管理器的电脑。核对于 2026-12-20。
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat 团队
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Bitwarden Send 从 Bitwarden 分享文件和密码，端到端加密，每个 Send 保留多久由你控制。** 如果你已经在用 Bitwarden，就继续用 Send。AChat 填补的是眼前这台电脑上没有密码管理器的空当。
 
-核对于 2026-12-03。并排对比见 [AChat 与 Bitwarden Send](https://achat.aoneahsan.com/zh-Hans/compare/bitwarden-send)。
+核对于 2026-12-20。并排对比见 [AChat 与 Bitwarden Send](https://achat.aoneahsan.com/zh-Hans/compare/bitwarden-send)。
 
 ## 在没有你密码库的电脑上
 

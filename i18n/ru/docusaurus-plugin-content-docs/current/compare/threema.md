@@ -31,8 +31,8 @@ last_update:
 
 | Возможность | AChat | Threema |
 |---|---|---|
-| Регистрация без номера телефона | Да | Да (<a href="https://web.archive.org/web/20261202202543/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">их страница</a>) |
-| Сквозное шифрование личных чатов | Да | Да (<a href="https://web.archive.org/web/20261202202543/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">их страница</a>) |
+| Регистрация без номера телефона | Да | Да (<a href="https://web.archive.org/web/20261218112823/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">их страница</a>) |
+| Сквозное шифрование личных чатов | Да | Да (<a href="https://web.archive.org/web/20261218112823/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">их страница</a>) |
 | История возвращается на новом устройстве | Частично | Частично (<a href="https://web.archive.org/web/20261125193852/https://threema.com/en/faq/features" target="_blank" rel="noopener noreferrer nofollow">их страница</a>) |
 
 Без привязанного устройства или ключа восстановления историю AChat может восстановить только помощь с восстановлением, после семи дней ожидания, если вы её не выключили. Голосовых и видеозвонков в AChat нет.

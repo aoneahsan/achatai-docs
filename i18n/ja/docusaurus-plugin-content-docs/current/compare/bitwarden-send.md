@@ -1,9 +1,9 @@
 ---
 sidebar_position: 31
 title: Bitwarden Send から AChat へ
-description: Bitwarden Send は Bitwarden の保管庫からファイルとパスワードを共有します。AChat は、パスワードマネージャーのないマシンのためのものです。2026-12-03 確認。
+description: Bitwarden Send は Bitwarden の保管庫からファイルとパスワードを共有します。AChat は、パスワードマネージャーのないマシンのためのものです。2026-12-20 確認。
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat チーム
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Bitwarden Send は Bitwarden からファイルとパスワードを共有します。エンドツーエンド暗号化で、各 Send をどれだけ残すかを決められます。** すでに Bitwarden を使っているなら、Send を使い続けてください。AChat が埋めるのは、目の前のマシンにパスワードマネージャーがないという隙間です。
 
-2026-12-03 確認。並べた比較は [AChat と Bitwarden Send](https://achat.aoneahsan.com/ja/compare/bitwarden-send) をご覧ください。
+2026-12-20 確認。並べた比較は [AChat と Bitwarden Send](https://achat.aoneahsan.com/ja/compare/bitwarden-send) をご覧ください。
 
 ## 保管庫のないマシンで
 

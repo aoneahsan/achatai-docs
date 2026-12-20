@@ -1,9 +1,9 @@
 ---
 sidebar_position: 15
 title: Pasarte de Intercom a AChat
-description: "Intercom es un servicio de soporte con precio por puesto y su agente de IA Fin. AChat es una sala en una página. Quién debería quedarse y qué sustituye una sala. Comprobado el 2026-12-03."
+description: "Intercom es un servicio de soporte con precio por puesto y su agente de IA Fin. AChat es una sala en una página. Quién debería quedarse y qué sustituye una sala. Comprobado el 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: Equipo de AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Intercom es software de atención al cliente con precio por puesto, y su agente de IA Fin se cobra por resultado.** Un equipo de soporte que quiere que la IA responda primero debería quedarse en Intercom. AChat no sustituye nada de eso. Lo que ofrece es una sala en una página, para cuando nunca necesitaste un servicio de soporte.
 
-Comprobado el 2026-12-03. Consulta [AChat e Intercom](https://achat.aoneahsan.com/es/compare/intercom) para la comparación.
+Comprobado el 2026-12-20. Consulta [AChat e Intercom](https://achat.aoneahsan.com/es/compare/intercom) para la comparación.
 
 ## Donde basta una sala
 

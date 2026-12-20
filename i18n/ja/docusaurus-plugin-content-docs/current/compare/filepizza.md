@@ -1,9 +1,9 @@
 ---
 sidebar_position: 30
 title: FilePizza から AChat へ
-description: FilePizza は、両方のブラウザが開いているあいだにファイルを直接送ります。AChat は、相手がオンラインになるまでファイルをルームに置いておきます。2026-12-03 確認。
+description: FilePizza は、両方のブラウザが開いているあいだにファイルを直接送ります。AChat は、相手がオンラインになるまでファイルをルームに置いておきます。2026-12-20 確認。
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat チーム
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **FilePizza はブラウザ内でピアツーピアのファイル転送を行います。** ファイルをブラウザからブラウザへ直接送りたいなら、それを使いましょう。AChat は、相手が同じ瞬間にオンラインでないときのためのものです。
 
-最終確認 2026-12-03。比較の全体：[AChat と FilePizza](https://achat.aoneahsan.com/ja/compare/filepizza)。
+最終確認 2026-12-20。比較の全体：[AChat と FilePizza](https://achat.aoneahsan.com/ja/compare/filepizza)。
 
 ## 後で受け取れるように置いておく
 

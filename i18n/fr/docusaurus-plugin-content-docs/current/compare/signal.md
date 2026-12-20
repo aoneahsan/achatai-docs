@@ -1,9 +1,9 @@
 ---
 sidebar_position: 4
 title: Passer de Signal à AChat
-description: "Pour les utilisateurs de Signal qui passent à AChat : commencez dans un navigateur, enregistrez votre clé de récupération et gardez Signal pour les appels. Vérifié le 2026-12-03."
+description: "Pour les utilisateurs de Signal qui passent à AChat : commencez dans un navigateur, enregistrez votre clé de récupération et gardez Signal pour les appels. Vérifié le 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: Équipe AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Signal est gratuit, sans publicité, chiffré de bout en bout, et fonctionne sur téléphone et sur ordinateur.** Une association à but non lucratif le soutient, et il propose des appels vocaux et vidéo, ce qu'AChat ne fait pas. On regarde généralement AChat pour deux autres raisons : il s'ouvre dans un navigateur, et une clé de récupération ramène votre historique après la perte de votre téléphone. Les sauvegardes sécurisées de Signal restaurent désormais aussi les messages sur un nouveau téléphone avec une clé de récupération.
 
-Dernière vérification le 2026-12-03. Comparaison complète : [AChat et Signal](https://achat.aoneahsan.com/fr/compare/signal).
+Dernière vérification le 2026-12-20. Comparaison complète : [AChat et Signal](https://achat.aoneahsan.com/fr/compare/signal).
 
 ## S'installer à côté de Signal
 

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 2
 title: Do WhatsApp para o AChat
-description: "Saindo do WhatsApp para o AChat: lá os seus contatos são números de telefone e aqui são nomes de usuário, então cada pessoa vem por link de convite. Conferido em 2026-12-03."
+description: "Saindo do WhatsApp para o AChat: lá os seus contatos são números de telefone e aqui são nomes de usuário, então cada pessoa vem por link de convite. Conferido em 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: Equipe do AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **O WhatsApp é ligado ao seu número de telefone e faz backup das conversas pelo Google ou pelo próprio armazenamento em nuvem.** Se todo mundo com quem você fala já está lá e você liga tanto quanto manda mensagem, fique. O AChat é para as pessoas que você prefere alcançar por nome de usuário, link ou QR code, sem número de telefone em lugar nenhum.
 
-Os fatos abaixo foram conferidos em 2026-12-03. Para preços e recursos lado a lado, veja [AChat e WhatsApp](https://achat.aoneahsan.com/pt-BR/compare/whatsapp).
+Os fatos abaixo foram conferidos em 2026-12-20. Para preços e recursos lado a lado, veja [AChat e WhatsApp](https://achat.aoneahsan.com/pt-BR/compare/whatsapp).
 
 ## Trazendo as pessoas
 

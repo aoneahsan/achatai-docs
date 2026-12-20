@@ -1,9 +1,9 @@
 ---
 sidebar_position: 8
 title: Pasarte de Element a AChat
-description: "Element es chat para organizaciones; AChat es para ti y la gente con la que mantienes el contacto. Quién debería quedarse y cómo se muda un círculo personal. Comprobado el 2026-12-03."
+description: "Element es chat para organizaciones; AChat es para ti y la gente con la que mantienes el contacto. Quién debería quedarse y cómo se muda un círculo personal. Comprobado el 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: Equipo de AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Element vende chat a organizaciones: una edición Community gratuita, más las opciones Enterprise y Sovereign con precio por puesto o por despliegue.** Si llevas el chat de una organización y quieres tu propio despliegue, esta página no es para ti; AChat no se puede ejecutar en tus propios servidores. Es para el otro caso, cuando usabas Element para hablar con amigos y familia y prefieres empezar en un navegador sin configurar nada.
 
-Comprobado el 2026-12-03. La comparación completa está en [AChat y Element](https://achat.aoneahsan.com/es/compare/element).
+Comprobado el 2026-12-20. La comparación completa está en [AChat y Element](https://achat.aoneahsan.com/es/compare/element).
 
 ## Mudar un círculo personal
 

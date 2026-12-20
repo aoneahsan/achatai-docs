@@ -1,9 +1,9 @@
 ---
 sidebar_position: 24
 title: 从 One-Time Secret 搬到 AChat
-description: One-Time Secret 是读一次就消失的链接。AChat 适合你要发不止一样东西，或对方需要回复的时候。核对于 2026-12-03。
+description: One-Time Secret 是读一次就消失的链接。AChat 适合你要发不止一样东西，或对方需要回复的时候。核对于 2026-12-20。
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat 团队
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **One-Time Secret 为一条机密给你一个一次性链接，带有效期和可选的口令。** 读一次就该消失的密码就该放在那里。当要发的不止一样，或对方需要回答时，就用 AChat。
 
-最后核对于 2026-12-03。完整对比：[AChat 与 One-Time Secret](https://achat.aoneahsan.com/zh-Hans/compare/one-time-secret)。
+最后核对于 2026-12-20。完整对比：[AChat 与 One-Time Secret](https://achat.aoneahsan.com/zh-Hans/compare/one-time-secret)。
 
 ## 当读一次不够时
 

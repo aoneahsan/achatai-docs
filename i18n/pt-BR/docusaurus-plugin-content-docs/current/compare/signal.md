@@ -1,9 +1,9 @@
 ---
 sidebar_position: 4
 title: Do Signal para o AChat
-description: "Quem usa Signal e vem para o AChat: comece no navegador, salve a sua chave de recuperação e fique com o Signal para ligações. Conferido em 2026-12-03."
+description: "Quem usa Signal e vem para o AChat: comece no navegador, salve a sua chave de recuperação e fique com o Signal para ligações. Conferido em 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: Equipe do AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **O Signal é gratuito, não tem anúncios, criptografa de ponta a ponta e roda em celulares e no desktop.** Uma organização sem fins lucrativos está por trás dele, e ele faz chamadas de voz e vídeo, o que o AChat não faz. As pessoas costumam olhar o AChat por outros dois motivos: ele abre no navegador, e uma chave de recuperação traz o seu histórico de volta depois que você perde o celular. Os backups seguros do Signal agora também restauram as mensagens num celular novo com uma chave de recuperação.
 
-Última conferência em 2026-12-03. Comparação completa: [AChat e Signal](https://achat.aoneahsan.com/pt-BR/compare/signal).
+Última conferência em 2026-12-20. Comparação completa: [AChat e Signal](https://achat.aoneahsan.com/pt-BR/compare/signal).
 
 ## Configurando ao lado do Signal
 

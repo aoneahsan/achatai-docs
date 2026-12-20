@@ -31,8 +31,8 @@ last_update:
 
 | الميزة | AChat | Threema |
 |---|---|---|
-| التسجيل بلا رقم هاتف | نعم | نعم (<a href="https://web.archive.org/web/20261202202543/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| تشفير تام بين الطرفين في المحادثات الشخصية | نعم | نعم (<a href="https://web.archive.org/web/20261202202543/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| التسجيل بلا رقم هاتف | نعم | نعم (<a href="https://web.archive.org/web/20261218112823/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| تشفير تام بين الطرفين في المحادثات الشخصية | نعم | نعم (<a href="https://web.archive.org/web/20261218112823/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 | يعود السجل على جهاز جديد | جزئيًا | جزئيًا (<a href="https://web.archive.org/web/20261125193852/https://threema.com/en/faq/features" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 
 دون جهاز مرتبط أو مفتاح الاسترداد، لا تستعيد سجل AChat إلا مساعدة الاسترداد، بعد انتظار سبعة أيام، ما لم تكن قد أُوقفت. وليس في AChat مكالمات صوتية أو مرئية.

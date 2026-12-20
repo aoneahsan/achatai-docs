@@ -1,9 +1,9 @@
 ---
 sidebar_position: 25
 title: Von Yopass zu AChat wechseln
-description: "Yopass erstellt Einmal-Geheimlinks, im Browser verschlüsselt und nach dem Ansehen selbstzerstörend. AChat hält ein Gespräch offen, bis du fertig bist. Geprüft am 2026-12-03."
+description: "Yopass erstellt Einmal-Geheimlinks, im Browser verschlüsselt und nach dem Ansehen selbstzerstörend. AChat hält ein Gespräch offen, bis du fertig bist. Geprüft am 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat-Team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Yopass erstellt Einmal-Geheimlinks, in deinem Browser verschlüsselt, Open Source und kostenlos selbst zu hosten.** Soll sich das Geheimnis nach einmaligem Ansehen selbst zerstören oder willst du das Werkzeug selbst hosten, bleib bei Yopass; AChat lässt sich nicht selbst hosten. AChat ist für ein Gespräch, das offen bleibt, bis du fertig bist.
 
-Geprüft am 2026-12-03. Den Vergleich gibt es unter [AChat und Yopass](https://achat.aoneahsan.com/de/compare/yopass).
+Geprüft am 2026-12-20. Den Vergleich gibt es unter [AChat und Yopass](https://achat.aoneahsan.com/de/compare/yopass).
 
 ## Das Gespräch offen halten
 

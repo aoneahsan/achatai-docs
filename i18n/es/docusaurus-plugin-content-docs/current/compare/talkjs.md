@@ -1,9 +1,9 @@
 ---
 sidebar_position: 19
 title: Pasarte de TalkJS a AChat
-description: "TalkJS es una interfaz de chat ya hecha, ligada a tus propias cuentas de usuario, gratis en modo de desarrollo. AChat se publica con el plan gratuito para visitantes sin cuenta. Comprobado el 2026-12-03."
+description: "TalkJS es una interfaz de chat ya hecha, ligada a tus propias cuentas de usuario, gratis en modo de desarrollo. AChat se publica con el plan gratuito para visitantes sin cuenta. Comprobado el 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: Equipo de AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **TalkJS es una interfaz de chat ya hecha para añadir a tu producto, gratis en modo de desarrollo.** Cuando el chat va dentro de tu propio producto y está ligado a tus propias cuentas de usuario, TalkJS encaja mejor. AChat se publica con el plan gratuito, y los visitantes que lo usan no necesitan cuenta en absoluto.
 
-Comprobado el 2026-12-03. La página de comparación es [AChat y TalkJS](https://achat.aoneahsan.com/es/compare/talkjs).
+Comprobado el 2026-12-20. La página de comparación es [AChat y TalkJS](https://achat.aoneahsan.com/es/compare/talkjs).
 
 ## Del modo de desarrollo a una sala publicada
 

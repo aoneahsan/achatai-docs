@@ -1,9 +1,9 @@
 ---
 sidebar_position: 8
 title: Passer d'Element à AChat
-description: "Element est une messagerie pour les organisations ; AChat est pour vous et les personnes avec qui vous gardez le contact. Qui devrait rester, et comment déplacer un cercle personnel. Vérifié le 2026-12-03."
+description: "Element est une messagerie pour les organisations ; AChat est pour vous et les personnes avec qui vous gardez le contact. Qui devrait rester, et comment déplacer un cercle personnel. Vérifié le 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: Équipe AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Element vend de la messagerie aux organisations : une édition Community gratuite, et des offres Enterprise et Sovereign tarifées au poste ou au déploiement.** Si vous gérez la messagerie d'une organisation et voulez votre propre déploiement, cette page ne vous concerne pas : AChat ne s'installe pas sur vos propres serveurs. Elle vise l'autre cas, celui où vous utilisiez Element pour garder le contact avec vos proches et préférez démarrer dans un navigateur, sans rien configurer.
 
-Vérifié le 2026-12-03. La comparaison complète est sur [AChat et Element](https://achat.aoneahsan.com/fr/compare/element).
+Vérifié le 2026-12-20. La comparaison complète est sur [AChat et Element](https://achat.aoneahsan.com/fr/compare/element).
 
 ## Déplacer un cercle personnel
 

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 30
 title: 从 FilePizza 搬到 AChat
-description: FilePizza 在两个浏览器都开着时把文件直接从一个发到另一个。AChat 把文件留在房间里，等对方上线。核对于 2026-12-03。
+description: FilePizza 在两个浏览器都开着时把文件直接从一个发到另一个。AChat 把文件留在房间里，等对方上线。核对于 2026-12-20。
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat 团队
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **FilePizza 在你的浏览器里做点对点文件传输。** 想让文件从一个浏览器直接到另一个浏览器时，就用它。AChat 适合对方不会在同一时刻在线的时候。
 
-最后核对于 2026-12-03。完整对比：[AChat 与 FilePizza](https://achat.aoneahsan.com/zh-Hans/compare/filepizza)。
+最后核对于 2026-12-20。完整对比：[AChat 与 FilePizza](https://achat.aoneahsan.com/zh-Hans/compare/filepizza)。
 
 ## 留着以后取
 

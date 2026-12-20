@@ -1,9 +1,9 @@
 ---
 sidebar_position: 4
 title: 从 Signal 搬到 AChat
-description: Signal 用户搬到 AChat：从浏览器开始，保存你的恢复密钥，通话继续用 Signal。核对于 2026-12-03。
+description: Signal 用户搬到 AChat：从浏览器开始，保存你的恢复密钥，通话继续用 Signal。核对于 2026-12-20。
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat 团队
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Signal 免费、没有广告、端到端加密，能在手机和电脑上用。** 背后是一家非营利组织，它支持语音和视频通话，而 AChat 不支持。人们通常出于另外两个原因来看 AChat：它能在浏览器里打开，以及丢了手机后恢复密钥能找回你的历史。现在 Signal 的安全备份也能用恢复密钥在新手机上恢复消息。
 
-最后核对于 2026-12-03。完整对比：[AChat 与 Signal](https://achat.aoneahsan.com/zh-Hans/compare/signal)。
+最后核对于 2026-12-20。完整对比：[AChat 与 Signal](https://achat.aoneahsan.com/zh-Hans/compare/signal)。
 
 ## 在 Signal 旁边装上 AChat
 

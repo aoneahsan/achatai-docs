@@ -1,9 +1,9 @@
 ---
 sidebar_position: 16
 title: Von LiveChat zu AChat wechseln
-description: "LiveChat kostet nach 14 Tagen Testphase pro Nutzer, für Agenten, die Besuchern einzeln antworten. AChat ist schon heute ein kostenloser Raum auf deiner Seite. Geprüft am 2026-12-03."
+description: "LiveChat kostet nach 14 Tagen Testphase pro Nutzer, für Agenten, die Besuchern einzeln antworten. AChat ist schon heute ein kostenloser Raum auf deiner Seite. Geprüft am 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat-Team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **LiveChat ist Live-Chat mit Preisen pro Nutzer und einer 14-tägigen Testphase.** Er ist für Agenten gemacht, die Besuchern einzeln antworten. Läuft deine Website so, behalte ihn. AChat ist für etwas Kostenloses auf deiner Seite, schon heute, ohne Testphase, die abläuft.
 
-Zuletzt geprüft am 2026-12-03. Die Vergleichsseite: [AChat und LiveChat](https://achat.aoneahsan.com/de/compare/livechat).
+Zuletzt geprüft am 2026-12-20. Die Vergleichsseite: [AChat und LiveChat](https://achat.aoneahsan.com/de/compare/livechat).
 
 ## Wenn deine Testphase bald endet
 

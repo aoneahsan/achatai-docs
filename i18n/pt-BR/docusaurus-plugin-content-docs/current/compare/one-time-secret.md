@@ -1,9 +1,9 @@
 ---
 sidebar_position: 24
 title: Do One-Time Secret para o AChat
-description: "O One-Time Secret é um link que some depois de uma leitura. O AChat é para quando você manda mais de uma coisa, ou o outro lado precisa responder. Conferido em 2026-12-03."
+description: "O One-Time Secret é um link que some depois de uma leitura. O AChat é para quando você manda mais de uma coisa, ou o outro lado precisa responder. Conferido em 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: Equipe do AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **O One-Time Secret te dá um link de uso único para um segredo, com prazo e uma frase-senha opcional.** Uma senha que deve sumir depois de uma leitura fica bem lá. Recorra ao AChat quando houver mais de uma coisa para mandar, ou quando o outro lado precisar responder.
 
-Última conferência em 2026-12-03. A comparação completa: [AChat e One-Time Secret](https://achat.aoneahsan.com/pt-BR/compare/one-time-secret).
+Última conferência em 2026-12-20. A comparação completa: [AChat e One-Time Secret](https://achat.aoneahsan.com/pt-BR/compare/one-time-secret).
 
 ## Quando uma leitura não basta
 

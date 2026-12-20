@@ -1,9 +1,9 @@
 ---
 sidebar_position: 31
 title: Pasarte de Bitwarden Send a AChat
-description: "Bitwarden Send comparte archivos y contraseñas desde tu caja fuerte de Bitwarden. AChat es para el equipo donde no hay gestor de contraseñas. Comprobado el 2026-12-03."
+description: "Bitwarden Send comparte archivos y contraseñas desde tu caja fuerte de Bitwarden. AChat es para el equipo donde no hay gestor de contraseñas. Comprobado el 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: Equipo de AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Bitwarden Send comparte archivos y contraseñas desde Bitwarden, con cifrado de extremo a extremo y control de cuánto dura cada Send.** Si ya usas Bitwarden, sigue usando Send. AChat cubre el hueco cuando no hay gestor de contraseñas en el equipo que tienes delante.
 
-Comprobado el 2026-12-03. Consulta [AChat y Bitwarden Send](https://achat.aoneahsan.com/es/compare/bitwarden-send) para verlos lado a lado.
+Comprobado el 2026-12-20. Consulta [AChat y Bitwarden Send](https://achat.aoneahsan.com/es/compare/bitwarden-send) para verlos lado a lado.
 
 ## En un equipo sin tu caja fuerte
 

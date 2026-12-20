@@ -1,9 +1,9 @@
 ---
 sidebar_position: 6
 title: Von Session zu AChat wechseln
-description: "Session verknüpft keine Kennung mit dir und leitet Nachrichten per Onion-Routing. Wann sich die Communities und Link-Räume von AChat lohnen, und wie. Geprüft am 2026-12-03."
+description: "Session verknüpft keine Kennung mit dir und leitet Nachrichten per Onion-Routing. Wann sich die Communities und Link-Räume von AChat lohnen, und wie. Geprüft am 2026-12-18."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-18
   author: AChat-Team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Session legt dein Konto ohne eine mit dir verknüpfte Kennung an, schickt Nachrichten per Onion-Routing und stellt deine Account ID auf einem neuen Gerät über ein Wiederherstellungspasswort wieder her.** Für Gespräche, bei denen das zählt, bleib bei Session. Ein AChat-Konto meldet sich mit Google an. Gründe, AChat dazuzunehmen, sind Communities mit Kanälen und Threads und Räume, denen man per Link beitritt.
 
-Geprüft am 2026-12-03. Nebeneinander: [AChat und Session](https://achat.aoneahsan.com/de/compare/session).
+Geprüft am 2026-12-18. Nebeneinander: [AChat und Session](https://achat.aoneahsan.com/de/compare/session).
 
 ## Was mitkommt und was bleibt
 
@@ -28,9 +28,9 @@ Aus Session wird nichts importiert.
 
 | Funktion | AChat | Session |
 |---|---|---|
-| Anmeldung ohne Telefonnummer | Ja | Ja (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
-| Ende-zu-Ende-Verschlüsselung in persönlichen Chats | Ja | Ja (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
-| Verlauf kommt auf neuem Gerät zurück | Teilweise | Teilweise (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
+| Anmeldung ohne Telefonnummer | Ja | Ja (<a href="https://web.archive.org/web/20261218150318/https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
+| Ende-zu-Ende-Verschlüsselung in persönlichen Chats | Ja | Ja (<a href="https://web.archive.org/web/20261218150318/https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
+| Verlauf kommt auf neuem Gerät zurück | Teilweise | Teilweise (<a href="https://web.archive.org/web/20261218150318/https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
 
 Verlierst du den Wiederherstellungsschlüssel und jedes verknüpfte Gerät, kann nur die Wiederherstellungshilfe deinen AChat-Verlauf wiederherstellen, nach sieben Tagen Wartezeit, außer du hast sie ausgeschaltet. AChat hat keine Sprach- oder Videoanrufe.
 

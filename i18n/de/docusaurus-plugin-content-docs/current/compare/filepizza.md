@@ -1,9 +1,9 @@
 ---
 sidebar_position: 30
 title: Von FilePizza zu AChat wechseln
-description: "FilePizza schickt eine Datei direkt von einem Browser zum anderen, solange beide offen sind. AChat hält sie in einem Raum bereit, bis die andere Seite online kommt. Geprüft am 2026-12-03."
+description: "FilePizza schickt eine Datei direkt von einem Browser zum anderen, solange beide offen sind. AChat hält sie in einem Raum bereit, bis die andere Seite online kommt. Geprüft am 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat-Team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **FilePizza überträgt Dateien direkt von Gerät zu Gerät in deinem Browser.** Soll eine Datei direkt von einem Browser zum anderen gehen, nimm es. AChat ist für den Fall, dass die andere Seite nicht im selben Moment online ist.
 
-Zuletzt geprüft am 2026-12-03. Der ganze Vergleich: [AChat und FilePizza](https://achat.aoneahsan.com/de/compare/filepizza).
+Zuletzt geprüft am 2026-12-20. Der ganze Vergleich: [AChat und FilePizza](https://achat.aoneahsan.com/de/compare/filepizza).
 
 ## Für später hinterlegen
 

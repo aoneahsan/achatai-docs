@@ -249,7 +249,7 @@
   "rentparty": {
     "title": "Rent Party, a game night your group can join from anywhere",
     "intro": "Rent Party is a board-style game of buying and trading property that you can stop and come back to. If your friends are scattered across a few cities, open an online room for them; if everyone's on the same sofa, pass a single phone around instead.",
-    "bridge": "The AChat group is where people agree to play. RentParty is where the game room and its turn-by-turn activity live. Keeping those spaces distinct means a game invite can travel through a conversation without making the conversation itself the game board. Check the room's own rules and joining controls before sharing its link.",
+    "bridge": "The AChat group is where people agree to play. Rent Party is where the game room and its turn-by-turn activity live. Keeping those spaces distinct means a game invite can travel through a conversation without making the conversation itself the game board. Check the room's own rules and joining controls before sharing its link.",
     "qa": [
       {
         "question": "Nobody free tonight?",
@@ -261,7 +261,7 @@
       },
       {
         "question": "Which app holds the game?",
-        "answer": "RentParty holds the room and turns. AChat is where friends can share its invite."
+        "answer": "Rent Party holds the room and turns. AChat is where friends can share its invite."
       }
     ]
   },

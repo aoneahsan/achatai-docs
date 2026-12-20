@@ -1,9 +1,9 @@
 ---
 sidebar_position: 16
 title: LiveChat から AChat へ
-description: LiveChat は 14 日間の試用後にユーザー単位で課金され、担当者が訪問者に一人ずつ答えるためのものです。AChat なら今日から無料のルームをページに置けます。2026-12-03 確認。
+description: LiveChat は 14 日間の試用後にユーザー単位で課金され、担当者が訪問者に一人ずつ答えるためのものです。AChat なら今日から無料のルームをページに置けます。2026-12-20 確認。
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat チーム
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **LiveChat はユーザー単位で料金がかかるライブチャットで、14 日間の試用があります。** 担当者が訪問者に一人ずつ答えるために作られています。サイトがそういう運用なら、そのまま使ってください。AChat は、期限切れになる試用なしで、今日から無料でページに置けるものが欲しいときのためのものです。
 
-最終確認 2026-12-03。並べた比較のページ：[AChat と LiveChat](https://achat.aoneahsan.com/ja/compare/livechat)。
+最終確認 2026-12-20。並べた比較のページ：[AChat と LiveChat](https://achat.aoneahsan.com/ja/compare/livechat)。
 
 ## 試用期間が終わりそうなら
 

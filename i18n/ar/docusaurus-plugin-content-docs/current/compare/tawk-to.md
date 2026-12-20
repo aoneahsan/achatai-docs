@@ -1,9 +1,9 @@
 ---
 sidebar_position: 12
 title: الانتقال من tawk.to إلى AChat
-description: "tawk.to دردشة دعم مجانية مع مركز مساعدة وتذاكر. أما AChat فيضع على صفحتك غرفة يتحدث فيها الزوار مع بعضهم. متى يناسب كلٌّ منهما. تم التحقق في 2026-12-03."
+description: "tawk.to دردشة دعم مجانية مع مركز مساعدة وتذاكر. أما AChat فيضع على صفحتك غرفة يتحدث فيها الزوار مع بعضهم. متى يناسب كلٌّ منهما. تم التحقق في 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: فريق AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **tawk.to دردشة مباشرة مجانية للمواقع؛ والدفع يزيل علامته التجارية.** إن كان فريقك يجيب العملاء ويريد معها مركز مساعدة وتذاكر، فهذا ما يفعله tawk.to ولا يفعله AChat. أداة AChat غرفة. يتحدث فيها الزوار مع بعضهم، دون انتظار أحد من فريق الدعم.
 
-آخر تحقق في 2026-12-03. المقارنة جنبًا إلى جنب في [AChat وtawk.to](https://achat.aoneahsan.com/ar/compare/tawk-to).
+آخر تحقق في 2026-12-20. المقارنة جنبًا إلى جنب في [AChat وtawk.to](https://achat.aoneahsan.com/ar/compare/tawk-to).
 
 ## بديل، أم أداة ثانية؟
 
@@ -27,15 +27,15 @@ last_update:
 
 | الميزة | AChat | tawk.to |
 |---|---|---|
-| خطة مجانية بلا تاريخ انتهاء | نعم | نعم (<a href="https://www.tawk.to/pricing/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| دردشة جاهزة تضاف إلى الصفحة | نعم | نعم (<a href="https://www.tawk.to/pricing/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| خطة مجانية بلا تاريخ انتهاء | نعم | نعم (<a href="https://www.tawk.to/why-free/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| دردشة جاهزة تضاف إلى الصفحة | نعم | نعم (<a href="https://www.tawk.to/why-free/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 | التشغيل على خوادمك | لا | غير مذكور في الصفحات التي راجعناها |
 
 لا يوجد صندوق وارد للوكلاء خلف أداة AChat، وهي ليست SDK للمطورين. يستطيع أي شخص على الصفحة قراءة الغرفة ما لم تكن لها كلمة مرور.
 
 | الخطة | السعر | المصدر |
 |---|---|---|
-| الدردشة المباشرة | مجاني | <a href="https://www.tawk.to/pricing/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| إزالة العلامة التجارية | 29 دولارًا شهريًا | <a href="https://www.tawk.to/pricing/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| الدردشة المباشرة | مجاني | <a href="https://www.tawk.to/why-free/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Whitelabel | 29 دولارًا شهريًا | <a href="https://www.tawk.to/add-ons/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
 خطط AChat في [صفحة الأسعار](https://achat.aoneahsan.com/ar/pricing). وخطط tawk.to قابلة للتحقق في <a href="https://www.tawk.to" target="_blank" rel="noopener noreferrer nofollow">موقع tawk.to</a>.

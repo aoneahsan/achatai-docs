@@ -1,9 +1,9 @@
 ---
 sidebar_position: 12
 title: tawk.to سے AChat پر آنا
-description: tawk.to ہیلپ سینٹر اور ٹکٹنگ والی مفت سپورٹ چیٹ ہے۔ AChat آپ کے صفحے پر ایک روم رکھتی ہے جہاں مہمان آپس میں بات کرتے ہیں۔ کون کب موزوں ہے۔ 2026-12-03 کو جانچا گیا۔
+description: tawk.to ہیلپ سینٹر اور ٹکٹنگ والی مفت سپورٹ چیٹ ہے۔ AChat آپ کے صفحے پر ایک روم رکھتی ہے جہاں مہمان آپس میں بات کرتے ہیں۔ کون کب موزوں ہے۔ 2026-12-20 کو جانچا گیا۔
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat ٹیم
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **tawk.to ویب سائٹس کے لیے مفت لائیو چیٹ ہے؛ ادائیگی پر اس کی برانڈنگ ہٹتی ہے۔** اگر آپ کی ٹیم صارفین کو جواب دیتی ہے اور ساتھ میں ہیلپ سینٹر اور ٹکٹنگ چاہتی ہے، تو tawk.to یہ کرتا ہے اور AChat نہیں۔ AChat کا ویجیٹ ایک روم ہے۔ وہاں مہمان آپس میں بات کرتے ہیں، سپورٹ ٹیم کے کسی فرد کا انتظار کیے بغیر۔
 
-آخری بار 2026-12-03 کو جانچا گیا۔ آمنے سامنے کا موازنہ [AChat اور tawk.to](https://achat.aoneahsan.com/ur/compare/tawk-to) پر ہے۔
+آخری بار 2026-12-20 کو جانچا گیا۔ آمنے سامنے کا موازنہ [AChat اور tawk.to](https://achat.aoneahsan.com/ur/compare/tawk-to) پر ہے۔
 
 ## یہ متبادل ہے، یا دوسرا ویجیٹ؟
 
@@ -27,15 +27,15 @@ last_update:
 
 | فیچر | AChat | tawk.to |
 |---|---|---|
-| بغیر اختتامی تاریخ کا مفت پلان | ہاں | ہاں (<a href="https://www.tawk.to/pricing/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| صفحے پر لگانے کے لیے تیار چیٹ | ہاں | ہاں (<a href="https://www.tawk.to/pricing/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| بغیر اختتامی تاریخ کا مفت پلان | ہاں | ہاں (<a href="https://www.tawk.to/why-free/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| صفحے پر لگانے کے لیے تیار چیٹ | ہاں | ہاں (<a href="https://www.tawk.to/why-free/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 | اپنے سرورز پر چلائیں | نہیں | جو صفحات ہم نے دیکھے ان پر درج نہیں |
 
 AChat ویجیٹ کے پیچھے کوئی ایجنٹ ان باکس نہیں، اور یہ ڈویلپر SDK بھی نہیں۔ پاس ورڈ نہ ہو، تو صفحے پر موجود کوئی بھی روم پڑھ سکتا ہے۔
 
 | پلان | قیمت | ماخذ |
 |---|---|---|
-| لائیو چیٹ | مفت | <a href="https://www.tawk.to/pricing/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| برانڈنگ ہٹانا | $29 ماہانہ | <a href="https://www.tawk.to/pricing/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| لائیو چیٹ | مفت | <a href="https://www.tawk.to/why-free/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Whitelabel | $29 ماہانہ | <a href="https://www.tawk.to/add-ons/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
 AChat کے پلانز [قیمتوں کے صفحے](https://achat.aoneahsan.com/ur/pricing) پر ہیں۔ tawk.to کے <a href="https://www.tawk.to" target="_blank" rel="noopener noreferrer nofollow">tawk.to کی ویب سائٹ</a> پر جانچیں۔

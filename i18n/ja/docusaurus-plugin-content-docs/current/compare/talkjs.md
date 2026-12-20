@@ -1,9 +1,9 @@
 ---
 sidebar_position: 19
 title: TalkJS から AChat へ
-description: TalkJS は自社のユーザーアカウントに結びついた既製のチャット UI で、開発モードでは無料。AChat はアカウントのない訪問者向けに無料プランで公開できます。2026-12-03 確認。
+description: TalkJS は自社のユーザーアカウントに結びついた既製のチャット UI で、開発モードでは無料。AChat はアカウントのない訪問者向けに無料プランで公開できます。2026-12-20 確認。
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat チーム
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **TalkJS は製品に追加できる既製のチャット UI で、開発モードでは無料で使えます。** チャットが自社製品の中にあり、自社のユーザーアカウントと結びついているなら、TalkJS のほうが合っています。AChat は無料プランで公開でき、使う訪問者にアカウントはまったく要りません。
 
-2026-12-03 確認。比較のページは [AChat と TalkJS](https://achat.aoneahsan.com/ja/compare/talkjs) です。
+2026-12-20 確認。比較のページは [AChat と TalkJS](https://achat.aoneahsan.com/ja/compare/talkjs) です。
 
 ## 開発モードから公開ルームへ
 

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 25
 title: Pasarte de Yopass a AChat
-description: "Yopass crea enlaces secretos de un solo uso, cifrados en tu navegador y que se destruyen tras verlos. AChat mantiene la conversación abierta hasta que termines. Comprobado el 2026-12-03."
+description: "Yopass crea enlaces secretos de un solo uso, cifrados en tu navegador y que se destruyen tras verlos. AChat mantiene la conversación abierta hasta que termines. Comprobado el 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: Equipo de AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Yopass crea enlaces secretos de un solo uso, cifrados en tu navegador, de código abierto y gratis para alojar por tu cuenta.** Si el secreto debe destruirse tras verlo una vez, o quieres alojar la herramienta tú mismo, quédate con Yopass; AChat no se puede alojar por tu cuenta. AChat es para una conversación que sigue abierta hasta que terminas.
 
-Comprobado el 2026-12-03. Consulta [AChat y Yopass](https://achat.aoneahsan.com/es/compare/yopass) para la comparación.
+Comprobado el 2026-12-20. Consulta [AChat y Yopass](https://achat.aoneahsan.com/es/compare/yopass) para la comparación.
 
 ## Mantener la conversación abierta
 

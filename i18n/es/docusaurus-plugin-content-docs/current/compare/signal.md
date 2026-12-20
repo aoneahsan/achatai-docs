@@ -1,9 +1,9 @@
 ---
 sidebar_position: 4
 title: Pasarte de Signal a AChat
-description: "Si vienes de Signal a AChat: empieza en un navegador, guarda tu clave de recuperación y sigue con Signal para llamar. Comprobado el 2026-12-03."
+description: "Si vienes de Signal a AChat: empieza en un navegador, guarda tu clave de recuperación y sigue con Signal para llamar. Comprobado el 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: Equipo de AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Signal es gratis, no lleva anuncios, cifra de extremo a extremo y funciona en teléfonos y en el escritorio.** Detrás hay una organización sin ánimo de lucro, y hace llamadas de voz y vídeo, que AChat no hace. La gente suele mirar AChat por otros dos motivos: se abre en un navegador, y una clave de recuperación te devuelve el historial después de perder el teléfono. Las copias de seguridad seguras de Signal ahora también restauran los mensajes en un teléfono nuevo con una clave de recuperación.
 
-Última comprobación el 2026-12-03. Comparación completa: [AChat y Signal](https://achat.aoneahsan.com/es/compare/signal).
+Última comprobación el 2026-12-20. Comparación completa: [AChat y Signal](https://achat.aoneahsan.com/es/compare/signal).
 
 ## Configurarlo junto a Signal
 

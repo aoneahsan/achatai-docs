@@ -1,9 +1,9 @@
 ---
 sidebar_position: 31
 title: Переход из Bitwarden Send в AChat
-description: "Bitwarden Send делится файлами и паролями из хранилища Bitwarden. AChat — для компьютера, где нет менеджера паролей. Проверено 2026-12-03."
+description: "Bitwarden Send делится файлами и паролями из хранилища Bitwarden. AChat — для компьютера, где нет менеджера паролей. Проверено 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: Команда AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Bitwarden Send делится файлами и паролями из Bitwarden со сквозным шифрованием и позволяет решать, сколько живёт каждый Send.** Если вы уже пользуетесь Bitwarden, продолжайте пользоваться Send. AChat закрывает пробел, когда на компьютере перед вами нет менеджера паролей.
 
-Проверено 2026-12-03. Сравнение рядом — на странице [AChat и Bitwarden Send](https://achat.aoneahsan.com/ru/compare/bitwarden-send).
+Проверено 2026-12-20. Сравнение рядом — на странице [AChat и Bitwarden Send](https://achat.aoneahsan.com/ru/compare/bitwarden-send).
 
 ## На компьютере без вашего хранилища
 

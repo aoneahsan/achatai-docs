@@ -1,9 +1,9 @@
 ---
 sidebar_position: 24
 title: Von One-Time Secret zu AChat wechseln
-description: "One-Time Secret ist ein Link, der nach einmaligem Lesen verschwindet. AChat ist für den Fall, dass du mehr als eine Sache schickst oder die andere Seite antworten muss. Geprüft am 2026-12-03."
+description: "One-Time Secret ist ein Link, der nach einmaligem Lesen verschwindet. AChat ist für den Fall, dass du mehr als eine Sache schickst oder die andere Seite antworten muss. Geprüft am 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat-Team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **One-Time Secret gibt dir einen Einmal-Link für ein Geheimnis, mit Ablaufzeit und optionaler Passphrase.** Ein Passwort, das nach einmaligem Lesen verschwinden soll, gehört dorthin. Greif zu AChat, wenn mehr als eine Sache zu schicken ist oder die andere Seite antworten muss.
 
-Zuletzt geprüft am 2026-12-03. Der ganze Vergleich: [AChat und One-Time Secret](https://achat.aoneahsan.com/de/compare/one-time-secret).
+Zuletzt geprüft am 2026-12-20. Der ganze Vergleich: [AChat und One-Time Secret](https://achat.aoneahsan.com/de/compare/one-time-secret).
 
 ## Wenn einmal Lesen nicht reicht
 

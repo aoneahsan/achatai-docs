@@ -1,9 +1,9 @@
 ---
 sidebar_position: 30
 title: Passer de FilePizza à AChat
-description: "FilePizza envoie un fichier directement d'un navigateur à l'autre tant que les deux sont ouverts. AChat le garde dans un salon pour le moment où l'autre côté se connecte. Vérifié le 2026-12-03."
+description: "FilePizza envoie un fichier directement d'un navigateur à l'autre tant que les deux sont ouverts. AChat le garde dans un salon pour le moment où l'autre côté se connecte. Vérifié le 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: Équipe AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **FilePizza fait des transferts de fichiers de pair à pair dans votre navigateur.** Quand vous voulez qu'un fichier aille directement d'un navigateur à l'autre, utilisez-le. AChat sert quand l'autre côté ne sera pas connecté au même moment.
 
-Dernière vérification le 2026-12-03. La comparaison complète : [AChat et FilePizza](https://achat.aoneahsan.com/fr/compare/filepizza).
+Dernière vérification le 2026-12-20. La comparaison complète : [AChat et FilePizza](https://achat.aoneahsan.com/fr/compare/filepizza).
 
 ## Le laisser pour plus tard
 

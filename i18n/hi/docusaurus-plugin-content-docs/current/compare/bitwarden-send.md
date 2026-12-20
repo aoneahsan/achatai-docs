@@ -1,9 +1,9 @@
 ---
 sidebar_position: 31
 title: Bitwarden Send से AChat पर आना
-description: Bitwarden Send आपके Bitwarden वॉल्ट से फ़ाइलें और पासवर्ड शेयर करता है। AChat उस मशीन के लिए है जहाँ कोई पासवर्ड मैनेजर नहीं। 2026-12-03 को जाँचा गया।
+description: Bitwarden Send आपके Bitwarden वॉल्ट से फ़ाइलें और पासवर्ड शेयर करता है। AChat उस मशीन के लिए है जहाँ कोई पासवर्ड मैनेजर नहीं। 2026-12-20 को जाँचा गया।
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat टीम
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Bitwarden Send, Bitwarden से फ़ाइलें और पासवर्ड शेयर करता है, एंड-टू-एंड एन्क्रिप्शन के साथ और यह तय करने की सुविधा के साथ कि हर Send कितने समय रहे।** अगर आप पहले से Bitwarden इस्तेमाल करते हैं, तो Send ही इस्तेमाल करते रहें। AChat वह कमी भरता है जहाँ सामने वाली मशीन पर कोई पासवर्ड मैनेजर नहीं।
 
-2026-12-03 को जाँचा गया। आमने-सामने के लिए [AChat और Bitwarden Send](https://achat.aoneahsan.com/hi/compare/bitwarden-send) देखें।
+2026-12-20 को जाँचा गया। आमने-सामने के लिए [AChat और Bitwarden Send](https://achat.aoneahsan.com/hi/compare/bitwarden-send) देखें।
 
 ## ऐसी मशीन पर जहाँ आपका वॉल्ट नहीं
 

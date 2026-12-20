@@ -1,9 +1,9 @@
 ---
 sidebar_position: 20
 title: الانتقال من CometChat إلى AChat
-description: "CometChat للمطورين الذين يضيفون الدردشة إلى تطبيقهم، مجاني حتى 100 مستخدم على Build. أما AChat فمقتطف يتحدث فيه الزوار دون حساب. تم التحقق في 2026-12-03."
+description: "CometChat للمطورين الذين يضيفون الدردشة إلى تطبيقهم، مجاني حتى 100 مستخدم على Build. أما AChat فمقتطف يتحدث فيه الزوار دون حساب. تم التحقق في 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: فريق AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **CometChat دردشة للمطورين، مجانية حتى 100 مستخدم على خطة Build.** إن كان مطوروك يضيفون الدردشة إلى تطبيقك، فالبقاء عليه أنسب. أما AChat فلمن يفضّل لصق مقتطف وترك الزوار يتحدثون دون حساب.
 
-آخر تحقق في 2026-12-03. جنبًا إلى جنب: [AChat وCometChat](https://achat.aoneahsan.com/ar/compare/cometchat).
+آخر تحقق في 2026-12-20. جنبًا إلى جنب: [AChat وCometChat](https://achat.aoneahsan.com/ar/compare/cometchat).
 
 ## بعد حدّ المئة مستخدم
 

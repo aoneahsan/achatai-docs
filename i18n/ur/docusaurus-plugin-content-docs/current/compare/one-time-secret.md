@@ -1,9 +1,9 @@
 ---
 sidebar_position: 24
 title: One-Time Secret سے AChat پر آنا
-description: One-Time Secret ایک بار پڑھے جانے پر غائب ہونے والا لنک ہے۔ AChat تب کے لیے ہے جب آپ ایک سے زیادہ چیز بھیجیں، یا دوسری طرف کو جواب دینا ہو۔ 2026-12-03 کو جانچا گیا۔
+description: One-Time Secret ایک بار پڑھے جانے پر غائب ہونے والا لنک ہے۔ AChat تب کے لیے ہے جب آپ ایک سے زیادہ چیز بھیجیں، یا دوسری طرف کو جواب دینا ہو۔ 2026-12-20 کو جانچا گیا۔
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat ٹیم
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **One-Time Secret کسی راز کے لیے ایک بار کا لنک دیتا ہے، مدت اور اختیاری پاس فریز کے ساتھ۔** جو پاس ورڈ ایک بار پڑھنے کے بعد غائب ہو جانا چاہیے، وہ وہیں ٹھیک ہے۔ جب بھیجنے کو ایک سے زیادہ چیز ہو، یا دوسری طرف کو جواب دینا ہو، تب AChat لیں۔
 
-آخری بار 2026-12-03 کو جانچا گیا۔ پورا موازنہ: [AChat اور One-Time Secret](https://achat.aoneahsan.com/ur/compare/one-time-secret)۔
+آخری بار 2026-12-20 کو جانچا گیا۔ پورا موازنہ: [AChat اور One-Time Secret](https://achat.aoneahsan.com/ur/compare/one-time-secret)۔
 
 ## جب ایک بار پڑھنا کافی نہ ہو
 

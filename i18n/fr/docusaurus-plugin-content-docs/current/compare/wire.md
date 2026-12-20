@@ -1,9 +1,9 @@
 ---
 sidebar_position: 10
 title: Passer de Wire à AChat
-description: "Wire est facturé par personne aux équipes d'entreprise. Si vous l'utilisiez avec vos proches, voici comment ce cercle passe à AChat. Vérifié le 2026-12-03."
+description: "Wire est facturé par personne aux équipes d'entreprise. Si vous l'utilisiez avec vos proches, voici comment ce cercle passe à AChat. Vérifié le 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: Équipe AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Wire chiffre les messages de bout en bout sur chaque forfait, les facture par personne, et reste gratuit pour les équipes jusqu'à 5 personnes.** Si vous achetez pour une équipe d'entreprise, il est fait pour vous. AChat sert à discuter avec vos proches, avec en plus des salons anonymes que tout le monde peut rejoindre par lien.
 
-Vérifié le 2026-12-03. La page de comparaison est [AChat et Wire](https://achat.aoneahsan.com/fr/compare/wire).
+Vérifié le 2026-12-20. La page de comparaison est [AChat et Wire](https://achat.aoneahsan.com/fr/compare/wire).
 
 ## D'une petite équipe Wire à AChat
 

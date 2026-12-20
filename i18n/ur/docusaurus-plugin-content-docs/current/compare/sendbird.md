@@ -1,21 +1,21 @@
 ---
 sidebar_position: 18
 title: Sendbird سے AChat پر آنا
-description: Sendbird ماہانہ فعال یوزرز کے حساب سے قیمت والی اِن ایپ چیٹ ہے، مفت ٹرائل کے ساتھ لیکن مفت پلان کے بغیر۔ کب صفحے پر ایک مفت AChat روم کافی ہے۔ 2026-12-03 کو جانچا گیا۔
+description: Sendbird ماہانہ فعال یوزرز کے حساب سے قیمت والی اِن ایپ چیٹ ہے، اپنے Developer پلان پر 100 یوزرز تک مفت۔ کب صفحے پر ایک مفت AChat روم کافی ہے۔ 2026-12-20 کو جانچا گیا۔
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat ٹیم
 ---
 
 # Sendbird سے AChat پر آنا
 
-**Sendbird ماہانہ فعال یوزرز کے حساب سے قیمت والی اِن ایپ چیٹ ہے، مفت ٹرائل کے ساتھ۔** اگر چیٹ آپ کی اپنی پروڈکٹ کا حصہ ہے اور اس کے لیے بجٹ ہے، تو Sendbird اسی کے لیے بنا ہے۔ AChat چھوٹی ضرورت کے لیے ہے: صفحے پر ایک روم، جہاں آپ شروعات کے لیے ادائیگی نہیں کرنا چاہتے۔
+**Sendbird ماہانہ فعال یوزرز کے حساب سے قیمت والی اِن ایپ چیٹ ہے، اپنے Developer پلان پر 100 یوزرز تک مفت۔** اگر چیٹ آپ کی اپنی پروڈکٹ کا حصہ ہے اور اس کے لیے بجٹ ہے، تو Sendbird اسی کے لیے بنا ہے۔ AChat چھوٹی ضرورت کے لیے ہے: صفحے پر ایک روم، جو ایک اسنیپٹ پیسٹ کرنے سے لگ جاتا ہے۔
 
-آخری بار 2026-12-03 کو جانچا گیا۔ پورا موازنہ [AChat اور Sendbird](https://achat.aoneahsan.com/ur/compare/sendbird) پر ہے۔
+آخری بار 2026-12-20 کو جانچا گیا۔ پورا موازنہ [AChat اور Sendbird](https://achat.aoneahsan.com/ur/compare/sendbird) پر ہے۔
 
 ## اس سے پہلے کہ ٹرائل بل بن جائے
 
-Sendbird کے پلانز سالانہ بلنگ پر $349 ماہانہ سے شروع ہوتے ہیں۔ اگر آپ کے ٹرائل سے پتا چلا کہ آپ کو بس مہمانوں کے بات کرنے کی جگہ چاہیے، تو پہلے یہ آزمائیں۔
+Sendbird کے ادائیگی والے پلانز سالانہ بلنگ پر $349 ماہانہ سے شروع ہوتے ہیں۔ اگر آپ کے ٹرائل سے پتا چلا کہ آپ کو بس مہمانوں کے بات کرنے کی جگہ چاہیے، تو پہلے یہ آزمائیں۔
 
 1. لکھیں کہ ٹرائل کس لیے تھا۔ اگر وہ آپ کے اپنے سائن اِن کیے یوزرز کے درمیان پیغام رسانی کے لیے تھا، تو Sendbird کو پرکھتے رہیں؛ AChat کا ویجیٹ اس کے لیے SDK نہیں۔
 2. اگر وہ ایک عوامی روم تھا، تو AChat کے مفت پلان پر [ویجیٹ کے صفحے](https://achat.aoneahsan.com/ur/widget) سے ایک بنائیں ([ایمبیڈ ہونے والا ویجیٹ](/features/embeddable-widget))۔
@@ -25,17 +25,18 @@ Sendbird کے پلانز سالانہ بلنگ پر $349 ماہانہ سے شر�
 
 ## Sendbird، ان کے قیمتوں والے صفحے کے مطابق
 
-ان کا قیمتوں والا صفحہ کہتا ہے کہ بغیر اختتامی تاریخ کا کوئی مفت پلان نہیں، اور یہ کہ Sendbird صفحے پر لگانے کے لیے تیار چیٹ دیتا ہے۔ جو صفحات ہم نے دیکھے انہوں نے یہ نہیں بتایا کہ اپنے سرورز پر چلانے والا ورژن ہے یا نہیں، اس لیے وہ قطار نہیں دکھائی گئی۔
+ان کا قیمتوں والا صفحہ کہتا ہے کہ بغیر اختتامی تاریخ کا ایک مفت پلان ہے، یعنی 100 ماہانہ فعال یوزرز تک کا Developer پلان، اور یہ کہ Sendbird صفحے پر لگانے کے لیے تیار چیٹ دیتا ہے۔ جو صفحات ہم نے دیکھے انہوں نے یہ نہیں بتایا کہ اپنے سرورز پر چلانے والا ورژن ہے یا نہیں، اس لیے وہ قطار نہیں دکھائی گئی۔
 
 | فیچر | AChat | Sendbird |
 |---|---|---|
-| بغیر اختتامی تاریخ کا مفت پلان | ہاں | نہیں (<a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| بغیر اختتامی تاریخ کا مفت پلان | ہاں | ہاں (<a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 | صفحے پر لگانے کے لیے تیار چیٹ | ہاں | ہاں (<a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 
 AChat صرف ہوسٹڈ ہے، اور اس کا ویجیٹ ایک تیار روم ہے، نہ SDK نہ ایجنٹ ان باکس۔
 
 | پلان | قیمت | ماخذ |
 |---|---|---|
+| Developer | مفت | <a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 | Starter | $349 ماہانہ، سالانہ بلنگ | <a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 | Starter | $399 ماہانہ، ماہانہ بلنگ | <a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 | Pro | $499 ماہانہ، سالانہ بلنگ | <a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |

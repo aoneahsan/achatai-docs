@@ -31,8 +31,8 @@ Your Threema chats don't come across. AChat doesn't import chats from other apps
 
 | Feature | AChat | Threema |
 |---|---|---|
-| Sign up without a phone number | Yes | Yes (<a href="https://web.archive.org/web/20261202202543/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
-| End-to-end encryption on personal chats | Yes | Yes (<a href="https://web.archive.org/web/20261202202543/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
+| Sign up without a phone number | Yes | Yes (<a href="https://web.archive.org/web/20261218112823/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
+| End-to-end encryption on personal chats | Yes | Yes (<a href="https://web.archive.org/web/20261218112823/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 | History comes back on a new device | Partly | Partly (<a href="https://web.archive.org/web/20261125193852/https://threema.com/en/faq/features" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 
 Without a linked device or your recovery key, only recovery help can restore AChat history, after a seven-day wait, unless you've turned it off. There are no voice or video calls in AChat.

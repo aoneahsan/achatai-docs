@@ -1,9 +1,9 @@
 ---
 sidebar_position: 12
 title: Переход из tawk.to в AChat
-description: "tawk.to — бесплатный чат поддержки с центром помощи и тикетами. AChat ставит на вашу страницу комнату, где посетители общаются друг с другом. Когда что подходит. Проверено 2026-12-03."
+description: "tawk.to — бесплатный чат поддержки с центром помощи и тикетами. AChat ставит на вашу страницу комнату, где посетители общаются друг с другом. Когда что подходит. Проверено 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: Команда AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **tawk.to — бесплатный онлайн-чат для сайтов; за плату убирается его брендинг.** Если ваша команда отвечает клиентам и хочет рядом центр помощи и тикеты, это делает tawk.to, а AChat — нет. Виджет AChat — это комната. Посетители общаются там друг с другом, не дожидаясь сотрудника поддержки.
 
-Последняя проверка 2026-12-03. Сравнение рядом — на странице [AChat и tawk.to](https://achat.aoneahsan.com/ru/compare/tawk-to).
+Последняя проверка 2026-12-20. Сравнение рядом — на странице [AChat и tawk.to](https://achat.aoneahsan.com/ru/compare/tawk-to).
 
 ## Замена или второй виджет?
 
@@ -27,15 +27,15 @@ last_update:
 
 | Возможность | AChat | tawk.to |
 |---|---|---|
-| Бесплатный тариф без срока | Да | Да (<a href="https://www.tawk.to/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a>) |
-| Готовый чат, который можно добавить на страницу | Да | Да (<a href="https://www.tawk.to/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a>) |
+| Бесплатный тариф без срока | Да | Да (<a href="https://www.tawk.to/why-free/" target="_blank" rel="noopener noreferrer nofollow">их страница</a>) |
+| Готовый чат, который можно добавить на страницу | Да | Да (<a href="https://www.tawk.to/why-free/" target="_blank" rel="noopener noreferrer nofollow">их страница</a>) |
 | Можно запустить на своих серверах | Нет | На проверенных страницах не указано |
 
 За виджетом AChat нет почтового ящика для операторов, и это не SDK для разработчиков. Без пароля комнату может читать любой на странице.
 
 | Тариф | Цена | Источник |
 |---|---|---|
-| Онлайн-чат | Бесплатно | <a href="https://www.tawk.to/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Убрать брендинг | 29 $ в месяц | <a href="https://www.tawk.to/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Онлайн-чат | Бесплатно | <a href="https://www.tawk.to/why-free/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Whitelabel | 29 $ в месяц | <a href="https://www.tawk.to/add-ons/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
 
 Тарифы AChat — на [странице цен](https://achat.aoneahsan.com/ru/pricing). Тарифы tawk.to проверьте на <a href="https://www.tawk.to" target="_blank" rel="noopener noreferrer nofollow">сайте tawk.to</a>.

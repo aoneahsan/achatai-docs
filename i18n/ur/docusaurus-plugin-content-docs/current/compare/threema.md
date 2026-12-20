@@ -31,8 +31,8 @@ last_update:
 
 | فیچر | AChat | Threema |
 |---|---|---|
-| فون نمبر کے بغیر سائن اپ | ہاں | ہاں (<a href="https://web.archive.org/web/20261202202543/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| ذاتی چیٹس میں اینڈ ٹو اینڈ انکرپشن | ہاں | ہاں (<a href="https://web.archive.org/web/20261202202543/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| فون نمبر کے بغیر سائن اپ | ہاں | ہاں (<a href="https://web.archive.org/web/20261218112823/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| ذاتی چیٹس میں اینڈ ٹو اینڈ انکرپشن | ہاں | ہاں (<a href="https://web.archive.org/web/20261218112823/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 | نئی ڈیوائس پر ہسٹری واپس آتی ہے | جزوی | جزوی (<a href="https://web.archive.org/web/20261125193852/https://threema.com/en/faq/features" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 
 منسلک ڈیوائس یا ریکوری کی کے بغیر صرف ریکوری مدد AChat تاریخ بحال کر سکتی ہے، سات دن کے انتظار کے بعد، اگر اسے بند نہیں کیا گیا۔ AChat میں آواز یا ویڈیو کال نہیں۔

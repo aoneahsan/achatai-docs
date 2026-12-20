@@ -1,9 +1,9 @@
 ---
 sidebar_position: 20
 title: 从 CometChat 搬到 AChat
-description: CometChat 供开发者在自己的应用里加入聊天，Build 套餐最多 100 位用户免费。AChat 是一段代码，访客不用账号就能交谈。核对于 2026-12-03。
+description: CometChat 供开发者在自己的应用里加入聊天，Build 套餐最多 100 位用户免费。AChat 是一段代码，访客不用账号就能交谈。核对于 2026-12-20。
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat 团队
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **CometChat 是给开发者用的聊天，Build 套餐最多 100 位用户免费。** 如果你的开发者在给你自己的应用加聊天，那就留着它。AChat 适合你更想贴一段代码、让访客不用账号就交谈的时候。
 
-最后核对于 2026-12-03。并排对比：[AChat 与 CometChat](https://achat.aoneahsan.com/zh-Hans/compare/cometchat)。
+最后核对于 2026-12-20。并排对比：[AChat 与 CometChat](https://achat.aoneahsan.com/zh-Hans/compare/cometchat)。
 
 ## 超过 100 位用户之后
 

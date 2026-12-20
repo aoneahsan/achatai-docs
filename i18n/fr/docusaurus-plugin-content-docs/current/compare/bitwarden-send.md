@@ -1,9 +1,9 @@
 ---
 sidebar_position: 31
 title: Passer de Bitwarden Send à AChat
-description: "Bitwarden Send partage fichiers et mots de passe depuis votre coffre Bitwarden. AChat sert sur la machine où il n'y a pas de gestionnaire de mots de passe. Vérifié le 2026-12-03."
+description: "Bitwarden Send partage fichiers et mots de passe depuis votre coffre Bitwarden. AChat sert sur la machine où il n'y a pas de gestionnaire de mots de passe. Vérifié le 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: Équipe AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Bitwarden Send partage fichiers et mots de passe depuis Bitwarden, chiffrés de bout en bout, en vous laissant décider de la durée de chaque Send.** Si vous utilisez déjà Bitwarden, continuez avec Send. AChat comble le manque quand il n'y a pas de gestionnaire de mots de passe sur la machine devant vous.
 
-Vérifié le 2026-12-03. Voir [AChat et Bitwarden Send](https://achat.aoneahsan.com/fr/compare/bitwarden-send) pour la comparaison côte à côte.
+Vérifié le 2026-12-20. Voir [AChat et Bitwarden Send](https://achat.aoneahsan.com/fr/compare/bitwarden-send) pour la comparaison côte à côte.
 
 ## Sur une machine sans votre coffre
 

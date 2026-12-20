@@ -1,9 +1,9 @@
 ---
 sidebar_position: 8
 title: 从 Element 搬到 AChat
-description: Element 是面向组织的聊天；AChat 是给你和你常联系的人用的。谁该留下，以及一个私人圈子怎么搬。核对于 2026-12-03。
+description: Element 是面向组织的聊天；AChat 是给你和你常联系的人用的。谁该留下，以及一个私人圈子怎么搬。核对于 2026-12-20。
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat 团队
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Element 向组织销售聊天：免费的 Community 版，加上按席位或按部署计价的 Enterprise 和 Sovereign 方案。** 如果你在为一个组织运营聊天、想要自己的部署，这一页不适合你；AChat 无法在你自己的服务器上运行。它是为另一种情况准备的：你用 Element 和亲友保持联系，更想直接在浏览器里开始，什么都不用设置。
 
-核对于 2026-12-03。完整对比见 [AChat 与 Element](https://achat.aoneahsan.com/zh-Hans/compare/element)。
+核对于 2026-12-20。完整对比见 [AChat 与 Element](https://achat.aoneahsan.com/zh-Hans/compare/element)。
 
 ## 搬一个私人圈子
 

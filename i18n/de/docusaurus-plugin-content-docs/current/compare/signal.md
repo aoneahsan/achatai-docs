@@ -1,9 +1,9 @@
 ---
 sidebar_position: 4
 title: Von Signal zu AChat wechseln
-description: "Für Signal-Nutzer auf dem Weg zu AChat: im Browser starten, deinen Wiederherstellungsschlüssel speichern und Signal für Anrufe behalten. Geprüft am 2026-12-03."
+description: "Für Signal-Nutzer auf dem Weg zu AChat: im Browser starten, deinen Wiederherstellungsschlüssel speichern und Signal für Anrufe behalten. Geprüft am 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat-Team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Signal ist kostenlos, werbefrei, Ende-zu-Ende-verschlüsselt und läuft auf Handys und am Desktop.** Eine gemeinnützige Organisation steht dahinter, und es kann Sprach- und Videoanrufe, AChat nicht. Leute schauen sich AChat meist aus zwei anderen Gründen an: Es öffnet sich im Browser, und ein Wiederherstellungsschlüssel holt deinen Verlauf zurück, wenn das Handy weg ist. Die sicheren Backups von Signal stellen Nachrichten inzwischen ebenfalls mit einem Wiederherstellungsschlüssel auf einem neuen Handy wieder her.
 
-Zuletzt geprüft am 2026-12-03. Der ganze Vergleich: [AChat und Signal](https://achat.aoneahsan.com/de/compare/signal).
+Zuletzt geprüft am 2026-12-20. Der ganze Vergleich: [AChat und Signal](https://achat.aoneahsan.com/de/compare/signal).
 
 ## Neben Signal einrichten
 

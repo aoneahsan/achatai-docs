@@ -31,8 +31,8 @@ Tus chats de Threema no se traen. AChat no importa chats de otras apps.
 
 | Función | AChat | Threema |
 |---|---|---|
-| Registro sin número de teléfono | Sí | Sí (<a href="https://web.archive.org/web/20261202202543/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
-| Cifrado de extremo a extremo en chats personales | Sí | Sí (<a href="https://web.archive.org/web/20261202202543/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
+| Registro sin número de teléfono | Sí | Sí (<a href="https://web.archive.org/web/20261218112823/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
+| Cifrado de extremo a extremo en chats personales | Sí | Sí (<a href="https://web.archive.org/web/20261218112823/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
 | El historial vuelve en un dispositivo nuevo | En parte | En parte (<a href="https://web.archive.org/web/20261125193852/https://threema.com/en/faq/features" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
 
 Sin un dispositivo vinculado ni tu clave de recuperación, solo la ayuda de recuperación puede restaurar el historial de AChat, tras una espera de siete días, salvo que la hayas desactivado. AChat no tiene llamadas de voz ni de vídeo.

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 30
 title: الانتقال من FilePizza إلى AChat
-description: "يرسل FilePizza ملفًا مباشرة من متصفح إلى آخر ما دام الاثنان مفتوحين. أما AChat فيحفظه في غرفة إلى أن يتصل الطرف الآخر. تم التحقق في 2026-12-03."
+description: "يرسل FilePizza ملفًا مباشرة من متصفح إلى آخر ما دام الاثنان مفتوحين. أما AChat فيحفظه في غرفة إلى أن يتصل الطرف الآخر. تم التحقق في 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: فريق AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **ينقل FilePizza الملفات مباشرة بين المتصفحات.** وهو الخيار حين يجب أن ينتقل ملف مباشرة من متصفح إلى آخر. أما AChat فحين لا يكون الطرف الآخر متصلًا في اللحظة نفسها.
 
-آخر تحقق في 2026-12-03. المقارنة الكاملة: [AChat وFilePizza](https://achat.aoneahsan.com/ar/compare/filepizza).
+آخر تحقق في 2026-12-20. المقارنة الكاملة: [AChat وFilePizza](https://achat.aoneahsan.com/ar/compare/filepizza).
 
 ## تركه لوقت لاحق
 

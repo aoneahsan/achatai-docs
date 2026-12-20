@@ -1,9 +1,9 @@
 ---
 sidebar_position: 31
 title: Do Bitwarden Send para o AChat
-description: "O Bitwarden Send compartilha arquivos e senhas a partir do seu cofre do Bitwarden. O AChat é para o computador onde não há gerenciador de senhas. Conferido em 2026-12-03."
+description: "O Bitwarden Send compartilha arquivos e senhas a partir do seu cofre do Bitwarden. O AChat é para o computador onde não há gerenciador de senhas. Conferido em 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: Equipe do AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **O Bitwarden Send compartilha arquivos e senhas a partir do Bitwarden, com criptografia de ponta a ponta e controle de quanto tempo cada Send dura.** Se você já usa o Bitwarden, continue usando o Send. O AChat cobre a lacuna quando não há gerenciador de senhas no computador à sua frente.
 
-Conferido em 2026-12-03. Veja [AChat e Bitwarden Send](https://achat.aoneahsan.com/pt-BR/compare/bitwarden-send) para o lado a lado.
+Conferido em 2026-12-20. Veja [AChat e Bitwarden Send](https://achat.aoneahsan.com/pt-BR/compare/bitwarden-send) para o lado a lado.
 
 ## Num computador sem o seu cofre
 

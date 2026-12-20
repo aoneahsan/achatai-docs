@@ -1,9 +1,9 @@
 ---
 sidebar_position: 2
 title: 从 WhatsApp 搬到 AChat
-description: 从 WhatsApp 换到 AChat：那里的联系人是手机号，这里是用户名，所以每个人都要通过邀请链接搬过来。核对于 2026-12-03。
+description: 从 WhatsApp 换到 AChat：那里的联系人是手机号，这里是用户名，所以每个人都要通过邀请链接搬过来。核对于 2026-12-20。
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat 团队
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **WhatsApp 和你的手机号绑定，并通过 Google 或它自己的云存储备份聊天。** 如果你联系的人都已经在那里，而且你打电话和发消息一样频繁，那就留下。AChat 适合那些你更愿意通过用户名、链接或二维码联系的人，全程不需要手机号。
 
-以下事实核对于 2026-12-03。价格和功能的并排对比见 [AChat 与 WhatsApp](https://achat.aoneahsan.com/zh-Hans/compare/whatsapp)。
+以下事实核对于 2026-12-20。价格和功能的并排对比见 [AChat 与 WhatsApp](https://achat.aoneahsan.com/zh-Hans/compare/whatsapp)。
 
 ## 把人带过来
 

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 2
 title: Passer de WhatsApp à AChat
-description: "De WhatsApp à AChat : là-bas vos contacts sont des numéros de téléphone, ici des noms d'utilisateur, donc chaque personne vient par lien d'invitation. Vérifié le 2026-12-03."
+description: "De WhatsApp à AChat : là-bas vos contacts sont des numéros de téléphone, ici des noms d'utilisateur, donc chaque personne vient par lien d'invitation. Vérifié le 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: Équipe AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **WhatsApp est lié à votre numéro de téléphone et sauvegarde vos discussions via Google ou son propre stockage en ligne.** Si tous ceux avec qui vous parlez y sont déjà et que vous appelez autant que vous écrivez, restez-y. AChat est fait pour les personnes que vous préférez joindre par un nom d'utilisateur, un lien ou un QR code, sans numéro de téléphone nulle part.
 
-Les faits ci-dessous ont été vérifiés le 2026-12-03. Pour les prix et fonctionnalités côte à côte, voir [AChat et WhatsApp](https://achat.aoneahsan.com/fr/compare/whatsapp).
+Les faits ci-dessous ont été vérifiés le 2026-12-20. Pour les prix et fonctionnalités côte à côte, voir [AChat et WhatsApp](https://achat.aoneahsan.com/fr/compare/whatsapp).
 
 ## Faire venir vos proches
 

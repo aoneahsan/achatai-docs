@@ -1,9 +1,9 @@
 ---
 sidebar_position: 10
 title: Do Wire para o AChat
-description: "O Wire cobra por pessoa de equipes de empresas. Se você usava com amigos e família, veja como esse círculo vem para o AChat. Conferido em 2026-12-03."
+description: "O Wire cobra por pessoa de equipes de empresas. Se você usava com amigos e família, veja como esse círculo vem para o AChat. Conferido em 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: Equipe do AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **O Wire criptografa as mensagens de ponta a ponta em todos os planos, cobra por pessoa e é grátis para equipes de até 5 pessoas.** Se você está comprando para a equipe de uma empresa, ele foi feito para você. O AChat é para conversar com amigos e família, mais salas anônimas em que qualquer um entra por link.
 
-Conferido em 2026-12-03. A página de comparação é [AChat e Wire](https://achat.aoneahsan.com/pt-BR/compare/wire).
+Conferido em 2026-12-20. A página de comparação é [AChat e Wire](https://achat.aoneahsan.com/pt-BR/compare/wire).
 
 ## De uma equipe pequena no Wire para o AChat
 

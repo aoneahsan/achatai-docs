@@ -1,9 +1,9 @@
 ---
 sidebar_position: 16
 title: Do LiveChat para o AChat
-description: "O LiveChat cobra por usuário depois de um teste de 14 dias, para atendentes que respondem visitantes um a um. O AChat é uma sala grátis na sua página hoje mesmo. Conferido em 2026-12-03."
+description: "O LiveChat cobra por usuário depois de um teste de 14 dias, para atendentes que respondem visitantes um a um. O AChat é uma sala grátis na sua página hoje mesmo. Conferido em 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: Equipe do AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **O LiveChat é chat ao vivo cobrado por usuário, com teste de 14 dias.** Ele foi feito para atendentes que respondem visitantes um a um. Se o seu site funciona assim, fique com ele. O AChat é para ter algo grátis na sua página hoje, sem teste para acabar.
 
-Última conferência em 2026-12-03. A página lado a lado: [AChat e LiveChat](https://achat.aoneahsan.com/pt-BR/compare/livechat).
+Última conferência em 2026-12-20. A página lado a lado: [AChat e LiveChat](https://achat.aoneahsan.com/pt-BR/compare/livechat).
 
 ## Se o seu teste está acabando
 

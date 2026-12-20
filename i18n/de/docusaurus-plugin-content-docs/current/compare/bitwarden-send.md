@@ -1,9 +1,9 @@
 ---
 sidebar_position: 31
 title: Von Bitwarden Send zu AChat wechseln
-description: "Bitwarden Send teilt Dateien und Passwörter aus deinem Bitwarden-Tresor. AChat ist für den Rechner, auf dem kein Passwortmanager ist. Geprüft am 2026-12-03."
+description: "Bitwarden Send teilt Dateien und Passwörter aus deinem Bitwarden-Tresor. AChat ist für den Rechner, auf dem kein Passwortmanager ist. Geprüft am 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat-Team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Bitwarden Send teilt Dateien und Passwörter aus Bitwarden, Ende-zu-Ende-verschlüsselt, und du bestimmst, wie lange jeder Send bleibt.** Nutzt du Bitwarden schon, bleib bei Send. AChat füllt die Lücke, wenn auf dem Rechner vor dir kein Passwortmanager ist.
 
-Geprüft am 2026-12-03. Den direkten Vergleich gibt es unter [AChat und Bitwarden Send](https://achat.aoneahsan.com/de/compare/bitwarden-send).
+Geprüft am 2026-12-20. Den direkten Vergleich gibt es unter [AChat und Bitwarden Send](https://achat.aoneahsan.com/de/compare/bitwarden-send).
 
 ## Auf einem Rechner ohne deinen Tresor
 

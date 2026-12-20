@@ -1,9 +1,9 @@
 ---
 sidebar_position: 2
 title: WhatsApp から AChat へ
-description: WhatsApp から AChat へ：向こうでは連絡先は電話番号、こちらではユーザー名なので、一人ずつ招待リンクで移ります。2026-12-03 確認。
+description: WhatsApp から AChat へ：向こうでは連絡先は電話番号、こちらではユーザー名なので、一人ずつ招待リンクで移ります。2026-12-20 確認。
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat チーム
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **WhatsApp は電話番号と結びついていて、チャットは Google か WhatsApp 自身のクラウドにバックアップされます。** 話す相手が全員すでにそこにいて、メッセージと同じくらい通話もするなら、そのままでいいでしょう。AChat は、電話番号をどこにも出さず、ユーザー名、リンク、QR コードでつながりたい相手のためのものです。
 
-以下は 2026-12-03 に確認した事実です。料金と機能を並べた比較は [AChat と WhatsApp](https://achat.aoneahsan.com/ja/compare/whatsapp) にあります。
+以下は 2026-12-20 に確認した事実です。料金と機能を並べた比較は [AChat と WhatsApp](https://achat.aoneahsan.com/ja/compare/whatsapp) にあります。
 
 ## 人を連れてくる
 

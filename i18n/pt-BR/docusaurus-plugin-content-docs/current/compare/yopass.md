@@ -1,9 +1,9 @@
 ---
 sidebar_position: 25
 title: Do Yopass para o AChat
-description: "O Yopass cria links secretos de uso único, criptografados no navegador e que se apagam depois de vistos. O AChat mantém a conversa aberta até você terminar. Conferido em 2026-12-03."
+description: "O Yopass cria links secretos de uso único, criptografados no navegador e que se apagam depois de vistos. O AChat mantém a conversa aberta até você terminar. Conferido em 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: Equipe do AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **O Yopass cria links secretos de uso único, criptografados no seu navegador, de código aberto e grátis para hospedar por conta própria.** Se o segredo deve se apagar depois de uma visualização, ou você quer hospedar a ferramenta, fique com o Yopass; o AChat não pode ser auto-hospedado. O AChat é para uma conversa que fica aberta até você terminar.
 
-Conferido em 2026-12-03. Veja [AChat e Yopass](https://achat.aoneahsan.com/pt-BR/compare/yopass) para a comparação.
+Conferido em 2026-12-20. Veja [AChat e Yopass](https://achat.aoneahsan.com/pt-BR/compare/yopass) para a comparação.
 
 ## Mantendo a conversa aberta
 

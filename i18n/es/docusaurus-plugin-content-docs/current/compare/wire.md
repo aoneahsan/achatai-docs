@@ -1,9 +1,9 @@
 ---
 sidebar_position: 10
 title: Pasarte de Wire a AChat
-description: "Wire cobra por persona a los equipos de empresa. Si lo usabas con amigos y familia, así se muda ese círculo a AChat. Comprobado el 2026-12-03."
+description: "Wire cobra por persona a los equipos de empresa. Si lo usabas con amigos y familia, así se muda ese círculo a AChat. Comprobado el 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: Equipo de AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Wire cifra los mensajes de extremo a extremo en todos los planes, cobra por persona y es gratis para equipos de hasta 5.** Si compras para el equipo de una empresa, está hecho para ti. AChat es para chatear con amigos y familia, más salas anónimas a las que cualquiera puede unirse por enlace.
 
-Comprobado el 2026-12-03. La página de comparación es [AChat y Wire](https://achat.aoneahsan.com/es/compare/wire).
+Comprobado el 2026-12-20. La página de comparación es [AChat y Wire](https://achat.aoneahsan.com/es/compare/wire).
 
 ## De un equipo pequeño de Wire a AChat
 

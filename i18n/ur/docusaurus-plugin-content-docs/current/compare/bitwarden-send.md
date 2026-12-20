@@ -1,9 +1,9 @@
 ---
 sidebar_position: 31
 title: Bitwarden Send سے AChat پر آنا
-description: Bitwarden Send آپ کے Bitwarden والٹ سے فائلیں اور پاس ورڈ شیئر کرتا ہے۔ AChat اس مشین کے لیے ہے جہاں کوئی پاس ورڈ مینیجر نہیں۔ 2026-12-03 کو جانچا گیا۔
+description: Bitwarden Send آپ کے Bitwarden والٹ سے فائلیں اور پاس ورڈ شیئر کرتا ہے۔ AChat اس مشین کے لیے ہے جہاں کوئی پاس ورڈ مینیجر نہیں۔ 2026-12-20 کو جانچا گیا۔
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat ٹیم
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Bitwarden Send، Bitwarden سے فائلیں اور پاس ورڈ شیئر کرتا ہے، اینڈ ٹو اینڈ انکرپشن کے ساتھ اور یہ طے کرنے کی سہولت کے ساتھ کہ ہر Send کتنی دیر رہے۔** اگر آپ پہلے سے Bitwarden استعمال کرتے ہیں، تو Send ہی استعمال کرتے رہیں۔ AChat وہ کمی پوری کرتی ہے جہاں سامنے والی مشین پر کوئی پاس ورڈ مینیجر نہیں۔
 
-2026-12-03 کو جانچا گیا۔ آمنے سامنے کے لیے [AChat اور Bitwarden Send](https://achat.aoneahsan.com/ur/compare/bitwarden-send) دیکھیں۔
+2026-12-20 کو جانچا گیا۔ آمنے سامنے کے لیے [AChat اور Bitwarden Send](https://achat.aoneahsan.com/ur/compare/bitwarden-send) دیکھیں۔
 
 ## ایسی مشین پر جہاں آپ کا والٹ نہیں
 

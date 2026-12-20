@@ -1,9 +1,9 @@
 ---
 sidebar_position: 31
 title: الانتقال من Bitwarden Send إلى AChat
-description: "يشارك Bitwarden Send الملفات وكلمات المرور من خزنة Bitwarden لديك. أما AChat فللجهاز الذي لا يوجد عليه مدير كلمات مرور. تم التحقق في 2026-12-03."
+description: "يشارك Bitwarden Send الملفات وكلمات المرور من خزنة Bitwarden لديك. أما AChat فللجهاز الذي لا يوجد عليه مدير كلمات مرور. تم التحقق في 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: فريق AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **يشارك Bitwarden Send الملفات وكلمات المرور من Bitwarden، بتشفير من الطرف إلى الطرف وتحكّم في مدة بقاء كل Send.** وإن كان Bitwarden مستخدمًا لديك بالفعل، فالأفضل الاستمرار مع Send. أما AChat فيسد الفجوة حين لا يوجد مدير كلمات مرور على الجهاز الذي أمامك.
 
-تم التحقق في 2026-12-03. والمقارنة جنبًا إلى جنب في [AChat وBitwarden Send](https://achat.aoneahsan.com/ar/compare/bitwarden-send).
+تم التحقق في 2026-12-20. والمقارنة جنبًا إلى جنب في [AChat وBitwarden Send](https://achat.aoneahsan.com/ar/compare/bitwarden-send).
 
 ## على جهاز ليس عليه خزنتك
 

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 4
 title: Signal から AChat へ
-description: Signal の人が AChat へ移るとき：ブラウザから始め、復元キーを保存し、通話は Signal で続けます。2026-12-03 確認。
+description: Signal の人が AChat へ移るとき：ブラウザから始め、復元キーを保存し、通話は Signal で続けます。2026-12-20 確認。
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat チーム
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Signal は無料で広告がなく、エンドツーエンド暗号化され、スマートフォンでもデスクトップでも動きます。** 非営利団体が支えていて、AChat にはない音声通話とビデオ通話があります。人が AChat を見るのはたいてい別の 2 つの理由からです。ブラウザで開けること、そしてスマートフォンをなくしても復元キーで履歴が戻ること。Signal でも今は、安全なバックアップと復元キーで、新しいスマートフォンにメッセージを戻せます。
 
-最終確認 2026-12-03。比較の全体は [AChat と Signal](https://achat.aoneahsan.com/ja/compare/signal)。
+最終確認 2026-12-20。比較の全体は [AChat と Signal](https://achat.aoneahsan.com/ja/compare/signal)。
 
 ## Signal と並べて使い始める
 

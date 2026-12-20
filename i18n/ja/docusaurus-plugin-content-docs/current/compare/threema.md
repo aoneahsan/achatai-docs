@@ -31,8 +31,8 @@ Threema のチャットは移りません。AChat はほかのアプリのチャ
 
 | 機能 | AChat | Threema |
 |---|---|---|
-| 電話番号なしで登録 | はい | はい（<a href="https://web.archive.org/web/20261202202543/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
-| 個人チャットのエンドツーエンド暗号化 | はい | はい（<a href="https://web.archive.org/web/20261202202543/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
+| 電話番号なしで登録 | はい | はい（<a href="https://web.archive.org/web/20261218112823/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
+| 個人チャットのエンドツーエンド暗号化 | はい | はい（<a href="https://web.archive.org/web/20261218112823/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
 | 新しいデバイスで履歴が戻る | 一部 | 一部（<a href="https://web.archive.org/web/20261125193852/https://threema.com/en/faq/features" target="_blank" rel="noopener noreferrer nofollow">先方のページ</a>） |
 
 リンクした端末も復元キーもなければ、AChat の履歴を戻せるのは復元サポートだけです。オフにしていなければ、7 日間の待機のあとに戻せます。AChat には音声通話もビデオ通話もありません。

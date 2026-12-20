@@ -31,8 +31,8 @@ last_update:
 
 | फ़ीचर | AChat | Threema |
 |---|---|---|
-| बिना फ़ोन नंबर के साइन अप | हाँ | हाँ (<a href="https://web.archive.org/web/20261202202543/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
-| निजी चैट में एंड-टू-एंड एन्क्रिप्शन | हाँ | हाँ (<a href="https://web.archive.org/web/20261202202543/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| बिना फ़ोन नंबर के साइन अप | हाँ | हाँ (<a href="https://web.archive.org/web/20261218112823/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| निजी चैट में एंड-टू-एंड एन्क्रिप्शन | हाँ | हाँ (<a href="https://web.archive.org/web/20261218112823/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
 | नए डिवाइस पर हिस्ट्री वापस आती है | आंशिक | आंशिक (<a href="https://web.archive.org/web/20261125193852/https://threema.com/en/faq/features" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
 
 जुड़े डिवाइस या रिकवरी की के बिना सिर्फ़ रिकवरी मदद AChat इतिहास वापस ला सकती है, सात दिन के इंतज़ार के बाद, अगर उसे बंद नहीं किया गया है। AChat में वॉइस या वीडियो कॉल नहीं है।

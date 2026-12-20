@@ -1,9 +1,9 @@
 ---
 sidebar_position: 20
 title: Von CometChat zu AChat wechseln
-description: "CometChat ist für Entwickler, die Chat in ihre eigene App einbauen, kostenlos bis 100 Nutzer im Build-Tarif. AChat ist ein Snippet, in dem Besucher ohne Konto reden. Geprüft am 2026-12-03."
+description: "CometChat ist für Entwickler, die Chat in ihre eigene App einbauen, kostenlos bis 100 Nutzer im Build-Tarif. AChat ist ein Snippet, in dem Besucher ohne Konto reden. Geprüft am 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat-Team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **CometChat ist Chat für Entwickler, kostenlos bis 100 Nutzer im Build-Tarif.** Bauen deine Entwickler Chat in deine eigene App ein, bleib dabei. AChat ist für den Fall, dass du lieber ein Snippet einfügst und Besucher ohne Konto reden lässt.
 
-Zuletzt geprüft am 2026-12-03. Nebeneinander: [AChat und CometChat](https://achat.aoneahsan.com/de/compare/cometchat).
+Zuletzt geprüft am 2026-12-20. Nebeneinander: [AChat und CometChat](https://achat.aoneahsan.com/de/compare/cometchat).
 
 ## Über der 100-Nutzer-Grenze
 

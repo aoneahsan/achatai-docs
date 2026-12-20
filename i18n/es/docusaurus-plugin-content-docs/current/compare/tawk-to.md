@@ -1,9 +1,9 @@
 ---
 sidebar_position: 12
 title: Pasarte de tawk.to a AChat
-description: "tawk.to es un chat de soporte gratuito con centro de ayuda y tickets. AChat pone en tu página una sala donde los visitantes hablan entre sí. Cuándo encaja cada uno. Comprobado el 2026-12-03."
+description: "tawk.to es un chat de soporte gratuito con centro de ayuda y tickets. AChat pone en tu página una sala donde los visitantes hablan entre sí. Cuándo encaja cada uno. Comprobado el 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: Equipo de AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **tawk.to es chat en vivo gratuito para webs; pagando se quita su marca.** Si tu equipo atiende a clientes y quiere un centro de ayuda y tickets al lado, tawk.to lo hace y AChat no. El widget de AChat es una sala. Los visitantes hablan ahí entre sí, sin esperar a alguien del equipo de soporte.
 
-Última comprobación el 2026-12-03. La comparación lado a lado está en [AChat y tawk.to](https://achat.aoneahsan.com/es/compare/tawk-to).
+Última comprobación el 2026-12-20. La comparación lado a lado está en [AChat y tawk.to](https://achat.aoneahsan.com/es/compare/tawk-to).
 
 ## ¿Sustituto o segundo widget?
 
@@ -27,15 +27,15 @@ Normalmente lo segundo. Las preguntas de soporte siguen necesitando a alguien qu
 
 | Función | AChat | tawk.to |
 |---|---|---|
-| Plan gratuito sin fecha de fin | Sí | Sí (<a href="https://www.tawk.to/pricing/" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
-| Chat ya hecho para añadir a una página | Sí | Sí (<a href="https://www.tawk.to/pricing/" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
+| Plan gratuito sin fecha de fin | Sí | Sí (<a href="https://www.tawk.to/why-free/" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
+| Chat ya hecho para añadir a una página | Sí | Sí (<a href="https://www.tawk.to/why-free/" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
 | Ejecutar en tus servidores | No | No se indica en las páginas que revisamos |
 
 Detrás del widget de AChat no hay bandeja de agentes, y no es un SDK para desarrolladores. Cualquiera en la página puede leer la sala salvo que tenga contraseña.
 
 | Plan | Precio | Fuente |
 |---|---|---|
-| Chat en vivo | Gratis | <a href="https://www.tawk.to/pricing/" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
-| Quitar la marca | 29 US$ al mes | <a href="https://www.tawk.to/pricing/" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
+| Chat en vivo | Gratis | <a href="https://www.tawk.to/why-free/" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
+| Whitelabel | 29 US$ al mes | <a href="https://www.tawk.to/add-ons/" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 
 Los planes de AChat están en la [página de precios](https://achat.aoneahsan.com/es/pricing). Comprueba los de tawk.to en la <a href="https://www.tawk.to" target="_blank" rel="noopener noreferrer nofollow">web de tawk.to</a>.

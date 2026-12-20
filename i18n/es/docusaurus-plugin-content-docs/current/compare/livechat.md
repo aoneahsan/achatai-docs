@@ -1,9 +1,9 @@
 ---
 sidebar_position: 16
 title: Pasarte de LiveChat a AChat
-description: "LiveChat cobra por usuario tras una prueba de 14 días, para agentes que atienden a los visitantes uno a uno. AChat es una sala gratuita en tu página desde hoy. Comprobado el 2026-12-03."
+description: "LiveChat cobra por usuario tras una prueba de 14 días, para agentes que atienden a los visitantes uno a uno. AChat es una sala gratuita en tu página desde hoy. Comprobado el 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: Equipo de AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **LiveChat es chat en vivo con precio por usuario y una prueba de 14 días.** Está hecho para agentes que atienden a los visitantes uno a uno. Si tu web funciona así, quédatelo. AChat es para tener algo gratis en tu página desde hoy, sin prueba que se acabe.
 
-Última comprobación el 2026-12-03. La página lado a lado: [AChat y LiveChat](https://achat.aoneahsan.com/es/compare/livechat).
+Última comprobación el 2026-12-20. La página lado a lado: [AChat y LiveChat](https://achat.aoneahsan.com/es/compare/livechat).
 
 ## Si tu prueba se está acabando
 

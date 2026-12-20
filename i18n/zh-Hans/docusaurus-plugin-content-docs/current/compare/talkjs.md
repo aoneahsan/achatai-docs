@@ -1,9 +1,9 @@
 ---
 sidebar_position: 19
 title: 从 TalkJS 搬到 AChat
-description: TalkJS 是与你自己的用户账号绑定的现成聊天界面，开发模式下免费。AChat 用免费套餐上线，面向无需账号的访客。核对于 2026-12-03。
+description: TalkJS 是与你自己的用户账号绑定的现成聊天界面，开发模式下免费。AChat 用免费套餐上线，面向无需账号的访客。核对于 2026-12-20。
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat 团队
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **TalkJS 是可以加到你产品里的现成聊天界面，在开发模式下免费使用。** 当聊天属于你自己的产品内部、并与你自己的用户账号绑定时，TalkJS 更贴合。AChat 用免费套餐就能上线，使用它的访客根本不需要账号。
 
-核对于 2026-12-03。对比页面是 [AChat 与 TalkJS](https://achat.aoneahsan.com/zh-Hans/compare/talkjs)。
+核对于 2026-12-20。对比页面是 [AChat 与 TalkJS](https://achat.aoneahsan.com/zh-Hans/compare/talkjs)。
 
 ## 从开发模式到上线的房间
 

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 20
 title: CometChat から AChat へ
-description: CometChat は開発者が自分のアプリにチャットを加えるためのもので、Build プランは 100 ユーザーまで無料。AChat は、訪問者がアカウントなしで話せるスニペットです。2026-12-03 確認。
+description: CometChat は開発者が自分のアプリにチャットを加えるためのもので、Build プランは 100 ユーザーまで無料。AChat は、訪問者がアカウントなしで話せるスニペットです。2026-12-20 確認。
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat チーム
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **CometChat は開発者向けのチャットで、Build プランは 100 ユーザーまで無料です。** 開発者が自社アプリにチャットを加えているなら、そのまま使ってください。AChat は、スニペットを貼って訪問者にアカウントなしで話してもらいたいときのためのものです。
 
-最終確認 2026-12-03。並べた比較：[AChat と CometChat](https://achat.aoneahsan.com/ja/compare/cometchat)。
+最終確認 2026-12-20。並べた比較：[AChat と CometChat](https://achat.aoneahsan.com/ja/compare/cometchat)。
 
 ## 100 ユーザーを超えたら
 

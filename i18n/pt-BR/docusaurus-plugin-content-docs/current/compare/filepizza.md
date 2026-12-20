@@ -1,9 +1,9 @@
 ---
 sidebar_position: 30
 title: Do FilePizza para o AChat
-description: "O FilePizza manda um arquivo direto de um navegador para outro enquanto os dois estão abertos. O AChat guarda o arquivo numa sala para quando o outro lado ficar on-line. Conferido em 2026-12-03."
+description: "O FilePizza manda um arquivo direto de um navegador para outro enquanto os dois estão abertos. O AChat guarda o arquivo numa sala para quando o outro lado ficar on-line. Conferido em 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: Equipe do AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **O FilePizza faz transferências de arquivos ponto a ponto no seu navegador.** Quando você quer que um arquivo vá direto de um navegador para outro, use-o. O AChat é para quando o outro lado não vai estar on-line no mesmo momento.
 
-Última conferência em 2026-12-03. A comparação completa: [AChat e FilePizza](https://achat.aoneahsan.com/pt-BR/compare/filepizza).
+Última conferência em 2026-12-20. A comparação completa: [AChat e FilePizza](https://achat.aoneahsan.com/pt-BR/compare/filepizza).
 
 ## Deixando para depois
 

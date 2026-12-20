@@ -1,9 +1,9 @@
 ---
 sidebar_position: 16
 title: 从 LiveChat 搬到 AChat
-description: LiveChat 在 14 天试用后按用户计价，供客服逐一回答访客。AChat 今天就能在你的页面上放一个免费房间。核对于 2026-12-03。
+description: LiveChat 在 14 天试用后按用户计价，供客服逐一回答访客。AChat 今天就能在你的页面上放一个免费房间。核对于 2026-12-20。
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat 团队
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **LiveChat 是按用户计价的在线聊天，有 14 天试用。** 它是为逐一回答访客的客服做的。如果你的网站就是这样运作，那就留着它。AChat 适合今天就在页面上放点免费的东西，没有会到期的试用。
 
-最后核对于 2026-12-03。并排对比页面：[AChat 与 LiveChat](https://achat.aoneahsan.com/zh-Hans/compare/livechat)。
+最后核对于 2026-12-20。并排对比页面：[AChat 与 LiveChat](https://achat.aoneahsan.com/zh-Hans/compare/livechat)。
 
 ## 如果你的试用快到期了
 

@@ -31,8 +31,8 @@ Deine Threema-Chats kommen nicht mit. AChat importiert keine Chats aus anderen A
 
 | Funktion | AChat | Threema |
 |---|---|---|
-| Anmeldung ohne Telefonnummer | Ja | Ja (<a href="https://web.archive.org/web/20261202202543/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
-| Ende-zu-Ende-Verschlüsselung in persönlichen Chats | Ja | Ja (<a href="https://web.archive.org/web/20261202202543/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
+| Anmeldung ohne Telefonnummer | Ja | Ja (<a href="https://web.archive.org/web/20261218112823/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
+| Ende-zu-Ende-Verschlüsselung in persönlichen Chats | Ja | Ja (<a href="https://web.archive.org/web/20261218112823/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
 | Verlauf kommt auf neuem Gerät zurück | Teilweise | Teilweise (<a href="https://web.archive.org/web/20261125193852/https://threema.com/en/faq/features" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a>) |
 
 Ohne verknüpftes Gerät oder Wiederherstellungsschlüssel kann nur die Wiederherstellungshilfe den AChat-Verlauf wiederherstellen, nach sieben Tagen Wartezeit, außer du hast sie ausgeschaltet. Sprach- und Videoanrufe gibt es in AChat nicht.

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 4
 title: Moving from Signal to AChat
-description: "Signal users moving to AChat: start in a browser, save your recovery key, and keep Signal for calls. Checked 2026-12-03."
+description: "Signal users moving to AChat: start in a browser, save your recovery key, and keep Signal for calls. Checked 2026-12-20."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-20
   author: AChat team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Signal is free, carries no ads, encrypts end to end, and runs on phones and desktop.** A nonprofit stands behind it, and it does voice and video calls, which AChat doesn't. People usually look at AChat for two other reasons: it opens in a browser, and a recovery key brings your history back after you lose your phone. Signal's secure backups now restore messages on a new phone with a recovery key too.
 
-Last checked 2026-12-03. Full comparison: [AChat and Signal](https://achat.aoneahsan.com/compare/signal).
+Last checked 2026-12-20. Full comparison: [AChat and Signal](https://achat.aoneahsan.com/compare/signal).
 
 ## Setting up next to Signal
 
