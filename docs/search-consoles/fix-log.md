@@ -4,6 +4,23 @@ Newest first. One section per filed SEO/AEO issue: what was wrong, the root fix,
 proof, what is still pending and the commands that retest it. This folder is excluded from the published site
 (`docusaurus.config.ts`, docs `exclude`). The app keeps its own log in `achat/docs/search-consoles/fix-log.md`.
 
+## achatai-docs#1 — the docs home as a hub of its own · 2026-12-20 · pending deploy
+
+Status: built and checked in `build/`, pending deploy. Competitor facts on /compare were last checked 2026-12-03 and were not rechecked here.
+
+| Box | What was wrong (evidence, live 2026-12-20) | Root fix (file:line) | Contract test | Proof |
+|---|---|---|---|---|
+| Home not indexed: strengthen it | 858 words, but six feature cards that said what the app's home says; title 80 characters; nothing linked the project page | `src/components/HomeHub/index.tsx`, used in `src/pages/index.tsx:95`; project page link `docusaurus.config.ts:487` | "opens on a docs home of its own…" | `yarn build && yarn test` |
+| Docs home distinct from the product home | No introduction of its own, no first steps, no guide list, no questions | Own introduction, "Start here" (5 steps), "Popular guides" (12), 5 visible questions with a FAQPage block for exactly those, the day it last changed; all 11 languages | same test: counts each part and compares the FAQPage with the visible text | same |
+| Publisher data and links | Band alphabetical, two products missing, no plans in the data, 60 titles over 70 characters | `src/components/Ecosystem/data.ts:48`; offers `docusaurus.config.ts:50` read from `src/data/plan-offers.json`; title rule `src/theme/ThemeProvider/TitleFormatter/index.tsx:9` | "gives every page its publisher data…" | same |
+
+Plan prices sit in structured data only; no docs page prints them. When a price changes in the app, update `src/data/plan-offers.json` (`readOn` is the day it was read).
+
+### Pending
+| Box | Why not done | Who | Next action |
+|---|---|---|---|
+| Indexing itself | Google decides; nothing here proves it | Owner (console) | After the deploy: live probe, IndexNow, then request indexing again |
+
 ## achatai-docs#1 — URL-level indexing + AEO fix list · 2026-11-27 · commit 9616c9d (gh-pages 09ce74a)
 
 Status: live-verified, google-pending (boxes 2–5 and the owner decisions); box 1 needs no code change beyond these and waits on Google

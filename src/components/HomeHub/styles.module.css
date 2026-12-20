@@ -1,0 +1,27 @@
+/* The docs home under its hero. Steps read as a numbered path with one rule down the side, guides as an
+   index of links, never six boxed cards. Phones first; two columns from 48rem. Colours come from the docs tokens. */
+.hub { max-width: 72rem; padding-block: 2.5rem 4.5rem; display: grid; gap: 3.5rem; }
+.hub h2 { margin: 0 0 1.25rem; font-size: clamp(1.5rem, 3vw, 2.1rem); line-height: 1.15; letter-spacing: -.02em; text-wrap: balance; }
+.hub h3 { margin: 0 0 .25rem; font-size: 1.1rem; line-height: 1.35; }
+.hub p { margin: 0; max-width: 38rem; }
+.aboutText { display: grid; gap: 1rem; }
+.updated { color: var(--ifm-color-emphasis-700); font-size: .925rem; }
+.steps { list-style: none; margin: 0; padding: 0; counter-reset: step; max-width: 44rem; }
+.steps li { counter-increment: step; position: relative; padding-inline-start: 3.5rem; padding-block-end: 1.6rem; }
+.steps li::before { content: counter(step); position: absolute; inset-inline-start: 0; inset-block-start: -.2rem; display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border-radius: 50%; background: var(--ac-surface-brand); color: var(--ifm-color-primary); font-weight: 700; }
+.steps li:not(:last-child)::after { content: ""; position: absolute; inset-inline-start: 1.125rem; inset-block: 2.4rem .55rem; border-inline-start: 1px solid var(--ifm-color-emphasis-300); }
+.guides { list-style: none; margin: 0; padding: 0; display: grid; column-gap: 3rem; }
+.guides li { display: grid; gap: .15rem; padding-block: .9rem; border-block-start: 1px solid var(--ifm-color-emphasis-300); }
+.guides a { justify-self: start; font-weight: 650; min-height: 1.75rem; }
+.guides span { color: var(--ifm-color-emphasis-700); }
+.faq { display: grid; gap: 1.75rem; }
+@media (min-width: 48rem) {
+  .about { display: grid; grid-template-columns: minmax(12rem, 1fr) minmax(0, 2fr); gap: 3rem; }
+  .guides { grid-template-columns: 1fr 1fr; }
+}
+/* The guides and questions keep a readable measure on a wide screen: more columns, not longer lines. */
+@media (min-width: 100rem) {
+  .hub { max-width: 90rem; }
+  .guides { grid-template-columns: repeat(3, 1fr); }
+}
+.hub .contact { margin-block-start: 1.25rem; }

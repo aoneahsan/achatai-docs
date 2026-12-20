@@ -17,42 +17,6 @@
   "feed.kind.changelog": {
     "message": "Journal des modifications"
   },
-  "home.feature.chats.title": {
-    "message": "Des discussions avec les gens que tu connais"
-  },
-  "home.feature.chats.body": {
-    "message": "Tes amis te trouvent par nom d'utilisateur, lien d'invitation ou QR code, jamais par numéro de téléphone. Les discussions personnelles, les groupes privés et leurs fichiers sont chiffrés de bout en bout : chaque message ne se lit que sur les appareils de ces personnes."
-  },
-  "home.feature.rooms.title": {
-    "message": "Salons anonymes"
-  },
-  "home.feature.rooms.body": {
-    "message": "Sans compte : choisis un pseudo et partage le lien du salon. Chaque message est gardé un nombre de jours fixé, et quelqu'un qui a un compte peut garder le salon plus longtemps. Anonyme ne veut pas dire introuvable."
-  },
-  "home.feature.groups.title": {
-    "message": "Groupes et communautés"
-  },
-  "home.feature.groups.body": {
-    "message": "Les groupes, c'est pour les gens qui se connaissent déjà. Les communautés ont des canaux et des fils, et chacune indique s'il faut un compte ou si on peut rejoindre anonymement. Les communautés ne sont pas chiffrées de bout en bout."
-  },
-  "home.feature.devices.title": {
-    "message": "Ton historique sur chaque appareil"
-  },
-  "home.feature.devices.body": {
-    "message": "Associe les appareils que tu approuves et garde une clé de récupération. Si tu perds tous tes appareils, la clé ramène ton historique ; la connexion Google seule ne le peut pas. L'aide à la récupération, activée sauf si tu la désactives, peut le restaurer après une attente de sept jours."
-  },
-  "home.feature.offline.title": {
-    "message": "Quand la connexion tombe"
-  },
-  "home.feature.offline.body": {
-    "message": "Les messages que tu écris attendent sur cet appareil et partent dès ton retour. Tout le reste demande une connexion. Un message n'affiche « Envoyé » qu'une fois arrivé."
-  },
-  "home.feature.plans.title": {
-    "message": "Offres"
-  },
-  "home.feature.plans.body": {
-    "message": "Free n'a pas de date de fin et couvre les discussions personnelles, les groupes, les communautés et les salons anonymes. Pro et Équipe / Famille augmentent les quotas de fichiers et de salons gardés."
-  },
   "home.cta.quickStart": {
     "message": "Démarrage rapide"
   },
@@ -87,10 +51,139 @@
     "message": "chiffrés de bout en bout"
   },
   "home.meta.title": {
-    "message": "{title} : discussions personnelles, groupes, communautés et salons anonymes"
+    "message": "Guides : discussions, salons, appareils et offres"
   },
   "home.meta.description": {
     "message": "Documentation d'AChat, une app de messagerie pour les discussions personnelles, les groupes, les communautés et les salons anonymes, sur le web et Android. Ce qu'elle fait, chaque limite à côté."
+  },
+  "home.about.title": {
+    "message": "Ce que tu trouveras ici"
+  },
+  "home.about.p1": {
+    "message": "L'équipe AChat écrit ces pages pour les gens qui viennent d'arriver et pour ceux qui sont bloqués. Si on t'a envoyé le lien d'un salon, une seule te suffit : comment marche un salon et combien de temps ses messages restent. Si tu fais venir ta famille ou un groupe d'étude, lis la page sur les appareils et la clé de récupération avant que quelqu'un se déconnecte, car AChat ne montre cette clé qu'une fois."
+  },
+  "home.about.p2": {
+    "message": "Chaque guide donne d'abord la réponse, puis les étapes, avec les noms que tu vois sur les boutons. Quand AChat ne fait pas quelque chose, la page le dit : pas d'appels vocaux ni vidéo, pas d'app iPhone, et anonyme ne veut pas dire introuvable. Si l'équipe AChat peut changer un nombre, comme les jours pendant lesquels un salon garde ses messages, tu lis ici la valeur par défaut. Les prix sont sur la {pricing} : tu n'en liras jamais un ancien ici."
+  },
+  "home.about.pricing": {
+    "message": "page des tarifs"
+  },
+  "home.about.p3": {
+    "message": "Les développeurs ont leur propre partie, avec les clés d'accès, l'API et les webhooks. Et si tu hésites entre plusieurs apps de discussion, {count} comparaisons disent ce que l'autre fait mieux avant de dire ce que fait AChat."
+  },
+  "home.updated": {
+    "message": "Dernière modification de cette page : {date}."
+  },
+  "home.start.title": {
+    "message": "Commence ici"
+  },
+  "home.start.1.title": {
+    "message": "Ouvre AChat et choisis un nom d'utilisateur"
+  },
+  "home.start.1.body": {
+    "message": "Connecte-toi avec Google. Personne ne demande ton numéro ; tes amis cherchent ton nom d'utilisateur."
+  },
+  "home.start.2.title": {
+    "message": "Note ta clé de récupération"
+  },
+  "home.start.2.body": {
+    "message": "Elle s'affiche une seule fois. Si tu perds tous tes appareils, c'est elle qui ramène tes messages."
+  },
+  "home.start.3.title": {
+    "message": "Ajoute une personne"
+  },
+  "home.start.3.body": {
+    "message": "Par nom d'utilisateur, lien d'invitation ou QR code. La discussion s'ouvre dès qu'elle accepte."
+  },
+  "home.start.4.title": {
+    "message": "Envoie un bonjour"
+  },
+  "home.start.4.body": {
+    "message": "Dessous, la mention passe de Envoi en cours à Envoyé une fois le message arrivé."
+  },
+  "home.start.5.title": {
+    "message": "Pas de compte ? Crée un salon"
+  },
+  "home.start.5.body": {
+    "message": "Choisis un pseudo, crée le salon et partage son lien."
+  },
+  "home.guides.title": {
+    "message": "Les guides les plus utiles"
+  },
+  "home.guides.devices": {
+    "message": "Associe un ordinateur, retire un téléphone perdu et vois ce que la clé ne peut pas ramener."
+  },
+  "home.guides.security": {
+    "message": "Quelles discussions sont chiffrées de bout en bout, lesquelles non, et ce qu'aucune app ne peut empêcher."
+  },
+  "home.guides.anonymous": {
+    "message": "Les liens de salon, les mots de passe et le jour où chaque message disparaît."
+  },
+  "home.guides.keep": {
+    "message": "Garde un salon au-delà de ses jours par défaut, ou supprime ton compte."
+  },
+  "home.guides.groups": {
+    "message": "Quand créer un groupe privé, et quand préférer une communauté avec des modérateurs."
+  },
+  "home.guides.notifications": {
+    "message": "Les alertes sont coupées tant que tu ne les actives pas, et ne montrent jamais le message."
+  },
+  "home.guides.files": {
+    "message": "Photos, messages vocaux et tout type de fichier, dans la taille prévue par ton offre."
+  },
+  "home.guides.shared": {
+    "message": "Pour un ordinateur prêté : écran de confidentialité, titre d'onglet neutre et effacement complet."
+  },
+  "home.guides.widget": {
+    "message": "Mets un salon ou un canal de communauté sur ton propre site."
+  },
+  "home.guides.plans": {
+    "message": "Les quatre quotas qu'une offre payante augmente, et comment payer."
+  },
+  "home.guides.compare": {
+    "message": "D'autres apps de discussion à côté d'AChat, avec prix, sources et date de vérification."
+  },
+  "home.guides.developers": {
+    "message": "Clés d'accès, API, webhooks et connexion d'un assistant."
+  },
+  "home.faq.title": {
+    "message": "Avant d'aller plus loin"
+  },
+  "home.faq.1.q": {
+    "message": "Un ami m'a envoyé le lien d'un salon. De quoi ai-je besoin ?"
+  },
+  "home.faq.1.a": {
+    "message": "Seulement d'un pseudo. Ouvre le lien, tape-en un et entre. Il ne faut rien d'autre, sauf si le salon a un mot de passe."
+  },
+  "home.faq.2.q": {
+    "message": "Y a-t-il une app iPhone ?"
+  },
+  "home.faq.2.a": {
+    "message": "Non. Sur iPhone ou iPad, AChat s'utilise dans le navigateur. Pour Android, il y a une app sur Google Play."
+  },
+  "home.faq.3.q": {
+    "message": "J'ai perdu mon téléphone. Que faire en premier ?"
+  },
+  "home.faq.3.a": {
+    "message": "Si un autre appareil est associé, ouvre Compte, puis Appareils, et retire celui que tu as perdu. Si c'était le seul, connecte-toi sur un nouveau et saisis ta clé de récupération. Sans la clé, l'aide à la récupération peut restaurer ton historique après une attente de sept jours, sauf si tu l'as désactivée."
+  },
+  "home.faq.4.q": {
+    "message": "Comment savoir si un guide est à jour ?"
+  },
+  "home.faq.4.a": {
+    "message": "La date de sa dernière modification est en bas de chaque guide, et le journal des modifications dit ce qui a changé dans AChat."
+  },
+  "home.faq.5.q": {
+    "message": "Il y a une erreur ici. À qui le dire ?"
+  },
+  "home.faq.5.a": {
+    "message": "Écris à l'équipe AChat depuis la page de contact. Le lien de modification sous chaque guide ouvre aussi son texte sur GitHub."
+  },
+  "home.faq.5.link": {
+    "message": "Contacter AChat"
+  },
+  "home.guides.compare.title": {
+    "message": "Passer à AChat depuis une autre app"
   },
   "sitemap.group.blog": {
     "message": "Blog"

@@ -33,7 +33,7 @@
       },
       {
         "question": "Which sign-in providers does it support?",
-        "answer": "Google is the only provider in version 3."
+        "answer": "Google is the only provider in version 4."
       }
     ]
   },
@@ -133,21 +133,21 @@
     ]
   },
   "lifewell": {
-    "title": "LifeWell, for the health notes you keep sending yourself",
-    "intro": "Plenty of people keep a chat with themselves just to note a blood pressure reading or a missed pill, and LifeWell gives those notes a proper home with vitals, water, meds, sleep and nutrition in one app. You track your health your way.",
-    "bridge": "A personal chat is useful for talking with someone you trust, but it is a poor record for dates, measurements and medicines. LifeWell gives those notes a separate home. The information you keep there is your record, not medical advice from AChat. Sending any part of it to a chat is your choice.",
+    "title": "LifeWell, for what your people tell you",
+    "intro": "Someone tells you about a new job, a food they can't eat, the name of their dog, and a week later it's three hundred messages up. LifeWell gives each person who matters a page of their own for what they told you and what they like.",
+    "bridge": "A chat is where you hear things, and a poor place to look them up later. LifeWell is a separate app for the part you want to keep. The two aren't connected, so what goes on a person's page is what you write there yourself. Everyday, health, mind and life-stage sections are there if you want them.",
     "qa": [
       {
-        "question": "What else does it track?",
-        "answer": "Periods, fertility and baby milestones."
+        "question": "What else goes in it?",
+        "answer": "A family tree that grows across generations, and photos and notes kept with the people and days they belong to."
       },
       {
         "question": "Can you use it on a computer and a phone?",
-        "answer": "Yes. It works on the web and Android and syncs across devices."
+        "answer": "Yes, on the web and on Android."
       },
       {
-        "question": "Where should those notes go?",
-        "answer": "Into LifeWell, where dates and measurements stay together instead of disappearing up a self-chat."
+        "question": "Does it read your chats?",
+        "answer": "No. AChat and LifeWell don't share anything; you write down what you want to remember."
       }
     ]
   },
@@ -171,13 +171,13 @@
     ]
   },
   "macleanup": {
-    "title": "macleanup, Mac cleanup that leaves your own folders alone",
-    "intro": "The files people send you in chats end up in your own folders. macleanup is safe-by-default cleanup and maintenance for macOS, and it refuses personal folders without exception, whatever section you ask it to clean.",
-    "bridge": "Downloads and attachments from conversations can sit beside files you intend to keep. macleanup is designed around that distinction on a Mac: it shows what it will remove and avoids personal folders, including places where files sent in a conversation may now live. It acts on the computer, not inside AChat. Check its preview on the machine whose storage you are cleaning.",
+    "title": "macleanup, a Mac cleanup you read before you run",
+    "intro": "Photos, videos and voice notes add up, and sooner or later the Mac says the disk is full. macleanup splits the cleanup into 28 numbered sections, and you can look at each one before you run it.",
+    "bridge": "Files saved from conversations can sit beside files you intend to keep. macleanup works on the Mac, not inside AChat, so nothing in your chats changes when you run it. Do the dry run on the machine you're cleaning, read the list, and move what you want to keep before the real run.",
     "qa": [
       {
         "question": "Will it delete something by surprise?",
-        "answer": "No. It runs a real dry run before anything is removed."
+        "answer": "Sections that delete files ask first by default, and a dry run shows what would go without deleting anything. Some sections move files to the Trash and some delete for good, so read the dry run first."
       },
       {
         "question": "What does it clean?",
@@ -185,7 +185,7 @@
       },
       {
         "question": "Where do you get it?",
-        "answer": "On GitHub."
+        "answer": "On npm and on GitHub."
       }
     ]
   },
@@ -200,7 +200,7 @@
       },
       {
         "question": "Who runs the server?",
-        "answer": "You can. Its backend is open-source and self-hostable."
+        "answer": "You choose: the hosted service, or your own server that follows the documented HTTP contract."
       },
       {
         "question": "What does the person using AChat see?",
@@ -234,7 +234,7 @@
     "qa": [
       {
         "question": "What can you log?",
-        "answer": "Vitals, symptoms, mood and appointments."
+        "answer": "Blood pressure, symptoms, kicks and visits."
       },
       {
         "question": "What does it show each week?",
@@ -242,7 +242,7 @@
       },
       {
         "question": "Can your doctor see it?",
-        "answer": "You can export a PDF made for a doctor to read."
+        "answer": "On the Plus and Family plans there's a one-page report made for a doctor's visit, and a PDF record."
       }
     ]
   },
@@ -267,20 +267,20 @@
   },
   "smsapp": {
     "title": "SMS App, for people you can only reach by text",
-    "intro": "Not everyone you need to reach uses a chat app. SMS App sends text messages at scale from your own Android device, so a reminder to a whole list goes out from your SIM and not from a service you've never met.",
+    "intro": "Not everyone you need to reach uses a chat app. SMS App sends one text to many ordinary Pakistani mobile numbers from your own Android phone, so a reminder to a whole list goes out from your SIM.",
     "bridge": "An AChat invite works for someone who can open AChat. SMS App addresses a different route: a text message to a phone number. It is a separate Android app and the phone network, recipient number and carrier rules still matter. Use the channel the other person can actually receive. Keep private chat details out of an ordinary SMS.",
     "qa": [
       {
         "question": "Can you send to a list?",
-        "answer": "Yes: single, batch and scheduled messages."
+        "answer": "Yes. Build it from your contacts, a CSV file or typed numbers. Nothing sends until you release it."
       },
       {
-        "question": "Can a group share the sending?",
-        "answer": "It manages device registration and a pool of volunteers."
+        "question": "Can you stop it halfway?",
+        "answer": "Yes. The phone leaves gaps between messages, and you can pause, resume or cancel."
       },
       {
-        "question": "Is it private?",
-        "answer": "It's Android-native and privacy-first."
+        "question": "Is there anything for the computer?",
+        "answer": "Yes, a web dashboard beside the Android app."
       }
     ]
   },
@@ -291,7 +291,7 @@
     "qa": [
       {
         "question": "What about sensitive values on a phone?",
-        "answer": "On native, it uses the Keychain and the Keystore."
+        "answer": "They go to the iOS Keychain or Android's encrypted preferences."
       },
       {
         "question": "Does it pull in other packages?",
@@ -328,8 +328,8 @@
     "bridge": "Long URLs make a conversation hard to scan, especially when several people are sharing sources. Trizlink gives you a short link for one destination. Before you send it, check that the destination is the one you intend. The short form does not make the destination safer or change who can open it.",
     "qa": [
       {
-        "question": "Can you use your own domain?",
-        "answer": "Yes, for short links and link-in-bio pages."
+        "question": "Can you change where a link goes?",
+        "answer": "Yes, and the short link stays the same."
       },
       {
         "question": "What's a link-in-bio page?",
@@ -337,7 +337,7 @@
       },
       {
         "question": "Anything else?",
-        "answer": "More than 50 built-in utilities."
+        "answer": "A QR code on every link."
       }
     ]
   },
@@ -362,20 +362,20 @@
   },
   "waylock": {
     "title": "Waylock, routes that keep the stops you promised",
-    "intro": "When a customer messages to ask when you'll arrive, it helps if the route agrees with what you told them, and that's what Waylock is for: a planning layer over Google Maps for drivers and couriers on Android.",
-    "bridge": "A message can say where you agreed to go, but it will not manage a route as you travel. Waylock keeps the chosen stop visible in its own mobile app. Use the chat for coordination and the route tool for the trip. Neither can guarantee road conditions or replace paying attention to your surroundings.",
+    "intro": "When a customer messages to ask when you'll arrive, it helps if the route agrees with what you told them. Waylock is an Android route planner that puts your stops in order and opens them in Google Maps. It's in internal testing, so you can't install it yet.",
+    "bridge": "A message can say where you agreed to go, but it won't plan the day around it. Waylock is made for that part: it puts the stops in order on an Android phone and hands them to Google Maps. Use the chat to agree the time and the route tool for the trip. Neither can promise clear roads.",
     "qa": [
       {
         "question": "Can some stops stay in order?",
-        "answer": "Yes. Hold the stops you choose in place and Waylock orders the rest of the route around them."
+        "answer": "That's the plan: you hold the stops you choose in place, and Waylock orders the rest around them."
       },
       {
         "question": "What about a wrong turn?",
-        "answer": "Your chosen route stays on screen beside the choice to go back to it or take a new one."
+        "answer": "The plan is for your chosen route to stay on the map beside the choice to go back to it or take a new one."
       },
       {
         "question": "Where does the trip happen?",
-        "answer": "In Waylock on the phone. AChat can carry the plan, but the route lives in the mobile app."
+        "answer": "In Google Maps, where Waylock opens your stops. Waylock is still in testing, so you can't install it yet."
       }
     ]
   },
@@ -390,7 +390,7 @@
       },
       {
         "question": "How much does it cover?",
-        "answer": "30 sections."
+        "answer": "33 numbered sections."
       },
       {
         "question": "Do you have to install it?",
@@ -400,12 +400,12 @@
   },
   "ztools": {
     "title": "ZTools, for the snippet you're about to paste",
-    "intro": "Pasting raw JSON or an encoded string into a chat leaves everyone squinting. ZTools keeps formatters, converters, encoders and generators one click away, and because everything runs in your browser, nothing you paste is uploaded.",
+    "intro": "Pasting raw JSON or an encoded string into a chat leaves everyone squinting. ZTools keeps formatters, converters, encoders and generators in one place. Many run in your browser; others send your file or text to a server, and each tool says which.",
     "bridge": "If a piece of text or an image needs tidying before you share it, do that work in ZTools and bring the result back to AChat. The tool page handles the conversion. The chat carries what you decide to send. Check the output before sharing, especially when the original contains private information.",
     "qa": [
       {
-        "question": "Does it work offline?",
-        "answer": "Yes."
+        "question": "Is what you paste uploaded?",
+        "answer": "It depends on the tool. Many work in your browser, the rest use a server, and each one tells you which."
       },
       {
         "question": "Where can you use it?",
@@ -414,6 +414,48 @@
       {
         "question": "Does AChat do the conversion?",
         "answer": "No. ZTools does that work on its own page; you choose whether to share the result."
+      }
+    ]
+  },
+  "aoneahsan-portfolio": {
+    "title": "Ahsan Mahmood, who to ask for an app of your own",
+    "intro": "He turns one React and TypeScript codebase into a web app, an Android app and a browser extension. AChat's web and Android versions come from one codebase too.",
+    "bridge": "These docs explain AChat; they can't quote you for a new app. That conversation happens with Ahsan Mahmood on his own site, and it starts with a call. For a question about AChat itself, use the AChat contact page.",
+    "qa": [
+      {
+        "question": "Can you hire him?",
+        "answer": "Yes, for nine engineering services. Each job is scoped on a call before he quotes it, and small, well-defined features start at $800."
+      },
+      {
+        "question": "What do you get at the end?",
+        "answer": "The repository with its full history, a README a second developer can start from, and thirty days of bug fixes at no charge."
+      },
+      {
+        "question": "How long has he been doing this?",
+        "answer": "He has shipped production software since January 2018, and he has 25 packages on npm."
+      }
+    ]
+  },
+  "slackvault": {
+    "title": "SlackVault, for the Slack threads worth keeping",
+    "intro": "It copies the messages, threads and reactions your Slack plan still returns into a Firebase project your team owns, every 15 minutes while the browser is open.",
+    "bridge": "SlackVault and AChat aren't connected: an archive of your Slack doesn't show up in AChat. Use it when a team's decisions sit in old Slack threads and you want a copy that doesn't depend on the plan.",
+    "qa": [
+      {
+        "question": "Can it post or delete anything in Slack?",
+        "answer": "No. Every permission it asks Slack for is read-only."
+      },
+      {
+        "question": "How often does it copy?",
+        "answer": "Every 15 minutes while your browser is open. If it misses a run, the next one picks up what was left."
+      },
+      {
+        "question": "Can you take the archive somewhere else?",
+        "answer": "Yes: one channel or all of it, as JSON, CSV, HTML or Markdown. It also imports an official Slack export."
+      },
+      {
+        "question": "What does it cost?",
+        "answer": "$0. There's one plan, with no paid tier, no trial and no seat count."
       }
     ]
   }

@@ -17,42 +17,6 @@
   "feed.kind.changelog": {
     "message": "更新日志"
   },
-  "home.feature.chats.title": {
-    "message": "和认识的人聊天"
-  },
-  "home.feature.chats.body": {
-    "message": "朋友通过用户名、邀请链接或二维码找到你，从不需要手机号。私人聊天、私密群组及其中的文件都是端到端加密的，每条消息只能在这些人的设备上读到。"
-  },
-  "home.feature.rooms.title": {
-    "message": "匿名房间"
-  },
-  "home.feature.rooms.body": {
-    "message": "不需要账号：选个显示名，分享房间链接。每条消息保留设定的天数，有账号的人可以把房间保留更久。匿名不等于无法追踪。"
-  },
-  "home.feature.groups.title": {
-    "message": "群组和社区"
-  },
-  "home.feature.groups.body": {
-    "message": "群组适合本来就认识的人。社区有频道和话题，每个社区都写明需要账号还是可以匿名加入。社区不是端到端加密的。"
-  },
-  "home.feature.devices.title": {
-    "message": "每台设备上都有你的记录"
-  },
-  "home.feature.devices.body": {
-    "message": "关联你认可的设备，并保存好恢复密钥。如果所有设备都丢了，密钥能找回你的记录；只靠 Google 登录做不到。恢复协助默认开启，除非你关闭它，等待七天后也能恢复记录。"
-  },
-  "home.feature.offline.title": {
-    "message": "断网的时候"
-  },
-  "home.feature.offline.body": {
-    "message": "你写的消息会在这台设备上等待，一联网就发送。其他一切都需要联网。消息只有在送达后才会显示“已发送”。"
-  },
-  "home.feature.plans.title": {
-    "message": "套餐"
-  },
-  "home.feature.plans.body": {
-    "message": "Free 没有结束日期，涵盖私人聊天、群组、社区和匿名房间。Pro 和团队/家庭会提高文件和保留房间的额度。"
-  },
   "home.cta.quickStart": {
     "message": "快速开始"
   },
@@ -87,10 +51,139 @@
     "message": "端到端加密"
   },
   "home.meta.title": {
-    "message": "{title}：私人聊天、群组、社区和匿名房间"
+    "message": "聊天、房间、设备与方案的使用指南"
   },
   "home.meta.description": {
     "message": "AChat 的文档。AChat 是一款用于私人聊天、群组、社区和匿名房间的消息应用，支持网页和 Android。它能做什么，以及每项的限制，都写在一起。"
+  },
+  "home.about.title": {
+    "message": "这里有什么"
+  },
+  "home.about.p1": {
+    "message": "AChat 团队写这些页面，是给刚来的人和卡住了的人看的。如果有人给你发了房间链接，看一页就够：房间怎么用，消息会留多久。如果你要把家人或学习小组带过来，请在任何人退出登录之前先读设备与恢复密钥那一页，因为 AChat 只显示一次这个密钥。"
+  },
+  "home.about.p2": {
+    "message": "每篇指南先给答案，再写步骤，用的就是按钮上的名称。AChat 做不到的事，页面也会直说：没有语音或视频通话，没有 iPhone 应用，匿名也不等于无法追踪。有些数字 AChat 团队可以调整，比如房间保留消息的天数，这里写的是默认值。价格都在{pricing}上，所以你不会在这里看到过期的价格。"
+  },
+  "home.about.pricing": {
+    "message": "价格页面"
+  },
+  "home.about.p3": {
+    "message": "开发者有单独的一部分，讲访问密钥、API 和 webhook。如果你还在几个聊天应用之间犹豫，{count} 篇对比会先说对方哪里做得更好，再说 AChat 能做什么。"
+  },
+  "home.updated": {
+    "message": "本页最近一次修改：{date}。"
+  },
+  "home.start.title": {
+    "message": "从这里开始"
+  },
+  "home.start.1.title": {
+    "message": "打开 AChat，选一个用户名"
+  },
+  "home.start.1.body": {
+    "message": "用 Google 登录。没有人会问你的手机号，朋友靠用户名找到你。"
+  },
+  "home.start.2.title": {
+    "message": "抄下你的恢复密钥"
+  },
+  "home.start.2.body": {
+    "message": "它只显示一次。如果所有设备都丢了，靠它才能找回消息。"
+  },
+  "home.start.3.title": {
+    "message": "先加一个人"
+  },
+  "home.start.3.body": {
+    "message": "用用户名、邀请链接或二维码。对方接受后，聊天就会打开。"
+  },
+  "home.start.4.title": {
+    "message": "发一句你好"
+  },
+  "home.start.4.body": {
+    "message": "送达之后，消息下方会从“正在发送”变成“已发送”。"
+  },
+  "home.start.5.title": {
+    "message": "不想注册？建一个房间"
+  },
+  "home.start.5.body": {
+    "message": "选个显示名，创建房间，把链接发出去。"
+  },
+  "home.guides.title": {
+    "message": "常用指南"
+  },
+  "home.guides.devices": {
+    "message": "关联笔记本电脑、移除丢失的手机，以及密钥找不回什么。"
+  },
+  "home.guides.security": {
+    "message": "哪些聊天是端到端加密的，哪些不是，以及任何应用都挡不住的事。"
+  },
+  "home.guides.anonymous": {
+    "message": "房间链接、密码，以及每条消息在哪一天消失。"
+  },
+  "home.guides.keep": {
+    "message": "让房间留得比默认天数更久，或者删除你的账户。"
+  },
+  "home.guides.groups": {
+    "message": "什么时候建私密群组，什么时候需要有管理员的社区。"
+  },
+  "home.guides.notifications": {
+    "message": "通知默认关闭，由你打开，而且从不显示消息内容。"
+  },
+  "home.guides.files": {
+    "message": "照片、语音消息和任何类型的文件，大小以你的方案为限。"
+  },
+  "home.guides.shared": {
+    "message": "借用别人的电脑时：隐私屏幕、中性的标签页标题和彻底清除。"
+  },
+  "home.guides.widget": {
+    "message": "把房间或社区频道放到你自己的网站上。"
+  },
+  "home.guides.plans": {
+    "message": "付费方案提高的四项额度，以及怎么付款。"
+  },
+  "home.guides.compare": {
+    "message": "把别的聊天应用和 AChat 放在一起看：价格、来源和核对日期。"
+  },
+  "home.guides.developers": {
+    "message": "访问密钥、API、webhook，以及连接助手。"
+  },
+  "home.faq.title": {
+    "message": "往下读之前"
+  },
+  "home.faq.1.q": {
+    "message": "朋友给我发了房间链接，我需要什么？"
+  },
+  "home.faq.1.a": {
+    "message": "只要一个显示名。打开链接，输入名字就能加入。除非房间设了密码，否则不需要别的。"
+  },
+  "home.faq.2.q": {
+    "message": "有 iPhone 应用吗？"
+  },
+  "home.faq.2.a": {
+    "message": "没有。在 iPhone 和 iPad 上，AChat 在浏览器里使用。Android 应用在 Google Play 上。"
+  },
+  "home.faq.3.q": {
+    "message": "手机丢了，先做什么？"
+  },
+  "home.faq.3.a": {
+    "message": "如果还关联了别的设备，打开“账户”，再打开“设备”，移除丢失的那台。如果那是唯一的设备，就在新设备上登录并输入恢复密钥。没有密钥的话，只要你没有关闭恢复协助，等待七天后它可以恢复你的记录。"
+  },
+  "home.faq.4.q": {
+    "message": "怎么知道指南是不是最新的？"
+  },
+  "home.faq.4.a": {
+    "message": "每篇指南底部都有最近修改的日期，更新日志写明 AChat 改了什么。"
+  },
+  "home.faq.5.q": {
+    "message": "这里有错，该告诉谁？"
+  },
+  "home.faq.5.a": {
+    "message": "通过联系页面写信给 AChat 团队。每篇指南下方的编辑链接也会打开它在 GitHub 上的原文。"
+  },
+  "home.faq.5.link": {
+    "message": "联系 AChat"
+  },
+  "home.guides.compare.title": {
+    "message": "从其他应用搬到 AChat"
   },
   "sitemap.group.blog": {
     "message": "博客"

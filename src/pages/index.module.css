@@ -51,68 +51,9 @@
   flex-wrap: wrap;
 }
 
-.featuresWrap {
-  padding: 4rem 0;
-  background: var(--ifm-background-color);
-}
-
-.featureCard {
-  padding: 1.5rem;
-  border: 1px solid var(--ifm-color-emphasis-300);
-  border-radius: 12px;
-  height: 100%;
-  background: var(--ifm-background-surface-color);
-  transition: transform 200ms ease, box-shadow 200ms ease, border-color 200ms ease;
-}
-
-.featureCard:hover {
-  transform: translateY(-2px);
-  border-color: var(--ifm-color-primary-lighter);
-  box-shadow: 0 8px 24px rgba(14, 165, 233, 0.08);
-}
-
-.authorStrip {
-  padding: 2rem 0 4rem;
-  text-align: center;
-  color: var(--ifm-color-emphasis-700);
-}
-
-.authorStrip a {
-  font-weight: 600;
-}
-
 @media (min-width: 997px) {
   .heroBanner {
     padding: 5rem 1rem 4rem;
-  }
-}
-
-/* Every device: a tablet gets its own layout instead of the phone's single stack. From 40rem the six cards sit two to a
-   row, so a card's lines stay short; from Infima's 997 px edge, three. */
-@media (min-width: 40rem) {
-  .featuresWrap :global(.row) > :global(.col.col--4) {
-    --ifm-col-width: 50%;
-  }
-}
-@media (min-width: 997px) {
-  .featuresWrap :global(.row) > :global(.col.col--4) {
-    --ifm-col-width: calc(100% / 3);
-  }
-}
-
-/* RED-DOCS-04: the six feature cards use a large screen's width. Their container grows in two steps instead of stopping
-   at 1,320 px, and from 150rem all six sit in one row. */
-@media (min-width: 100rem) {
-  .featuresWrap > :global(.container) {
-    max-width: 96rem;
-  }
-}
-@media (min-width: 150rem) {
-  .featuresWrap > :global(.container) {
-    max-width: 120rem;
-  }
-  .featuresWrap :global(.row) > :global(.col.col--4) {
-    --ifm-col-width: calc(100% / 6);
   }
 }
 

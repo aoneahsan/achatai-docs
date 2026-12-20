@@ -1,0 +1,27 @@
+{
+  "note": "The plans on sale in the app and the day they were read. Structured data only: no page prints these numbers, readers get prices on the app's pricing page.",
+  "readOn": "2026-12-02",
+  "plans": [
+    {
+      "name": "Free",
+      "priceMonthMinor": 0,
+      "currency": "USD",
+      "perSeat": false,
+      "seatMin": null
+    },
+    {
+      "name": "Pro",
+      "priceMonthMinor": 999,
+      "currency": "USD",
+      "perSeat": false,
+      "seatMin": null
+    },
+    {
+      "name": "Team / Family",
+      "priceMonthMinor": 899,
+      "currency": "USD",
+      "perSeat": true,
+      "seatMin": 3
+    }
+  ]
+}

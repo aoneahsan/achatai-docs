@@ -2,7 +2,7 @@
   "callvault": {
     "title": "CallVault, für die Gespräche, die du am Telefon führst",
     "intro": "AChat hat noch keine Anrufe, also laufen manche deiner Gespräche weiter übers Telefon, und CallVault nimmt diese Anrufe auf Android über die Audioquelle auf, die das Telefon dafür freigibt. Es legt sie in einer Bibliothek ab, die du durchsuchen kannst.",
-    "bridge": "Für Gespräche am Telefon: CallVault nimmt sie auf Android auf und hält sie durchsuchbar.",
+    "bridge": "In AChat gibt es keine Anrufe. CallVault nimmt deine auf Android auf und lässt dich Notizen dazu schreiben.",
     "qa": [
       {
         "question": "Was kannst du danach mit einer Aufnahme machen?",
@@ -21,7 +21,7 @@
   "capacitor-auth-manager": {
     "title": "Capacitor Auth Manager, das Anmeldepaket, das AChat nutzt",
     "intro": "Wenn du dich bei AChat mit Google anmeldest, übernimmt Capacitor Auth Manager diesen Schritt. Es ist ein npm-Paket, das einer mit Capacitor gebauten App einen einzigen Google-Anmeldeaufruf gibt, der im Web, auf Android und auf iOS gleich funktioniert.",
-    "bridge": "Das Paket hinter AChats Google-Anmeldung, für alle, die eine App mit Capacitor bauen.",
+    "bridge": "Weiter mit Google im Schnellstart läuft über dieses npm-Paket: ein Aufruf, ganz ohne Firebase.",
     "qa": [
       {
         "question": "Für wen ist es?",
@@ -33,14 +33,14 @@
       },
       {
         "question": "Welche Anmeldeanbieter unterstützt es?",
-        "answer": "In Version 3 ist Google der einzige Anbieter."
+        "answer": "In Version 4 ist Google der einzige Anbieter."
       }
     ]
   },
   "clearhire": {
     "title": "ClearHire, für die Stelle, die dir jemand weitergeleitet hat",
     "intro": "Stellenangebote werden ständig in Gruppen und Communities herumgereicht, und wenn eins zu dir passt, baust du in ClearHire den Lebenslauf, den du zurückschickst, ausgehend von einem strukturierten Profil. Es ist ein Lebenslauf-Baukasten, der für ATS-Filter gemacht ist.",
-    "bridge": "Eine Stelle in einer Gruppe gesehen? ClearHire hilft dir, einen Lebenslauf zu schicken, den ATS-Filter lesen können.",
+    "bridge": "Kein Arbeitgeber nimmt einen Chat als Referenz. Bei ClearHire kann ein früherer deine Stelle und die Daten bestätigen.",
     "qa": [
       {
         "question": "Was heißt hier „für ATS gemacht“?",
@@ -59,7 +59,7 @@
   "eatthis": {
     "title": "Eat This, für die Frage „Was essen wir?“",
     "intro": "Es ist die Frage, die jeden Abend den Familienchat füllt. Eat This beantwortet sie von einer anderen Seite: Du suchst Essen nach einem Nährstoff, von dem du mehr willst, nach deiner Stimmung oder nach der Tageszeit, und es zeigt dir, was passt.",
-    "bridge": "Für den „Was essen wir?“-Chat: Eat This findet Essen nach Nährstoff, Stimmung oder Tageszeit.",
+    "bridge": "Das Abendessen steht nicht in dieser Doku. Eat This schlägt Essen nach Nährstoff vor und sagt, wann du zum Arzt solltest.",
     "qa": [
       {
         "question": "Wie viel bringt eine Portion?",
@@ -78,7 +78,7 @@
   "empora": {
     "title": "Empora, weniger Plugins für einen WooCommerce-Shop",
     "intro": "Wenn du online verkaufst und den ganzen Tag Kunden im Chat antwortest, läuft dein Shop wahrscheinlich auf einem Stapel Plugins, von denen jedes eine Sache macht. Empora fasst WooCommerce-Shop-Module in einem einzigen WordPress-Plugin zusammen.",
-    "bridge": "Du hast einen WooCommerce-Shop? Empora packt die Shop-Module, die du brauchst, in ein Plugin.",
+    "bridge": "Unser Widget bringt einen Chat auf die Seite deines Shops. Empora macht den Shop: WooCommerce-Module, die du einzeln einschaltest.",
     "qa": [
       {
         "question": "Musst du alle Module nutzen?",
@@ -97,7 +97,7 @@
   "habitforge": {
     "title": "HabitForge, eine Gewohnheit, die du mit Freunden durchhältst",
     "intro": "Manche Gruppen gibt es nur, damit man sich gegenseitig antreibt. Ein Spaziergang am Morgen, eine Lesesträhne, eine Sprache, die ihr zusammen lernt: HabitForge macht aus dieser Beständigkeit ein Seil, das du sehen kannst, dicker mit jedem Check-in und ausgefranst, wo du aufgehört hast.",
-    "bridge": "Eine Gewohnheits-Challenge mit Freunden und eine Bestenliste, die du jederzeit verlassen kannst.",
+    "bridge": "Abgehakt, und das Seil wird dicker; ausgelassen, und es franst aus. HabitForge braucht keine Erinnerung von Freunden.",
     "qa": [
       {
         "question": "Geht das mit Freunden?",
@@ -116,7 +116,7 @@
   "labflow": {
     "title": "LabFlow, ein Diagnostiklabor in einem System",
     "intro": "Laborergebnisse sollten nicht als weitergeleitetes Foto unterwegs sein. LabFlow ist die Software, mit der ein Diagnostiklabor arbeitet, von der Ankunft des Patienten bis zum Versand des Befunds, mit jeder Probe und ihrem Ergebnis am selben Ort, damit der Befund vom Labor kommt und nicht von einem Screenshot.",
-    "bridge": "Befunde, die vom Labor selbst kommen, geprüft, bevor sie jemand verschickt.",
+    "bridge": "Eine verschlüsselte Datei ist noch keine Laborakte. LabFlow führt eine Probe vom Auftrag bis zum freigegebenen Ergebnis.",
     "qa": [
       {
         "question": "Wann ist ein Befund endgültig?",
@@ -133,28 +133,28 @@
     ]
   },
   "lifewell": {
-    "title": "LifeWell, für die Gesundheitsnotizen, die du dir selbst schickst",
-    "intro": "Viele führen einen Chat mit sich selbst, nur um einen Blutdruckwert oder eine vergessene Tablette festzuhalten, und LifeWell gibt diesen Notizen ein richtiges Zuhause, mit Vitalwerten, Wasser, Medikamenten, Schlaf und Ernährung in einer App. Du verfolgst deine Gesundheit auf deine Art.",
-    "bridge": "Schick dir deine Gesundheitsnotizen nicht mehr selbst: LifeWell hält Werte, Medikamente und Schlaf an einem Ort.",
+    "title": "LifeWell, für das, was dir Leute erzählen",
+    "intro": "Jemand erzählt dir vom neuen Job, von einem Essen, das er nicht verträgt, vom Namen des Hundes, und eine Woche später steht es dreihundert Nachrichten weiter oben. LifeWell gibt jedem Menschen, der dir wichtig ist, eine eigene Seite für das, was er erzählt hat und mag.",
+    "bridge": "Im Chat erfährst du Dinge, aber später findest du sie dort schlecht wieder. LifeWell ist eine eigene App für das, was du behalten willst. Die beiden sind nicht verbunden, auf der Seite eines Menschen steht also nur, was du selbst einträgst. Bereiche für Alltag, Gesundheit, Psyche und Lebensphasen gibt es dazu, wenn du sie willst.",
     "qa": [
       {
-        "question": "Was erfasst es noch?",
-        "answer": "Periode, Fruchtbarkeit und Meilensteine des Babys."
+        "question": "Was passt noch hinein?",
+        "answer": "Ein Stammbaum, der über Generationen wächst, dazu Fotos und Notizen bei den Menschen und Tagen, zu denen sie gehören."
       },
       {
         "question": "Kannst du es am Computer und am Handy nutzen?",
-        "answer": "Ja. Es läuft im Web und auf Android und synchronisiert sich zwischen Geräten."
+        "answer": "Ja, im Web und auf Android."
       },
       {
-        "question": "Wohin gehören diese Notizen?",
-        "answer": "In LifeWell bleiben Daten und Messwerte zusammen, statt in einem Chat mit dir selbst zu verschwinden."
+        "question": "Liest es deine Chats mit?",
+        "answer": "Nein. AChat und LifeWell teilen nichts; du schreibst auf, was du behalten willst."
       }
     ]
   },
   "linux-cleanup": {
     "title": "linux-cleanup, mit einem Beleg nach jedem Lauf",
     "intro": "Aufräumprogramme sagen meist, wie viel Platz sie frei gemacht haben, und sonst wenig. linux-cleanup zeigt dir vorher die Cache-Pfade, die es entfernen kann, macht vor jedem echten Lauf einen Probelauf und hinterlässt danach einen Beleg, damit du siehst, was blieb und was ging.",
-    "bridge": "Einen Linux-Rechner aufräumen? linux-cleanup macht zuerst einen Probelauf und gibt dir danach einen Beleg.",
+    "bridge": "Liest du das unter Linux mit voller Platte? linux-cleanup zeigt erst die Cache-Pfade und kommt als AppImage oder .deb.",
     "qa": [
       {
         "question": "Kannst du nachsehen, bevor etwas gelöscht wird?",
@@ -171,13 +171,13 @@
     ]
   },
   "macleanup": {
-    "title": "macleanup, Mac-Aufräumen, das deine eigenen Ordner in Ruhe lässt",
-    "intro": "Dateien, die man dir in Chats schickt, landen in deinen eigenen Ordnern. macleanup ist sicheres Aufräumen und Warten für macOS, und es lehnt persönliche Ordner ausnahmslos ab, egal welchen Bereich du aufräumen lässt.",
-    "bridge": "Räum einen Mac auf, ohne die Dateien zu riskieren, die man dir geschickt hat: macleanup fasst persönliche Ordner nie an.",
+    "title": "macleanup, Mac-Aufräumen mit Blick vorab",
+    "intro": "Fotos, Videos und Sprachnachrichten sammeln sich an, und irgendwann meldet der Mac, dass die Platte voll ist. macleanup teilt das Aufräumen in 28 nummerierte Abschnitte, und jeden kannst du dir vorher ansehen.",
+    "bridge": "Dateien aus Gesprächen liegen oft neben solchen, die du behalten willst. macleanup arbeitet auf dem Mac, nicht in AChat, an deinen Chats ändert sich also nichts. Mach den Probelauf auf dem Gerät, das du aufräumst, lies die Liste und verschieb, was bleiben soll, bevor du wirklich aufräumst.",
     "qa": [
       {
         "question": "Löscht es überraschend etwas?",
-        "answer": "Nein. Bevor etwas entfernt wird, macht es einen echten Probelauf."
+        "answer": "Abschnitte, die Dateien löschen, fragen standardmäßig vorher, und ein Probelauf zeigt, was verschwinden würde, ohne etwas zu löschen. Manche Abschnitte legen Dateien in den Papierkorb, andere löschen endgültig. Lies also zuerst den Probelauf."
       },
       {
         "question": "Was räumt es auf?",
@@ -185,14 +185,14 @@
       },
       {
         "question": "Wo bekommst du es?",
-        "answer": "Auf GitHub."
+        "answer": "Auf npm und auf GitHub."
       }
     ]
   },
   "native-update": {
     "title": "Native Update, wie Korrekturen an AChat auf dein Handy kommen",
     "intro": "Wenn wir in AChat etwas beheben, hat die Android-App die Korrektur oft schon beim nächsten Öffnen, ohne auf eine neue Version bei Google Play zu warten. Native Update macht das für Capacitor-Apps möglich, mit Updates des App-Pakets über die Leitung.",
-    "bridge": "Der Grund, warum die Android-App von AChat zwischen Play-Versionen Korrekturen bekommt.",
+    "bridge": "Manche Korrektur in unserem Änderungsprotokoll ging nie durch den Store: Native Update hat sie in die Android-App gebracht.",
     "qa": [
       {
         "question": "Ersetzt es den Play Store?",
@@ -200,7 +200,7 @@
       },
       {
         "question": "Wer betreibt den Server?",
-        "answer": "Du kannst es selbst. Das Backend ist Open Source und lässt sich selbst hosten."
+        "answer": "Das entscheidest du: der gehostete Dienst oder dein eigener Server, der den dokumentierten HTTP-Vertrag erfüllt."
       },
       {
         "question": "Was sieht jemand, der AChat nutzt?",
@@ -211,7 +211,7 @@
   "netcage": {
     "title": "NetCage, eine App offline, während deine Chats weiterlaufen",
     "intro": "Manchmal frisst eine App deine Daten, obwohl du nur willst, dass Nachrichten weiter ankommen. NetCage kann einer einzelnen Android-App deiner Wahl WLAN und mobile Daten verweigern, während der Rest des Handys, deine Chats eingeschlossen, online bleibt.",
-    "bridge": "Nimm einer einzelnen Android-App die mobilen Daten, während deine Chats und alles andere verbunden bleiben.",
+    "bridge": "Einen Chat stummschalten stoppt seine Hinweise. NetCage stoppt WLAN oder mobile Daten einer ganzen Android-App, an den Tagen, die du festlegst.",
     "qa": [
       {
         "question": "Lassen sich nur die mobilen Daten sperren?",
@@ -230,11 +230,11 @@
   "pregnancypal": {
     "title": "PregnancyPal, Woche für Woche und von Termin zu Termin",
     "intro": "Zwischen zwei Terminen gibt es viel zu merken: wie du dich am Dienstag gefühlt hast, was sich diese Woche verändert hat, was du die Ärztin fragen wolltest. PregnancyPal begleitet dich ruhig durch jede Woche, mit einem Ort, an dem du alles festhältst.",
-    "bridge": "Ein ruhiger Ort, Woche für Woche, für Beschwerden, Stimmung und den nächsten Termin.",
+    "bridge": "Was wolltest du beim nächsten Besuch fragen? PregnancyPal hält Blutdruck, Beschwerden und Tritte Woche für Woche fest.",
     "qa": [
       {
         "question": "Was kannst du festhalten?",
-        "answer": "Vitalwerte, Beschwerden, Stimmung und Termine."
+        "answer": "Blutdruck, Beschwerden, Tritte und Besuche."
       },
       {
         "question": "Was zeigt es jede Woche?",
@@ -242,14 +242,14 @@
       },
       {
         "question": "Kann deine Ärztin es sehen?",
-        "answer": "Du kannst ein PDF exportieren, das für Ärztinnen und Ärzte gemacht ist."
+        "answer": "In den Tarifen Plus und Family gibt es einen einseitigen Bericht für den Arztbesuch und ein PDF-Protokoll."
       }
     ]
   },
   "rentparty": {
-    "title": "Rent Party, ein Spieleabend, bei dem deine Gruppe von überall mitspielt",
+    "title": "Rent Party, ein Spieleabend, zu dem alle von überall kommen",
     "intro": "Rent Party ist ein Brettspiel ums Kaufen und Tauschen von Grundstücken, das du unterbrechen und später fortsetzen kannst. Wenn deine Freunde über mehrere Städte verteilt sind, öffne einen Online-Raum für sie; wenn alle auf demselben Sofa sitzen, gebt einfach ein Handy herum.",
-    "bridge": "Spieleabend für deine Gruppe: Öffne online einen Rent-Party-Raum oder gebt ein Handy herum.",
+    "bridge": "AChat hat Umfragen und Sticker, aber keine Spiele. Rent Party ist ein Immobilienspiel, das du mitten in der Partie pausieren kannst.",
     "qa": [
       {
         "question": "Heute Abend hat keiner Zeit?",
@@ -267,31 +267,31 @@
   },
   "smsapp": {
     "title": "SMS App, für Menschen, die du nur per SMS erreichst",
-    "intro": "Nicht jeder, den du erreichen musst, nutzt eine Chat-App. SMS App verschickt SMS in großer Zahl von deinem eigenen Android-Gerät, sodass eine Erinnerung an eine ganze Liste von deiner SIM-Karte ausgeht und nicht von einem Dienst, den du nie gesehen hast.",
-    "bridge": "Für alle, die keine Chat-App nutzen: SMS App schickt SMS von deinem eigenen Android-Handy.",
+    "intro": "Nicht alle, die du erreichen musst, nutzen eine Chat-App. SMS App schickt eine SMS an viele gewöhnliche pakistanische Mobilnummern von deinem eigenen Android-Handy, die Erinnerung an eine ganze Liste kommt also von deiner SIM.",
+    "bridge": "Ein Einladungslink braucht am anderen Ende Internet. SMS App schreibt an gewöhnliche pakistanische Mobilnummern.",
     "qa": [
       {
         "question": "Kannst du an eine Liste senden?",
-        "answer": "Ja: einzelne, gebündelte und geplante Nachrichten."
+        "answer": "Ja. Stell sie aus deinen Kontakten, einer CSV-Datei oder eingetippten Nummern zusammen. Nichts geht raus, bevor du es freigibst."
       },
       {
-        "question": "Kann sich eine Gruppe das Senden teilen?",
-        "answer": "Es verwaltet die Geräteregistrierung und einen Pool von Freiwilligen."
+        "question": "Kannst du mittendrin anhalten?",
+        "answer": "Ja. Das Handy lässt Pausen zwischen den Nachrichten, und du kannst anhalten, fortsetzen oder abbrechen."
       },
       {
-        "question": "Ist es privat?",
-        "answer": "Es ist eine native Android-App und stellt Datenschutz an erste Stelle."
+        "question": "Gibt es etwas für den Computer?",
+        "answer": "Ja, ein Web-Dashboard neben der Android-App."
       }
     ]
   },
   "strata-storage": {
     "title": "Strata Storage, wo AChat deine Einstellungen ablegt",
     "intro": "Dein Design, die Textgröße und die Sprache, die du in AChat wählst, werden über Strata Storage gespeichert. Es ist ein npm-Paket mit einer einzigen Speicher-API über localStorage, IndexedDB, Cookies und nativem Speicher, sodass Entwickler überall denselben Aufruf schreiben.",
-    "bridge": "Die Speicherschicht, die die Einstellungen von AChat auf jedem deiner Geräte hält.",
+    "bridge": "Design und Sprache sind nach dem Neuladen noch da. Gespeichert hat sie dieses Paket, das selbst keine Abhängigkeiten hat.",
     "qa": [
       {
         "question": "Und sensible Werte auf einem Handy?",
-        "answer": "Nativ nutzt es den Keychain und den Keystore."
+        "answer": "Sie landen im iOS-Schlüsselbund (Keychain) oder in den verschlüsselten Einstellungen von Android."
       },
       {
         "question": "Zieht es andere Pakete nach?",
@@ -306,7 +306,7 @@
   "tilawah": {
     "title": "Tilawah, Rezitation mit einer Lehrkraft, die zuhört",
     "intro": "Manches lernt man schlecht aus einer Sprachnachricht. Bei Tilawah hört dir eine Lehrkraft beim Rezitieren zu und korrigiert dich in einer Live-Stunde nur für dich, und zwischen den Stunden gibt es aufgezeichnete Lektionen zu Tadschwid und Tafsir.",
-    "bridge": "Rezitiere den Koran vor einer Lehrkraft, die zuhört und dich live korrigiert.",
+    "bridge": "Eine Sprachnachricht korrigiert dich nicht. Tilawah bucht eine Live-Rezitationsstunde in deiner Zeitzone, dazu Tajweed-Lektionen zum Ansehen.",
     "qa": [
       {
         "question": "Kannst du in deinem eigenen Tempo lernen?",
@@ -325,11 +325,11 @@
   "trizlink": {
     "title": "Trizlink, für die Links, die du in Chats teilst",
     "intro": "Ein langer Link im Chat sieht aus wie Rauschen. Trizlink macht kurze Links mit deiner Marke und einer Endung, die du wählst, und zeigt dir, wie oft jeder geöffnet wurde, praktisch, wenn du denselben Link in mehreren Gruppen geteilt hast.",
-    "bridge": "Kürz einen Link, bevor du ihn in einen Chat einfügst, und sieh, wie viele ihn geöffnet haben.",
+    "bridge": "AChat macht den Link zum Raum für dich. Bei Trizlink wählst du das Kürzel selbst und kannst das Ziel später ändern.",
     "qa": [
       {
-        "question": "Kannst du deine eigene Domain nutzen?",
-        "answer": "Ja, für Kurzlinks und Link-in-Bio-Seiten."
+        "question": "Kannst du ändern, wohin ein Link führt?",
+        "answer": "Ja, und der kurze Link bleibt derselbe."
       },
       {
         "question": "Was ist eine Link-in-Bio-Seite?",
@@ -337,14 +337,14 @@
       },
       {
         "question": "Sonst noch etwas?",
-        "answer": "Über 50 eingebaute Werkzeuge."
+        "answer": "Ein QR-Code zu jedem Link."
       }
     ]
   },
   "video-controls-plus": {
     "title": "Video Controls Plus, für das Bild, das du schicken willst",
     "intro": "„Was passiert bei 2:14?“ beantwortet man am besten mit dem Bild selbst. Video Controls Plus geht in jedem HTML5-Video Bild für Bild weiter und macht Screenshots, damit das Bild, das du zurückschickst, genau das ist, nach dem gefragt wurde.",
-    "bridge": "Halt ein Video beim genauen Bild an, mach einen Screenshot und schick ihn mit deiner Antwort.",
+    "bridge": "Eine lange Vorlesung geschickt bekommen? Video Controls Plus wiederholt eine Stelle, bremst auf 0,1× und merkt sich Notizen mit Zeitmarke.",
     "qa": [
       {
         "question": "Kannst du es verlangsamen?",
@@ -362,27 +362,27 @@
   },
   "waylock": {
     "title": "Waylock, Routen, die versprochene Stopps einhalten",
-    "intro": "Wenn ein Kunde schreibt und fragt, wann du ankommst, hilft es, wenn die Route zu dem passt, was du ihm gesagt hast, und genau dafür ist Waylock da: eine Planungsebene über Google Maps für Fahrerinnen, Fahrer und Kuriere auf Android.",
-    "bridge": "Einem Kunden versprochen, zuerst zu kommen? Waylock hält diesen Stopp fest, während es die Route neu ordnet.",
+    "intro": "Wenn ein Kunde fragt, wann du ankommst, sollte die Route zu dem passen, was du gesagt hast. Waylock ist ein Routenplaner für Android, der deine Stopps ordnet und in Google Maps öffnet. Er ist im internen Test, installieren kannst du ihn also noch nicht.",
+    "bridge": "AChat kann festhalten, wo eine Nachricht abgeschickt wurde. Die Stopps des Tages zu ordnen ist Sache von Waylock, das noch im Test ist.",
     "qa": [
       {
         "question": "Können manche Stopps ihre Reihenfolge behalten?",
-        "answer": "Ja. Halte die Stopps fest, die du wählst, und Waylock ordnet den Rest der Route darum herum."
+        "answer": "So ist es geplant: Du hältst die gewählten Stopps fest, und Waylock ordnet den Rest darum herum."
       },
       {
         "question": "Und bei einer falschen Abzweigung?",
-        "answer": "Deine gewählte Route bleibt auf dem Bildschirm, neben der Wahl, zu ihr zurückzukehren oder eine neue zu nehmen."
+        "answer": "Geplant ist, dass deine Route auf der Karte bleibt, neben der Wahl, zu ihr zurückzukehren oder eine neue zu nehmen."
       },
       {
         "question": "Wo findet die Fahrt statt?",
-        "answer": "In Waylock auf dem Telefon. AChat kann den Plan tragen, aber die Route bleibt in der mobilen App."
+        "answer": "In Google Maps, dort öffnet Waylock deine Stopps. Es ist noch im Test, installieren kannst du es also noch nicht."
       }
     ]
   },
   "windowsweep": {
     "title": "windowsweep, Windows-Aufräumen, das offline bleibt",
     "intro": "windowsweep räumt einen Windows-Rechner auf, ohne je mit dem Internet zu sprechen, und nennt jeden Pfad, bevor es ihn anfasst. Nichts verlässt den Rechner.",
-    "bridge": "Räumt einen Windows-PC auf, ohne online zu gehen, und zeigt jeden Pfad vorher.",
+    "bridge": "AChat von einem PC zu löschen ist eine Einstellung. Für den PC selbst nennt windowsweep in 33 Abschnitten erst jeden Pfad.",
     "qa": [
       {
         "question": "Entscheidest du, was gelöscht wird?",
@@ -390,7 +390,7 @@
       },
       {
         "question": "Wie viel deckt es ab?",
-        "answer": "30 Bereiche."
+        "answer": "33 nummerierte Abschnitte."
       },
       {
         "question": "Musst du es installieren?",
@@ -400,12 +400,12 @@
   },
   "ztools": {
     "title": "ZTools, für das Schnipsel, das du gleich einfügst",
-    "intro": "Rohes JSON oder einen kodierten Text in einen Chat zu kippen, lässt alle die Augen zusammenkneifen. ZTools hält Formatierer, Konverter, Kodierer und Generatoren einen Klick entfernt, und weil alles in deinem Browser läuft, wird nichts von dem, was du einfügst, hochgeladen.",
-    "bridge": "Bring ein JSON-Schnipsel in Form oder dekodier einen Text, bevor du ihn in einen Chat einfügst. Nichts wird hochgeladen.",
+    "intro": "Rohes JSON oder ein kodierter Text im Chat lässt alle die Augen zusammenkneifen. ZTools hat Formatierer, Umwandler, Kodierer und Generatoren an einem Ort. Viele laufen in deinem Browser, andere schicken deine Datei oder deinen Text an einen Server, und jedes Werkzeug sagt, was gilt.",
+    "bridge": "Probierst du mit diesen Seiten die API oder einen Webhook aus? ZTools formatiert das JSON, und jedes Werkzeug sagt, ob es im Browser läuft.",
     "qa": [
       {
-        "question": "Funktioniert es offline?",
-        "answer": "Ja."
+        "question": "Wird hochgeladen, was du einfügst?",
+        "answer": "Das hängt vom Werkzeug ab. Viele arbeiten in deinem Browser, die übrigen nutzen einen Server, und jedes sagt dir, welches es ist."
       },
       {
         "question": "Wo kannst du es nutzen?",
@@ -414,6 +414,48 @@
       {
         "question": "Führt AChat die Umwandlung aus?",
         "answer": "Nein. Das erledigt ZTools auf seiner eigenen Seite; ob du das Ergebnis teilst, entscheidest du."
+      }
+    ]
+  },
+  "aoneahsan-portfolio": {
+    "title": "Ahsan Mahmood, wenn du eine eigene App willst",
+    "intro": "Aus einer React- und TypeScript-Codebasis macht er eine Web-App, eine Android-App und eine Browser-Erweiterung. Auch AChat im Web und auf Android kommt aus einer Codebasis.",
+    "bridge": "Diese Seiten erklären AChat; ein Angebot für eine neue App können sie nicht machen. Darüber sprichst du mit Ahsan Mahmood auf seiner eigenen Seite, und es beginnt mit einem Gespräch. Für Fragen zu AChat nimm die Kontaktseite von AChat.",
+    "qa": [
+      {
+        "question": "Kann man ihn beauftragen?",
+        "answer": "Ja, für neun Entwicklungsleistungen. Jeder Auftrag wird in einem Gespräch abgesteckt, bevor er ein Angebot macht, und kleine, klar umrissene Funktionen beginnen bei 800 US-Dollar."
+      },
+      {
+        "question": "Was bekommst du am Ende?",
+        "answer": "Das Repository mit vollständigem Verlauf, ein README, mit dem ein zweiter Entwickler loslegen kann, und dreißig Tage Fehlerbehebung ohne Aufpreis."
+      },
+      {
+        "question": "Wie lange macht er das schon?",
+        "answer": "Er bringt seit Januar 2018 Software in den Betrieb und hat 25 Pakete auf npm."
+      }
+    ]
+  },
+  "slackvault": {
+    "title": "SlackVault, für Slack-Threads, die bleiben sollen",
+    "intro": "Es kopiert Nachrichten, Threads und Reaktionen, die euer Slack-Tarif noch liefert, in ein Firebase-Projekt deines Teams, alle 15 Minuten, solange der Browser offen ist.",
+    "bridge": "SlackVault und AChat sind nicht verbunden: Ein Archiv eures Slacks taucht in AChat nicht auf. Nimm es, wenn die Entscheidungen eines Teams in alten Slack-Threads stecken und du eine Kopie willst, die nicht am Tarif hängt.",
+    "qa": [
+      {
+        "question": "Kann es in Slack etwas posten oder löschen?",
+        "answer": "Nein. Jede Berechtigung, die es von Slack verlangt, ist nur zum Lesen."
+      },
+      {
+        "question": "Wie oft kopiert es?",
+        "answer": "Alle 15 Minuten, solange dein Browser offen ist. Fällt ein Lauf aus, holt der nächste den Rest nach."
+      },
+      {
+        "question": "Kannst du das Archiv mitnehmen?",
+        "answer": "Ja, einen Kanal oder alles, als JSON, CSV, HTML oder Markdown. Einen offiziellen Slack-Export liest es auch ein."
+      },
+      {
+        "question": "Was kostet es?",
+        "answer": "0 $. Es gibt einen Tarif: keine Bezahlstufe, keine Testphase, keine Platzzahl."
       }
     ]
   }

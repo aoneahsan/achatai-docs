@@ -17,42 +17,6 @@
   "feed.kind.changelog": {
     "message": "Registro de cambios"
   },
-  "home.feature.chats.title": {
-    "message": "Chats con la gente que conoces"
-  },
-  "home.feature.chats.body": {
-    "message": "Tus amigos te encuentran por nombre de usuario, enlace de invitación o código QR, nunca por número de teléfono. Los chats personales, los grupos privados y sus archivos tienen cifrado de extremo a extremo, así que cada mensaje solo se puede leer en los dispositivos de esas personas."
-  },
-  "home.feature.rooms.title": {
-    "message": "Salas anónimas"
-  },
-  "home.feature.rooms.body": {
-    "message": "Sin cuenta: elige un nombre visible y comparte el enlace de la sala. Cada mensaje se guarda un número fijo de días, y alguien con cuenta puede conservar la sala más tiempo. Anónimo no significa imposible de rastrear."
-  },
-  "home.feature.groups.title": {
-    "message": "Grupos y comunidades"
-  },
-  "home.feature.groups.body": {
-    "message": "Los grupos son para gente que ya se conoce. Las comunidades tienen canales e hilos, y cada una dice si necesitas cuenta o puedes unirte de forma anónima. Las comunidades no tienen cifrado de extremo a extremo."
-  },
-  "home.feature.devices.title": {
-    "message": "Tu historial en cada dispositivo"
-  },
-  "home.feature.devices.body": {
-    "message": "Vincula los dispositivos que apruebes y guarda una clave de recuperación. Si pierdes todos los dispositivos, la clave te devuelve el historial; iniciar sesión con Google no basta. La ayuda de recuperación, activada salvo que la desactives, puede restaurarlo tras una espera de siete días."
-  },
-  "home.feature.offline.title": {
-    "message": "Cuando se cae la conexión"
-  },
-  "home.feature.offline.body": {
-    "message": "Los mensajes que escribes esperan en este dispositivo y se envían en cuanto vuelves. Todo lo demás necesita conexión. Un mensaje dice «Enviado» solo cuando ha llegado."
-  },
-  "home.feature.plans.title": {
-    "message": "Planes"
-  },
-  "home.feature.plans.body": {
-    "message": "Free no tiene fecha de fin e incluye chats personales, grupos, comunidades y salas anónimas. Pro y Equipo / Familia amplían los límites de archivos y de salas guardadas."
-  },
   "home.cta.quickStart": {
     "message": "Inicio rápido"
   },
@@ -87,10 +51,139 @@
     "message": "cifrados de extremo a extremo"
   },
   "home.meta.title": {
-    "message": "{title}: chats personales, grupos, comunidades y salas anónimas"
+    "message": "Guías de chats, salas, dispositivos y planes"
   },
   "home.meta.description": {
     "message": "Documentación de AChat, una app de mensajería para chats personales, grupos, comunidades y salas anónimas, en la web y en Android. Lo que hace, con cada límite al lado."
+  },
+  "home.about.title": {
+    "message": "Qué vas a encontrar aquí"
+  },
+  "home.about.p1": {
+    "message": "El equipo de AChat escribe estas páginas para quien acaba de llegar y para quien se ha atascado. Si alguien te mandó el enlace de una sala, te basta con una: cómo funciona una sala y cuánto duran sus mensajes. Si vas a traer a tu familia o a un grupo de estudio, lee lo de los dispositivos y la clave de recuperación antes de que alguien cierre sesión, porque AChat muestra esa clave una sola vez."
+  },
+  "home.about.p2": {
+    "message": "Cada guía da primero la respuesta y luego los pasos, con los nombres que ves en los botones. Si AChat no hace algo, la página lo dice: no hay llamadas de voz ni de video, no hay app para iPhone, y anónimo no significa imposible de rastrear. Cuando el equipo de AChat puede cambiar un número, como los días que una sala guarda sus mensajes, aquí ves el valor habitual. Los precios están en la {pricing}, así nunca lees aquí uno viejo."
+  },
+  "home.about.pricing": {
+    "message": "página de precios"
+  },
+  "home.about.p3": {
+    "message": "Para desarrolladores hay una sección aparte, con claves de acceso, la API y los webhooks. Y si dudas entre varias apps de chat, {count} comparaciones dicen qué hace mejor la otra antes de decir qué hace AChat."
+  },
+  "home.updated": {
+    "message": "Esta página cambió por última vez el {date}."
+  },
+  "home.start.title": {
+    "message": "Empieza aquí"
+  },
+  "home.start.1.title": {
+    "message": "Abre AChat y elige un nombre de usuario"
+  },
+  "home.start.1.body": {
+    "message": "Inicia sesión con Google. Nadie te pide el teléfono; tus amigos buscan el nombre de usuario."
+  },
+  "home.start.2.title": {
+    "message": "Anota tu clave de recuperación"
+  },
+  "home.start.2.body": {
+    "message": "Se muestra una sola vez. Si pierdes todos los dispositivos, es lo que te devuelve los mensajes."
+  },
+  "home.start.3.title": {
+    "message": "Agrega a una persona"
+  },
+  "home.start.3.body": {
+    "message": "Por nombre de usuario, enlace de invitación o código QR. El chat se abre cuando acepta."
+  },
+  "home.start.4.title": {
+    "message": "Manda un hola"
+  },
+  "home.start.4.body": {
+    "message": "Debajo, la etiqueta pasa de Enviando a Enviado cuando ha llegado."
+  },
+  "home.start.5.title": {
+    "message": "¿Sin cuenta? Crea una sala"
+  },
+  "home.start.5.body": {
+    "message": "Elige un nombre visible, crea la sala y comparte su enlace."
+  },
+  "home.guides.title": {
+    "message": "Guías más útiles"
+  },
+  "home.guides.devices": {
+    "message": "Vincula una computadora, quita un teléfono perdido y mira qué no puede devolverte la clave."
+  },
+  "home.guides.security": {
+    "message": "Qué chats están cifrados de extremo a extremo, cuáles no y qué no puede evitar ninguna app."
+  },
+  "home.guides.anonymous": {
+    "message": "Enlaces de sala, contraseñas y el día en que se va cada mensaje."
+  },
+  "home.guides.keep": {
+    "message": "Conserva una sala más allá de sus días habituales, o elimina tu cuenta."
+  },
+  "home.guides.groups": {
+    "message": "Cuándo hacer un grupo privado y cuándo te conviene una comunidad con moderadores."
+  },
+  "home.guides.notifications": {
+    "message": "Los avisos están apagados hasta que los activas, y nunca muestran el mensaje."
+  },
+  "home.guides.files": {
+    "message": "Fotos, notas de voz y cualquier tipo de archivo, hasta el tamaño de tu plan."
+  },
+  "home.guides.shared": {
+    "message": "Para una computadora prestada: pantalla de privacidad, título de pestaña neutro y borrado completo."
+  },
+  "home.guides.widget": {
+    "message": "Pon una sala o un canal de comunidad en tu propia web."
+  },
+  "home.guides.plans": {
+    "message": "Los cuatro límites que sube un plan de pago, y cómo se paga."
+  },
+  "home.guides.compare": {
+    "message": "Otras apps de chat junto a AChat, con precios, fuentes y el día en que lo revisamos."
+  },
+  "home.guides.developers": {
+    "message": "Claves de acceso, la API, los webhooks y cómo conectar un asistente."
+  },
+  "home.faq.title": {
+    "message": "Antes de seguir leyendo"
+  },
+  "home.faq.1.q": {
+    "message": "Un amigo me mandó el enlace de una sala. ¿Qué necesito?"
+  },
+  "home.faq.1.a": {
+    "message": "Solo un nombre visible. Abre el enlace, escribe uno y entra. No hace falta nada más, salvo que la sala tenga contraseña."
+  },
+  "home.faq.2.q": {
+    "message": "¿Hay app para iPhone?"
+  },
+  "home.faq.2.a": {
+    "message": "No. En un iPhone o un iPad, AChat funciona en el navegador. Para Android hay una app en Google Play."
+  },
+  "home.faq.3.q": {
+    "message": "Perdí el teléfono. ¿Qué hago primero?"
+  },
+  "home.faq.3.a": {
+    "message": "Si tienes otro dispositivo vinculado, abre Cuenta, luego Dispositivos, y quita el perdido. Si era el único, inicia sesión en uno nuevo y escribe tu clave de recuperación. Sin la clave, la ayuda de recuperación puede restaurar tu historial tras una espera de siete días, salvo que la hayas desactivado."
+  },
+  "home.faq.4.q": {
+    "message": "¿Cómo sé si una guía está al día?"
+  },
+  "home.faq.4.a": {
+    "message": "Al final de cada guía está la fecha de su último cambio, y el registro de cambios dice qué cambió en AChat."
+  },
+  "home.faq.5.q": {
+    "message": "Aquí hay un error. ¿A quién se lo digo?"
+  },
+  "home.faq.5.a": {
+    "message": "Escribe al equipo de AChat desde la página de contacto. El enlace para editar que hay al final de cada guía abre además su texto en GitHub."
+  },
+  "home.faq.5.link": {
+    "message": "Contactar con AChat"
+  },
+  "home.guides.compare.title": {
+    "message": "Pasarte a AChat desde otra app"
   },
   "sitemap.group.blog": {
     "message": "Blog"

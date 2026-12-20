@@ -3,7 +3,7 @@ import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
 import useLocale from './use-locale';
-import { PRODUCTS, useW } from './data';
+import { PRODUCTS, productLd, useW } from './data';
 import { relFor } from '../../data/link-policy';
 import en from '../../data/ecosystem-detail/en.json';
 import zhHans from '../../data/ecosystem-detail/zh-Hans.json';
@@ -38,9 +38,14 @@ export default function Detail({ id }: { id: string }): React.ReactElement {
     })),
   });
 
+  const about = JSON.stringify({ '@context': 'https://schema.org', ...productLd(product) });
+
   return (
     <Layout title={copy.title} description={w(`eco.p.${id}.card`)}>
-      <Head><script type="application/ld+json">{faq}</script></Head>
+      <Head>
+        <script type="application/ld+json">{about}</script>
+        <script type="application/ld+json">{faq}</script>
+      </Head>
       <main className={styles.layout} data-layout-narrow="prose">
         <nav className={styles.nav} aria-label={w('eco.h1')}>
           <Link className={styles.back} to="/ecosystem">{w('eco.back')}</Link>
@@ -70,7 +75,7 @@ export default function Detail({ id }: { id: string }): React.ReactElement {
           <div className={styles.actions}>
             <Link to="/ecosystem">{w('eco.back')}</Link>
             <a className="button button--primary" href={product.url} target="_blank" rel={relFor(product.url)}>
-              {w('eco.visit', { name: product.name })}
+              {w('eco.visit', { name: product.visitName })}
             </a>
           </div>
         </article>

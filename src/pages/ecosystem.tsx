@@ -1,10 +1,11 @@
 import React from 'react';
+import Head from '@docusaurus/Head';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import { useHistory, useLocation } from '@docusaurus/router';
 import roster from '../data/ecosystem.json';
 import { relFor } from '../data/link-policy';
-import { PRODUCTS, useW, type Words } from '../components/Ecosystem/data';
+import { PRODUCTS, productLd, useW, type Words } from '../components/Ecosystem/data';
 import styles from './ecosystem.module.css';
 
 /*
@@ -21,6 +22,8 @@ const PLACE: Record<string, string> = {
   npm: 'eco.plat.npm',
   desktop: 'eco.plat.desktop',
   github: 'eco.plat.github',
+  pubDev: 'eco.plat.pubDev',
+  npmReactNative: 'eco.plat.npmReactNative',
   web: 'eco.plat.web',
 };
 
@@ -30,7 +33,8 @@ function where(id: string, url: string, w: Words): string {
   const rest = Object.entries((row?.platforms ?? {}) as Record<string, string | undefined>)
     .filter(([k, v]) => v && k !== home && k !== 'docs' && v !== url && PLACE[k])
     .map(([k]) => k);
-  return [home, ...rest].map((k) => w(PLACE[k] ?? 'eco.plat.web')).join(' · ');
+  const kind = PRODUCTS.find((p) => p.id === id)?.kind === 'developer' ? [w('eco.kind.developer')] : [];
+  return [...kind, ...[home, ...rest].map((k) => w(PLACE[k] ?? 'eco.plat.web'))].join(' · ');
 }
 
 export default function Ecosystem(): React.ReactElement {
@@ -42,6 +46,16 @@ export default function Ecosystem(): React.ReactElement {
   const setView = (next: View) => history.replace(next === 'grid' ? pathname : `${pathname}?view=${next}`);
   return (
     <Layout title={w('eco.meta.title')} description={w('eco.meta.description')}>
+      <Head>
+        <script type="application/ld+json">
+          {JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'ItemList',
+            name: w('eco.h1'),
+            itemListElement: PRODUCTS.map((p, i) => ({ '@type': 'ListItem', position: i + 1, item: productLd(p) })),
+          })}
+        </script>
+      </Head>
       <main className={styles.main}>
         <h1>{w('eco.h1')}</h1>
         <p className={styles.intro}>{w('eco.intro')}</p>
@@ -72,7 +86,7 @@ export default function Ecosystem(): React.ReactElement {
                     <td>{where(p.id, p.url, w)}</td>
                     <td>
                       <a href={p.url} target="_blank" rel={relFor(p.url)}>
-                        {w('eco.visit', { name: p.name })}
+                        {w('eco.visit', { name: p.visitName })}
                       </a>{' '}
                       ·{' '}
                       <Link to={`/ecosystem/${p.id}`}>
@@ -96,7 +110,7 @@ export default function Ecosystem(): React.ReactElement {
                 <p className={styles.where}>{where(p.id, p.url, w)}</p>
                 <div className={styles.actions}>
                   <a className="button button--primary" href={p.url} target="_blank" rel={relFor(p.url)}>
-                    {w('eco.visit', { name: p.name })}
+                    {w('eco.visit', { name: p.visitName })}
                   </a>
                   <Link className="button button--secondary" to={`/ecosystem/${p.id}`}>
                     {w('eco.details')}

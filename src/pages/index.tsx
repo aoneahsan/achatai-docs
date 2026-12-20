@@ -6,64 +6,8 @@ import Layout from '@theme/Layout';
 import Translate, { translate } from '@docusaurus/Translate';
 
 import { OTHER_PLATFORMS, PRIMARY_PLATFORM } from '@site/src/data/platforms';
+import HomeHub from '@site/src/components/HomeHub';
 import styles from './index.module.css';
-
-type Feature = {
-  title: string;
-  body: string;
-};
-
-/** Card copy follows the app's approved public wording, each limit beside its claim. */
-const FEATURES = (): Feature[] => [
-  {
-    title: translate({ id: 'home.feature.chats.title', message: 'Chats with the people you know' }),
-    body: translate({
-      id: 'home.feature.chats.body',
-      message:
-        'Friends find you by username, invite link or QR code, never a phone number. Personal chats, private groups and their files are end-to-end encrypted, so each message can be read only on those people\'s devices.',
-    }),
-  },
-  {
-    title: translate({ id: 'home.feature.rooms.title', message: 'Anonymous rooms' }),
-    body: translate({
-      id: 'home.feature.rooms.body',
-      message:
-        'No account: pick a display name and share the room\'s link. Each message is kept for a set number of days, and someone with an account can keep the room longer. Anonymous doesn\'t mean untraceable.',
-    }),
-  },
-  {
-    title: translate({ id: 'home.feature.groups.title', message: 'Groups and communities' }),
-    body: translate({
-      id: 'home.feature.groups.body',
-      message:
-        'Groups are for people who already know each other. Communities have channels and threads, and each one says whether you need an account or can join anonymously. Communities aren\'t end-to-end encrypted.',
-    }),
-  },
-  {
-    title: translate({ id: 'home.feature.devices.title', message: 'Your history on every device' }),
-    body: translate({
-      id: 'home.feature.devices.body',
-      message:
-        'Link the devices you approve, and keep a recovery key. If you lose every device, the key brings your history back; Google sign-in alone can\'t. Recovery help, on unless you turn it off, can restore it after a seven-day wait.',
-    }),
-  },
-  {
-    title: translate({ id: 'home.feature.offline.title', message: 'When the connection drops' }),
-    body: translate({
-      id: 'home.feature.offline.body',
-      message:
-        'Messages you write wait on this device and send the moment you\'re back. Everything else needs a connection. A message says "Sent" only once it has arrived.',
-    }),
-  },
-  {
-    title: translate({ id: 'home.feature.plans.title', message: 'Plans' }),
-    body: translate({
-      id: 'home.feature.plans.body',
-      message:
-        'Free has no end date and covers personal chats, groups, communities and anonymous rooms. Pro and Team / Family raise the file and kept-room allowances.',
-    }),
-  },
-];
 
 function HomepageHeader(): ReactNode {
   const { siteConfig } = useDocusaurusContext();
@@ -136,33 +80,10 @@ function HomepageHeader(): ReactNode {
   );
 }
 
-function HomepageFeatures(): ReactNode {
-  return (
-    <section className={styles.featuresWrap}>
-      <div className="container">
-        <div className="row">
-          {FEATURES().map((feature) => (
-            <div key={feature.title} className="col col--4 margin-bottom--lg">
-              <div className={styles.featureCard}>
-                <h3>{feature.title}</h3>
-                <p>{feature.body}</p>
-              </div>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
-
 export default function Home(): ReactNode {
-  const { siteConfig } = useDocusaurusContext();
   return (
     <Layout
-      title={translate(
-        { id: 'home.meta.title', message: '{title}: personal chats, groups, communities and anonymous rooms' },
-        { title: siteConfig.title }
-      )}
+      title={translate({ id: 'home.meta.title', message: 'Guides to chats, rooms, devices and plans' })}
       description={translate({
         id: 'home.meta.description',
         message:
@@ -171,7 +92,7 @@ export default function Home(): ReactNode {
     >
       <HomepageHeader />
       <main>
-        <HomepageFeatures />
+        <HomeHub />
       </main>
     </Layout>
   );

@@ -17,42 +17,6 @@
   "feed.kind.changelog": {
     "message": "変更履歴"
   },
-  "home.feature.chats.title": {
-    "message": "知っている人とのチャット"
-  },
-  "home.feature.chats.body": {
-    "message": "友だちはユーザー名、招待リンク、QR コードであなたを見つけます。電話番号は使いません。個人チャット、非公開グループ、そのファイルはエンドツーエンド暗号化され、各メッセージはその人たちのデバイスでしか読めません。"
-  },
-  "home.feature.rooms.title": {
-    "message": "匿名ルーム"
-  },
-  "home.feature.rooms.body": {
-    "message": "アカウント不要：表示名を決めて、ルームのリンクを共有するだけ。メッセージは決められた日数だけ残り、アカウントのある人はルームをもっと長く保管できます。匿名でも追跡できないわけではありません。"
-  },
-  "home.feature.groups.title": {
-    "message": "グループとコミュニティ"
-  },
-  "home.feature.groups.body": {
-    "message": "グループはもともと知り合いの人たちのためのものです。コミュニティにはチャンネルとスレッドがあり、それぞれ参加にアカウントが必要か、匿名で参加できるかが書いてあります。コミュニティはエンドツーエンド暗号化されていません。"
-  },
-  "home.feature.devices.title": {
-    "message": "どのデバイスでも履歴を"
-  },
-  "home.feature.devices.body": {
-    "message": "承認したデバイスをリンクし、復元キーを保管してください。すべてのデバイスをなくしても、キーで履歴が戻ります。Google のログインだけでは戻せません。復元サポートは、オフにしない限りオンのままで、7 日間の待機のあとに履歴を戻せます。"
-  },
-  "home.feature.offline.title": {
-    "message": "接続が切れたとき"
-  },
-  "home.feature.offline.body": {
-    "message": "書いたメッセージはこのデバイスで待ち、接続が戻った瞬間に送られます。それ以外は接続が必要です。「送信済み」と表示されるのは、届いてからです。"
-  },
-  "home.feature.plans.title": {
-    "message": "プラン"
-  },
-  "home.feature.plans.body": {
-    "message": "Free には終了日がなく、個人チャット、グループ、コミュニティ、匿名ルームが使えます。Pro とチーム／ファミリーでは、ファイルと保管ルームの上限が上がります。"
-  },
   "home.cta.quickStart": {
     "message": "クイックスタート"
   },
@@ -87,10 +51,139 @@
     "message": "エンドツーエンドで暗号化"
   },
   "home.meta.title": {
-    "message": "{title}：個人チャット、グループ、コミュニティ、匿名ルーム"
+    "message": "チャット、ルーム、端末、プランの使い方ガイド"
   },
   "home.meta.description": {
     "message": "AChat のドキュメント。AChat は個人チャット、グループ、コミュニティ、匿名ルームのためのメッセージアプリで、ウェブと Android で使えます。できることを、それぞれの制限と並べて書いています。"
+  },
+  "home.about.title": {
+    "message": "ここにあるもの"
+  },
+  "home.about.p1": {
+    "message": "AChat チームは、使い始めた人と、途中で困った人のためにこのページを書いています。ルームのリンクが届いただけなら、読むのは 1 ページで足ります。ルームの仕組みと、メッセージが残る期間のページです。家族や勉強仲間と移ってくるなら、だれかがログアウトする前に端末と復元キーのページを読んでください。このキーは一度しか表示されません。"
+  },
+  "home.about.p2": {
+    "message": "どのガイドも、答えを先に、手順をあとに書き、ボタンの名前をそのまま使います。AChat にできないことも書いてあります。音声通話やビデオ通話はなく、iPhone アプリもなく、匿名でも追跡できないわけではありません。ルームがメッセージを残す日数のように AChat チームが変えられる数は、標準の値を載せています。料金は{pricing}にあるので、古い料金をここで読むことはありません。"
+  },
+  "home.about.pricing": {
+    "message": "料金ページ"
+  },
+  "home.about.p3": {
+    "message": "開発者向けには、アクセスキー、API、Webhook をまとめた別のセクションがあります。チャットアプリ選びで迷っているなら、{count} 本の比較が、相手の優れている点を先に、AChat のことをあとに書いています。"
+  },
+  "home.updated": {
+    "message": "このページの最終変更日：{date}"
+  },
+  "home.start.title": {
+    "message": "まずはここから"
+  },
+  "home.start.1.title": {
+    "message": "AChat を開いてユーザー名を決める"
+  },
+  "home.start.1.body": {
+    "message": "Google でログインします。電話番号は聞かれません。友だちはユーザー名で探します。"
+  },
+  "home.start.2.title": {
+    "message": "復元キーを書きとめる"
+  },
+  "home.start.2.body": {
+    "message": "表示されるのは一度だけです。すべての端末をなくしたとき、メッセージを戻すのがこのキーです。"
+  },
+  "home.start.3.title": {
+    "message": "1 人追加する"
+  },
+  "home.start.3.body": {
+    "message": "ユーザー名、招待リンク、QR コードで。相手が承認するとチャットが開きます。"
+  },
+  "home.start.4.title": {
+    "message": "ひとこと送る"
+  },
+  "home.start.4.body": {
+    "message": "届くと、下の表示が「送信中」から「送信済み」に変わります。"
+  },
+  "home.start.5.title": {
+    "message": "アカウントなしなら、ルームを作る"
+  },
+  "home.start.5.body": {
+    "message": "表示名を決め、ルームを作成し、リンクを共有します。"
+  },
+  "home.guides.title": {
+    "message": "よく読まれるガイド"
+  },
+  "home.guides.devices": {
+    "message": "ノートパソコンをリンクする、なくしたスマートフォンを外す、キーでも戻せないものを知る。"
+  },
+  "home.guides.security": {
+    "message": "エンドツーエンドで暗号化されるチャットとされないチャット、どのアプリにも防げないこと。"
+  },
+  "home.guides.anonymous": {
+    "message": "ルームのリンク、パスワード、メッセージが消える日。"
+  },
+  "home.guides.keep": {
+    "message": "標準の日数を過ぎてもルームを残す。アカウントを削除する。"
+  },
+  "home.guides.groups": {
+    "message": "非公開グループが合うとき、モデレーターのいるコミュニティが合うとき。"
+  },
+  "home.guides.notifications": {
+    "message": "通知は自分でオンにするまで届かず、本文は表示されません。"
+  },
+  "home.guides.files": {
+    "message": "写真、音声メッセージ、あらゆる種類のファイル。大きさはプランの上限まで。"
+  },
+  "home.guides.shared": {
+    "message": "借りたパソコンで：プライバシー画面、目立たないタブ名、すべて消去。"
+  },
+  "home.guides.widget": {
+    "message": "ルームやコミュニティのチャンネルを自分のサイトに置く。"
+  },
+  "home.guides.plans": {
+    "message": "有料プランで増える 4 つの上限と、支払い方法。"
+  },
+  "home.guides.compare": {
+    "message": "ほかのチャットアプリと AChat を、料金、出典、確認日つきで並べました。"
+  },
+  "home.guides.developers": {
+    "message": "アクセスキー、API、Webhook、アシスタントの接続。"
+  },
+  "home.faq.title": {
+    "message": "読み進める前に"
+  },
+  "home.faq.1.q": {
+    "message": "友だちからルームのリンクが届きました。何が必要ですか？"
+  },
+  "home.faq.1.a": {
+    "message": "表示名だけです。リンクを開き、名前を入れて参加します。ルームにパスワードがなければ、ほかには何もいりません。"
+  },
+  "home.faq.2.q": {
+    "message": "iPhone アプリはありますか？"
+  },
+  "home.faq.2.a": {
+    "message": "いいえ。iPhone と iPad ではブラウザーで使います。Android には Google Play のアプリがあります。"
+  },
+  "home.faq.3.q": {
+    "message": "スマートフォンをなくしました。最初に何をすればいいですか？"
+  },
+  "home.faq.3.a": {
+    "message": "ほかの端末がリンクされていれば、「アカウント」、「デバイス」の順に開き、なくした端末を外します。それが唯一の端末だったなら、新しい端末でログインして復元キーを入力します。キーがなくても、復元サポートをオフにしていなければ、7 日間の待機のあとに履歴を戻せます。"
+  },
+  "home.faq.4.q": {
+    "message": "ガイドが新しいかどうかは、どこで分かりますか？"
+  },
+  "home.faq.4.a": {
+    "message": "各ガイドの下に最終変更日があり、変更履歴には AChat で変わったことが載っています。"
+  },
+  "home.faq.5.q": {
+    "message": "間違いを見つけました。だれに伝えればいいですか？"
+  },
+  "home.faq.5.a": {
+    "message": "お問い合わせページから AChat チームに送ってください。各ガイドの下にある編集リンクからは、GitHub の原文も開けます。"
+  },
+  "home.faq.5.link": {
+    "message": "AChat に問い合わせる"
+  },
+  "home.guides.compare.title": {
+    "message": "ほかのアプリから AChat へ"
   },
   "sitemap.group.blog": {
     "message": "ブログ"

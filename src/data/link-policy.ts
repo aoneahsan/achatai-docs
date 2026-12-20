@@ -1,13 +1,13 @@
 import ecosystem from './ecosystem.json';
 
 /**
- * The link law (aoneahsan-cccs-seo-aeo-standard): a link to one of our own hosts is followed (`noopener` only), every
+ * The link law: a link to one of our own hosts is followed (`noopener` only), every
  * other absolute link is `nofollow noopener noreferrer`. This module is the only place that decides it; the rehype
  * plugin (src/plugins/rehype-link-law.ts) applies it to every Markdown and MDX link, and the build gate re-checks the
  * written HTML.
  */
 
-/** Hosts we own outright, with every subdomain (projects-finalization-record/ecosystem/owner-profile.json). */
+/** Hosts we own outright, with every subdomain. */
 const OWNED_DOMAINS = ['aoneahsan.com', 'zaions.com', 'trizlink.com'] as const;
 
 /** Shared hosts where only our own paths are ours: our profiles, store listings and packages. */

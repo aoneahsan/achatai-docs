@@ -4,7 +4,7 @@
   "module": "seo-pending",
   "repo": "aoneahsan/achatai-docs",
   "createdAt": "2026-11-30",
-  "lastUpdated": "2026-12-18",
+  "lastUpdated": "2026-12-20",
   "priority": "urgent",
   "sourceIssues": [
     "aoneahsan/achatai-docs#1",
@@ -22,28 +22,30 @@
     {
       "id": "phase01",
       "title": "achat-docs.aoneahsan.com (aoneahsan/achatai-docs#1)",
-      "status": "pending",
+      "status": "in_progress",
       "subTasks": [
         {
           "id": "phase01.1",
           "title": "1. Home page is not indexed (Crawled - currently not indexed: fetched and rejected). Strengthen it first: unique, specific copy above the fold, links in from the product site / docs / aoneahsan.com project page.",
-          "status": "pending",
+          "status": "in_progress",
           "note": "Source: aoneahsan/achatai-docs#1, reported 2026-11-27.",
-          "awaitingUser": false
+          "awaitingUser": false,
+          "progress": "2026-12-20: code done and checked in the built output. Left: deploy, live probe, IndexNow, indexing request. Detail: docs/search-consoles/fix-log.md."
         }
       ]
     },
     {
       "id": "phase-2026-12-18-homes",
       "title": "Home pages Google won't index: (A) content, (B) cross-linking (aoneahsan/projects-finalization-record#2)",
-      "status": "pending",
+      "status": "in_progress",
       "subTasks": [
         {
           "id": "phase-2026-12-18-homes.1",
           "title": "(A) Make the docs home distinct from the product home: unique intro, 'Start here' steps, 'Popular guides' list, FAQ + FAQPage JSON-LD",
-          "status": "pending",
+          "status": "in_progress",
           "note": "Word count is fine, links are fine, still not indexed: check the docs home isn't repeating the product home's copy and acts as a real hub. Spec in projects-finalization-record#2 section (A). Page: https://achat-docs.aoneahsan.com/. Source: aoneahsan/projects-finalization-record#2.",
-          "awaitingUser": false
+          "awaitingUser": false,
+          "progress": "2026-12-20: code done and checked in the built output. Left: deploy, live probe, IndexNow, indexing request. Detail: docs/search-consoles/fix-log.md."
         }
       ]
     }
@@ -53,6 +55,10 @@
       "date": "2026-12-18",
       "phase": "phase-2026-12-18-homes",
       "summary": "Owner decision: fix unindexed home pages via content, then cross-linking, then off-page; master issue aoneahsan/projects-finalization-record#2."
+    },
+    {
+      "date": "2026-12-20",
+      "summary": "Docs home rebuilt as a hub of its own and checked in build/; waits for the deploy."
     }
   ],
   "resumeInstructions": "1) git pull. 2) Find the first pending sub-task here. 3) Check the live URL; fix it if still broken. 4) Run the project's typecheck/lint/build, deploy, and re-check the live HTML (view-source, not the rendered DOM). 5) Mark the sub-task complete with a one-line note of what changed, tick the matching checkbox in the source issue and comment there with the evidence. 6) When every sub-task is complete, close the source issue(s). One commit per session."

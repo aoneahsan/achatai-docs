@@ -1,6 +1,6 @@
 /**
- * Every place AChat is released — the ONLY place a store or surface URL lives in this docs site
- * (standard aoneahsan-cccs-platform-links). Each surface passed its release proof on `verified`:
+ * Every place AChat is released — the ONLY place a store or surface URL lives in this docs site.
+ * Each surface passed its release proof on `verified`:
  * the web app answered 200, the Play listing is on the owner's developer page.
  */
 export type PlatformId = 'web' | 'android' | 'docs';

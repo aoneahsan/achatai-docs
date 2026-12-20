@@ -1,11 +1,11 @@
 import React, { useEffect, useRef, useState } from 'react';
 import Link from '@docusaurus/Link';
 import { relFor } from '../../data/link-policy';
-import { PRODUCTS, useW } from './data';
+import { MAIN_PRODUCTS, useW } from './data';
 import styles from './styles.module.css';
 
 /*
- * "More from Zaions" on every docs page (above the footer): every other Zaions product with AChat's line about it,
+ * "More from Zaions" on every docs page (above the footer): the owner's main products in his order, each with the docs' own line about it,
  * Visit {Product} and Details. 10 s a card; hover, focus inside and the pause button stop it; still under reduced
  * motion and in a hidden tab. The same band as the app (approved dummy round 2026-11-26, OD-31), in these docs' colours.
  */
@@ -19,7 +19,7 @@ export default function EcosystemBand(): React.ReactElement {
   const [index, setIndex] = useState(0);
   const [held, setHeld] = useState(false);
   const [paused, setPaused] = useState(false);
-  const total = PRODUCTS.length;
+  const total = MAIN_PRODUCTS.length;
 
   const go = (next: number) => {
     const el = track.current;
@@ -82,7 +82,7 @@ export default function EcosystemBand(): React.ReactElement {
           </div>
         </div>
         <div className={styles.track} ref={track}>
-          {PRODUCTS.map((p, i) => (
+          {MAIN_PRODUCTS.map((p, i) => (
             <div
               key={p.id}
               className={styles.slide}
@@ -97,7 +97,7 @@ export default function EcosystemBand(): React.ReactElement {
               <p className={styles.card}>{w(`eco.p.${p.id}.card`)}</p>
               <div className={styles.actions}>
                 <a className="button button--primary" href={p.url} target="_blank" rel={relFor(p.url)}>
-                  {w('eco.visit', { name: p.name })}
+                  {w('eco.visit', { name: p.visitName })}
                 </a>
                 <Link className="button button--secondary" to={`/ecosystem/${p.id}`}>
                   {w('eco.details')}

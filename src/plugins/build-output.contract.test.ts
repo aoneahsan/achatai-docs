@@ -1,12 +1,17 @@
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
+import ecosystem from '../data/ecosystem.json';
+import { COMPARISONS, HOME_CHANGED } from '../data/home';
+import { isOwnedUrl } from '../data/link-policy';
+import planOffers from '../data/plan-offers.json';
 
 /*
  * The search contract of the built docs (search-issue remediation, 2026-11-27; achatai-docs#1). It reads build/ as
  * GitHub Pages serves it, so `yarn gates` (build, then test) checks what ships: every sitemap URL carries the trailing
  * slash and has a built page that is indexable, with one title, one description and one canonical naming that same
  * URL, and only JSON-LD that parses. Every locale's FAQ page carries its FAQPage block, and no tag pages are built.
+ * Since 2026-12-20 it also holds the publisher's data and links on every page, and the docs home as a hub of its own.
  */
 
 const ROOT = process.cwd();
@@ -29,7 +34,7 @@ export function pageProblems(url: string, html: string): string[] {
   if ((html.match(/<meta[^>]+name="description"/g) ?? []).length !== 1) out.push('description count');
   const canonicals = [...html.matchAll(/<link[^>]+rel="canonical"[^>]+href="([^"]+)"/g)].map((m) => m[1]);
   if (canonicals.length !== 1 || canonicals[0] !== url) out.push(`canonical ${canonicals.join(',') || 'missing'}`);
-  for (const m of html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)) {
+  for (const m of html.matchAll(/<script\b[^>]*type="?application\/ld\+json"?[^>]*>([\s\S]*?)<\/script>/g)) {
     try {
       JSON.parse(m[1] ?? '');
     } catch {
@@ -38,6 +43,116 @@ export function pageProblems(url: string, html: string): string[] {
   }
   return out;
 }
+
+/** The owner's main products in his order (the band), and every product with those first, the rest by id (/ecosystem). */
+const rows: readonly { id: string; mainOrder?: number }[] = ecosystem.products;
+const MAIN_IDS = rows
+  .filter((p) => p.mainOrder && p.id !== 'achat')
+  .sort((a, b) => (a.mainOrder ?? 0) - (b.mainOrder ?? 0))
+  .map((p) => p.id);
+const ALL_IDS = [...MAIN_IDS, ...rows.map((p) => p.id).filter((id) => id !== 'achat' && !MAIN_IDS.includes(id)).sort()];
+
+/** Text as a person reads it: scripts, styles and noscript dropped, tags out, entities decoded, spaces collapsed. */
+const textOf = (html: string): string =>
+  html
+    .replace(/<(script|style|noscript)\b[\s\S]*?<\/\1>/gi, ' ')
+    .replace(/<!-- -->/g, '')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&#x27;|&#39;/g, "'")
+    .replace(/&quot;/g, '"')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&amp;/g, '&')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+/** Letters and digits only, so inline markup around a word never hides a match. */
+const bare = (text: string): string => text.replace(/[^\p{L}\p{N}]+/gu, '');
+
+interface LdNode {
+  '@type'?: unknown;
+  '@id'?: unknown;
+  '@graph'?: unknown;
+  name?: unknown;
+  url?: unknown;
+  sameAs?: unknown;
+  offers?: { name?: unknown; price?: unknown; priceCurrency?: unknown }[];
+  mainEntity?: { name?: unknown; acceptedAnswer?: { text?: unknown } }[];
+  itemListElement?: { item?: LdNode }[];
+}
+
+/** Every JSON-LD node of a page (a block that does not parse is pageProblems' finding). */
+function ldNodes(html: string): LdNode[] {
+  return [...html.matchAll(/<script\b[^>]*type="?application\/ld\+json"?[^>]*>([\s\S]*?)<\/script>/g)].flatMap((m) => {
+    try {
+      const value = JSON.parse(m[1] ?? '') as LdNode;
+      return Array.isArray(value['@graph']) ? (value['@graph'] as LdNode[]) : [value];
+    } catch {
+      return [];
+    }
+  });
+}
+
+/** Questions in a page's FAQPage data that its visible text does not show. */
+export function hiddenQuestions(html: string): string[] {
+  const shown = bare(textOf(html.replace(/<head[\s\S]*?<\/head>/, '')));
+  return ldNodes(html)
+    .filter((n) => n['@type'] === 'FAQPage')
+    .flatMap((n) => n.mainEntity ?? [])
+    .filter((q) => !shown.includes(bare(String(q.name))) || !shown.includes(bare(String(q.acceptedAnswer?.text))))
+    .map((q) => String(q.name));
+}
+
+const TITLE_LIMIT = 70;
+const titleOf = (html: string): string => textOf(/<title[^>]*>([^<]*)<\/title>/.exec(html)?.[1] ?? '');
+const PROJECT_PAGE = 'https://aoneahsan.com/projects/com.aoneahsan.achat';
+/** The plans on sale as the data must state them: "Free 0.00 USD|…". */
+const PLANS = planOffers.plans.map((p) => `${p.name} ${(p.priceMonthMinor / 100).toFixed(2)} ${p.currency}`).join('|');
+
+/** The problems one built page has against the publisher half of the contract (empty when it passes). */
+export function publisherProblems(path: string, html: string): string[] {
+  const out: string[] = [];
+  const body = html.replace(/<noscript\b[\s\S]*?<\/noscript>/gi, '');
+  const h1 = (body.match(/<h1\b/g) ?? []).length;
+  if (h1 !== 1) out.push(`${h1} h1`);
+  const title = titleOf(html);
+  if (title.length > TITLE_LIMIT) out.push(`title ${title.length} characters: ${title}`);
+
+  const nodes = ldNodes(html);
+  const person = nodes.find((n) => n['@type'] === 'Person' && n['@id'] === 'https://aoneahsan.com/#person');
+  if (!person || !Array.isArray(person.sameAs) || !person.sameAs.length) out.push('no Person with sameAs');
+  if (!nodes.some((n) => n['@type'] === 'Organization' && n['@id'] === 'https://zaions.com/#organization'))
+    out.push('no Zaions Organization');
+  const apps = nodes.filter((n) => n['@id'] === 'https://achat.aoneahsan.com/#app');
+  const offered = (apps[0]?.offers ?? []).map((o) => [o.name, o.price, o.priceCurrency].map(String).join(' ')).join('|');
+  if (apps.length !== 1) out.push(`${apps.length} AChat SoftwareApplication`);
+  else if (offered !== PLANS) out.push(`offers "${offered}", the plans are "${PLANS}"`);
+  const listed = nodes.flatMap((n) => (n.itemListElement ?? []).map((entry) => entry.item));
+  if ([...nodes, ...listed].some((n) => n?.['@type'] === 'SoftwareApplication' && n.url === 'https://aoneahsan.com'))
+    out.push("the owner's own site is marked as an app");
+  for (const q of hiddenQuestions(html)) out.push(`question not on the page: ${q}`);
+
+  const links = [...body.matchAll(/<a\b[^>]*\bhref="?(https?:[^"\s>]+)"?[^>]*>/g)].map((m) => ({
+    href: (m[1] ?? '').replace(/&amp;/g, '&'),
+    rel: /\brel="?([^">]*)/.exec(m[0])?.[1] ?? '',
+  }));
+  for (const { href, rel } of links)
+    if (isOwnedUrl(href) && /nofollow|ugc|sponsored/.test(rel)) out.push(`our link is not followed: ${href}`);
+  if (!links.some((l) => l.href === PROJECT_PAGE)) out.push('no project page link');
+
+  // /ecosystem is the list itself; every other page ends with the band.
+  const list = path === '/ecosystem/';
+  const ids = [...body.matchAll(/<img[^>]*\bsrc="?\/img\/ecosystem\/([a-z0-9-]+)\.svg/g)].map((m) => m[1]);
+  const want = list ? ALL_IDS : MAIN_IDS;
+  if (ids.slice(-want.length).join() !== want.join()) out.push(`${list ? 'list' : 'band'} shows ${ids.join(' ') || 'nothing'}`);
+  return out;
+}
+
+/** The locale of a path and the path without it. */
+const split = (path: string): [string, string] => {
+  const found = LOCALES.find((l) => path.startsWith(`/${l}/`));
+  return found ? [found, path.slice(found.length + 1)] : ['en', path];
+};
 
 describe('docs config', () => {
   const config = readFileSync(join(ROOT, 'docusaurus.config.ts'), 'utf8');
@@ -84,6 +199,50 @@ describe('built docs search contract', () => {
     }
     expect(existsSync(join(BUILD, 'tags'))).toBe(false);
   });
+
+  it('gives every page its publisher data, one h1, a fitting title of its own, the band and the project link', () => {
+    const problems: string[] = [];
+    const titles = new Map<string, string>();
+    for (const url of urls) {
+      const file = join(BUILD, fileFor(url.slice(SITE.length)));
+      if (!existsSync(file)) continue;
+      const html = readFileSync(file, 'utf8');
+      const [locale, path] = split(url.slice(SITE.length));
+      for (const p of publisherProblems(path, html)) problems.push(`${url}: ${p}`);
+      const key = `${locale} ${titleOf(html)}`;
+      if (titles.has(key)) problems.push(`${url}: same title as ${titles.get(key)}`);
+      titles.set(key, url);
+    }
+    expect(problems).toEqual([]);
+  }, 60_000);
+
+  it('opens on a docs home of its own: introduction, first steps, guides, questions and the day it changed', () => {
+    for (const l of ['', ...LOCALES]) {
+      const html = readFileSync(join(BUILD, l, 'index.html'), 'utf8');
+      const main = /<main[\s\S]*?<\/main>/.exec(html)?.[0] ?? '';
+      const part = (id: string) =>
+        new RegExp(`<section[^>]*aria-labelledby="?${id}"?[\\s\\S]*?</section>`).exec(main)?.[0] ?? '';
+      const at = l || 'en';
+      const words = textOf(part('about'));
+      expect(/^(zh-Hans|ja)$/.test(l) ? words.length / 2 : words.split(' ').length, `${at} intro`).toBeGreaterThan(120);
+      expect((part('start').match(/<li/g) ?? []).length, `${at} steps`).toBe(5);
+      expect((part('guides').match(/<li/g) ?? []).length, `${at} guides`).toBe(12);
+      expect((part('questions').match(/<h3/g) ?? []).length, `${at} questions`).toBe(5);
+      expect(main, `${at} date`).toMatch(new RegExp(`<time datetime="?${HOME_CHANGED}`, 'i'));
+      expect(textOf(main), `${at} placeholders`).not.toMatch(/\{\w+\}/);
+      const faq = ldNodes(html).filter((n) => n['@type'] === 'FAQPage');
+      expect(faq.map((n) => n.mainEntity?.length), `${at} FAQPage`).toEqual([5]);
+    }
+    const compared = readdirSync(join(ROOT, 'docs/compare')).filter((f) => f.endsWith('.md') && f !== 'index.md');
+    expect(compared.length).toBe(COMPARISONS);
+  });
+
+  it('ships no path from a developer machine', () => {
+    const bad = readdirSync(BUILD, { recursive: true, encoding: 'utf8' })
+      .filter((f) => /\.(html|js|json|xml|txt|md|css)$/.test(f))
+      .filter((f) => /\/home\/[a-z]+\/|~\/\.claude/.test(readFileSync(join(BUILD, f), 'utf8')));
+    expect(bad).toEqual([]);
+  }, 60_000);
 
   // Search audit 2026-12-02 (SA-ACHAT-011, -012, -013, -016).
   it('names every locale sitemap in robots.txt and blocks no search engine', () => {

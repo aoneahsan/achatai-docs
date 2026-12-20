@@ -12,8 +12,9 @@ import rehypeLinkLaw from './src/plugins/rehype-link-law';
 import { BLOG_DESCRIPTION, BLOG_PATH, BLOG_TITLE } from './src/data/blog';
 import { OTHER_PLATFORMS, platformHref } from './src/data/platforms';
 import owner from './src/data/owner-profile.json';
+import planOffers from './src/data/plan-offers.json';
 
-// The owner and his company: one entity on every site of the Zaions roster (aoneahsan-cccs-seo-aeo-standard), read
+// The owner and his company: one entity on every site of the Zaions roster, read
 // from the vendored src/data/owner-profile.json, never typed by hand.
 const PERSON_ID = `${owner.person.url}/#person`;
 const ZAIONS_ID = `${owner.organization.url}/#organization`;
@@ -44,6 +45,32 @@ const OG_LOCALE: Record<string, string> = {
 };
 const APP_URL = platformHref('web');
 const PLAY_URL = platformHref('android');
+
+/** AChat's plans as structured data: the price a month, per seat where the plan is sold by the seat. */
+const OFFERS = planOffers.plans.map((plan) => {
+  const price = (plan.priceMonthMinor / 100).toFixed(2);
+  const money = { price, priceCurrency: plan.currency };
+  return {
+    '@type': 'Offer',
+    name: plan.name,
+    url: appPage('/pricing'),
+    ...money,
+    ...(plan.priceMonthMinor
+      ? {
+          priceSpecification: {
+            '@type': 'UnitPriceSpecification',
+            ...money,
+            billingDuration: 1,
+            unitCode: 'MON',
+            ...(plan.perSeat ? { unitText: 'seat per month' } : {}),
+          },
+        }
+      : {}),
+    ...(plan.perSeat && plan.seatMin
+      ? { eligibleQuantity: { '@type': 'QuantitativeValue', minValue: plan.seatMin } }
+      : {}),
+  };
+});
 const DOCS_REPO = 'https://github.com/aoneahsan/achatai-docs';
 
 // Wording from the app's approved public copy (about/features meta).
@@ -90,8 +117,8 @@ const config: Config = {
   favicon: 'img/favicon.svg',
 
   // Production URL — GitHub Pages, custom domain pinned by static/CNAME.
-  // Derived from the app's deployed subdomain achat.aoneahsan.com (NOT the repo
-  // folder name) per ~/.claude/rules/docs-sites.md. baseUrl stays '/'.
+  // Derived from the app's deployed subdomain achat.aoneahsan.com, never from the
+  // repository name. baseUrl stays '/'.
   url: SITE_URL,
   baseUrl: '/',
 
@@ -165,6 +192,7 @@ const config: Config = {
       innerHTML: JSON.stringify({
         '@context': 'https://schema.org',
         '@type': 'SoftwareApplication',
+        '@id': `${APP_URL}/#app`,
         name: 'AChat',
         alternateName: 'AChat: Anonymous Chat',
         applicationCategory: 'CommunicationApplication',
@@ -184,6 +212,7 @@ const config: Config = {
           'Chat widget for other websites',
           'Free, Pro and Team / Family plans',
         ],
+        offers: OFFERS,
       }),
     },
     {
@@ -455,6 +484,7 @@ const config: Config = {
           items: [
             { label: 'About the developer', to: '/about-developer' },
             { label: 'More from Zaions', to: '/ecosystem' },
+            { label: 'The AChat project page', href: 'https://aoneahsan.com/projects/com.aoneahsan.achat' },
             { label: 'Contact', href: appPage('/contact') },
             { label: 'Plans and pricing', href: appPage('/pricing') },
             { label: 'Privacy policy', href: appPage('/privacy') },
