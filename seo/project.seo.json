@@ -1,7 +1,10 @@
 {
   "id": "achat",
   "name": "AChat",
-  "alternateNames": ["AChat: Anonymous Chat", "AchatAI"],
+  "alternateNames": [
+    "AChat: Anonymous Chat",
+    "AchatAI"
+  ],
   "kind": "product",
   "tagline": "Chats with people you choose, rooms with no account.",
   "definition": "AChat is a messaging app on the web and Android where you keep up with friends, family and communities without handing over a phone number, with end-to-end encrypted personal chats and private groups, and anonymous rooms that need no account at all.",
@@ -15,8 +18,12 @@
   ],
   "audience": "People keeping up with friends, family and the communities they belong to, some of whom want a room where they don't have to sign in at all.",
   "category": "CommunicationApplication",
-  "platforms": ["Web browser", "Android"],
+  "platforms": [
+    "Web browser",
+    "Android"
+  ],
   "pages": {
+    "home": "/about",
     "pricing": "/pricing",
     "features": "/features",
     "download": "/apps",
@@ -97,7 +104,11 @@
       "checkedOn": "2026-12-21"
     }
   ],
-  "related": ["slackvault", "smsapp", "lifewell"],
+  "related": [
+    "slackvault",
+    "smsapp",
+    "lifewell"
+  ],
   "retired": [],
   "privatePaths": [
     "/admin",
@@ -113,7 +124,19 @@
     "/oauth",
     "/developers"
   ],
-  "locales": ["en", "zh-Hans", "hi", "es", "ar", "fr", "pt-BR", "ru", "ja", "ur", "de"],
+  "locales": [
+    "en",
+    "zh-Hans",
+    "hi",
+    "es",
+    "ar",
+    "fr",
+    "pt-BR",
+    "ru",
+    "ja",
+    "ur",
+    "de"
+  ],
   "socials": [],
   "sites": {
     "product": {

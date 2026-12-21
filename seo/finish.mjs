@@ -6,7 +6,7 @@
  *
  * It only adds. A tag, JSON-LD type or file the build already makes is left as it is, except that the app node
  * takes its description and missing fields from the facts file. Visible words are never added here: they belong
- * in the product's own pages. The same file in every Zaions site, version 1.1.0.
+ * in the product's own pages. The same file in every Zaions site, version 1.1.2.
  */
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
@@ -61,6 +61,8 @@ for (const name of readdirSync(folder, { recursive: true }).filter((f) => f.ends
   pages.push({ name, html, canonical, path, heading: words((html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i) ?? ['', ''])[1]) });
 }
 const byPath = new Map(pages.map((p) => [p.path, p]));
+/** The public home: `/`, or the page the facts name (`pages.home`, e.g. AchatAI's `/about`). 1.1.2 */
+const homePath = (facts.pages?.home ?? '/').replace(/\/$/, '') || '/';
 
 /** Completes the app node and Product images inside an existing JSON-LD value. */
 function complete(node, page) {
@@ -74,7 +76,7 @@ function complete(node, page) {
     if (!node.dateModified || node.dateModified < modified) node.dateModified = modified;
     if (!node.author) node.author = author;
   }
-  if (page.path === '/' && kind === 'product' && types.some((t) => APP.includes(t)) && (node.name === facts.name || facts.alternateNames?.includes(node.name))) {
+  if (page.path === homePath && kind === 'product' && types.some((t) => APP.includes(t)) && (node.name === facts.name || facts.alternateNames?.includes(node.name))) {
     node.name = facts.name;
     node.description = facts.definition;
     const known = {
@@ -100,8 +102,17 @@ const FAQ_HEADING = /^(faq|frequently asked questions|questions)\b|questions peo
 /** Questions and answers a visible questions section already shows, word for word; null when there are none. */
 function questions(html) {
   const flat = html.replace(/<a\b[^>]*hash-link[^>]*>[\s\S]*?<\/a>/gi, '').replace(/<(script|style|svg|nav|footer)\b[\s\S]*?<\/\1>/gi, '');
-  const open = [...flat.matchAll(/<h([1-4])\b[^>]*>([\s\S]*?)<\/h\1>/gi)].find((m) => FAQ_HEADING.test(words(m[2])));
-  if (!open) return null;
+  /* Every heading that reads like a questions section is tried in order; the first that holds questions wins. A page can
+     open a section called "Questions worth asking back." that holds none before its real "Questions." (1.1.1). */
+  for (const open of [...flat.matchAll(/<h([1-4])\b[^>]*>([\s\S]*?)<\/h\1>/gi)].filter((m) => FAQ_HEADING.test(words(m[2])))) {
+    const found = sectionQuestions(flat, open);
+    if (found.length) return { '@type': 'FAQPage', mainEntity: found.map((q) => ({ '@type': 'Question', name: q.name, acceptedAnswer: { '@type': 'Answer', text: q.text } })) };
+  }
+  return null;
+}
+
+/** The questions and answers under one heading, up to the next heading of its level or higher. */
+function sectionQuestions(flat, open) {
   const level = Number(open[1]);
   const rest = flat.slice(open.index + open[0].length);
   const stop = level === 1 ? -1 : rest.search(new RegExp(`<h[1-${level}]\\b|</main>|</article>`, 'i'));
@@ -111,8 +122,7 @@ function questions(html) {
     ...[...section.matchAll(/<h[2-5]\b[^>]*>([\s\S]*?)<\/h[2-5]>([\s\S]*?)(?=<h[1-5]\b|$)/gi)],
     ...[...section.matchAll(/<(?:p|dt)\b[^>]*>\s*(?:<strong>)?([^<]*\?)(?:<\/strong>)?\s*(?:<\/p>|<\/dt>|<br\s*\/?>)([\s\S]*?)(?=<(?:p|dt)\b[^>]*>\s*(?:<strong>)?[^<]*\?|$)/gi)],
   ].map((m) => ({ name: words(m[1]), text: words(m[2]).replace(/\s+([,.?!;:)])/g, '$1') })).filter((q) => q.name.endsWith('?') && q.text);
-  const unique = found.filter((q, i) => found.findIndex((o) => o.name === q.name) === i);
-  return unique.length ? { '@type': 'FAQPage', mainEntity: unique.map((q) => ({ '@type': 'Question', name: q.name, acceptedAnswer: { '@type': 'Answer', text: q.text } })) } : null;
+  return found.filter((q, i) => found.findIndex((o) => o.name === q.name) === i);
 }
 
 const count = { pages: 0, files: 0 };
@@ -183,7 +193,7 @@ function markdown(page) {
   return unescape(text.replace(/<(?!!)[^>]+>/g, ' ')).replace(/[ \t\u200b]+/g, ' ').replace(/ ?\n ?/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
 }
 const prefix = new Set((site.locales ?? facts.locales ?? ['en']).slice(1).map((l) => l.toLowerCase()));
-const own = pages.filter((p) => !prefix.has(p.path.split('/')[1]?.toLowerCase())).sort((a, b) => Number(b.path === '/') - Number(a.path === '/') || a.path.localeCompare(b.path));
+const own = pages.filter((p) => !prefix.has(p.path.split('/')[1]?.toLowerCase())).sort((a, b) => Number(b.path === homePath) - Number(a.path === homePath) || a.path.localeCompare(b.path));
 const pagesText = (list) => list.map((p) => `# ${p.heading}\n\nSource: ${p.canonical}\n\n${markdown(p)}`).join('\n\n---\n\n').slice(0, 900000);
 const readable = own.filter((p) => !/^\/(tags|search|sitemap|feed)/.test(p.path));
 const full = join(folder, 'llms-full.txt');
