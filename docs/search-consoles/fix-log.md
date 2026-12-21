@@ -54,3 +54,10 @@ curl -s https://achat-docs.aoneahsan.com/white-label/ | grep -o 'rel="canonical"
 curl -s https://achat-docs.aoneahsan.com/sitemap.xml | grep -o '<loc>[^<]*</loc>' | grep -vc '/</loc>'   # 0
 yarn build && yarn test                                                          # contract over build/
 ```
+
+### 2026-12-21 · seo-submit · docs
+
+- IndexNow: 1133 addresses, 200
+- Google sitemap: sc-domain:achat-docs.aoneahsan.com, 204
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)
