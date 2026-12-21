@@ -1297,7 +1297,7 @@ Source: https://achat-docs.aoneahsan.com/compare/session/
 
 Session creates your account with no identifier tied to you, sends messages through onion routing, and restores your Account ID on a new device from a recovery password. For conversations where that matters, stay on Session. An AChat account signs in with Google. The reasons to add AChat are communities with channels and threads, and rooms people join from a link.
 
-Checked 2026-12-18. Side by side: AChat and Session .
+Checked 2026-12-22. Side by side: AChat and Session .
 
 ## What to bring, and what to leave
 
@@ -1322,10 +1322,14 @@ History comes back on a new device | Partly | Partly ( their page ) |
 
 Lose the recovery key and every linked device, and only recovery help can restore your AChat history, after a seven-day wait, unless you've turned it off. AChat has no voice or video calls.
 
-We found no price to list for Session. AChat's are on the pricing page . Check it yourself on the Session website .
+Plan | Price | Source |
+Session | Free | their page |
+Pro | $2.99 a month, starting price | their page |
+
+AChat's prices are on the pricing page . Check Session's yourself on the Session website .
 
 Edit this page
-Last updated on Dec 18, 2026 by AChat team
+Last updated on Dec 22, 2026 by AChat team
 
 ---
 
@@ -1583,7 +1587,7 @@ Source: https://achat-docs.aoneahsan.com/compare/telegram/
 
 Telegram is a cloud messenger: you sign in with your phone number, and your chats are simply there on every device. End-to-end encryption comes only with secret chats. If having everything everywhere matters more to you than that, Telegram fits. AChat encrypts personal chats and private groups end to end as standard and never asks for a phone number. The cost is that your history follows your devices, not a cloud.
 
-Checked 2026-12-09. The side-by-side page is AChat and Telegram .
+Checked 2026-12-22. The side-by-side page is AChat and Telegram .
 
 ## Before your first message
 
@@ -1617,7 +1621,7 @@ Premium | Not stated | their page |
 Our side is on the pricing page . The Telegram website has their current answers.
 
 Edit this page
-Last updated on Dec 9, 2026 by AChat team
+Last updated on Dec 22, 2026 by AChat team
 
 ---
 
@@ -1627,7 +1631,7 @@ Source: https://achat-docs.aoneahsan.com/compare/threema/
 
 Threema asks for no phone number or email, and backs up your ID and your chats separately. If giving no personal data at sign-up is the reason you chose it, keep it. An AChat account signs in with Google, so it isn't as bare. What AChat adds is rooms anyone can join by link, and a chat you can put on a website.
 
-Checked 2026-12-03. See AChat and Threema for the side-by-side.
+Checked 2026-12-22. See AChat and Threema for the side-by-side.
 
 ## Two ways in
 
@@ -1660,7 +1664,7 @@ Threema Private | 6.00 one-time, in CHF, EUR or USD; varies by app store and cou
 AChat's prices are on the pricing page . For Threema's, go to the Threema website .
 
 Edit this page
-Last updated on Dec 3, 2026 by AChat team
+Last updated on Dec 22, 2026 by AChat team
 
 ---
 
@@ -1756,7 +1760,7 @@ Source: https://achat-docs.aoneahsan.com/compare/viber/
 
 Viber gives you free calls and messages, with chats synced between your devices. When calls matter as much as texting, keep Viber; AChat doesn't do calls at all. People move their messaging when they'd rather leave the phone number out of it, or want a room anyone can join from a link.
 
-Last checked 2026-12-03. See AChat and Viber for the comparison.
+Last checked 2026-12-22. See AChat and Viber for the comparison.
 
 ## Running both
 
@@ -1787,7 +1791,7 @@ Calls and messages | Free | their page |
 AChat's prices sit on its pricing page . To check Viber, see the Viber website .
 
 Edit this page
-Last updated on Dec 3, 2026 by AChat team
+Last updated on Dec 22, 2026 by AChat team
 
 ---
 
