@@ -655,5 +655,422 @@
   },
   "sitemap.meta.title": {
     "message": "网站地图：AChat 文档的每一页"
+  },
+  "home.setup.title": {
+    "message": "在你常用的设备上设置 AChat"
+  },
+  "home.setup.intro": {
+    "message": "浏览器里的 AChat 和 Android 上的是同一个应用，所以在你平时看消息的地方设置就行。整个过程都不需要手机号。"
+  },
+  "home.setup.web.title": {
+    "message": "在浏览器里"
+  },
+  "home.setup.web.body": {
+    "message": "在手机、平板或电脑上用任何较新的浏览器打开 AChat，什么都不用安装。在手机上，页面像应用一样排布，主要操作就在拇指附近，各页面的链接放在“更多链接”里。"
+  },
+  "home.setup.android.title": {
+    "message": "在 Android 上"
+  },
+  "home.setup.android.body": {
+    "message": "从 Google Play 安装 AChat。AChat 用相机扫码、用麦克风录语音和口述、发通知，或使用你的位置之前，Android 都会先问你；只有开启了设备和位置记录的聊天才会要位置。"
+  },
+  "home.setup.ios.title": {
+    "message": "在 iPhone 或 iPad 上"
+  },
+  "home.setup.ios.body": {
+    "message": "没有 iOS 应用。在 Safari 里打开 AChat，用同一个 Google 账号登录；你的聊天和在 Android 或电脑上看到的完全一样。"
+  },
+  "home.setup.language.title": {
+    "message": "用你的语言"
+  },
+  "home.setup.language.body": {
+    "message": "在外观面板里从十一种语言中选一种，每种都以它自己的名称列出。阿拉伯语和乌尔都语会让整个布局变成从右到左。同一个面板里还有主题、颜色、文字大小和动效。"
+  },
+  "home.setup.alerts.title": {
+    "message": "只收你想要的提醒"
+  },
+  "home.setup.alerts.body": {
+    "message": "通知默认关闭，直到你打开“账户”，再打开“偏好设置”，选择“允许通知”。每条提醒只写聊天或发送者的名字，从不显示消息内容。“静音通知”能让某个聊天安静下来，但消息照样会到。"
+  },
+  "home.setup.demo": {
+    "message": "还不想注册？演示带你做四个简短的任务，里面的人都是虚构的，你在那里输入的任何内容都不会离开页面。"
+  },
+  "home.setup.demo.link": {
+    "message": "试试演示"
+  },
+  "home.week.title": {
+    "message": "你的第一周，一次做一件事"
+  },
+  "home.week.intro": {
+    "message": "快速入门带你发出第一条消息。下面这七件事是 AChat 团队接下来会做的，按这个顺序做，以后能少很多麻烦。"
+  },
+  "home.week.key.title": {
+    "message": "把恢复密钥存到这台设备以外的地方"
+  },
+  "home.week.key.body": {
+    "message": "AChat 只显示一次密钥。把它存进密码管理器，或写在纸上放在家里。如果在另一台设备还关联着的时候弄丢了密钥，就到“账户”里的“恢复”重新生成；新密钥一生成，旧的就失效了。"
+  },
+  "home.week.link.title": {
+    "message": "关联你的第二台设备"
+  },
+  "home.week.link.body": {
+    "message": "在笔记本或平板上选择“关联这台设备”，用已经登录的手机扫描它的代码，然后批准。两块屏幕都能显示安全码；如果两边不一致，就移除你不信任的那台设备。"
+  },
+  "home.week.contacts.title": {
+    "message": "加上你最常聊的人"
+  },
+  "home.week.contacts.body": {
+    "message": "搜索用户名、分享你的邀请链接，或出示你的二维码。你没接受的人只能发一条消息，它会在“消息请求”里等着，附带的媒体也会被隐藏，直到你做决定。"
+  },
+  "home.week.group.title": {
+    "message": "建一个群组"
+  },
+  "home.week.group.body": {
+    "message": "私密群组和个人聊天一样采用端到端加密。通过链接申请加入的人要等管理员批准，新成员只能看到加入之后发的消息，看不到之前的。"
+  },
+  "home.week.timer.title": {
+    "message": "决定一个聊天把消息留多久"
+  },
+  "home.week.timer.body": {
+    "message": "开启消失消息，设为 1 分钟、1 小时或 1 天，或者把一张照片以“阅后即焚”方式发出。无论哪种，别人仍然可以截下自己屏幕上的内容。"
+  },
+  "home.week.twostep.title": {
+    "message": "开启两步登录"
+  },
+  "home.week.twostep.body": {
+    "message": "打开“账户”，再打开“安全”，选择“设置两步登录”。Google 登录之后，AChat 会要一个来自验证器应用的六位数验证码。把十个恢复码存在手机以外的地方。"
+  },
+  "home.week.help.title": {
+    "message": "想好要不要保留恢复协助"
+  },
+  "home.week.help.body": {
+    "message": "除非你关闭，恢复协助一直开着。它可以在两步验证和七天等待之后恢复你的记录。关掉它的话，一旦密钥和所有设备都没了，就没有人能恢复，AChat 团队也不能。"
+  },
+  "home.ideas.title": {
+    "message": "每篇指南都离不开的五个概念"
+  },
+  "home.ideas.intro": {
+    "message": "关于 AChat 的大多数问题，最后都会回到其中一个。读一遍，其余指南就会变短。"
+  },
+  "home.ideas.twoWays.title": {
+    "message": "账号，或者显示名"
+  },
+  "home.ideas.twoWays.body": {
+    "message": "在聊天里有两种身份。账号就是 Google 登录加一个用户名，它能用个人聊天、联系人、群组、社区、状态和保留的房间。显示名只用于一个匿名房间，别的都不需要。即使你两者都有，AChat 也从不把它们关联起来。"
+  },
+  "home.ideas.accepted.title": {
+    "message": "联系人靠接受，而不是被找到"
+  },
+  "home.ideas.accepted.body": {
+    "message": "谁都能搜到你的用户名，但搜到了也只能发请求。你们中有一方接受对方的请求，个人聊天才会打开。被屏蔽的人不能给你发消息或请求，而且不会收到通知。"
+  },
+  "home.ideas.encrypted.title": {
+    "message": "有的聊天加密，有的不加密"
+  },
+  "home.ideas.encrypted.body": {
+    "message": "个人聊天、私密群组和设有密码的房间采用端到端加密。开放房间、社区频道和状态不加密，在那里就像在任何网站上一样写字。加密保护的是传输途中和服务器上的消息，挡不住别人复制自己读过的内容。"
+  },
+  "home.ideas.devices.title": {
+    "message": "你的记录在你的设备上"
+  },
+  "home.ideas.devices.body": {
+    "message": "加密记录保存在你批准过的设备上，只靠 Google 登录是找不回来的。所以在这里，恢复密钥、第二台关联设备和恢复协助，比在那些替你保存可读副本的应用里重要得多。"
+  },
+  "home.ideas.clock.title": {
+    "message": "什么都有期限"
+  },
+  "home.ideas.clock.body": {
+    "message": "个人聊天和群组会一直保留记录，直到有人删除。匿名房间的每条消息在发送后保留设定的天数，默认 10 天。回收站默认把删掉的东西留 30 天，状态则保留 24 小时。凡是 AChat 团队可以调整的数字，指南里写的都是默认值。"
+  },
+  "home.moving.title": {
+    "message": "把认识的人带过来"
+  },
+  "home.moving.intro": {
+    "message": "开哪种聊天，要看来的是谁。下面是 AChat 团队最常听到的四种情况。"
+  },
+  "home.moving.family.title": {
+    "message": "一家人"
+  },
+  "home.moving.family.body": {
+    "message": "建一个私密群组并分享链接；每个申请加入的人都由管理员批准。请大家第一天就保存好恢复密钥，因为 AChat 只显示一次，没有人能再显示一遍。"
+  },
+  "home.moving.club.title": {
+    "message": "一个俱乐部或一个班"
+  },
+  "home.moving.club.body": {
+    "message": "社区给每个话题一个频道，每个频道又有自己的话题串。决定成员是否需要账号，还是可以用显示名加入，再选出负责处理举报和封禁的管理员。"
+  },
+  "home.moving.event.title": {
+    "message": "同一场活动的人"
+  },
+  "home.moving.event.body": {
+    "message": "匿名房间只需要链接，所以谁都不用注册。默认情况下，每条消息在发送 10 天后消失；如果大家以后还想翻看，就用账号保留这个房间。"
+  },
+  "home.moving.visitors.title": {
+    "message": "你网站的访客"
+  },
+  "home.moving.visitors.body": {
+    "message": "小组件可以在你管理的网站上显示一个匿名房间，或标记为“允许匿名”的社区里的显示名频道。最多列出 20 个可以显示它的网站；在你添加之前，任何网站都能显示。"
+  },
+  "home.notHere.title": {
+    "message": "AChat 里没有的东西"
+  },
+  "home.notHere.intro": {
+    "message": "指南会说清 AChat 的边界在哪里。下面是大家最常去找的那些限制。"
+  },
+  "home.notHere.calls.title": {
+    "message": "语音或视频通话"
+  },
+  "home.notHere.calls.body": {
+    "message": "AChat 只做消息。如果你需要通话，目前别的应用更合适，对比页面把 AChat 和它们放在一起。"
+  },
+  "home.notHere.untraceable.title": {
+    "message": "完全无法追踪的办法"
+  },
+  "home.notHere.untraceable.body": {
+    "message": "匿名的意思是没有账号、没有手机号。你的设备仍然像访问任何网站一样连接 AChat 的服务器，AChat 会记录你的显示名、你的消息，以及在那个房间里使用的设备 ID。"
+  },
+  "home.notHere.copy.title": {
+    "message": "加密记录的备用副本"
+  },
+  "home.notHere.copy.body": {
+    "message": "除了恢复协助的密封副本，AChat 没有任何能恢复你记录的东西。关闭恢复协助后，如果丢了密钥和所有关联设备，AChat 团队也没办法找回。"
+  },
+  "home.notHere.unsee.title": {
+    "message": "收回别人已经看到的内容"
+  },
+  "home.notHere.unsee.body": {
+    "message": "删除只是把消息从聊天里拿掉。截图、保存下来的文件或别人已经做好的副本，仍然在对方手里。"
+  },
+  "home.notHere.androidPay.title": {
+    "message": "在 Android 应用里用银行卡付款"
+  },
+  "home.notHere.androidPay.body": {
+    "message": "方案要在网页上登录后付款，可以银行转账，在支持的地方也可以用银行卡。Android 应用会显示你的方案和到期日期。"
+  },
+  "home.notHere.reader.title": {
+    "message": "替你读取加密聊天的东西"
+  },
+  "home.notHere.reader.body": {
+    "message": "“草稿助手”、“口述”和“帮我跟上”只在有人启动时运行，从不发送端到端加密聊天里的消息。任何访问密钥或已连接的助手也读不了这类聊天。"
+  },
+  "home.stuck.title": {
+    "message": "遇到问题的时候"
+  },
+  "home.stuck.intro": {
+    "message": "找到你看到的情况，读一下可能的原因，再打开写有解决办法的指南。每个回答都出自它链接的那篇指南。"
+  },
+  "home.stuck.waiting.title": {
+    "message": "消息一直显示“等待发送”"
+  },
+  "home.stuck.waiting.body": {
+    "message": "这台设备离线了。消息在“发件箱”里等着，网络恢复后按顺序发出，绝不会重复发送。如果有些发不出去，可以重试，或丢弃不再需要的。"
+  },
+  "home.stuck.alerts.title": {
+    "message": "一直收不到通知"
+  },
+  "home.stuck.alerts.body": {
+    "message": "确认你在“账户”里的“偏好设置”中选了“允许通知”，并且这个聊天没有静音。设备允许了通知不代表已经能收到；遇到这种情况 AChat 会提示你，并让你再试一次。"
+  },
+  "home.stuck.history.title": {
+    "message": "新设备上看不到以前的消息"
+  },
+  "home.stuck.history.body": {
+    "message": "只要还显示“正在同步你的聊天”，记录就还在传过来。如果一直没来，设备依然是关联的：到“账户”里的“恢复”，用恢复密钥找回以前的消息。"
+  },
+  "home.stuck.lost.title": {
+    "message": "手机丢了"
+  },
+  "home.stuck.lost.body": {
+    "message": "在另一台关联设备上打开“账户”，再打开“设备”，把它移除。这样它会退出登录，也收不到新消息，但上面已有的内容还在，所以如果可以，请通过手机自己的设置锁定或抹掉它。"
+  },
+  "home.stuck.everything.title": {
+    "message": "所有设备和恢复密钥都丢了"
+  },
+  "home.stuck.everything.body": {
+    "message": "在新设备上登录，打开“账户”，再打开“恢复”，选择“申请恢复”。完成两步验证并等待七天后，选择“恢复记录”。如果之前关闭了恢复协助，记录就回不来了。"
+  },
+  "home.stuck.signedOut.title": {
+    "message": "退出登录后，这台设备上的聊天没了"
+  },
+  "home.stuck.signedOut.body": {
+    "message": "退出登录会把你的聊天从那台设备上移除，还没发出的消息也会一起删掉。想在那里重新看到它们，可以用恢复密钥、另一台关联设备，或者在开启时使用恢复协助。"
+  },
+  "home.stuck.password.title": {
+    "message": "房间一直不接受密码"
+  },
+  "home.stuck.password.body": {
+    "message": "每个人都要用房间密码才能加入和阅读。连续输错太多次，就得等几分钟才能再试，所以请分享链接的人再把密码发一遍。"
+  },
+  "home.stuck.name.title": {
+    "message": "想用的显示名已经被占用"
+  },
+  "home.stuck.name.body": {
+    "message": "在同一个房间里，显示名不能和别人重复。换一个 1 到 24 个字符的名字；以后还可以改。"
+  },
+  "home.stuck.expired.title": {
+    "message": "房间里以前的消息不见了"
+  },
+  "home.stuck.expired.body": {
+    "message": "房间里的每条消息会在发送后设定的天数被删除，默认 10 天。有账号的人可以保留这个房间，这样还在的消息会一直留到保留截止日期。"
+  },
+  "home.stuck.search.title": {
+    "message": "搜索找不到某条消息"
+  },
+  "home.stuck.search.body": {
+    "message": "搜索只查这台设备上已有的消息。回收站、已归档的聊天、你退出的群组和暂时关闭的聊天都不在搜索范围内，搜索页面会写明它覆盖了多少个聊天。"
+  },
+  "home.stuck.file.title": {
+    "message": "文件加不上"
+  },
+  "home.stuck.file.body": {
+    "message": "你的方案决定了单个文件能有多大，以及一个聊天能存多少文件。聊天达到上限后，新文件会被拒绝，但消息照常收发。“账户”里的“存储”会显示这两项。"
+  },
+  "home.stuck.deleted.title": {
+    "message": "不小心删了东西"
+  },
+  "home.stuck.deleted.body": {
+    "message": "打开那个聊天的回收站。聊天里的任何人都能恢复“为所有人删除”的消息，默认期限 30 天；被删除的聊天也会在回收站里等着。"
+  },
+  "home.stuck.location.title": {
+    "message": "聊天打不开，还问我的位置"
+  },
+  "home.stuck.location.body": {
+    "message": "这个聊天开启了设备和位置记录。它需要联网并得到你的同意才能打开；你拒绝的话，它会保持关闭，其他聊天照常使用。"
+  },
+  "home.stuck.delete.title": {
+    "message": "登录不了，但想删除账号"
+  },
+  "home.stuck.delete.body": {
+    "message": "删除账号页面说明了如何请 AChat 团队处理：从你账号使用的 Google 邮箱写信过去。"
+  },
+  "home.stuck.unwanted.title": {
+    "message": "有人一直给我发消息"
+  },
+  "home.stuck.unwanted.body": {
+    "message": "屏蔽对方：被屏蔽的人不能给你发消息或请求，而且不会收到通知。来自陌生人的请求还可以举报，理由由你选择。"
+  },
+  "home.stuck.codes.title": {
+    "message": "装有验证器应用的手机没了"
+  },
+  "home.stuck.codes.body": {
+    "message": "用十个恢复码中的一个代替六位数验证码；每个只能用一次，每用掉一个，AChat 都会给你发邮件。之后打开“账户”，再打开“安全”，看看还剩几个，或者生成一组新的。"
+  },
+  "home.stuck.google.title": {
+    "message": "怀疑有人进了我的 Google 账号"
+  },
+  "home.stuck.google.body": {
+    "message": "开启两步登录后，对方没有你应用里的验证码，仍然进不了你的 AChat 账号。检查“账户”里的“设备”，移除任何你不认识的设备。"
+  },
+  "home.stuck.storage.title": {
+    "message": "AChat 占了这台设备太多空间"
+  },
+  "home.stuck.storage.body": {
+    "message": "“账户”里的“存储”会显示这里存了什么。“清除保存的副本”会删掉保存的聊天和文件，联网打开时会重新下载，而且不会动你的发件箱。"
+  },
+  "home.terms.title": {
+    "message": "指南里常用的词"
+  },
+  "home.terms.intro": {
+    "message": "按钮名称在指南里和应用中显示的一字不差。下面是阅读前值得先了解的其他词。"
+  },
+  "home.terms.outbox.term": {
+    "message": "发件箱"
+  },
+  "home.terms.outbox.def": {
+    "message": "离线时写的消息在这里等待，标着“等待发送”，直到网络恢复。"
+  },
+  "home.terms.requests.term": {
+    "message": "消息请求"
+  },
+  "home.terms.requests.def": {
+    "message": "来自非联系人的消息。它们在这里等着，直到你接受、屏蔽或举报。"
+  },
+  "home.terms.displayName.term": {
+    "message": "显示名"
+  },
+  "home.terms.displayName.def": {
+    "message": "你在某个匿名房间里用的 1 到 24 个字符的名字。同一个房间里的两个人不能用同一个。"
+  },
+  "home.terms.roomId.term": {
+    "message": "房间 ID"
+  },
+  "home.terms.roomId.def": {
+    "message": "由 8 到 20 个小写字母、数字和连字符组成的房间标识。“加入房间”可以用它代替链接。"
+  },
+  "home.terms.keptUntil.term": {
+    "message": "保留截止日期"
+  },
+  "home.terms.keptUntil.def": {
+    "message": "保留的房间记录能留到哪一天。保留它的人可以把日期延长到自己方案允许的完整时长，从今天算起。"
+  },
+  "home.terms.trash.term": {
+    "message": "回收站"
+  },
+  "home.terms.trash.def": {
+    "message": "每个聊天存放已删除消息和聊天的地方，默认 30 天，不会比聊天本身的记录留得更久。"
+  },
+  "home.terms.securityCode.term": {
+    "message": "安全码"
+  },
+  "home.terms.securityCode.def": {
+    "message": "你的两台关联设备都能显示的一个代码。两边一致，就说明这次关联是你本人。"
+  },
+  "home.terms.recoveryKey.term": {
+    "message": "恢复密钥"
+  },
+  "home.terms.recoveryKey.def": {
+    "message": "只显示一次。在新设备上输入它，就能恢复你的加密记录。"
+  },
+  "home.terms.recoveryHelp.term": {
+    "message": "恢复协助"
+  },
+  "home.terms.recoveryHelp.def": {
+    "message": "你记录密钥的一份密封副本，只在两步验证和七天等待之后使用。除非你关闭，它一直开着。"
+  },
+  "home.terms.recoveryCodes.term": {
+    "message": "恢复码"
+  },
+  "home.terms.recoveryCodes.def": {
+    "message": "两步登录提供的十个一次性代码，留给装有验证器应用的手机丢失的那一天。"
+  },
+  "home.terms.allowance.term": {
+    "message": "额度"
+  },
+  "home.terms.allowance.def": {
+    "message": "方案规定的上限：文件大小、每个聊天的文件量、能保留多少个房间以及保留多久。"
+  },
+  "home.terms.accessKey.term": {
+    "message": "访问密钥"
+  },
+  "home.terms.accessKey.def": {
+    "message": "你为 API 创建的密钥。它只能访问你自己的账号，而且只限于你勾选的内容。"
+  },
+  "home.terms.channel.term": {
+    "message": "社区频道"
+  },
+  "home.terms.channel.def": {
+    "message": "社区里的一个话题，有自己的话题串。频道不采用端到端加密。"
+  },
+  "home.terms.twoStep.term": {
+    "message": "两步登录"
+  },
+  "home.terms.twoStep.def": {
+    "message": "Google 登录后再要的一个六位数验证码，来自验证器应用。所有方案都可以选择开启或不开启。"
+  },
+  "home.terms.disappearing.term": {
+    "message": "消失消息"
+  },
+  "home.terms.disappearing.def": {
+    "message": "一项聊天设置，让新消息在发送 1 分钟、1 小时或 1 天后消失。"
+  },
+  "home.terms.keeper.term": {
+    "message": "保留人"
+  },
+  "home.terms.keeper.def": {
+    "message": "用账号保留房间的人。房间里的每个人都能看到是谁，而这个人在那里发的消息仍然不会和账号关联。"
+  },
+  "home.notHere.calls.link": {
+    "message": "AChat 与其他聊天应用的对比"
   }
 }

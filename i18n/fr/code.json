@@ -655,5 +655,422 @@
   },
   "sitemap.meta.title": {
     "message": "Plan du site : chaque page de la doc AChat"
+  },
+  "home.setup.title": {
+    "message": "Installer AChat sur les appareils que tu utilises"
+  },
+  "home.setup.intro": {
+    "message": "AChat est la même app dans un navigateur et sur Android : installe-la là où tu lis déjà tes messages. Rien de tout ça ne demande de numéro de téléphone."
+  },
+  "home.setup.web.title": {
+    "message": "Dans un navigateur"
+  },
+  "home.setup.web.body": {
+    "message": "Ouvre AChat dans n'importe quel navigateur récent sur un téléphone, une tablette ou un ordinateur. Rien à installer. Sur téléphone, les pages sont disposées comme une app, avec l'action principale sous ton pouce et les liens des pages sous « Plus de liens »."
+  },
+  "home.setup.android.title": {
+    "message": "Sur Android"
+  },
+  "home.setup.android.body": {
+    "message": "Installe AChat depuis Google Play. Android te demande la permission avant qu'AChat utilise l'appareil photo pour lire un code, le micro pour les messages vocaux et la dictée, les notifications, ou ta position, que seule une discussion avec l'historique d'appareil et de position activé demande."
+  },
+  "home.setup.ios.title": {
+    "message": "Sur iPhone ou iPad"
+  },
+  "home.setup.ios.body": {
+    "message": "Il n'y a pas d'app iOS. Ouvre AChat dans Safari et connecte-toi avec le même compte Google ; tes discussions sont les mêmes que sur Android ou sur un ordinateur."
+  },
+  "home.setup.language.title": {
+    "message": "Dans ta langue"
+  },
+  "home.setup.language.body": {
+    "message": "Choisis l'une des onze langues dans le panneau d'apparence, où chacune est écrite sous son propre nom. L'arabe et l'ourdou passent toute la mise en page de droite à gauche. Le même panneau regroupe le thème, la couleur, la taille du texte et les animations."
+  },
+  "home.setup.alerts.title": {
+    "message": "Avec les alertes que tu choisis"
+  },
+  "home.setup.alerts.body": {
+    "message": "Les notifications restent coupées tant que tu n'ouvres pas « Compte », puis « Préférences », pour choisir « Autoriser les notifications ». Chaque alerte donne le nom de la discussion ou de l'expéditeur, jamais le message. « Couper les notifications » rend une discussion silencieuse sans arrêter ses messages."
+  },
+  "home.setup.demo": {
+    "message": "Pas encore prêt à t'inscrire ? La démo propose quatre petites tâches avec des personnes inventées, et rien de ce que tu y tapes ne quitte la page."
+  },
+  "home.setup.demo.link": {
+    "message": "Essayer la démo"
+  },
+  "home.week.title": {
+    "message": "Ta première semaine, une tâche à la fois"
+  },
+  "home.week.intro": {
+    "message": "Le démarrage rapide t'amène jusqu'au premier message. Ces sept tâches sont ce que l'équipe AChat ferait ensuite, dans l'ordre qui t'évite des ennuis plus tard."
+  },
+  "home.week.key.title": {
+    "message": "Garde la clé de récupération ailleurs que sur cet appareil"
+  },
+  "home.week.key.body": {
+    "message": "AChat ne montre la clé qu'une fois. Range-la dans un gestionnaire de mots de passe ou sur papier, chez toi. Si tu la perds alors qu'un autre appareil est encore associé, remplace-la depuis « Compte », puis « Récupération » ; l'ancienne clé cesse de fonctionner dès que la nouvelle est créée."
+  },
+  "home.week.link.title": {
+    "message": "Associe ton deuxième appareil"
+  },
+  "home.week.link.body": {
+    "message": "Sur l'ordinateur portable ou la tablette, choisis « Associer cet appareil », lis son code avec le téléphone sur lequel tu es connecté, puis approuve. Les deux écrans peuvent afficher un code de sécurité ; s'ils ne correspondent pas, retire l'appareil dont tu doutes."
+  },
+  "home.week.contacts.title": {
+    "message": "Ajoute les personnes à qui tu parles le plus"
+  },
+  "home.week.contacts.body": {
+    "message": "Cherche un nom d'utilisateur, partage ton lien d'invitation ou montre ton QR code. Quelqu'un que tu n'as pas accepté peut envoyer un seul message, qui attend dans « Demandes de message », médias masqués, jusqu'à ce que tu décides."
+  },
+  "home.week.group.title": {
+    "message": "Crée un groupe"
+  },
+  "home.week.group.body": {
+    "message": "Un groupe privé est chiffré de bout en bout comme une discussion personnelle. Les personnes qui demandent à le rejoindre par son lien attendent un admin, et les nouveaux membres voient les messages envoyés après leur arrivée, pas ceux d'avant."
+  },
+  "home.week.timer.title": {
+    "message": "Décide combien de temps une discussion garde ses messages"
+  },
+  "home.week.timer.body": {
+    "message": "Active les messages éphémères pour 1 minute, 1 heure ou 1 jour, ou envoie une seule photo en « Vue unique ». Dans les deux cas, n'importe qui peut encore faire une capture de ce qui s'affiche à l'écran."
+  },
+  "home.week.twostep.title": {
+    "message": "Ajoute la connexion en deux étapes"
+  },
+  "home.week.twostep.body": {
+    "message": "Ouvre « Compte », puis « Sécurité », et choisis « Configurer la connexion en deux étapes ». Après la connexion avec Google, AChat demande un code à six chiffres venant d'une app d'authentification. Garde les dix codes de récupération ailleurs que sur le téléphone."
+  },
+  "home.week.help.title": {
+    "message": "Fais ton choix pour l'aide à la récupération"
+  },
+  "home.week.help.body": {
+    "message": "L'aide à la récupération est activée sauf si tu la désactives. Elle peut restaurer ton historique après la vérification en deux étapes et sept jours d'attente. Désactive-la et, une fois la clé et tous les appareils perdus, personne ne peut le restaurer, pas même l'équipe AChat."
+  },
+  "home.ideas.title": {
+    "message": "Cinq idées sur lesquelles s'appuient tous les guides"
+  },
+  "home.ideas.intro": {
+    "message": "La plupart des questions sur AChat reviennent à l'une d'elles. Lis-les une fois et le reste des guides devient plus court."
+  },
+  "home.ideas.twoWays.title": {
+    "message": "Un compte ou un nom affiché"
+  },
+  "home.ideas.twoWays.body": {
+    "message": "Il y a deux façons d'être dans une discussion. Un compte, c'est une connexion Google plus un nom d'utilisateur, et il ouvre les discussions personnelles, les contacts, les groupes, les communautés, les statuts et les salons conservés. Un nom affiché sert pour un seul salon anonyme et ne demande rien d'autre. AChat ne relie jamais les deux, même si tu as les deux."
+  },
+  "home.ideas.accepted.title": {
+    "message": "Les contacts s'acceptent, ils ne se trouvent pas"
+  },
+  "home.ideas.accepted.body": {
+    "message": "N'importe qui peut chercher ton nom d'utilisateur, mais le trouver permet seulement de demander. Une discussion personnelle s'ouvre quand l'un de vous accepte la demande de l'autre. Une personne bloquée ne peut ni t'écrire ni t'envoyer de demande, et elle n'est pas prévenue."
+  },
+  "home.ideas.encrypted.title": {
+    "message": "Certaines discussions sont chiffrées, d'autres non"
+  },
+  "home.ideas.encrypted.body": {
+    "message": "Les discussions personnelles, les groupes privés et les salons avec mot de passe sont chiffrés de bout en bout. Les salons ouverts, les canaux de communauté et les statuts ne le sont pas : écris-y comme sur n'importe quel site. Le chiffrement protège un message en chemin et sur le serveur ; il n'empêche pas quelqu'un de copier ce qu'il a lu."
+  },
+  "home.ideas.devices.title": {
+    "message": "Tes appareils gardent ton historique"
+  },
+  "home.ideas.devices.body": {
+    "message": "L'historique chiffré vit sur les appareils que tu approuves, et la connexion Google seule ne peut pas le ramener. C'est pour ça que la clé de récupération, un deuxième appareil associé et l'aide à la récupération comptent plus ici que dans une app qui garde pour toi une copie lisible."
+  },
+  "home.ideas.clock.title": {
+    "message": "Tout a une durée"
+  },
+  "home.ideas.clock.body": {
+    "message": "Les discussions personnelles et les groupes gardent leur historique jusqu'à ce que quelqu'un le supprime. Chaque message d'un salon anonyme est conservé un nombre de jours défini après son envoi, 10 par défaut. La corbeille garde ce qui a été supprimé 30 jours par défaut, et un statut dure 24 heures. Quand l'équipe AChat peut changer un nombre, les guides donnent la valeur par défaut."
+  },
+  "home.moving.title": {
+    "message": "Faire venir les gens que tu connais"
+  },
+  "home.moving.intro": {
+    "message": "Le type de discussion à lancer dépend de qui arrive. Voici les quatre cas dont l'équipe AChat entend le plus parler."
+  },
+  "home.moving.family.title": {
+    "message": "Une famille"
+  },
+  "home.moving.family.body": {
+    "message": "Crée un groupe privé et partage son lien ; un admin approuve chaque personne qui demande à entrer. Demande à chacun de garder sa clé de récupération dès le premier jour, parce qu'AChat ne la montre qu'une fois et que personne ne peut la remontrer."
+  },
+  "home.moving.club.title": {
+    "message": "Un club ou une classe"
+  },
+  "home.moving.club.body": {
+    "message": "Une communauté donne à chaque sujet un canal et à chaque canal ses fils. Décide si les membres ont besoin d'un compte ou peuvent entrer avec un nom affiché, et choisis les admins qui traitent les signalements et les bannissements."
+  },
+  "home.moving.event.title": {
+    "message": "Les gens d'un même événement"
+  },
+  "home.moving.event.body": {
+    "message": "Un salon anonyme n'a besoin que de son lien, donc personne ne s'inscrit. Chaque message disparaît par défaut 10 jours après son envoi ; conserve le salon depuis un compte si les gens voudront le relire plus tard."
+  },
+  "home.moving.visitors.title": {
+    "message": "Les visiteurs de ton site"
+  },
+  "home.moving.visitors.body": {
+    "message": "Le widget affiche un salon anonyme, ou un canal à nom affiché dans une communauté marquée « Anonymat autorisé », sur un site que tu gères. Liste jusqu'à 20 sites autorisés à l'afficher ; tant que tu n'en ajoutes aucun, n'importe quel site le peut."
+  },
+  "home.notHere.title": {
+    "message": "Ce que tu ne trouveras pas dans AChat"
+  },
+  "home.notHere.intro": {
+    "message": "Les guides disent où AChat s'arrête. Voici les limites que les gens cherchent le plus souvent."
+  },
+  "home.notHere.calls.title": {
+    "message": "Les appels vocaux ou vidéo"
+  },
+  "home.notHere.calls.body": {
+    "message": "AChat sert aux messages. Si c'est un appel qu'il te faut, une autre app te conviendra mieux aujourd'hui, et les comparaisons placent AChat à côté d'elles."
+  },
+  "home.notHere.untraceable.title": {
+    "message": "Un moyen d'être introuvable"
+  },
+  "home.notHere.untraceable.body": {
+    "message": "Anonyme veut dire sans compte et sans numéro de téléphone. Ton appareil se connecte quand même aux serveurs d'AChat comme à n'importe quel site, et AChat enregistre ton nom affiché, tes messages et un identifiant d'appareil utilisé dans ce salon."
+  },
+  "home.notHere.copy.title": {
+    "message": "Une copie de secours de ton historique chiffré"
+  },
+  "home.notHere.copy.body": {
+    "message": "En dehors de la copie scellée de l'aide à la récupération, AChat ne garde rien qui puisse restaurer ton historique. Avec l'aide à la récupération désactivée, perdre la clé et tous les appareils associés veut dire que l'équipe AChat ne peut pas le ramener non plus."
+  },
+  "home.notHere.unsee.title": {
+    "message": "Un moyen de reprendre ce que quelqu'un a vu"
+  },
+  "home.notHere.unsee.body": {
+    "message": "Supprimer retire un message de la discussion. Une capture d'écran, un fichier enregistré ou une copie déjà faite reste chez la personne."
+  },
+  "home.notHere.androidPay.title": {
+    "message": "Le paiement par carte dans l'app Android"
+  },
+  "home.notHere.androidPay.body": {
+    "message": "Les offres se paient sur le web, connecté, par virement bancaire ou par carte là où le paiement par carte est disponible. L'app Android affiche ton offre et sa date de fin."
+  },
+  "home.notHere.reader.title": {
+    "message": "Quoi que ce soit qui lise tes discussions chiffrées à ta place"
+  },
+  "home.notHere.reader.body": {
+    "message": "« Aide à la rédaction », « Parler » et « Fais-moi un résumé » ne se lancent que quand quelqu'un les démarre, et n'envoient jamais un message d'une discussion chiffrée de bout en bout. Aucune clé d'accès ni aucun assistant connecté ne peut en lire une non plus."
+  },
+  "home.stuck.title": {
+    "message": "Quand quelque chose ne marche pas"
+  },
+  "home.stuck.intro": {
+    "message": "Trouve ce que tu vois, lis la raison probable, puis ouvre le guide qui donne la solution. Chaque réponse vient du guide vers lequel elle renvoie."
+  },
+  "home.stuck.waiting.title": {
+    "message": "Un message affiche encore « En attente d'envoi »"
+  },
+  "home.stuck.waiting.body": {
+    "message": "Cet appareil est hors ligne. Le message attend dans la « Boîte d'envoi » et part dans l'ordre quand la connexion revient, jamais deux fois. Si certains ne peuvent pas partir, réessaie-les ou supprime ceux dont tu n'as plus besoin."
+  },
+  "home.stuck.alerts.title": {
+    "message": "Les notifications n'arrivent jamais"
+  },
+  "home.stuck.alerts.body": {
+    "message": "Vérifie que tu as choisi « Autoriser les notifications » dans « Compte », puis « Préférences », et que la discussion n'est pas en sourdine. Un appareil peut autoriser les notifications sans encore les recevoir ; AChat le signale et te laisse réessayer."
+  },
+  "home.stuck.history.title": {
+    "message": "Un nouvel appareil n'affiche pas les anciens messages"
+  },
+  "home.stuck.history.body": {
+    "message": "Tant qu'il affiche « Transfert de tes discussions », l'historique arrive encore. S'il n'arrive jamais, l'appareil reste associé : restaure les anciens messages avec ta clé de récupération depuis « Compte », puis « Récupération »."
+  },
+  "home.stuck.lost.title": {
+    "message": "J'ai perdu mon téléphone"
+  },
+  "home.stuck.lost.body": {
+    "message": "Depuis un autre appareil associé, ouvre « Compte », puis « Appareils », et retire-le. Ça le déconnecte et empêche les nouveaux messages de l'atteindre, mais ce qui s'y trouve déjà y reste : verrouille ou efface le téléphone depuis ses propres réglages si tu peux."
+  },
+  "home.stuck.everything.title": {
+    "message": "J'ai perdu tous mes appareils et ma clé de récupération"
+  },
+  "home.stuck.everything.body": {
+    "message": "Connecte-toi sur un nouvel appareil, ouvre « Compte », puis « Récupération », et choisis « Demander la récupération ». Après la vérification en deux étapes et sept jours d'attente, choisis « Restaurer l'historique ». Si l'aide à la récupération était désactivée, l'historique ne peut pas revenir."
+  },
+  "home.stuck.signedOut.title": {
+    "message": "Je me suis déconnecté et mes discussions ont quitté cet appareil"
+  },
+  "home.stuck.signedOut.body": {
+    "message": "Se déconnecter retire tes discussions de cet appareil, ainsi que les messages encore en attente d'envoi. Pour les relire là, utilise ta clé de récupération, un autre appareil associé, ou l'aide à la récupération tant qu'elle est activée."
+  },
+  "home.stuck.password.title": {
+    "message": "Un salon refuse sans arrêt son mot de passe"
+  },
+  "home.stuck.password.body": {
+    "message": "Tout le monde a besoin du mot de passe du salon pour le rejoindre et le lire. Trop d'essais ratés d'affilée t'obligent à attendre quelques minutes avant de réessayer : demande à la personne qui a partagé le lien de renvoyer le mot de passe."
+  },
+  "home.stuck.name.title": {
+    "message": "Le nom affiché que je veux est déjà pris"
+  },
+  "home.stuck.name.body": {
+    "message": "Un nom affiché ne peut pas être celui de quelqu'un d'autre dans le même salon. Choisis-en un autre de 1 à 24 caractères ; tu pourras le changer plus tard."
+  },
+  "home.stuck.expired.title": {
+    "message": "Les anciens messages d'un salon ont disparu"
+  },
+  "home.stuck.expired.body": {
+    "message": "Chaque message d'un salon est supprimé un nombre de jours défini après son envoi, 10 par défaut. Quelqu'un qui a un compte peut conserver le salon, pour que les messages encore là restent jusqu'à sa date de conservation."
+  },
+  "home.stuck.search.title": {
+    "message": "La recherche ne trouve pas un message"
+  },
+  "home.stuck.search.body": {
+    "message": "La recherche ne regarde que les messages déjà présents sur cet appareil. La corbeille, les discussions archivées, les groupes que tu as quittés et les discussions fermées pour l'instant ne sont pas parcourus, et la page de recherche indique combien de discussions elle couvre."
+  },
+  "home.stuck.file.title": {
+    "message": "Un fichier refuse de s'ajouter"
+  },
+  "home.stuck.file.body": {
+    "message": "Ton offre fixe la taille maximale d'un fichier et l'espace de fichiers d'une discussion. Quand une discussion atteint sa limite, les nouveaux fichiers y sont refusés et les messages continuent. « Compte », puis « Stockage », montre les deux."
+  },
+  "home.stuck.deleted.title": {
+    "message": "J'ai supprimé quelque chose par erreur"
+  },
+  "home.stuck.deleted.body": {
+    "message": "Ouvre la corbeille de cette discussion. N'importe qui dans la discussion peut restaurer un message supprimé pour tous, pendant 30 jours par défaut, et une discussion supprimée attend aussi dans la corbeille."
+  },
+  "home.stuck.location.title": {
+    "message": "Une discussion ne s'ouvre pas et parle de ma position"
+  },
+  "home.stuck.location.body": {
+    "message": "Cette discussion a l'historique d'appareil et de position activé. Elle a besoin d'une connexion et de ton accord pour s'ouvrir ; si tu refuses, elle reste fermée, et tes autres discussions continuent comme avant."
+  },
+  "home.stuck.delete.title": {
+    "message": "Je ne peux pas me connecter et je veux supprimer mon compte"
+  },
+  "home.stuck.delete.body": {
+    "message": "La page de suppression de compte explique comment le demander à l'équipe AChat, en écrivant depuis l'adresse Google utilisée par ton compte."
+  },
+  "home.stuck.unwanted.title": {
+    "message": "Quelqu'un n'arrête pas de m'écrire"
+  },
+  "home.stuck.unwanted.body": {
+    "message": "Bloque cette personne : une personne bloquée ne peut ni t'écrire ni t'envoyer de demande, et elle n'est pas prévenue. Une demande venant d'un inconnu peut aussi être signalée, avec le motif que tu choisis."
+  },
+  "home.stuck.codes.title": {
+    "message": "Le téléphone avec mon app d'authentification a disparu"
+  },
+  "home.stuck.codes.body": {
+    "message": "Utilise l'un de tes dix codes de récupération à la place des six chiffres ; chacun ne sert qu'une fois, et AChat t'envoie un e-mail chaque fois qu'un code est utilisé. Ouvre ensuite « Compte », puis « Sécurité », pour voir combien il en reste ou en créer une nouvelle série."
+  },
+  "home.stuck.google.title": {
+    "message": "Je pense que quelqu'un est entré dans mon compte Google"
+  },
+  "home.stuck.google.body": {
+    "message": "Avec la connexion en deux étapes activée, il ne peut toujours pas ouvrir ton compte AChat sans le code de ton app. Regarde « Compte », puis « Appareils », et retire tout appareil que tu ne reconnais pas."
+  },
+  "home.stuck.storage.title": {
+    "message": "AChat prend trop de place sur cet appareil"
+  },
+  "home.stuck.storage.body": {
+    "message": "« Compte », puis « Stockage », montre ce qui est enregistré ici. « Effacer les copies enregistrées » retire les discussions et les fichiers enregistrés, qui se téléchargent de nouveau quand tu les ouvres en ligne, et ne touche pas à ta boîte d'envoi."
+  },
+  "home.terms.title": {
+    "message": "Les mots qu'emploient les guides"
+  },
+  "home.terms.intro": {
+    "message": "Les noms des boutons figurent dans les guides exactement comme l'app les affiche. Voici les autres mots utiles à connaître avant de lire."
+  },
+  "home.terms.outbox.term": {
+    "message": "Boîte d'envoi"
+  },
+  "home.terms.outbox.def": {
+    "message": "L'endroit où attendent les messages écrits hors ligne, marqués « En attente d'envoi », jusqu'au retour de la connexion."
+  },
+  "home.terms.requests.term": {
+    "message": "Demandes de message"
+  },
+  "home.terms.requests.def": {
+    "message": "Les messages de personnes qui ne sont pas tes contacts. Ils attendent ici jusqu'à ce que tu acceptes, bloques ou signales."
+  },
+  "home.terms.displayName.term": {
+    "message": "Nom affiché"
+  },
+  "home.terms.displayName.def": {
+    "message": "Le nom de 1 à 24 caractères que tu utilises dans un salon anonyme. Deux personnes du même salon ne peuvent pas avoir le même."
+  },
+  "home.terms.roomId.term": {
+    "message": "Identifiant de salon"
+  },
+  "home.terms.roomId.def": {
+    "message": "Les 8 à 20 lettres minuscules, chiffres et tirets qui désignent un salon. « Rejoindre le salon » l'accepte à la place d'un lien."
+  },
+  "home.terms.keptUntil.term": {
+    "message": "Date de conservation"
+  },
+  "home.terms.keptUntil.def": {
+    "message": "Le jour jusqu'auquel dure l'historique d'un salon conservé. La personne qui le conserve peut la repousser jusqu'à la durée complète de son offre, comptée à partir d'aujourd'hui."
+  },
+  "home.terms.trash.term": {
+    "message": "Corbeille"
+  },
+  "home.terms.trash.def": {
+    "message": "L'endroit où chaque discussion garde ses messages et discussions supprimés, 30 jours par défaut, jamais plus longtemps que l'historique de la discussion."
+  },
+  "home.terms.securityCode.term": {
+    "message": "Code de sécurité"
+  },
+  "home.terms.securityCode.def": {
+    "message": "Un code que deux de tes appareils associés peuvent afficher. Des codes identiques veulent dire que l'association est bien la tienne."
+  },
+  "home.terms.recoveryKey.term": {
+    "message": "Clé de récupération"
+  },
+  "home.terms.recoveryKey.def": {
+    "message": "Montrée une seule fois. Saisie sur un nouvel appareil, elle restaure ton historique chiffré."
+  },
+  "home.terms.recoveryHelp.term": {
+    "message": "Aide à la récupération"
+  },
+  "home.terms.recoveryHelp.def": {
+    "message": "Une copie scellée de la clé de ton historique, utilisée seulement après la vérification en deux étapes et sept jours d'attente. Elle est activée sauf si tu la désactives."
+  },
+  "home.terms.recoveryCodes.term": {
+    "message": "Codes de récupération"
+  },
+  "home.terms.recoveryCodes.def": {
+    "message": "Dix codes de la connexion en deux étapes, chacun valable une fois, pour le jour où le téléphone avec ton app d'authentification est perdu."
+  },
+  "home.terms.allowance.term": {
+    "message": "Quota"
+  },
+  "home.terms.allowance.def": {
+    "message": "Une limite d'offre : taille de fichier, fichiers par discussion, nombre de salons conservés et durée de conservation."
+  },
+  "home.terms.accessKey.term": {
+    "message": "Clé d'accès"
+  },
+  "home.terms.accessKey.def": {
+    "message": "Une clé que tu crées pour l'API. Elle n'atteint que ton propre compte, et seulement pour ce que tu coches."
+  },
+  "home.terms.channel.term": {
+    "message": "Canal de communauté"
+  },
+  "home.terms.channel.def": {
+    "message": "Un sujet à l'intérieur d'une communauté, avec ses propres fils. Les canaux ne sont pas chiffrés de bout en bout."
+  },
+  "home.terms.twoStep.term": {
+    "message": "Connexion en deux étapes"
+  },
+  "home.terms.twoStep.def": {
+    "message": "Un code à six chiffres venant d'une app d'authentification, demandé après la connexion avec Google. Elle est facultative sur toutes les offres."
+  },
+  "home.terms.disappearing.term": {
+    "message": "Messages éphémères"
+  },
+  "home.terms.disappearing.def": {
+    "message": "Un réglage de discussion qui retire les nouveaux messages 1 minute, 1 heure ou 1 jour après leur envoi."
+  },
+  "home.terms.keeper.term": {
+    "message": "Personne qui conserve"
+  },
+  "home.terms.keeper.def": {
+    "message": "La personne avec un compte qui conserve un salon. Tout le monde dans le salon voit qui c'est, et ses propres messages dans ce salon restent sans lien avec son compte."
+  },
+  "home.notHere.calls.link": {
+    "message": "AChat à côté d'autres applis de discussion"
   }
 }

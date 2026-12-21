@@ -655,5 +655,422 @@
   },
   "sitemap.meta.title": {
     "message": "Sitemap: jede Seite der AChat-Dokumentation"
+  },
+  "home.setup.title": {
+    "message": "Richte AChat auf den Geräten ein, die du nutzt"
+  },
+  "home.setup.intro": {
+    "message": "AChat ist im Browser und auf Android dieselbe App, also richte es dort ein, wo du schon Nachrichten liest. Nichts davon fragt nach einer Telefonnummer."
+  },
+  "home.setup.web.title": {
+    "message": "Im Browser"
+  },
+  "home.setup.web.body": {
+    "message": "Öffne AChat in einem aktuellen Browser auf Smartphone, Tablet oder Computer. Du musst nichts installieren. Auf dem Smartphone sind die Seiten wie eine App aufgebaut, mit der wichtigsten Aktion in Daumennähe und den Seitenlinks unter „Weitere Links“."
+  },
+  "home.setup.android.title": {
+    "message": "Auf Android"
+  },
+  "home.setup.android.body": {
+    "message": "Installiere AChat aus Google Play. Android fragt nach, bevor AChat die Kamera zum Scannen eines Codes nutzt, das Mikrofon für Sprachnachrichten und Diktat, Benachrichtigungen oder deinen Standort, nach dem nur ein Chat mit eingeschaltetem Geräte- und Standortverlauf fragt."
+  },
+  "home.setup.ios.title": {
+    "message": "Auf iPhone oder iPad"
+  },
+  "home.setup.ios.body": {
+    "message": "Eine iOS-App gibt es nicht. Öffne AChat in Safari und melde dich mit demselben Google-Konto an; deine Chats sind dieselben wie auf Android oder am Computer."
+  },
+  "home.setup.language.title": {
+    "message": "In deiner Sprache"
+  },
+  "home.setup.language.body": {
+    "message": "Wähl eine der elf Sprachen im Bereich Darstellung, wo jede unter ihrem eigenen Namen steht. Arabisch und Urdu drehen das ganze Layout auf rechts nach links. Im selben Bereich liegen Design, Farbe, Textgröße und Bewegung."
+  },
+  "home.setup.alerts.title": {
+    "message": "Mit den Hinweisen, die du willst"
+  },
+  "home.setup.alerts.body": {
+    "message": "Benachrichtigungen bleiben aus, bis du „Konto“, dann „Einstellungen“ öffnest und „Benachrichtigungen erlauben“ wählst. Jeder Hinweis nennt den Chat oder die absendende Person und zeigt nie die Nachricht. „Benachrichtigungen stummschalten“ macht einen Chat leise, ohne seine Nachrichten anzuhalten."
+  },
+  "home.setup.demo": {
+    "message": "Noch nicht bereit für ein Konto? Die Demo führt durch vier kurze Aufgaben mit erfundenen Leuten, und nichts, was du dort tippst, verlässt die Seite."
+  },
+  "home.setup.demo.link": {
+    "message": "Demo ausprobieren"
+  },
+  "home.week.title": {
+    "message": "Deine erste Woche, eine Aufgabe nach der anderen"
+  },
+  "home.week.intro": {
+    "message": "Der Schnellstart bringt dich bis zur ersten Nachricht. Diese sieben Aufgaben würde das AChat-Team als Nächstes erledigen, in der Reihenfolge, die dir später Ärger erspart."
+  },
+  "home.week.key.title": {
+    "message": "Leg den Wiederherstellungsschlüssel außerhalb dieses Geräts ab"
+  },
+  "home.week.key.body": {
+    "message": "AChat zeigt den Schlüssel nur einmal. Speicher ihn in einem Passwortmanager oder schreib ihn auf Papier, das zu Hause liegt. Verlierst du ihn, solange noch ein anderes Gerät verknüpft ist, ersetz ihn unter „Konto“, dann „Wiederherstellung“; der alte Schlüssel funktioniert nicht mehr, sobald der neue erstellt ist."
+  },
+  "home.week.link.title": {
+    "message": "Verknüpf dein zweites Gerät"
+  },
+  "home.week.link.body": {
+    "message": "Wähl auf dem Laptop oder Tablet „Dieses Gerät verknüpfen“, scann seinen Code mit dem Smartphone, auf dem du angemeldet bist, und bestätige. Beide Bildschirme können einen Sicherheitscode zeigen; stimmen sie nicht überein, entfern das Gerät, dem du nicht traust."
+  },
+  "home.week.contacts.title": {
+    "message": "Füg die Leute hinzu, mit denen du am meisten schreibst"
+  },
+  "home.week.contacts.body": {
+    "message": "Such einen Benutzernamen, teil deinen Einladungslink oder zeig deinen QR-Code. Jemand, den du nicht angenommen hast, kann eine einzige Nachricht schicken; sie wartet unter „Nachrichtenanfragen“, Medien verdeckt, bis du entscheidest."
+  },
+  "home.week.group.title": {
+    "message": "Erstell eine Gruppe"
+  },
+  "home.week.group.body": {
+    "message": "Eine private Gruppe ist Ende-zu-Ende-verschlüsselt wie ein persönlicher Chat. Wer über ihren Link beitreten will, wartet auf einen Admin, und neue Mitglieder sehen die Nachrichten ab ihrem Beitritt, nicht die davor."
+  },
+  "home.week.timer.title": {
+    "message": "Leg fest, wie lange ein Chat seine Nachrichten behält"
+  },
+  "home.week.timer.body": {
+    "message": "Schalte verschwindende Nachrichten für 1 Minute, 1 Stunde oder 1 Tag ein, oder schick ein einzelnes Foto als „Einmal ansehen“. So oder so kann jeder noch einen Screenshot von dem machen, was auf seinem Bildschirm ist."
+  },
+  "home.week.twostep.title": {
+    "message": "Richte die Anmeldung in zwei Schritten ein"
+  },
+  "home.week.twostep.body": {
+    "message": "Öffne „Konto“, dann „Sicherheit“, und wähl „Anmeldung in zwei Schritten einrichten“. Nachdem Google dich angemeldet hat, fragt AChat nach einem sechsstelligen Code aus einer Authenticator-App. Bewahr die zehn Wiederherstellungscodes woanders als auf dem Smartphone auf."
+  },
+  "home.week.help.title": {
+    "message": "Entscheide dich bei der Wiederherstellungshilfe"
+  },
+  "home.week.help.body": {
+    "message": "Die Wiederherstellungshilfe ist an, solange du sie nicht ausschaltest. Sie kann deinen Verlauf nach der Bestätigung in zwei Schritten und sieben Tagen Wartezeit zurückholen. Schaltest du sie aus und sind Schlüssel und alle Geräte weg, kann niemand ihn zurückholen, auch das AChat-Team nicht."
+  },
+  "home.ideas.title": {
+    "message": "Fünf Ideen, auf die sich jede Anleitung stützt"
+  },
+  "home.ideas.intro": {
+    "message": "Die meisten Fragen zu AChat laufen auf eine davon hinaus. Lies sie einmal, dann werden die übrigen Anleitungen kürzer."
+  },
+  "home.ideas.twoWays.title": {
+    "message": "Ein Konto oder ein Anzeigename"
+  },
+  "home.ideas.twoWays.body": {
+    "message": "Es gibt zwei Arten, in einem Chat zu sein. Ein Konto ist eine Google-Anmeldung plus ein Benutzername; es öffnet persönliche Chats, Kontakte, Gruppen, Communities, Status und behaltene Räume. Ein Anzeigename gilt für einen anonymen Raum und braucht sonst nichts. AChat verknüpft die beiden nie, auch wenn du beides hast."
+  },
+  "home.ideas.accepted.title": {
+    "message": "Kontakte werden angenommen, nicht gefunden"
+  },
+  "home.ideas.accepted.body": {
+    "message": "Jeder kann nach deinem Benutzernamen suchen, aber wer ihn findet, kann nur fragen. Ein persönlicher Chat öffnet sich, wenn einer von euch die Anfrage des anderen annimmt. Wer blockiert ist, kann dir weder schreiben noch Anfragen schicken und erfährt nichts davon."
+  },
+  "home.ideas.encrypted.title": {
+    "message": "Manche Chats sind verschlüsselt, manche nicht"
+  },
+  "home.ideas.encrypted.body": {
+    "message": "Persönliche Chats, private Gruppen und Räume mit Passwort sind Ende-zu-Ende-verschlüsselt. Offene Räume, Community-Kanäle und Status sind es nicht, also schreib dort wie auf jeder Website. Verschlüsselung schützt eine Nachricht unterwegs und auf dem Server; sie verhindert nicht, dass jemand kopiert, was er gelesen hat."
+  },
+  "home.ideas.devices.title": {
+    "message": "Deine Geräte halten deinen Verlauf"
+  },
+  "home.ideas.devices.body": {
+    "message": "Der verschlüsselte Verlauf liegt auf den Geräten, die du bestätigst, und die Google-Anmeldung allein holt ihn nicht zurück. Deshalb zählen Wiederherstellungsschlüssel, ein zweites verknüpftes Gerät und die Wiederherstellungshilfe hier mehr als in einer App, die eine lesbare Kopie für dich aufbewahrt."
+  },
+  "home.ideas.clock.title": {
+    "message": "Alles hat eine Uhr"
+  },
+  "home.ideas.clock.body": {
+    "message": "Persönliche Chats und Gruppen behalten ihren Verlauf, bis jemand ihn löscht. Jede Nachricht in einem anonymen Raum bleibt eine festgelegte Zahl von Tagen nach dem Senden erhalten, standardmäßig 10. Der Papierkorb hält Gelöschtes standardmäßig 30 Tage, und ein Status hält 24 Stunden. Wo das AChat-Team eine Zahl ändern kann, nennen die Anleitungen den Standardwert."
+  },
+  "home.moving.title": {
+    "message": "Die Leute mitbringen, die du kennst"
+  },
+  "home.moving.intro": {
+    "message": "Welche Art Chat du anfängst, hängt davon ab, wer kommt. Das sind die vier Fälle, von denen das AChat-Team am häufigsten hört."
+  },
+  "home.moving.family.title": {
+    "message": "Eine Familie"
+  },
+  "home.moving.family.body": {
+    "message": "Erstell eine private Gruppe und teil ihren Link; ein Admin bestätigt jede Person, die beitreten will. Bitte alle, ihren Wiederherstellungsschlüssel am ersten Tag zu speichern, denn AChat zeigt ihn nur einmal und niemand kann ihn noch einmal zeigen."
+  },
+  "home.moving.club.title": {
+    "message": "Ein Verein oder eine Klasse"
+  },
+  "home.moving.club.body": {
+    "message": "Eine Community gibt jedem Thema einen Kanal und jedem Kanal seine Threads. Leg fest, ob Mitglieder ein Konto brauchen oder mit einem Anzeigenamen beitreten dürfen, und wähl die Admins, die sich um Meldungen und Sperren kümmern."
+  },
+  "home.moving.event.title": {
+    "message": "Leute auf einer Veranstaltung"
+  },
+  "home.moving.event.body": {
+    "message": "Ein anonymer Raum braucht nur seinen Link, also muss sich niemand registrieren. Jede Nachricht verschwindet standardmäßig 10 Tage nach dem Senden; behalt den Raum über ein Konto, wenn die Leute später noch nachlesen wollen."
+  },
+  "home.moving.visitors.title": {
+    "message": "Besucher deiner Website"
+  },
+  "home.moving.visitors.body": {
+    "message": "Das Widget zeigt einen anonymen Raum oder einen Anzeigename-Kanal in einer Community mit „Anonym erlaubt“ auf einer Website, die du betreibst. Leg bis zu 20 Websites fest, die es zeigen dürfen; solange du keine einträgst, darf es jede."
+  },
+  "home.notHere.title": {
+    "message": "Was du in AChat nicht findest"
+  },
+  "home.notHere.intro": {
+    "message": "Die Anleitungen sagen, wo AChat aufhört. Das sind die Grenzen, nach denen Leute am häufigsten suchen."
+  },
+  "home.notHere.calls.title": {
+    "message": "Sprach- oder Videoanrufe"
+  },
+  "home.notHere.calls.body": {
+    "message": "AChat ist für Nachrichten. Brauchst du einen Anruf, passt heute eine andere App besser, und die Vergleiche stellen AChat daneben."
+  },
+  "home.notHere.untraceable.title": {
+    "message": "Eine Möglichkeit, unauffindbar zu sein"
+  },
+  "home.notHere.untraceable.body": {
+    "message": "Anonym heißt ohne Konto und ohne Telefonnummer. Dein Gerät verbindet sich trotzdem mit den Servern von AChat wie mit jeder Website, und AChat speichert deinen Anzeigenamen, deine Nachrichten und eine Geräte-ID, die in diesem Raum benutzt wird."
+  },
+  "home.notHere.copy.title": {
+    "message": "Eine Ersatzkopie deines verschlüsselten Verlaufs"
+  },
+  "home.notHere.copy.body": {
+    "message": "Außer der versiegelten Kopie der Wiederherstellungshilfe hält AChat nichts, womit sich dein Verlauf zurückholen ließe. Ist die Wiederherstellungshilfe aus und sind Schlüssel und alle verknüpften Geräte verloren, kann auch das AChat-Team ihn nicht zurückholen."
+  },
+  "home.notHere.unsee.title": {
+    "message": "Eine Möglichkeit, Gesehenes zurückzunehmen"
+  },
+  "home.notHere.unsee.body": {
+    "message": "Löschen entfernt eine Nachricht aus dem Chat. Ein Screenshot, eine gespeicherte Datei oder eine Kopie, die jemand schon gemacht hat, bleibt bei dieser Person."
+  },
+  "home.notHere.androidPay.title": {
+    "message": "Kartenzahlung in der Android-App"
+  },
+  "home.notHere.androidPay.body": {
+    "message": "Tarife werden im Web bezahlt, angemeldet, per Banküberweisung oder per Karte, wo Kartenzahlung verfügbar ist. Die Android-App zeigt deinen Tarif und sein Enddatum."
+  },
+  "home.notHere.reader.title": {
+    "message": "Etwas, das deine verschlüsselten Chats für dich liest"
+  },
+  "home.notHere.reader.body": {
+    "message": "„Entwurfshilfe“, „Sprechen“ und „Bring mich auf den Stand“ laufen nur, wenn jemand sie startet, und schicken nie eine Nachricht aus einem Ende-zu-Ende-verschlüsselten Chat weg. Auch kein Zugriffsschlüssel und kein verbundener Assistent kann so einen Chat lesen."
+  },
+  "home.stuck.title": {
+    "message": "Wenn etwas nicht klappt"
+  },
+  "home.stuck.intro": {
+    "message": "Such, was du siehst, lies den wahrscheinlichen Grund und öffne dann die Anleitung mit der Lösung. Jede Antwort stammt aus der Anleitung, auf die sie verlinkt."
+  },
+  "home.stuck.waiting.title": {
+    "message": "Eine Nachricht steht noch auf „Wartet auf Senden“"
+  },
+  "home.stuck.waiting.body": {
+    "message": "Dieses Gerät ist offline. Die Nachricht wartet im „Postausgang“ und geht der Reihe nach raus, sobald die Verbindung zurück ist, nie doppelt. Gehen manche nicht raus, versuch es erneut oder verwirf die, die du nicht mehr brauchst."
+  },
+  "home.stuck.alerts.title": {
+    "message": "Benachrichtigungen kommen nie an"
+  },
+  "home.stuck.alerts.body": {
+    "message": "Prüf, ob du unter „Konto“, dann „Einstellungen“, „Benachrichtigungen erlauben“ gewählt hast und ob der Chat stummgeschaltet ist. Ein Gerät kann Benachrichtigungen erlauben, ohne sie schon zu empfangen; AChat sagt das und lässt dich es noch einmal versuchen."
+  },
+  "home.stuck.history.title": {
+    "message": "Ein neues Gerät zeigt keine älteren Nachrichten"
+  },
+  "home.stuck.history.body": {
+    "message": "Solange dort „Deine Chats werden übertragen“ steht, kommt der Verlauf noch an. Kommt er nie, ist das Gerät trotzdem verknüpft: Hol die älteren Nachrichten mit deinem Wiederherstellungsschlüssel unter „Konto“, dann „Wiederherstellung“ zurück."
+  },
+  "home.stuck.lost.title": {
+    "message": "Ich habe mein Smartphone verloren"
+  },
+  "home.stuck.lost.body": {
+    "message": "Öffne auf einem anderen verknüpften Gerät „Konto“, dann „Geräte“, und entfern es. Das meldet es ab und hält neue Nachrichten davon fern, aber was schon darauf ist, bleibt dort, also sperr oder lösch das Smartphone über seine eigenen Einstellungen, wenn du kannst."
+  },
+  "home.stuck.everything.title": {
+    "message": "Ich habe alle Geräte und meinen Wiederherstellungsschlüssel verloren"
+  },
+  "home.stuck.everything.body": {
+    "message": "Melde dich auf einem neuen Gerät an, öffne „Konto“, dann „Wiederherstellung“, und wähl „Wiederherstellung anfordern“. Nach der Bestätigung in zwei Schritten und sieben Tagen Wartezeit wählst du „Verlauf wiederherstellen“. War die Wiederherstellungshilfe aus, kommt der Verlauf nicht zurück."
+  },
+  "home.stuck.signedOut.title": {
+    "message": "Ich habe mich abgemeldet und meine Chats sind von diesem Gerät weg"
+  },
+  "home.stuck.signedOut.body": {
+    "message": "Abmelden entfernt deine Chats von diesem Gerät, samt Nachrichten, die noch auf das Senden warteten. Um sie dort wieder zu lesen, nimm deinen Wiederherstellungsschlüssel, ein anderes verknüpftes Gerät oder die Wiederherstellungshilfe, solange sie an ist."
+  },
+  "home.stuck.password.title": {
+    "message": "Ein Raum lehnt sein Passwort ständig ab"
+  },
+  "home.stuck.password.body": {
+    "message": "Alle brauchen das Passwort des Raums, um beizutreten und mitzulesen. Zu viele falsche Versuche hintereinander lassen dich einige Minuten warten, bevor du es noch einmal versuchen kannst, also bitte die Person, die den Link geteilt hat, das Passwort noch einmal zu schicken."
+  },
+  "home.stuck.name.title": {
+    "message": "Der Anzeigename, den ich will, ist vergeben"
+  },
+  "home.stuck.name.body": {
+    "message": "Ein Anzeigename darf nicht dem einer anderen Person im selben Raum gleichen. Wähl einen anderen mit 1 bis 24 Zeichen; du kannst ihn später ändern."
+  },
+  "home.stuck.expired.title": {
+    "message": "Die älteren Nachrichten eines Raums sind weg"
+  },
+  "home.stuck.expired.body": {
+    "message": "Jede Nachricht in einem Raum wird eine festgelegte Zahl von Tagen nach dem Senden gelöscht, standardmäßig 10. Jemand mit Konto kann den Raum behalten, dann bleiben die Nachrichten, die noch da sind, bis zu seinem Behalten-bis-Datum."
+  },
+  "home.stuck.search.title": {
+    "message": "Die Suche findet eine Nachricht nicht"
+  },
+  "home.stuck.search.body": {
+    "message": "Die Suche schaut nur in Nachrichten, die schon auf diesem Gerät sind. Papierkorb, archivierte Chats, Gruppen, die du verlassen hast, und vorerst geschlossene Chats werden nicht durchsucht, und die Suchseite sagt, wie viele Chats sie abdeckt."
+  },
+  "home.stuck.file.title": {
+    "message": "Eine Datei lässt sich nicht anhängen"
+  },
+  "home.stuck.file.body": {
+    "message": "Dein Tarif legt fest, wie groß eine Datei sein darf und wie viel Dateispeicher ein Chat hat. Erreicht ein Chat seine Grenze, werden neue Dateien dort abgelehnt, und Nachrichten gehen weiter. „Konto“, dann „Speicher“, zeigt beides."
+  },
+  "home.stuck.deleted.title": {
+    "message": "Ich habe aus Versehen etwas gelöscht"
+  },
+  "home.stuck.deleted.body": {
+    "message": "Öffne den Papierkorb dieses Chats. Jeder im Chat kann eine für alle gelöschte Nachricht zurückholen, standardmäßig 30 Tage lang, und ein gelöschter Chat wartet auch im Papierkorb."
+  },
+  "home.stuck.location.title": {
+    "message": "Ein Chat öffnet sich nicht und fragt nach meinem Standort"
+  },
+  "home.stuck.location.body": {
+    "message": "In diesem Chat ist der Geräte- und Standortverlauf eingeschaltet. Er braucht eine Verbindung und deine Zustimmung, bevor er sich öffnet; sagst du Nein, bleibt er zu, und deine anderen Chats laufen weiter wie bisher."
+  },
+  "home.stuck.delete.title": {
+    "message": "Ich kann mich nicht anmelden und will mein Konto löschen"
+  },
+  "home.stuck.delete.body": {
+    "message": "Die Seite zum Löschen des Kontos erklärt, wie du das AChat-Team darum bittest, und zwar von der Google-E-Mail-Adresse, die dein Konto nutzt."
+  },
+  "home.stuck.unwanted.title": {
+    "message": "Jemand schreibt mir ständig"
+  },
+  "home.stuck.unwanted.body": {
+    "message": "Blockier die Person: Wer blockiert ist, kann dir weder schreiben noch Anfragen schicken und erfährt nichts davon. Eine Anfrage von jemandem, den du nicht kennst, kannst du außerdem melden, mit einem Grund, den du auswählst."
+  },
+  "home.stuck.codes.title": {
+    "message": "Das Smartphone mit meiner Authenticator-App ist weg"
+  },
+  "home.stuck.codes.body": {
+    "message": "Nimm einen deiner zehn Wiederherstellungscodes statt der sechs Ziffern; jeder funktioniert einmal, und AChat schreibt dir jedes Mal eine E-Mail, wenn einer benutzt wird. Öffne danach „Konto“, dann „Sicherheit“, um zu sehen, wie viele übrig sind, oder einen neuen Satz zu erstellen."
+  },
+  "home.stuck.google.title": {
+    "message": "Ich glaube, jemand ist in mein Google-Konto gekommen"
+  },
+  "home.stuck.google.body": {
+    "message": "Mit eingeschalteter Anmeldung in zwei Schritten kommt diese Person ohne den Code aus deiner App trotzdem nicht in dein AChat-Konto. Schau unter „Konto“, dann „Geräte“, und entfern jedes Gerät, das du nicht kennst."
+  },
+  "home.stuck.storage.title": {
+    "message": "AChat braucht zu viel Platz auf diesem Gerät"
+  },
+  "home.stuck.storage.body": {
+    "message": "„Konto“, dann „Speicher“, zeigt, was hier gespeichert ist. „Gespeicherte Kopien löschen“ entfernt gespeicherte Chats und Dateien, die neu geladen werden, wenn du sie online öffnest, und lässt deinen Postausgang in Ruhe."
+  },
+  "home.terms.title": {
+    "message": "Wörter, die die Anleitungen benutzen"
+  },
+  "home.terms.intro": {
+    "message": "Schaltflächen stehen in den Anleitungen genau so, wie die App sie zeigt. Das hier sind die anderen Wörter, die du vor dem Lesen kennen solltest."
+  },
+  "home.terms.outbox.term": {
+    "message": "Postausgang"
+  },
+  "home.terms.outbox.def": {
+    "message": "Wo Nachrichten, die du offline schreibst, mit „Wartet auf Senden“ warten, bis die Verbindung zurück ist."
+  },
+  "home.terms.requests.term": {
+    "message": "Nachrichtenanfragen"
+  },
+  "home.terms.requests.def": {
+    "message": "Nachrichten von Leuten, die nicht deine Kontakte sind. Sie warten hier, bis du annimmst, blockierst oder meldest."
+  },
+  "home.terms.displayName.term": {
+    "message": "Anzeigename"
+  },
+  "home.terms.displayName.def": {
+    "message": "Der Name mit 1 bis 24 Zeichen, den du in einem anonymen Raum benutzt. Zwei Personen im selben Raum können ihn nicht teilen."
+  },
+  "home.terms.roomId.term": {
+    "message": "Raum-ID"
+  },
+  "home.terms.roomId.def": {
+    "message": "Die 8 bis 20 Kleinbuchstaben, Ziffern und Bindestriche, die einen Raum benennen. „Raum beitreten“ nimmt sie statt eines Links."
+  },
+  "home.terms.keptUntil.term": {
+    "message": "Behalten-bis-Datum"
+  },
+  "home.terms.keptUntil.def": {
+    "message": "Der Tag, bis zu dem der Verlauf eines behaltenen Raums hält. Wer ihn behält, kann es auf die volle Dauer des eigenen Tarifs verlängern, ab heute gerechnet."
+  },
+  "home.terms.trash.term": {
+    "message": "Papierkorb"
+  },
+  "home.terms.trash.def": {
+    "message": "Der Ort jedes Chats für gelöschte Nachrichten und Chats, standardmäßig 30 Tage, nie länger als der Verlauf des Chats selbst."
+  },
+  "home.terms.securityCode.term": {
+    "message": "Sicherheitscode"
+  },
+  "home.terms.securityCode.def": {
+    "message": "Ein Code, den zwei deiner verknüpften Geräte beide zeigen können. Gleiche Codes heißen, dass die Verknüpfung deine ist."
+  },
+  "home.terms.recoveryKey.term": {
+    "message": "Wiederherstellungsschlüssel"
+  },
+  "home.terms.recoveryKey.def": {
+    "message": "Wird nur einmal gezeigt. Auf einem neuen Gerät eingegeben, holt er deinen verschlüsselten Verlauf zurück."
+  },
+  "home.terms.recoveryHelp.term": {
+    "message": "Wiederherstellungshilfe"
+  },
+  "home.terms.recoveryHelp.def": {
+    "message": "Eine versiegelte Kopie des Schlüssels zu deinem Verlauf, die nur nach der Bestätigung in zwei Schritten und sieben Tagen Wartezeit genutzt wird. Sie ist an, solange du sie nicht ausschaltest."
+  },
+  "home.terms.recoveryCodes.term": {
+    "message": "Wiederherstellungscodes"
+  },
+  "home.terms.recoveryCodes.def": {
+    "message": "Zehn Codes aus der Anmeldung in zwei Schritten, jeder einmal gültig, für den Tag, an dem das Smartphone mit deiner Authenticator-App verloren geht."
+  },
+  "home.terms.allowance.term": {
+    "message": "Kontingent"
+  },
+  "home.terms.allowance.def": {
+    "message": "Eine Tarifgrenze: Dateigröße, Dateien pro Chat, wie viele Räume du behältst und wie lange."
+  },
+  "home.terms.accessKey.term": {
+    "message": "Zugriffsschlüssel"
+  },
+  "home.terms.accessKey.def": {
+    "message": "Ein Schlüssel, den du für die API erstellst. Er erreicht nur dein eigenes Konto, und nur für das, was du anhakst."
+  },
+  "home.terms.channel.term": {
+    "message": "Community-Kanal"
+  },
+  "home.terms.channel.def": {
+    "message": "Ein Thema innerhalb einer Community, mit eigenen Threads. Kanäle sind nicht Ende-zu-Ende-verschlüsselt."
+  },
+  "home.terms.twoStep.term": {
+    "message": "Anmeldung in zwei Schritten"
+  },
+  "home.terms.twoStep.def": {
+    "message": "Ein sechsstelliger Code aus einer Authenticator-App, nach der Google-Anmeldung abgefragt. Sie ist in jedem Tarif freiwillig."
+  },
+  "home.terms.disappearing.term": {
+    "message": "Verschwindende Nachrichten"
+  },
+  "home.terms.disappearing.def": {
+    "message": "Eine Chat-Einstellung, die neue Nachrichten 1 Minute, 1 Stunde oder 1 Tag nach dem Senden entfernt."
+  },
+  "home.terms.keeper.term": {
+    "message": "Behaltende Person"
+  },
+  "home.terms.keeper.def": {
+    "message": "Die Person mit Konto, die einen Raum behält. Alle im Raum sehen, wer es ist, und ihre eigenen Nachrichten dort bleiben ohne Verbindung zu ihrem Konto."
+  },
+  "home.notHere.calls.link": {
+    "message": "AChat neben anderen Chat-Apps"
   }
 }

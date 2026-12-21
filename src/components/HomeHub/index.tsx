@@ -6,13 +6,15 @@ import { usePluginData } from '@docusaurus/useGlobalData';
 import Translate, { translate } from '@docusaurus/Translate';
 import { COMPARISONS, HOME_CHANGED } from '@site/src/data/home';
 import { platformHref } from '@site/src/data/platforms';
+import { HomeGuideReference, HomeGuideStart } from '@site/src/components/HomeGuide';
 import type { DirectoryGroup } from '@site/src/plugins/docs-directory';
 import styles from './styles.module.css';
 
 /*
- * The docs home under its hero: what these pages are and who each one is for, five linked first steps, twelve guides
- * (each titled as its own page titles itself) and five questions, with a FAQPage block for exactly those five. The
- * app's home page sells AChat; this one sends a reader to the right guide, so it repeats none of the app's copy.
+ * The docs home under its hero: what these pages are and who each one is for, five linked first steps, then setting up,
+ * the first week and five ideas (HomeGuide), twelve guides (each titled as its own page titles itself), what to do when
+ * something isn't working and the guides' words (HomeGuide), and five questions, with a FAQPage block for exactly those
+ * five. The app's home page sells AChat; this one sends a reader to the right guide, so it repeats none of the app's copy.
  */
 
 interface Guide {
@@ -195,6 +197,7 @@ export default function HomeHub(): ReactNode {
           ))}
         </ol>
       </section>
+      <HomeGuideStart appPage={appPage} />
       <section aria-labelledby="guides">
         <h2 id="guides">{translate({ id: 'home.guides.title', message: "Popular guides" })}</h2>
         <ul className={styles.guides}>
@@ -206,6 +209,7 @@ export default function HomeHub(): ReactNode {
           ))}
         </ul>
       </section>
+      <HomeGuideReference />
       <section aria-labelledby="questions">
         <h2 id="questions">{translate({ id: 'home.faq.title', message: "Before you read further" })}</h2>
         <div className={styles.faq}>

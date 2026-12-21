@@ -93,3 +93,9 @@ session, in his own typed words. One approval covers that session only, and ever
 it, every step runs in the main context window, including the lanes a command or skill names. Never run a default
 sub-agent (Explore, Plan, general-purpose and the like), approved or not, because they cannot reach the custom skills.
 Global law: `~/.claude/rules/subagent-orchestration.md`.
+
+## Owner-typed exceptions
+
+| Date | His words (verbatim) | Thing | Exception |
+| --- | --- | --- | --- |
+| 2026-12-21 | "DEPLOY EACH AS YOU FINISH IT AS BEST AS POSSIBLE, I APPROVE" | The long home pages (site and docs home, 3,000+ words) written in the SEO + AEO programme on 21 December 2026 (projects-finalization-record#4, `seo-aeo-fix/home-content-brief.md`) | GATE 4 (owner sign-off before publishing new reader-facing words) is waived for these home pages: each deploys as it is finished. Approved words elsewhere stay as they are. |

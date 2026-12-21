@@ -655,5 +655,422 @@
   },
   "sitemap.meta.title": {
     "message": "サイトマップ：AChat ドキュメントの全ページ"
+  },
+  "home.setup.title": {
+    "message": "使っているデバイスに AChat を用意する"
+  },
+  "home.setup.intro": {
+    "message": "AChat はブラウザでも Android でも同じアプリなので、ふだんメッセージを読む場所で使い始めてください。どの手順でも電話番号は聞かれません。"
+  },
+  "home.setup.web.title": {
+    "message": "ブラウザで"
+  },
+  "home.setup.web.body": {
+    "message": "スマートフォン、タブレット、パソコンの新しめのブラウザで AChat を開きます。インストールは不要です。スマートフォンではページがアプリのように並び、主な操作は親指の届くところに、ページへのリンクは「その他のリンク」にあります。"
+  },
+  "home.setup.android.title": {
+    "message": "Android で"
+  },
+  "home.setup.android.body": {
+    "message": "Google Play から AChat をインストールします。AChat がコードの読み取りにカメラ、ボイスメッセージと音声入力にマイク、通知、または位置情報を使う前に、Android が確認します。位置情報を求めるのは、デバイスと位置の記録がオンのチャットだけです。"
+  },
+  "home.setup.ios.title": {
+    "message": "iPhone や iPad で"
+  },
+  "home.setup.ios.body": {
+    "message": "iOS アプリはありません。Safari で AChat を開き、同じ Google アカウントでログインしてください。チャットは Android やパソコンで見るものと同じです。"
+  },
+  "home.setup.language.title": {
+    "message": "自分の言語で"
+  },
+  "home.setup.language.body": {
+    "message": "外観パネルで 11 言語から選べます。各言語はそれぞれの言語名で並んでいます。アラビア語とウルドゥー語では、画面全体が右から左になります。同じパネルにテーマ、色、文字の大きさ、動きの設定もあります。"
+  },
+  "home.setup.alerts.title": {
+    "message": "通知は選んだものだけ"
+  },
+  "home.setup.alerts.body": {
+    "message": "「アカウント」、「設定」の順に開いて「通知を許可」を選ぶまで、通知はオフのままです。通知に出るのはチャットや送信者の名前だけで、メッセージは表示されません。「通知をミュート」を使うと、メッセージは届いたまま 1 つのチャットだけ静かにできます。"
+  },
+  "home.setup.demo": {
+    "message": "まだ登録したくないときは、デモで架空の人たちと 4 つの短いタスクを試せます。そこで入力した内容がページの外に出ることはありません。"
+  },
+  "home.setup.demo.link": {
+    "message": "デモを試す"
+  },
+  "home.week.title": {
+    "message": "最初の 1 週間、ひとつずつ"
+  },
+  "home.week.intro": {
+    "message": "クイックスタートで最初のメッセージまでは届きます。次の 7 つは AChat チームならその次にやることで、あとで困らない順に並べています。"
+  },
+  "home.week.key.title": {
+    "message": "復元キーをこのデバイス以外に保管する"
+  },
+  "home.week.key.body": {
+    "message": "AChat はキーを一度しか表示しません。パスワードマネージャーに入れるか、紙に書いて家に置いてください。ほかのデバイスがまだリンクされているうちになくした場合は、「アカウント」、「復元」の順に開いて作り直します。新しいキーができた時点で、古いキーは使えなくなります。"
+  },
+  "home.week.link.title": {
+    "message": "2 台目のデバイスをリンクする"
+  },
+  "home.week.link.body": {
+    "message": "ノートパソコンやタブレットで「このデバイスをリンク」を選び、ログイン済みのスマートフォンでそのコードを読み取って承認します。両方の画面にセキュリティコードを表示できます。一致しなければ、信用できないほうのデバイスを外してください。"
+  },
+  "home.week.contacts.title": {
+    "message": "よく話す人を追加する"
+  },
+  "home.week.contacts.body": {
+    "message": "ユーザー名で検索するか、招待リンクを共有するか、QR コードを見せます。承認していない人が送れるのは 1 通だけで、それは「メッセージリクエスト」で待ち、添付メディアはあなたが決めるまで隠れています。"
+  },
+  "home.week.group.title": {
+    "message": "グループを 1 つ作る"
+  },
+  "home.week.group.body": {
+    "message": "非公開グループは、個人チャットと同じくエンドツーエンド暗号化されます。リンクから参加を申し込んだ人は管理者の承認を待ち、新しいメンバーに見えるのは参加後のメッセージだけで、それ以前のものは見えません。"
+  },
+  "home.week.timer.title": {
+    "message": "チャットにメッセージをどれだけ残すか決める"
+  },
+  "home.week.timer.body": {
+    "message": "消えるメッセージを 1 分、1 時間、1 日のどれかでオンにするか、写真を 1 枚だけ「一度だけ表示」で送ります。どちらの場合も、画面に出ている内容は誰でもスクリーンショットを撮れます。"
+  },
+  "home.week.twostep.title": {
+    "message": "2 段階ログインを追加する"
+  },
+  "home.week.twostep.body": {
+    "message": "「アカウント」、「セキュリティ」の順に開き、「2 段階ログインを設定」を選びます。Google でログインしたあと、AChat は認証アプリの 6 桁のコードを求めます。10 個の復元コードは、スマートフォン以外の場所に保管してください。"
+  },
+  "home.week.help.title": {
+    "message": "復元サポートをどうするか決める"
+  },
+  "home.week.help.body": {
+    "message": "復元サポートは、オフにしない限りオンです。2 段階の確認と 7 日間の待機のあとに履歴を戻せます。オフにした場合、キーとすべてのデバイスを失うと、AChat チームも含めて誰にも戻せません。"
+  },
+  "home.ideas.title": {
+    "message": "どのガイドにも出てくる 5 つの考え方"
+  },
+  "home.ideas.intro": {
+    "message": "AChat についての質問の多くは、このどれかに行き着きます。一度読んでおけば、ほかのガイドが短く感じられます。"
+  },
+  "home.ideas.twoWays.title": {
+    "message": "アカウントか、表示名か"
+  },
+  "home.ideas.twoWays.body": {
+    "message": "チャットに入る方法は 2 つあります。アカウントは Google のログインとユーザー名の組み合わせで、個人チャット、連絡先、グループ、コミュニティ、ステータス、保管ルームが使えます。表示名は 1 つの匿名ルーム用で、ほかには何もいりません。両方を持っていても、AChat がこの 2 つを結び付けることはありません。"
+  },
+  "home.ideas.accepted.title": {
+    "message": "連絡先は見つけるものではなく、承認するもの"
+  },
+  "home.ideas.accepted.body": {
+    "message": "ユーザー名は誰でも検索できますが、見つけた人にできるのはリクエストを送ることだけです。個人チャットは、どちらかが相手のリクエストを承認したときに開きます。ブロックされた人はメッセージもリクエストも送れず、ブロックされたことも知らされません。"
+  },
+  "home.ideas.encrypted.title": {
+    "message": "暗号化されるチャットと、されないチャット"
+  },
+  "home.ideas.encrypted.body": {
+    "message": "個人チャット、非公開グループ、パスワード付きルームはエンドツーエンド暗号化されます。公開ルーム、コミュニティのチャンネル、ステータスはされないので、ふつうの Web サイトと同じつもりで書いてください。暗号化が守るのは送信中とサーバー上のメッセージで、読んだ人がコピーするのは防げません。"
+  },
+  "home.ideas.devices.title": {
+    "message": "履歴はあなたのデバイスにある"
+  },
+  "home.ideas.devices.body": {
+    "message": "暗号化された履歴は承認したデバイスにあり、Google のログインだけでは取り戻せません。だからこそ、読める形のコピーを預かってくれるアプリよりも、ここでは復元キー、2 台目のリンク済みデバイス、復元サポートが大切になります。"
+  },
+  "home.ideas.clock.title": {
+    "message": "どれにも期限がある"
+  },
+  "home.ideas.clock.body": {
+    "message": "個人チャットとグループの履歴は、誰かが削除するまで残ります。匿名ルームのメッセージは、それぞれ送信から決まった日数、標準では 10 日間保存されます。ゴミ箱は削除したものを標準で 30 日間残し、ステータスは 24 時間で消えます。AChat チームが変えられる数値について、ガイドでは標準の値を書いています。"
+  },
+  "home.moving.title": {
+    "message": "知り合いを呼ぶとき"
+  },
+  "home.moving.intro": {
+    "message": "どの種類のチャットを始めるかは、誰が来るかで決まります。AChat チームがよく聞く 4 つの場合です。"
+  },
+  "home.moving.family.title": {
+    "message": "家族"
+  },
+  "home.moving.family.body": {
+    "message": "非公開グループを作ってリンクを共有します。参加を申し込んだ人は、管理者が一人ずつ承認します。復元キーは AChat が一度しか表示せず、誰にも表示し直せないので、初日に全員に保存してもらってください。"
+  },
+  "home.moving.club.title": {
+    "message": "サークルやクラス"
+  },
+  "home.moving.club.body": {
+    "message": "コミュニティでは、話題ごとにチャンネルがあり、チャンネルごとにスレッドがあります。メンバーにアカウントが必要か、表示名で参加できるかを決め、通報と参加禁止を扱う管理者を選んでください。"
+  },
+  "home.moving.event.title": {
+    "message": "同じイベントに来た人たち"
+  },
+  "home.moving.event.body": {
+    "message": "匿名ルームはリンクだけで使えるので、誰も登録しなくて済みます。メッセージは標準で送信から 10 日後に消えます。あとで読み返したい人がいるなら、アカウントからルームを保管してください。"
+  },
+  "home.moving.visitors.title": {
+    "message": "自分の Web サイトの訪問者"
+  },
+  "home.moving.visitors.body": {
+    "message": "ウィジェットを使うと、匿名ルーム、または「匿名で参加可」のコミュニティにある表示名のチャンネルを、自分が運営するサイトに表示できます。表示を許可するサイトは 20 件まで登録でき、1 件も登録していない間はどのサイトでも表示できます。"
+  },
+  "home.notHere.title": {
+    "message": "AChat にないもの"
+  },
+  "home.notHere.intro": {
+    "message": "ガイドには AChat でできないことも書いてあります。よく探される制限をまとめました。"
+  },
+  "home.notHere.calls.title": {
+    "message": "音声通話やビデオ通話"
+  },
+  "home.notHere.calls.body": {
+    "message": "AChat はメッセージのためのアプリです。通話が必要なら、今はほかのアプリのほうが向いています。比較ページでは、そうしたアプリと AChat を並べています。"
+  },
+  "home.notHere.untraceable.title": {
+    "message": "追跡されない方法"
+  },
+  "home.notHere.untraceable.body": {
+    "message": "匿名とは、アカウントも電話番号もないという意味です。デバイスはどの Web サイトとも同じように AChat のサーバーに接続し、AChat は表示名、メッセージ、そのルームで使うデバイス ID を記録します。"
+  },
+  "home.notHere.copy.title": {
+    "message": "暗号化された履歴の予備コピー"
+  },
+  "home.notHere.copy.body": {
+    "message": "復元サポートの封印されたコピーを除けば、AChat は履歴を戻せるものを何も持っていません。復元サポートがオフのまま、キーとリンク済みデバイスをすべて失うと、AChat チームにも戻せません。"
+  },
+  "home.notHere.unsee.title": {
+    "message": "相手が見たものを取り消す方法"
+  },
+  "home.notHere.unsee.body": {
+    "message": "削除すると、メッセージはチャットから消えます。スクリーンショット、保存されたファイル、すでに作られたコピーは、その人の手元に残ります。"
+  },
+  "home.notHere.androidPay.title": {
+    "message": "Android アプリ内でのカード払い"
+  },
+  "home.notHere.androidPay.body": {
+    "message": "プランの支払いは Web でログインして行い、銀行振込か、使える地域ではカードを選べます。Android アプリにはプランとその終了日が表示されます。"
+  },
+  "home.notHere.reader.title": {
+    "message": "暗号化されたチャットを代わりに読むもの"
+  },
+  "home.notHere.reader.body": {
+    "message": "「下書きサポート」、「話して入力」、「これまでの要約」は誰かが始めたときにだけ動き、エンドツーエンド暗号化されたチャットのメッセージを送ることはありません。アクセスキーや接続したアシスタントも、そうしたチャットは読めません。"
+  },
+  "home.stuck.title": {
+    "message": "うまくいかないとき"
+  },
+  "home.stuck.intro": {
+    "message": "見えている症状を探し、考えられる理由を読んでから、解決方法が書かれたガイドを開いてください。どの答えも、リンク先のガイドに書かれている内容です。"
+  },
+  "home.stuck.waiting.title": {
+    "message": "メッセージが「送信待ち」のまま"
+  },
+  "home.stuck.waiting.body": {
+    "message": "このデバイスがオフラインです。メッセージは「送信トレイ」で待ち、接続が戻ると順番に送られ、二重に送られることはありません。送れないものがあれば、再試行するか、いらないものを破棄してください。"
+  },
+  "home.stuck.alerts.title": {
+    "message": "通知が届かない"
+  },
+  "home.stuck.alerts.body": {
+    "message": "「アカウント」、「設定」の順に開いて「通知を許可」を選んだか、そのチャットがミュートになっていないかを確かめてください。デバイスが通知を許可していても、まだ受け取れていないことがあります。その場合は AChat が知らせ、もう一度試せます。"
+  },
+  "home.stuck.history.title": {
+    "message": "新しいデバイスに以前のメッセージが出ない"
+  },
+  "home.stuck.history.body": {
+    "message": "「チャットを移しています」と表示されている間は、履歴がまだ届いている途中です。届かなくてもデバイスはリンクされたままなので、「アカウント」、「復元」の順に開き、復元キーで以前のメッセージを戻してください。"
+  },
+  "home.stuck.lost.title": {
+    "message": "スマートフォンをなくした"
+  },
+  "home.stuck.lost.body": {
+    "message": "ほかのリンク済みデバイスで「アカウント」、「デバイス」の順に開き、そのスマートフォンを外します。ログアウトされ、新しいメッセージも届かなくなりますが、すでに入っているものは残るので、できればスマートフォン自体の設定でロックか消去をしてください。"
+  },
+  "home.stuck.everything.title": {
+    "message": "すべてのデバイスと復元キーをなくした"
+  },
+  "home.stuck.everything.body": {
+    "message": "新しいデバイスでログインし、「アカウント」、「復元」の順に開いて「復元をリクエスト」を選びます。2 段階の確認と 7 日間の待機のあと、「履歴を復元」を選んでください。復元サポートがオフだった場合、履歴は戻りません。"
+  },
+  "home.stuck.signedOut.title": {
+    "message": "ログアウトしたら、このデバイスからチャットが消えた"
+  },
+  "home.stuck.signedOut.body": {
+    "message": "ログアウトすると、そのデバイスからチャットと、まだ送信待ちだったメッセージが消えます。そこで読み直すには、復元キー、ほかのリンク済みデバイス、またはオンになっている間の復元サポートを使ってください。"
+  },
+  "home.stuck.password.title": {
+    "message": "ルームのパスワードが通らない"
+  },
+  "home.stuck.password.body": {
+    "message": "ルームに入って読むには、全員がそのルームのパスワードを使います。続けて何度も間違えると、数分待たないと再挑戦できないので、リンクを共有した人にパスワードをもう一度送ってもらってください。"
+  },
+  "home.stuck.name.title": {
+    "message": "使いたい表示名がもう使われている"
+  },
+  "home.stuck.name.body": {
+    "message": "同じルームの中で、ほかの人と同じ表示名は使えません。1〜24 文字で別の名前を選んでください。あとから変更もできます。"
+  },
+  "home.stuck.expired.title": {
+    "message": "ルームの古いメッセージが消えた"
+  },
+  "home.stuck.expired.body": {
+    "message": "ルームのメッセージは、それぞれ送信から決まった日数、標準では 10 日で削除されます。アカウントのある人がルームを保管すると、まだ残っているメッセージは保管期限まで残ります。"
+  },
+  "home.stuck.search.title": {
+    "message": "検索でメッセージが見つからない"
+  },
+  "home.stuck.search.body": {
+    "message": "検索するのは、このデバイスにすでにあるメッセージだけです。ゴミ箱、アーカイブしたチャット、抜けたグループ、一時的に閉じているチャットは対象外で、対象のチャット数は検索ページに表示されます。"
+  },
+  "home.stuck.file.title": {
+    "message": "ファイルを添付できない"
+  },
+  "home.stuck.file.body": {
+    "message": "プランで、1 ファイルの大きさと、1 つのチャットに置けるファイル容量が決まります。チャットが上限に達すると、そこへの新しいファイルは受け付けられませんが、メッセージは続けられます。「アカウント」、「ストレージ」の順に開くと、両方を確認できます。"
+  },
+  "home.stuck.deleted.title": {
+    "message": "うっかり削除してしまった"
+  },
+  "home.stuck.deleted.body": {
+    "message": "そのチャットのゴミ箱を開いてください。全員から削除されたメッセージは、チャットの誰でも標準で 30 日間戻せます。削除したチャットもゴミ箱で待っています。"
+  },
+  "home.stuck.location.title": {
+    "message": "チャットが開かず、位置情報について聞かれる"
+  },
+  "home.stuck.location.body": {
+    "message": "そのチャットはデバイスと位置の記録がオンになっています。開くには接続とあなたの同意が必要で、断ればそのチャットは閉じたまま、ほかのチャットはこれまでどおり使えます。"
+  },
+  "home.stuck.delete.title": {
+    "message": "ログインできないが、アカウントを削除したい"
+  },
+  "home.stuck.delete.body": {
+    "message": "アカウント削除のページに、アカウントで使っている Google のメールアドレスから AChat チームに依頼する方法が書いてあります。"
+  },
+  "home.stuck.unwanted.title": {
+    "message": "しつこくメッセージを送ってくる人がいる"
+  },
+  "home.stuck.unwanted.body": {
+    "message": "ブロックしてください。ブロックされた人はメッセージもリクエストも送れず、そのことも知らされません。知らない人からのリクエストは、理由を選んで通報することもできます。"
+  },
+  "home.stuck.codes.title": {
+    "message": "認証アプリの入ったスマートフォンがない"
+  },
+  "home.stuck.codes.body": {
+    "message": "6 桁のコードの代わりに、10 個ある復元コードの 1 つを使います。各コードは 1 回だけ使え、使われるたびに AChat からメールが届きます。そのあと「アカウント」、「セキュリティ」の順に開き、残りの数を確かめるか、新しいセットを作ってください。"
+  },
+  "home.stuck.google.title": {
+    "message": "Google アカウントに誰かが入ったかもしれない"
+  },
+  "home.stuck.google.body": {
+    "message": "2 段階ログインがオンなら、相手はあなたのアプリのコードなしに AChat アカウントを開けません。「アカウント」、「デバイス」の順に開き、見覚えのないデバイスがあれば外してください。"
+  },
+  "home.stuck.storage.title": {
+    "message": "AChat がこのデバイスの容量を使いすぎている"
+  },
+  "home.stuck.storage.body": {
+    "message": "「アカウント」、「ストレージ」の順に開くと、ここに保存されているものがわかります。「保存したコピーを消去」は保存済みのチャットとファイルを消し、オンラインで開けばまたダウンロードされます。送信トレイには触れません。"
+  },
+  "home.terms.title": {
+    "message": "ガイドで使う言葉"
+  },
+  "home.terms.intro": {
+    "message": "ボタン名は、ガイドでもアプリの表示どおりに書いています。ここでは、読む前に知っておくと便利なそれ以外の言葉をまとめました。"
+  },
+  "home.terms.outbox.term": {
+    "message": "送信トレイ"
+  },
+  "home.terms.outbox.def": {
+    "message": "オフラインで書いたメッセージが「送信待ち」として、接続が戻るまで待つ場所です。"
+  },
+  "home.terms.requests.term": {
+    "message": "メッセージリクエスト"
+  },
+  "home.terms.requests.def": {
+    "message": "連絡先ではない人からのメッセージです。承認、ブロック、通報のどれかを選ぶまで、ここで待ちます。"
+  },
+  "home.terms.displayName.term": {
+    "message": "表示名"
+  },
+  "home.terms.displayName.def": {
+    "message": "匿名ルームで使う 1〜24 文字の名前です。同じルームの 2 人が同じ表示名を使うことはできません。"
+  },
+  "home.terms.roomId.term": {
+    "message": "ルーム ID"
+  },
+  "home.terms.roomId.def": {
+    "message": "ルームを示す 8〜20 文字の小文字英字、数字、ハイフンです。「ルームに参加」では、リンクの代わりに使えます。"
+  },
+  "home.terms.keptUntil.term": {
+    "message": "保管期限"
+  },
+  "home.terms.keptUntil.def": {
+    "message": "保管中のルームの履歴が残る最後の日です。保管している人は、今日から数えて自分のプランの上限いっぱいまで延ばせます。"
+  },
+  "home.terms.trash.term": {
+    "message": "ゴミ箱"
+  },
+  "home.terms.trash.def": {
+    "message": "チャットごとに、削除したメッセージやチャットが置かれる場所です。標準で 30 日間で、そのチャット自体の履歴より長くは残りません。"
+  },
+  "home.terms.securityCode.term": {
+    "message": "セキュリティコード"
+  },
+  "home.terms.securityCode.def": {
+    "message": "リンク済みの 2 台のデバイスの両方に表示できるコードです。一致すれば、そのリンクはあなたのものです。"
+  },
+  "home.terms.recoveryKey.term": {
+    "message": "復元キー"
+  },
+  "home.terms.recoveryKey.def": {
+    "message": "一度だけ表示されます。新しいデバイスで入力すると、暗号化された履歴が戻ります。"
+  },
+  "home.terms.recoveryHelp.term": {
+    "message": "復元サポート"
+  },
+  "home.terms.recoveryHelp.def": {
+    "message": "履歴の鍵を封印したコピーで、2 段階の確認と 7 日間の待機のあとにだけ使われます。オフにしない限りオンです。"
+  },
+  "home.terms.recoveryCodes.term": {
+    "message": "復元コード"
+  },
+  "home.terms.recoveryCodes.def": {
+    "message": "2 段階ログインで発行される、1 回ずつ使える 10 個のコードです。認証アプリの入ったスマートフォンをなくした日のためのものです。"
+  },
+  "home.terms.allowance.term": {
+    "message": "上限"
+  },
+  "home.terms.allowance.def": {
+    "message": "プランで決まる制限です。ファイルの大きさ、チャットごとのファイル、保管できるルームの数と期間があります。"
+  },
+  "home.terms.accessKey.term": {
+    "message": "アクセスキー"
+  },
+  "home.terms.accessKey.def": {
+    "message": "API 用に自分で作るキーです。届くのは自分のアカウントだけで、チェックを入れた範囲に限られます。"
+  },
+  "home.terms.channel.term": {
+    "message": "コミュニティのチャンネル"
+  },
+  "home.terms.channel.def": {
+    "message": "コミュニティの中の話題ごとの場所で、それぞれにスレッドがあります。チャンネルはエンドツーエンド暗号化されません。"
+  },
+  "home.terms.twoStep.term": {
+    "message": "2 段階ログイン"
+  },
+  "home.terms.twoStep.def": {
+    "message": "Google でログインしたあとに求められる、認証アプリの 6 桁のコードです。どのプランでも使うかどうかを選べます。"
+  },
+  "home.terms.disappearing.term": {
+    "message": "消えるメッセージ"
+  },
+  "home.terms.disappearing.def": {
+    "message": "新しいメッセージを送信の 1 分後、1 時間後、または 1 日後に消すチャットの設定です。"
+  },
+  "home.terms.keeper.term": {
+    "message": "保管している人"
+  },
+  "home.terms.keeper.def": {
+    "message": "アカウントを使ってルームを保管している人です。ルームの全員に誰なのかが見えますが、その人がそこで書いたメッセージはアカウントと結び付けられません。"
+  },
+  "home.notHere.calls.link": {
+    "message": "AChat とほかのチャットアプリの比較"
   }
 }

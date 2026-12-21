@@ -1,0 +1,23 @@
+/* The docs home's long sections. Entries read as a ruled index with the guide link last, the first week as the same
+   numbered path "Start here" uses, the glossary as plain term and meaning pairs. Phones first; two columns from 48rem. */
+.section { display: grid; gap: 1.25rem; }
+.section h2 { margin: 0; }
+.intro { color: var(--ifm-color-emphasis-800); }
+.entries { list-style: none; margin: 0; padding: 0; display: grid; column-gap: 3rem; }
+.entries li { display: grid; gap: .35rem; align-content: start; padding-block: 1rem; border-block-start: 1px solid var(--ifm-color-emphasis-300); }
+.numbered { list-style: none; margin: 0; padding: 0; counter-reset: week; max-width: 44rem; }
+.numbered li { counter-increment: week; position: relative; display: grid; gap: .35rem; padding-inline-start: 3.5rem; padding-block-end: 1.6rem; }
+.numbered li::before { content: counter(week); position: absolute; inset-inline-start: 0; inset-block-start: -.2rem; display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border-radius: 50%; background: var(--ac-surface-brand); color: var(--ifm-color-primary); font-weight: 700; }
+.numbered li:not(:last-child)::after { content: ""; position: absolute; inset-inline-start: 1.125rem; inset-block: 2.4rem .55rem; border-inline-start: 1px solid var(--ifm-color-emphasis-300); }
+.more { justify-self: start; font-weight: 600; min-height: 1.75rem; }
+.aside { color: var(--ifm-color-emphasis-800); }
+.terms { margin: 0; display: grid; column-gap: 3rem; }
+.terms div { padding-block: .8rem; border-block-start: 1px solid var(--ifm-color-emphasis-300); }
+.terms dt { font-weight: 650; }
+.terms dd { margin: .2rem 0 0; color: var(--ifm-color-emphasis-800); max-width: 38rem; }
+@media (min-width: 48rem) {
+  .entries, .terms { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 100rem) {
+  .entries, .terms { grid-template-columns: repeat(3, 1fr); }
+}
