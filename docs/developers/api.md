@@ -1,7 +1,8 @@
 ---
 sidebar_position: 3
-title: "The AChat API"
-description: "AChat's REST API: the base URL, the Authorization header, the response envelope, error codes, cursor pagination and limits, then every resource with a working curl example, from your profile and status posts to open-room messages."
+title: "The AChat API: requests, errors, resources"
+sidebar_label: "The AChat API"
+description: "AChat's REST API: base URL, Authorization header, response envelope, error codes, cursor pagination and limits, and every resource with a working curl example."
 keywords: [AChat API, AChat REST API, achat_pat, AChat OpenAPI, AChat curl, status API, blocked list API]
 last_update:
   date: 2026-12-03

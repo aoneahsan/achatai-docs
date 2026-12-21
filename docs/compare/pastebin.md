@@ -1,7 +1,7 @@
 ---
 sidebar_position: 26
 title: Moving from Pastebin to AChat
-description: "Pastebin keeps a paste at one address for months; file uploads are PRO. AChat rooms take files and replies, but messages expire unless the room is kept. Checked 2026-12-20."
+description: "Pastebin keeps a paste at one address for months; file uploads are PRO. AChat rooms take files and replies, but messages expire unless the room is kept."
 last_update:
   date: 2026-12-20
   author: AChat team

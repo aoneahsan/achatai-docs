@@ -1,7 +1,8 @@
 ---
 sidebar_position: 10
-title: Manage messages
-description: Edit, delete, clear, forward, pin and restore AChat messages; per-chat Trash; disappearing messages and view once; polls; archiving chats, messages and replies; saving a copy of a chat.
+title: "Manage messages: edit, delete, pin, restore"
+sidebar_label: "Manage messages"
+description: "Edit, delete, forward, pin and restore AChat messages, use each chat's Trash, disappearing messages, view once and polls, and archive or save a copy of a chat."
 keywords: [delete message, chat trash, disappearing messages, view once, forward message, poll, archive chat, AChat]
 last_update:
   date: 2026-10-30

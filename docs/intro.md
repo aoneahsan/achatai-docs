@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
-title: Introduction
+title: "Introduction: what AChat is and isn't"
+sidebar_label: "Introduction"
 description: AChat is a messaging app for personal chats, groups, communities and anonymous rooms, on the web and Android. What it does, and what it doesn't promise.
 keywords: [AChat, messaging app, end-to-end encrypted chat, anonymous chat room, group chat, communities, no phone number chat]
 last_update:

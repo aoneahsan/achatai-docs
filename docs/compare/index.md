@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: Moving to AChat from another app
-description: Step-by-step guides for moving to AChat from 30 messengers, chat widgets and sharing tools, each with the date it was checked.
+description: "Step-by-step guides for moving to AChat from 30 messengers, chat widgets and file-sharing tools, with facts from each product's own pages and the date checked."
 last_update:
   date: 2026-12-03
   author: AChat team

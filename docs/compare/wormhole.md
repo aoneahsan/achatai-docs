@@ -1,7 +1,7 @@
 ---
 sidebar_position: 27
 title: Moving from Wormhole to AChat
-description: "Wormhole sends large files, up to 10 GB, end-to-end encrypted by an expiring link. AChat is for a password and a small file with a conversation around them. Checked 2026-12-20."
+description: "Wormhole sends files up to 10 GB, end-to-end encrypted, by an expiring link. AChat is for a password and a small file with a conversation around them."
 last_update:
   date: 2026-12-20
   author: AChat team

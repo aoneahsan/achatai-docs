@@ -642,5 +642,18 @@
   "sitemap.lead.withPosts": {
     "message": "كل صفحات توثيق AChat، مجمّعة كما في الشريط الجانبي. لمحركات البحث وقارئات الخلاصات ومساعدي الذكاء الاصطناعي، تسرد {sitemap} كل صفحة وتحمل {feedXml} منشورات المدونة وسجل التغييرات بصيغة RSS؛ وتعرض صفحة {feedPage} الإدخالات نفسها.",
     "description": "AChat docs site string"
+  },
+  "home.definition": {
+    "message": "AChat تطبيق مراسلة على الويب وAndroid تبقى فيه على تواصل مع أصدقائك وعائلتك ومجتمعاتك دون أن تعطي رقم هاتفك، مع محادثات شخصية ومجموعات خاصة مشفّرة من الطرف إلى الطرف، وغرف مجهولة لا تحتاج إلى أي حساب.",
+    "description": "The one-sentence definition under the docs home heading (seo/project.seo.json definition)."
+  },
+  "apps.meta.title": {
+    "message": "احصل على AChat على الويب وعلى Android"
+  },
+  "feed.meta.title": {
+    "message": "سجل تغييرات AChat، متاح أيضًا عبر RSS"
+  },
+  "sitemap.meta.title": {
+    "message": "خريطة الموقع: كل صفحة في توثيق AChat"
   }
 }

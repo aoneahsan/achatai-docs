@@ -1,7 +1,8 @@
 ---
 sidebar_position: 2
-title: Quick Start
-description: Start your first AChat conversation, with a friend by username or in an anonymous room by link, and save your recovery key.
+title: "Quick Start: your first AChat conversation"
+sidebar_label: "Quick Start"
+description: "Start your first AChat conversation, with a friend by username or in an anonymous room by link, then save your recovery key so your history can come back."
 keywords: [start a chat, AChat quick start, add contact by username, create anonymous room, recovery key]
 last_update:
   date: 2026-12-03

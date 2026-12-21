@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
-title: Anonymous rooms
+title: "Anonymous rooms: chat with no account"
+sidebar_label: "Anonymous rooms"
 description: How AChat's anonymous rooms work without an account — room IDs, display names, passwords, how long messages are kept, and what anonymous doesn't mean.
 keywords: [anonymous chat room, no signup chat, chat by link, display name chat, AChat anonymous rooms]
 last_update:

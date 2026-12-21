@@ -1,7 +1,7 @@
 ---
 sidebar_position: 23
 title: Moving from Chatzy to AChat
-description: "Chatzy gives you private rooms for invited people with its own entry controls. AChat rooms add files, and a password that encrypts the messages. Checked 2026-12-20."
+description: "Chatzy gives you private rooms for invited people with its own entry controls. AChat rooms add files, and a password that encrypts the messages."
 last_update:
   date: 2026-12-20
   author: AChat team

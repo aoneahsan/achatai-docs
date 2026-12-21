@@ -1,7 +1,7 @@
 ---
 sidebar_position: 20
 title: Speak, Draft help and Catch me up
-description: Speak turns a recording into text in your message box, Draft help rewrites, shortens or translates your own draft, and Catch me up summarises an open room for you alone.
+description: "Speak turns a recording into text in your message box, Draft help rewrites or translates your own draft, and Catch me up summarises an open room for you alone."
 keywords: [AChat AI, AChat Speak, AChat Draft help, AChat Catch me up, AChat speech to text, AChat AI privacy]
 last_update:
   date: 2026-11-27

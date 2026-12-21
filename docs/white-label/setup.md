@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: "Setting up your copy"
-description: "What happens after you buy an AChat white-label licence: the licence email, your domain, your name, logo and colours, and going live."
+description: "What happens after you buy an AChat white-label licence: the licence email, your domain, your name, logo and colours, and going live, with nothing to install."
 keywords: [set up white-label AChat, connect domain white label, AChat branding]
 last_update:
   date: 2026-11-14

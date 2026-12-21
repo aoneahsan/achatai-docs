@@ -1,7 +1,8 @@
 ---
 sidebar_position: 5
-title: "Webhooks"
-description: "AChat webhooks: add an https address, pick events, and verify each delivery's Standard Webhooks signature in Node or Python. Every event and its payload, the retry schedule, pausing, and what turns an address off."
+title: "AChat webhooks: events, signatures, retries"
+sidebar_label: "Webhooks"
+description: "Add an https address, pick events and verify each delivery's Standard Webhooks signature in Node or Python, with every event's payload and the retry schedule."
 keywords: [AChat webhooks, Standard Webhooks, webhook signature, webhook-signature verify, HMAC-SHA256, contact request webhook]
 last_update:
   date: 2026-12-03

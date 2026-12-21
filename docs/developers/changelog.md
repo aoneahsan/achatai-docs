@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: "Developer changelog"
-description: "Changes to AChat's API, assistant connection, webhooks and two-step sign-in, newest first, starting with the open platform on 2026-11-21."
+description: "Changes to AChat's API, assistant connection, webhooks and two-step sign-in, newest first, starting with the open platform on 2026-11-21. The API version is v1."
 keywords: [AChat API changelog, AChat developer changes, AChat MCP changes]
 last_update:
   date: 2026-11-21

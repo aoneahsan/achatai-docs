@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: Moving from Signal to AChat
-description: "Signal users moving to AChat: start in a browser, save your recovery key, and keep Signal for calls. Checked 2026-12-20."
+description: "Signal users moving to AChat: start in a browser, save your recovery key so your history survives a lost phone, and keep Signal for calls. Checked 2026-12-20."
 last_update:
   date: 2026-12-20
   author: AChat team

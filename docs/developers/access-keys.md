@@ -1,7 +1,8 @@
 ---
 sidebar_position: 2
-title: "Access keys"
-description: "Make an AChat access key in Account › Other apps, pick what it may read, change or delete, and choose when it stops working. When a key can be shown again, how to replace one without a gap, and how to remove it."
+title: "Access keys for the AChat API"
+sidebar_label: "Access keys"
+description: "Make an AChat access key in Account › Other apps, choose what it may read, change or delete and when it stops working, then replace or remove it without a gap."
 keywords: [AChat access key, achat_pat, API key, personal access token, key permissions, rotate key]
 last_update:
   date: 2026-11-21

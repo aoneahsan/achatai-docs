@@ -18,7 +18,14 @@ import ur from '../../data/ecosystem-detail/ur.json';
 import de from '../../data/ecosystem-detail/de.json';
 import styles from './detail.module.css';
 
-type DetailCopy = { title: string; bridge: string; intro: string; qa: { question: string; answer: string }[] };
+/** One product's page copy. `description` is the English page's meta description; other languages use the card line. */
+type DetailCopy = {
+  title: string;
+  description?: string;
+  bridge: string;
+  intro: string;
+  qa: { question: string; answer: string }[];
+};
 const COPY: Record<string, Record<string, DetailCopy>> = {
   en, 'zh-Hans': zhHans, hi, es, ar, fr, 'pt-BR': ptBR, ru, ja, ur, de,
 };
@@ -41,7 +48,7 @@ export default function Detail({ id }: { id: string }): React.ReactElement {
   const about = JSON.stringify({ '@context': 'https://schema.org', ...productLd(product) });
 
   return (
-    <Layout title={copy.title} description={w(`eco.p.${id}.card`)}>
+    <Layout title={copy.title} description={copy.description ?? w(`eco.p.${id}.card`)}>
       <Head>
         <script type="application/ld+json">{about}</script>
         <script type="application/ld+json">{faq}</script>

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 17
 title: Moving from Stream Chat to AChat
-description: "Stream Chat is for developers building chat into their own app, free up to 1,000 monthly active users. AChat is a snippet you paste with no developers. Checked 2026-12-20."
+description: "Stream Chat is for developers building chat into their own app, free up to 1,000 monthly active users. AChat is a snippet you paste, with no developers."
 last_update:
   date: 2026-12-20
   author: AChat team

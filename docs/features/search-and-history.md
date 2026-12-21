@@ -1,7 +1,7 @@
 ---
 sidebar_position: 12
 title: Search & message outbox
-description: AChat search runs on your device over the messages it holds. Messages you write offline wait in an outbox until the connection returns.
+description: "AChat search runs on your device over the messages it holds, so your search terms stay there. Messages you write offline wait in an outbox until you reconnect."
 keywords: [on-device search, search chats, offline chat, message outbox, AChat search]
 last_update:
   date: 2026-11-30

@@ -642,5 +642,18 @@
   "sitemap.lead.withPosts": {
     "message": "Todas as páginas da documentação do AChat, agrupadas como na barra lateral. Para buscadores, leitores de feed e assistentes de IA, {sitemap} lista todas as páginas e {feedXml} traz os posts do blog e o changelog em RSS; a página {feedPage} mostra as mesmas entradas.",
     "description": "AChat docs site string"
+  },
+  "home.definition": {
+    "message": "O AChat é um app de mensagens na web e no Android para você manter contato com amigos, família e comunidades sem informar seu número de telefone, com conversas pessoais e grupos privados criptografados de ponta a ponta, e salas anônimas que não precisam de conta nenhuma.",
+    "description": "The one-sentence definition under the docs home heading (seo/project.seo.json definition)."
+  },
+  "apps.meta.title": {
+    "message": "Baixe o AChat na web e no Android"
+  },
+  "feed.meta.title": {
+    "message": "Registro de mudanças do AChat, também em RSS"
+  },
+  "sitemap.meta.title": {
+    "message": "Mapa do site: todas as páginas da documentação do AChat"
   }
 }

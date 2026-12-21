@@ -1,7 +1,8 @@
 ---
 sidebar_position: 6
-title: "Two-step sign-in"
-description: "Add a six-digit code from an authenticator app after Google sign-in on AChat. Setting it up, the ten recovery codes, remembering a browser for 7 days, losing your phone, and what the AChat team can and can't do for you."
+title: "Two-step sign-in for your AChat account"
+sidebar_label: "Two-step sign-in"
+description: "Add a six-digit code from an authenticator app after Google sign-in: setup, the ten recovery codes, remembering a browser for 7 days, and losing your phone."
 keywords: [AChat two-step sign-in, AChat 2FA, authenticator app, recovery codes, remember this browser, lost phone AChat]
 last_update:
   date: 2026-11-21

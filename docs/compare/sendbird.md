@@ -1,7 +1,7 @@
 ---
 sidebar_position: 18
 title: Moving from Sendbird to AChat
-description: "Sendbird is in-app chat priced by monthly active users, free for up to 100 users on its Developer plan. When a free AChat room on a page is enough. Checked 2026-12-20."
+description: "Sendbird is in-app chat priced by monthly active users, free for up to 100 on its Developer plan. When a free AChat room on a page is enough, and how to move."
 last_update:
   date: 2026-12-20
   author: AChat team

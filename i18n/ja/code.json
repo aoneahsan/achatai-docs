@@ -642,5 +642,18 @@
   "sitemap.lead.withPosts": {
     "message": "AChat ドキュメントの全ページを、サイドバーと同じ分け方で並べています。検索エンジン、フィードリーダー、AI アシスタント向けには、{sitemap} が全ページを、{feedXml} がブログ投稿と変更履歴を RSS で載せています。{feedPage} ページにも同じ項目があります。",
     "description": "AChat docs site string"
+  },
+  "home.definition": {
+    "message": "AChat は Web と Android で使えるメッセージアプリです。電話番号を教えなくても、友だちや家族、コミュニティとつながれます。個人チャットとプライベートグループはエンドツーエンドで暗号化され、匿名ルームはアカウントなしで使えます。",
+    "description": "The one-sentence definition under the docs home heading (seo/project.seo.json definition)."
+  },
+  "apps.meta.title": {
+    "message": "Web と Android で AChat を使う"
+  },
+  "feed.meta.title": {
+    "message": "AChat の変更履歴フィード（RSS あり）"
+  },
+  "sitemap.meta.title": {
+    "message": "サイトマップ：AChat ドキュメントの全ページ"
   }
 }

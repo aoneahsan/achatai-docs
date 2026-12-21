@@ -1,7 +1,7 @@
 ---
 sidebar_position: 14
 title: Notifications & email
-description: AChat notifications are opt-in and never include the message text. Which emails AChat sends to your Google email address, and when.
+description: "AChat notifications stay off until you allow them and never include the message text. Which emails AChat sends to your Google email address, and when."
 keywords: [chat notifications, push notifications, mute chat, AChat email]
 last_update:
   date: 2026-10-05

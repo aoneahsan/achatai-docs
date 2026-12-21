@@ -1,6 +1,7 @@
 {
   "callvault": {
-    "title": "CallVault, for the conversations you have by phone",
+    "title": "CallVault, for conversations you have by phone",
+    "description": "AChat has no calls, so some talks still happen by phone. CallVault records those calls on Android, keeps them in a searchable library and lets you add notes.",
     "intro": "AChat has no calls yet, so some of your conversations still happen on the phone, and CallVault records those calls on Android through the audio source the phone makes available. It keeps them in a library you can search.",
     "bridge": "If a phone conversation follows a room discussion, the room cannot supply a recording or tell you what was said outside it. CallVault is a separate Android app for that job. Its recording result depends on the audio source your phone permits, so check a real call before relying on it.",
     "qa": [
@@ -19,7 +20,8 @@
     ]
   },
   "capacitor-auth-manager": {
-    "title": "Capacitor Auth Manager, the sign-in package AChat uses",
+    "title": "Capacitor Auth Manager, AChat's sign-in package",
+    "description": "Continue with Google in AChat runs on Capacitor Auth Manager, an npm package with one Google sign-in call that works the same on web, Android and iOS.",
     "intro": "When you sign in to AChat with Google, Capacitor Auth Manager handles that step. It's an npm package that gives an app built with Capacitor one Google sign-in call that works the same way on the web, on Android and on iOS.",
     "bridge": "This is a developer tool, not another sign-in option on your AChat account. The package sits behind the Google button in the app. Its docs are useful if you are building your own Capacitor app and need the same sign-in path across platforms; they do not change AChat's account rules.",
     "qa": [
@@ -38,7 +40,8 @@
     ]
   },
   "clearhire": {
-    "title": "ClearHire, for the job opening someone shared with you",
+    "title": "ClearHire, for a job opening shared with you",
+    "description": "When a job opening shared in a group fits you, ClearHire builds the ATS-friendly resume you send back, and a past employer can confirm your title and dates.",
     "intro": "Job openings get passed around in groups and communities all the time, and when one fits you, ClearHire is where you build the resume you send back, starting from a structured profile. It's an ATS-friendly resume builder.",
     "bridge": "The link from a community conversation to an application is a human decision. AChat can carry the opening, but it does not submit a resume or promise that an employer will read it. ClearHire is for preparing that document and checking its structure before you send it through the employer's own process.",
     "qa": [
@@ -57,7 +60,8 @@
     ]
   },
   "eatthis": {
-    "title": "Eat This, for the \"what should we eat?\" question",
+    "title": "Eat This, for \"what should we eat?\"",
+    "description": "The family chat asks what's for dinner every evening. Eat This finds food by a nutrient, a feeling or the time of day, and says when to ask a doctor.",
     "intro": "It's the question that fills a family chat every evening. Eat This answers it from a different direction: you look for food by a nutrient you want more of, by how you feel, or by the time of day, and it shows you what fits.",
     "bridge": "You can use AChat to settle on a meal together, then open Eat This to compare the food itself. It is a separate product: a suggestion in a chat is not a nutrient comparison, and a nutrient comparison does not decide what the family wants. Share the result back only if it helps the conversation.",
     "qa": [
@@ -77,6 +81,7 @@
   },
   "empora": {
     "title": "Empora, fewer plugins for a WooCommerce shop",
+    "description": "Our widget puts a chat on your shop's site. Empora runs the shop side: WooCommerce store modules in one WordPress plugin, switched on one by one.",
     "intro": "If you sell online and answer customers in chats all day, your shop probably runs on a stack of plugins that each do one thing. Empora puts WooCommerce store modules into a single WordPress plugin.",
     "bridge": "An AChat room may be where a shop owner speaks with customers or colleagues. The shop's catalogue and order workflow belong in WooCommerce. Empora is a plugin for that store side of the work. Its modules depend on the WooCommerce site you operate, and it does not turn an AChat room into a storefront.",
     "qa": [
@@ -96,6 +101,7 @@
   },
   "habitforge": {
     "title": "HabitForge, a habit you keep up with friends",
+    "description": "Check in and the rope thickens; miss days and it frays. HabitForge keeps a group's shared habit visible, with no reminder message needed from a friend.",
     "intro": "Some groups exist to keep each other going. A morning walk, a reading streak, a language you're learning together: HabitForge turns that kind of consistency into a rope you can see, thicker with every check-in and frayed where you stopped.",
     "bridge": "Friends can encourage each other in a chat, but a thread cannot keep a reliable record of each person's check-ins. HabitForge gives the challenge a separate place, with its own record and leaderboard. AChat remains the conversation around it. Joining a challenge and sharing its progress are choices for the people involved.",
     "qa": [
@@ -115,6 +121,7 @@
   },
   "labflow": {
     "title": "LabFlow, a diagnostic lab run in one system",
+    "description": "Lab results shouldn't travel as a forwarded photo. LabFlow runs a diagnostic lab from the order to the released result, with every sample in one system.",
     "intro": "Lab results shouldn't travel as a photo someone forwards. LabFlow is software a diagnostic lab runs from the moment a patient arrives to the moment a report goes out, with every sample and its result kept in the same place, so a report comes from the lab itself and not from a screenshot.",
     "bridge": "A photo sent in a chat is not a lab-issued result. LabFlow is built for the laboratory workflow that produces and releases a report. If someone asks for a result in AChat, use the lab's authorised release path and the right recipient. The chat does not replace identity checks, review or the laboratory's record.",
     "qa": [
@@ -134,6 +141,7 @@
   },
   "lifewell": {
     "title": "LifeWell, for what your people tell you",
+    "description": "Message history goes by date. LifeWell goes by person: a page for each one who matters, with what they like, what they told you and who they're related to.",
     "intro": "Someone tells you about a new job, a food they can't eat, the name of their dog, and a week later it's three hundred messages up. LifeWell gives each person who matters a page of their own for what they told you and what they like.",
     "bridge": "A chat is where you hear things, and a poor place to look them up later. LifeWell is a separate app for the part you want to keep. The two aren't connected, so what goes on a person's page is what you write there yourself. Everyday, health, mind and life-stage sections are there if you want them.",
     "qa": [
@@ -153,6 +161,7 @@
   },
   "linux-cleanup": {
     "title": "linux-cleanup, with a receipt after every run",
+    "description": "Reading this on Linux with a full disk? linux-cleanup previews the cache paths, dry-runs first, leaves a receipt, and ships as an AppImage or .deb.",
     "intro": "Cleanup tools usually tell you how much space they freed and little else. linux-cleanup previews the cache paths it can remove, runs a dry run before every real run, and leaves a receipt afterwards, so you can see what stayed and what went.",
     "bridge": "If you are helping someone through a cleanup in AChat, a chat instruction cannot show which paths the machine will touch. linux-cleanup runs on that Linux machine and previews the work there. Its receipt gives you something concrete to discuss afterwards, without asking anyone to trust a command copied into a conversation blindly.",
     "qa": [
@@ -171,7 +180,8 @@
     ]
   },
   "macleanup": {
-    "title": "macleanup, a Mac cleanup you read before you run",
+    "title": "macleanup, a Mac cleanup you read first",
+    "description": "Voice notes and photos fill a Mac. macleanup splits the cleanup into 28 numbered sections you can read first, with a dry run that deletes nothing.",
     "intro": "Photos, videos and voice notes add up, and sooner or later the Mac says the disk is full. macleanup splits the cleanup into 28 numbered sections, and you can look at each one before you run it.",
     "bridge": "Files saved from conversations can sit beside files you intend to keep. macleanup works on the Mac, not inside AChat, so nothing in your chats changes when you run it. Do the dry run on the machine you're cleaning, read the list, and move what you want to keep before the real run.",
     "qa": [
@@ -190,7 +200,8 @@
     ]
   },
   "native-update": {
-    "title": "Native Update, how AChat's fixes reach your phone",
+    "title": "Native Update, how AChat fixes reach your phone",
+    "description": "Some fixes in our changelog never went through a store release: Native Update carried them to AChat's Android app as live over-the-air bundle updates.",
     "intro": "When we fix something in AChat, the Android app often has the fix the next time you open it, without waiting for a new release on Google Play. Native Update makes that possible for Capacitor apps with live over-the-air bundle updates.",
     "bridge": "Native Update is the delivery layer behind AChat's supported Android web payload updates. It is a package and service for app makers, not a button a chat participant needs to press. AChat's own update screen still tells you when a newer build is required and where to get it. The package explains how those updates reach a Capacitor app.",
     "qa": [
@@ -209,7 +220,8 @@
     ]
   },
   "netcage": {
-    "title": "NetCage, one app offline while your chats keep working",
+    "title": "NetCage, one app offline, your chats online",
+    "description": "Muting a chat stops its alerts. NetCage refuses Wi-Fi or mobile data to one Android app you choose, on the days you set, while your chats stay online.",
     "intro": "Sometimes one app eats your data when all you want is for messages to keep arriving. NetCage can refuse Wi-Fi and mobile connections for a single Android app you choose while the rest of the phone, your chats included, stays online.",
     "bridge": "When one app spends more mobile data than you expect, turning off the phone's connection affects every conversation. NetCage lets you set a rule for that one Android app instead. It is a device control, not an AChat privacy setting. The rule you choose and the phone's network behaviour determine the result.",
     "qa": [
@@ -228,7 +240,8 @@
     ]
   },
   "pregnancypal": {
-    "title": "PregnancyPal, week by week and appointment to appointment",
+    "title": "PregnancyPal, week by week between appointments",
+    "description": "What did you want to ask at the next visit? PregnancyPal logs blood pressure, symptoms and kicks week by week, so it's all there at the next appointment.",
     "intro": "Between appointments there's a lot to remember: how you felt on Tuesday, what changed this week, what you meant to ask the doctor. PregnancyPal is a calm companion through every week, with a place to log all of it.",
     "bridge": "A supportive message in a chat can matter, but it cannot replace a dated personal record of what happened and when. PregnancyPal keeps those entries together so you can look back at them. AChat can carry a conversation with someone you choose. It does not inspect, interpret or diagnose the information in PregnancyPal.",
     "qa": [
@@ -247,7 +260,8 @@
     ]
   },
   "rentparty": {
-    "title": "Rent Party, a game night your group can join from anywhere",
+    "title": "Rent Party, game night for a scattered group",
+    "description": "AChat has polls and stickers but no games. Rent Party is a property-trading game you can pause: open an online room for friends, or pass one phone around.",
     "intro": "Rent Party is a board-style game of buying and trading property that you can stop and come back to. If your friends are scattered across a few cities, open an online room for them; if everyone's on the same sofa, pass a single phone around instead.",
     "bridge": "The AChat group is where people agree to play. Rent Party is where the game room and its turn-by-turn activity live. Keeping those spaces distinct means a game invite can travel through a conversation without making the conversation itself the game board. Check the room's own rules and joining controls before sharing its link.",
     "qa": [
@@ -267,6 +281,7 @@
   },
   "smsapp": {
     "title": "SMS App, for people you can only reach by text",
+    "description": "An invite link needs internet at the other end. SMS App sends one text to many ordinary Pakistani mobile numbers from your own Android phone and SIM.",
     "intro": "Not everyone you need to reach uses a chat app. SMS App sends one text to many ordinary Pakistani mobile numbers from your own Android phone, so a reminder to a whole list goes out from your SIM.",
     "bridge": "An AChat invite works for someone who can open AChat. SMS App addresses a different route: a text message to a phone number. It is a separate Android app and the phone network, recipient number and carrier rules still matter. Use the channel the other person can actually receive. Keep private chat details out of an ordinary SMS.",
     "qa": [
@@ -286,6 +301,7 @@
   },
   "strata-storage": {
     "title": "Strata Storage, where AChat keeps your settings",
+    "description": "Your theme, text size and language survive a reload because Strata Storage saved them: one storage API over localStorage, IndexedDB, cookies and native.",
     "intro": "Your theme, text size and language choices in AChat are saved through Strata Storage. It's an npm package with one storage API over localStorage, IndexedDB, cookies and native storage, so developers write the same call everywhere.",
     "bridge": "Strata Storage is a developer package used by AChat for device-side state. It does not make a server-side chat history appear offline and it is not a second account backup. People using AChat see the result in settings that persist on their device. Developers can read the package docs to understand the storage boundaries.",
     "qa": [
@@ -305,6 +321,7 @@
   },
   "tilawah": {
     "title": "Tilawah, recitation with a teacher listening",
+    "description": "A voice note can't correct you. Tilawah books a live recitation session in your timezone with a teacher listening, and recorded Tajweed lessons beside it.",
     "intro": "Some things are hard to learn from a voice note. On Tilawah a teacher listens to you recite and corrects you in a live session for one learner, and between sessions there are recorded lessons on Tajweed and Tafseer.",
     "bridge": "Someone can share a passage in a chat, but a live recitation session needs a different rhythm: listening, responding and correcting while the reading happens. Tilawah is built for that one-to-one session. The person teaching and the person reading remain responsible for the exchange. AChat is a place where they might arrange it.",
     "qa": [
@@ -324,6 +341,7 @@
   },
   "trizlink": {
     "title": "Trizlink, for the links you share in chats",
+    "description": "AChat makes a room's link for you. With Trizlink you choose the slug, point it somewhere new later, and see how often each short link was opened.",
     "intro": "A long link in a chat looks like noise. Trizlink makes short, branded links with a slug you choose, and it shows you how many times each one was opened, which is handy when you've shared the same link in several groups.",
     "bridge": "Long URLs make a conversation hard to scan, especially when several people are sharing sources. Trizlink gives you a short link for one destination. Before you send it, check that the destination is the one you intend. The short form does not make the destination safer or change who can open it.",
     "qa": [
@@ -342,7 +360,8 @@
     ]
   },
   "video-controls-plus": {
-    "title": "Video Controls Plus, for the frame you want to send",
+    "title": "Video Controls Plus, for the frame you'll send",
+    "description": "Sent a long lecture? Video Controls Plus steps through any HTML5 video frame by frame, loops one part, slows it to 0.1× and keeps timestamped notes.",
     "intro": "\"What happens at 2:14?\" is easier to answer with the frame itself. Video Controls Plus steps through any HTML5 video one frame at a time and takes screenshots, so the picture you send back is the one they asked about.",
     "bridge": "When a conversation turns on one moment in a video, a general link can leave everyone searching for it. Video Controls Plus helps locate and share that point from the browser. It is a browser extension, not an AChat video player. The receiving person still needs access to the underlying video.",
     "qa": [
@@ -361,7 +380,8 @@
     ]
   },
   "waylock": {
-    "title": "Waylock, routes that keep the stops you promised",
+    "title": "Waylock, routes that keep your promised stops",
+    "description": "AChat can note where a message was sent. Waylock puts the day's stops in order and opens them in Google Maps; it's in internal testing, not installable yet.",
     "intro": "When a customer messages to ask when you'll arrive, it helps if the route agrees with what you told them. Waylock is an Android route planner that puts your stops in order and opens them in Google Maps. It's in internal testing, so you can't install it yet.",
     "bridge": "A message can say where you agreed to go, but it won't plan the day around it. Waylock is made for that part: it puts the stops in order on an Android phone and hands them to Google Maps. Use the chat to agree the time and the route tool for the trip. Neither can promise clear roads.",
     "qa": [
@@ -381,6 +401,7 @@
   },
   "windowsweep": {
     "title": "windowsweep, Windows cleanup that stays offline",
+    "description": "Wiping AChat from a PC is one setting. For the PC itself, windowsweep names every path in 33 sections before it touches one, and never goes online.",
     "intro": "windowsweep cleans a Windows machine without talking to the internet at all, and it names every path before it touches one. Nothing leaves the machine.",
     "bridge": "For a Windows machine, a chat can carry advice but should not be the only record of what a cleanup changed, especially when another person needs to check the result later. windowsweep runs locally and reports its work there. Its no-network design is a property of that tool, not an AChat setting. Review its own preview and result on the computer being cleaned.",
     "qa": [
@@ -400,6 +421,7 @@
   },
   "ztools": {
     "title": "ZTools, for the snippet you're about to paste",
+    "description": "Trying the API or a webhook from these docs? ZTools formats JSON, converts and encodes, and each tool says whether it runs in your browser or on a server.",
     "intro": "Pasting raw JSON or an encoded string into a chat leaves everyone squinting. ZTools keeps formatters, converters, encoders and generators in one place. Many run in your browser; others send your file or text to a server, and each tool says which.",
     "bridge": "If a piece of text or an image needs tidying before you share it, do that work in ZTools and bring the result back to AChat. The tool page handles the conversion. The chat carries what you decide to send. Check the output before sharing, especially when the original contains private information.",
     "qa": [
@@ -418,7 +440,8 @@
     ]
   },
   "aoneahsan-portfolio": {
-    "title": "Ahsan Mahmood, who to ask for an app of your own",
+    "title": "Ahsan Mahmood, to ask for an app of your own",
+    "description": "Our credits name Ahsan Mahmood. His site shows what else he has built from one React and TypeScript codebase, and how to bring him a project of your own.",
     "intro": "He turns one React and TypeScript codebase into a web app, an Android app and a browser extension. AChat's web and Android versions come from one codebase too.",
     "bridge": "These docs explain AChat; they can't quote you for a new app. That conversation happens with Ahsan Mahmood on his own site, and it starts with a call. For a question about AChat itself, use the AChat contact page.",
     "qa": [
@@ -438,6 +461,7 @@
   },
   "slackvault": {
     "title": "SlackVault, for the Slack threads worth keeping",
+    "description": "You can export your own AChat data from Account. For a team's Slack, SlackVault keeps messages, threads and reactions as JSON, CSV, HTML or Markdown.",
     "intro": "It copies the messages, threads and reactions your Slack plan still returns into a Firebase project your team owns, every 15 minutes while the browser is open.",
     "bridge": "SlackVault and AChat aren't connected: an archive of your Slack doesn't show up in AChat. Use it when a team's decisions sit in old Slack threads and you want a copy that doesn't depend on the plan.",
     "qa": [

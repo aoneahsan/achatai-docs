@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: "White-label questions"
-description: "Answers about AChat white-label licences and buyouts: source code, exclusivity, custom work, iOS, paying by Wise transfer, and the royalty that follows a buyout."
+description: "Answers about AChat white-label licences and buyouts: source code, exclusivity, custom work, iOS, paying by Wise transfer, and the royalty after a buyout."
 keywords: [AChat white label FAQ, buy AChat source code, AChat licence questions]
 last_update:
   date: 2026-11-14

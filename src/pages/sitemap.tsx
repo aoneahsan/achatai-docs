@@ -118,10 +118,11 @@ export default function SitemapPage(): ReactNode {
   };
   return (
     <Layout
-      title={translate({ id: 'sitemap.title', message: 'Sitemap' })}
+      title={translate({ id: 'sitemap.meta.title', message: 'Sitemap: every page of the AChat docs' })}
       description={translate({
         id: 'sitemap.description',
-        message: 'Every page of the AChat documentation, grouped by section, with a search.',
+        message:
+          'Every page of the AChat documentation, grouped by section as in the sidebar, with a search box, plus sitemap.xml and feed.xml for crawlers and feed readers.',
       })}
     >
       <main className="container margin-vert--lg">

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: "AChat for developers"
-description: "Reach your own AChat account from a script, an AI assistant or your own server: an API with access keys, an assistant connection for Claude and ChatGPT, signed webhooks and two-step sign-in. Encrypted chats never leave AChat."
+description: "Reach your own AChat account from a script, an AI assistant or your server: an API with access keys, an assistant connection, signed webhooks, two-step sign-in."
 keywords: [AChat API, AChat MCP, AChat webhooks, access key, connect Claude to AChat, AChat two-step sign-in]
 last_update:
   date: 2026-11-21

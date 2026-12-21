@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
-title: How AChat works
+title: "How AChat works: accounts, rooms and chats"
+sidebar_label: "How AChat works"
 description: The two identities in AChat — an account and an anonymous display name — which chat types exist, where messages live, and how long each kind is kept.
 keywords: [how AChat works, anonymous vs account chat, chat retention, on-device search, offline messages]
 last_update:

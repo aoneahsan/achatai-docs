@@ -179,7 +179,7 @@ export default function HomeHub(): ReactNode {
           </p>
           <p className={styles.updated}>
             <Translate id="home.updated" values={{ date: <time dateTime={HOME_CHANGED}>{changed}</time> }}>
-              {"This page last changed on {date}."}
+              {"Last updated {date}."}
             </Translate>
           </p>
         </div>

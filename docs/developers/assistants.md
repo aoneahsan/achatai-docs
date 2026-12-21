@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: "Connect Claude, ChatGPT, Claude Code or Cursor"
-description: "Connect an AI assistant to your AChat account through AChat's MCP address. Setup for Claude, ChatGPT, Claude Code and Cursor, what you approve, why a delete always waits for your yes, and how to disconnect."
+description: "Connect Claude, ChatGPT, Claude Code or Cursor to AChat through its MCP address: what you approve, why a delete waits for your yes, and how to disconnect."
 keywords: [AChat MCP, connect Claude to AChat, AChat ChatGPT connector, Claude Code MCP, Cursor MCP, AI assistant chat app]
 last_update:
   date: 2026-11-21

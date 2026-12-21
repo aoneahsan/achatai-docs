@@ -1,0 +1,132 @@
+{
+  "id": "achat",
+  "name": "AChat",
+  "alternateNames": ["AChat: Anonymous Chat", "AchatAI"],
+  "kind": "product",
+  "tagline": "Chats with people you choose, rooms with no account.",
+  "definition": "AChat is a messaging app on the web and Android where you keep up with friends, family and communities without handing over a phone number, with end-to-end encrypted personal chats and private groups, and anonymous rooms that need no account at all.",
+  "description": "AChat is a messaging app for the web and Android: encrypted personal chats and groups, communities, and anonymous chat rooms you can open with no account.",
+  "primaryKeyword": "anonymous chat rooms",
+  "secondaryKeywords": [
+    "private messaging app",
+    "encrypted group chat",
+    "chat without a phone number",
+    "community chat app"
+  ],
+  "audience": "People keeping up with friends, family and the communities they belong to, some of whom want a room where they don't have to sign in at all.",
+  "category": "CommunicationApplication",
+  "platforms": ["Web browser", "Android"],
+  "pages": {
+    "pricing": "/pricing",
+    "features": "/features",
+    "download": "/apps",
+    "about": "/about",
+    "aboutDeveloper": "/about-developer",
+    "ecosystem": "/ecosystem",
+    "changelog": "/feed",
+    "compare": "/compare",
+    "faq": "/pricing"
+  },
+  "pricing": [
+    {
+      "name": "Free",
+      "price": 0,
+      "currency": "USD",
+      "unit": "month",
+      "includes": "personal chats, groups, communities, status and anonymous rooms, with no end date"
+    },
+    {
+      "name": "Pro",
+      "price": 9.99,
+      "currency": "USD",
+      "unit": "month",
+      "includes": "one person, higher allowances for files and kept rooms"
+    },
+    {
+      "name": "Team / Family",
+      "price": 8.99,
+      "currency": "USD",
+      "unit": "seat a month, at least 3 seats",
+      "includes": "shared seats for a family or a team; each member's chats stay their own"
+    }
+  ],
+  "releaseDate": "2026-10-03",
+  "version": "1.16.0",
+  "themeColor": "#5b4ef0",
+  "author": {
+    "name": "Ahsan Mahmood",
+    "url": "https://aoneahsan.com",
+    "sameAs": [
+      "https://github.com/aoneahsan",
+      "https://www.linkedin.com/in/aoneahsan",
+      "https://zaions.com"
+    ]
+  },
+  "publisher": {
+    "name": "Zaions",
+    "url": "https://zaions.com",
+    "logo": "https://zaions.com/assets/logos/zaions-mark.png"
+  },
+  "images": {
+    "logo": "/icons/icon-512.png",
+    "og": "/og-image.png",
+    "screenshots": [
+      "/walkthrough/01-chats-1440.webp",
+      "/walkthrough/02-rooms-1440.webp",
+      "/walkthrough/03-groups-1440.webp"
+    ]
+  },
+  "alternatives": [],
+  "facts": [
+    {
+      "label": "Price",
+      "value": "Free with no end date; Pro $9.99 a month; Team / Family $8.99 per seat a month, at least 3 seats",
+      "source": "/pricing",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "label": "Phone number",
+      "value": "not needed: people find you by username, invite link or QR code",
+      "source": "/features",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "label": "Calls",
+      "value": "no voice or video calls",
+      "source": "/features",
+      "checkedOn": "2026-12-21"
+    }
+  ],
+  "related": ["slackvault", "smsapp", "lifewell"],
+  "retired": [],
+  "privatePaths": [
+    "/admin",
+    "/account",
+    "/contacts",
+    "/requests",
+    "/identity",
+    "/status",
+    "/groups",
+    "/search",
+    "/reserved",
+    "/auth",
+    "/oauth",
+    "/developers"
+  ],
+  "locales": ["en", "zh-Hans", "hi", "es", "ar", "fr", "pt-BR", "ru", "ja", "ur", "de"],
+  "socials": [],
+  "sites": {
+    "product": {
+      "origin": "https://achat.aoneahsan.com",
+      "indexNowKey": "01aa4de70de3bab7d460f344d5f57ddf",
+      "touchIcon": "/icons/apple-touch-icon.png"
+    },
+    "docs": {
+      "origin": "https://achat-docs.aoneahsan.com",
+      "indexNowKey": "8c0c0e788b31f8ebcafbfb54b019a84c",
+      "touchIcon": "/img/apple-touch-icon.png",
+      "ecosystem": "/ecosystem/"
+    }
+  },
+  "lastReviewed": "2026-12-21"
+}

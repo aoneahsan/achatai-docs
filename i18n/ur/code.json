@@ -642,5 +642,18 @@
   "sitemap.lead.withPosts": {
     "message": "AChat دستاویزات کا ہر صفحہ، اسی طرح تقسیم جیسے سائیڈ بار میں۔ سرچ انجنز، فیڈ ریڈرز اور AI اسسٹنٹس کے لیے، {sitemap} ہر صفحے کی فہرست دیتا ہے اور {feedXml} بلاگ پوسٹس اور تبدیلیوں کا ریکارڈ RSS کے طور پر دیتا ہے؛ {feedPage} صفحے پر بھی یہی اندراجات ہیں۔",
     "description": "AChat docs site string"
+  },
+  "home.definition": {
+    "message": "AChat ویب اور Android پر ایک میسجنگ ایپ ہے جہاں آپ اپنا فون نمبر دیے بغیر دوستوں، گھر والوں اور کمیونٹیز سے رابطے میں رہتے ہیں؛ ذاتی چیٹس اور پرائیویٹ گروپس اینڈ ٹو اینڈ انکرپٹڈ ہیں، اور گمنام رومز کے لیے کسی اکاؤنٹ کی ضرورت ہی نہیں۔",
+    "description": "The one-sentence definition under the docs home heading (seo/project.seo.json definition)."
+  },
+  "apps.meta.title": {
+    "message": "ویب اور Android پر AChat حاصل کریں"
+  },
+  "feed.meta.title": {
+    "message": "AChat چینج لاگ فیڈ، RSS میں بھی"
+  },
+  "sitemap.meta.title": {
+    "message": "سائٹ میپ: AChat دستاویزات کا ہر صفحہ"
   }
 }

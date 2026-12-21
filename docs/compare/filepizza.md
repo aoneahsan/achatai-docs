@@ -1,7 +1,7 @@
 ---
 sidebar_position: 30
 title: Moving from FilePizza to AChat
-description: "FilePizza sends a file straight from one browser to another while both are open. AChat keeps it in a room for when the other side comes online. Checked 2026-12-20."
+description: "FilePizza sends a file straight from one browser to another while both are open. AChat keeps it in a room for when the other side comes online."
 last_update:
   date: 2026-12-20
   author: AChat team

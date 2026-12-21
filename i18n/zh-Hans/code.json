@@ -642,5 +642,18 @@
   "sitemap.lead.withPosts": {
     "message": "AChat 文档的每一页，按侧边栏的方式分组。给搜索引擎、订阅阅读器和 AI 助手：{sitemap} 列出每一页，{feedXml} 以 RSS 提供博客文章和更新日志；{feedPage} 页面显示同样的条目。",
     "description": "AChat docs site string"
+  },
+  "home.definition": {
+    "message": "AChat 是一款网页版和 Android 版的聊天应用：不用交出手机号，就能和朋友、家人、社区保持联系；个人聊天和私人群组是端到端加密的，匿名房间则完全不需要账号。",
+    "description": "The one-sentence definition under the docs home heading (seo/project.seo.json definition)."
+  },
+  "apps.meta.title": {
+    "message": "在网页和 Android 上获取 AChat"
+  },
+  "feed.meta.title": {
+    "message": "AChat 更新日志，也有 RSS 版"
+  },
+  "sitemap.meta.title": {
+    "message": "网站地图：AChat 文档的每一页"
   }
 }

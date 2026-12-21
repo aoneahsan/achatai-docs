@@ -1,6 +1,7 @@
 ---
 sidebar_position: 95
-title: Changelog
+title: "AChat changelog: what changed and when"
+sidebar_label: "Changelog"
 description: AChat release history — the rebuild that adds personal chats, groups, communities and status, and the earlier releases of the anonymous chat.
 keywords: [AChat changelog, release notes, version history]
 last_update:

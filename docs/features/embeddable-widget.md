@@ -1,7 +1,7 @@
 ---
 sidebar_position: 13
 title: Embeddable widget
-description: Put an AChat anonymous room or community channel on your website, in the page or as a chat button, and choose which websites may show it.
+description: "Put an AChat anonymous room or community channel on your website, in the page or as a chat button, choose which websites may show it, and preview it first."
 keywords: [embed chat widget, website chat, chat iframe, AChat widget]
 last_update:
   date: 2026-09-28

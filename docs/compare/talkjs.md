@@ -1,7 +1,7 @@
 ---
 sidebar_position: 19
 title: Moving from TalkJS to AChat
-description: "TalkJS is a pre-built chat UI tied to your own user accounts, free in development mode. AChat goes live on a free plan for visitors with no accounts. Checked 2026-12-20."
+description: "TalkJS is a pre-built chat UI tied to your own user accounts, free in development mode. AChat goes live on a free plan for visitors with no accounts."
 last_update:
   date: 2026-12-20
   author: AChat team

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 12
 title: Moving from tawk.to to AChat
-description: "tawk.to is a free support chat with a help centre and ticketing. AChat puts a room on your page where visitors talk to each other. When each fits. Checked 2026-12-20."
+description: "tawk.to is a free support chat with a help centre and ticketing. AChat puts a room on your page where visitors talk to each other. When each one fits."
 last_update:
   date: 2026-12-20
   author: AChat team

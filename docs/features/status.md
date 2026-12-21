@@ -1,6 +1,7 @@
 ---
 sidebar_position: 6
-title: Status
+title: "Status: 24-hour updates for your contacts"
+sidebar_label: "Status"
 description: Post a status for your contacts that disappears after 24 hours, choose who sees it, and know that status updates aren't end-to-end encrypted.
 keywords: [status update, 24 hour status, story for contacts, AChat status]
 last_update:

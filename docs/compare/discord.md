@@ -1,7 +1,7 @@
 ---
 sidebar_position: 11
 title: Moving from Discord to AChat
-description: "Moving a Discord server to an AChat community: channels, threads, visitors with no account, and a channel on your website. Voice stays on Discord. Checked 2026-12-20."
+description: "Moving a Discord server to an AChat community: channels, threads, visitors with no account, and a channel on your website. Voice stays on Discord."
 last_update:
   date: 2026-12-20
   author: AChat team

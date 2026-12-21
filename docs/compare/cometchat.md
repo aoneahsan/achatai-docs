@@ -1,7 +1,7 @@
 ---
 sidebar_position: 20
 title: Moving from CometChat to AChat
-description: "CometChat is for developers adding chat to their own app, free for up to 100 users on Build. AChat is a snippet where visitors talk with no account. Checked 2026-12-20."
+description: "CometChat is for developers adding chat to their own app, free for up to 100 users on Build. AChat is a snippet where visitors talk with no account."
 last_update:
   date: 2026-12-20
   author: AChat team

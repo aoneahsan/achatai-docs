@@ -1,7 +1,8 @@
 ---
 sidebar_position: 5
-title: "Verify a licence"
-description: "How to check that a copy of AChat running under another name is licensed, by licence key or by domain, and what each answer means."
+title: "Verify an AChat white-label licence"
+sidebar_label: "Verify a licence"
+description: "How to check that a copy of AChat running under another name is licensed, by licence key or by domain, what each answer means, and where the licence file sits."
 keywords: [verify AChat licence, check white-label licence, licence key check]
 last_update:
   date: 2026-11-13

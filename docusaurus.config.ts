@@ -9,6 +9,7 @@ import notFoundHead from './src/plugins/not-found-head';
 import faqSchema from './src/plugins/faq-schema';
 import linkLawGate from './src/plugins/link-law-gate';
 import rehypeLinkLaw from './src/plugins/rehype-link-law';
+import { withLocaleAlternates } from './src/plugins/sitemap-locales';
 import { BLOG_DESCRIPTION, BLOG_PATH, BLOG_TITLE } from './src/data/blog';
 import { OTHER_PLATFORMS, platformHref } from './src/data/platforms';
 import owner from './src/data/owner-profile.json';
@@ -26,6 +27,12 @@ const HANDLE = owner.person.alternateName.find((name) => /^[a-z0-9]+$/.test(name
 // ---------------------------------------------------------------------------
 
 const SITE_URL = 'https://achat-docs.aoneahsan.com';
+
+/**
+ * The fleet's ten languages in the standard's order, then German (OD-30): the same eleven as the app
+ * (../achat/src/lib/i18n/locales.ts). English, the default, comes first; the sitemap lists every page in each.
+ */
+const LOCALES = ['en', 'zh-Hans', 'hi', 'es', 'ar', 'fr', 'pt-BR', 'ru', 'ja', 'ur', 'de'] as const;
 /** The language this build renders: Docusaurus evaluates the config once per locale and names it here. */
 const LOCALE = process.env.DOCUSAURUS_CURRENT_LOCALE ?? 'en';
 /** An app page in the docs' language (the app prefixes every language but English, like this site). */
@@ -263,7 +270,7 @@ const config: Config = {
   // (../achat/src/lib/i18n/locales.ts). English owns the plain paths; every other language lives under its own prefix.
   i18n: {
     defaultLocale: 'en',
-    locales: ['en', 'zh-Hans', 'hi', 'es', 'ar', 'fr', 'pt-BR', 'ru', 'ja', 'ur', 'de'],
+    locales: [...LOCALES],
     localeConfigs: {
       en: { label: 'English', htmlLang: 'en' },
       'zh-Hans': { label: '简体中文', htmlLang: 'zh-Hans' },
@@ -374,8 +381,11 @@ const config: Config = {
               .map((item) => item.lastmod as string)
               .sort()
               .at(-1);
-            return items.map((item) =>
-              item.url === blogUrl && !item.lastmod && newest ? { ...item, lastmod: newest } : item
+            return withLocaleAlternates(
+              items.map((item) =>
+                item.url === blogUrl && !item.lastmod && newest ? { ...item, lastmod: newest } : item
+              ),
+              LOCALES
             );
           },
         },

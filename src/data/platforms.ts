@@ -26,7 +26,8 @@ export const PLATFORMS: readonly Platform[] = [
 
 export const APPS_PAGE = {
   title: 'Get AChat',
-  description: 'Every place AChat is released: the web app, the Android app on Google Play, and these docs.',
+  description:
+    'Every place AChat is released: the web app in your browser, the Android app on Google Play, and these docs, with a direct link to open or install each one.',
   lead: 'Your chats on the web and on your phone, with these guides a tab away.',
 } as const;
 

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 90
-title: FAQ
+title: "AChat FAQ: accounts, rooms, privacy, plans"
+sidebar_label: "FAQ"
 description: Direct answers about AChat — accounts, encryption, anonymous rooms, how long messages last, plans, location history, account deletion and platforms.
 keywords: [AChat FAQ, is AChat encrypted, anonymous chat questions, AChat plans, delete AChat account]
 last_update:

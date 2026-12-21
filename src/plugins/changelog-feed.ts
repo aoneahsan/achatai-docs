@@ -36,7 +36,7 @@ export interface FeedData {
 
 export const FEED_TITLE = 'AChat Docs changelog';
 const FEED_DESCRIPTION =
-  "AChat's release history, from the changelog in these docs. The in-app release notes at achat.aoneahsan.com/feed are the authority, with the date each change shipped.";
+  "AChat's release history from the changelog in these docs. The in-app release notes at achat.aoneahsan.com/feed are the authority, with each change's date.";
 export const FEED_TITLE_WITH_POSTS = 'AChat Docs: posts and changelog';
 const FEED_DESCRIPTION_WITH_POSTS =
   "The AChat team's posts from the blog, and AChat's release history from the changelog in these docs. The in-app release notes at achat.aoneahsan.com/feed are the authority, with the date each change shipped.";

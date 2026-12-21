@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: Moving from Threema to AChat
-description: "Threema asks for no phone number or email. AChat accounts use Google sign-in, but anonymous rooms need nothing. What to move and what to keep. Checked 2026-12-03."
+description: "Threema asks for no phone number or email. AChat accounts use Google sign-in, but anonymous rooms need nothing. What to move to AChat and what to keep."
 last_update:
   date: 2026-12-03
   author: AChat team

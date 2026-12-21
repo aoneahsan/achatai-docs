@@ -29,7 +29,9 @@ const said = (platform: Platform, field: 'name' | 'title' | 'text' | 'cta') =>
 export default function Apps(): ReactNode {
   const title = translate({ id: 'apps.title', message: APPS_PAGE.title });
   return (
-    <Layout title={title} description={translate({ id: 'apps.description', message: APPS_PAGE.description })}>
+    <Layout
+      title={translate({ id: 'apps.meta.title', message: 'Get AChat on the web and on Android' })}
+      description={translate({ id: 'apps.description', message: APPS_PAGE.description })}>
       <Head>
         <script type="application/ld+json">{APPS_LD}</script>
       </Head>

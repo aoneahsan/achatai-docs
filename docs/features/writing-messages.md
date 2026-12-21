@@ -1,7 +1,8 @@
 ---
 sidebar_position: 11
-title: Writing messages
-description: Drafts, spoilers, maths, mentions, stickers, dictation, on-device translation and read aloud in AChat, and which of them leave your device.
+title: "Writing messages: drafts, mentions, dictation"
+sidebar_label: "Writing messages"
+description: "Drafts, spoilers, maths, mentions, stickers, dictation, on-device translation and read aloud in AChat's message box, and which of them ever leave your device."
 keywords: [chat spoiler, maths in chat, mentions, stickers, dictation, translate message, read aloud, AChat]
 last_update:
   date: 2026-10-05

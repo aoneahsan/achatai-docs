@@ -7,6 +7,7 @@ import Translate, { translate } from '@docusaurus/Translate';
 
 import { OTHER_PLATFORMS, PRIMARY_PLATFORM } from '@site/src/data/platforms';
 import HomeHub from '@site/src/components/HomeHub';
+import facts from '@site/seo/project.seo.json';
 import styles from './index.module.css';
 
 function HomepageHeader(): ReactNode {
@@ -16,7 +17,7 @@ function HomepageHeader(): ReactNode {
       <div className="container">
         <h1 className={styles.heroTitle}>{siteConfig.title}</h1>
         <p className={styles.heroTagline}>
-          {translate({ id: 'site.tagline', message: siteConfig.tagline })}
+          {translate({ id: 'home.definition', message: facts.definition })}
         </p>
         <p className={styles.heroLead}>
           <Translate
@@ -87,7 +88,7 @@ export default function Home(): ReactNode {
       description={translate({
         id: 'home.meta.description',
         message:
-          'Documentation for AChat, a messaging app for personal chats, groups, communities and anonymous rooms on the web and Android. What it does, with each limit beside it.',
+          'Documentation for AChat, a messaging app for personal chats, groups, communities and anonymous rooms on the web and Android, with each limit beside the feature.',
       })}
     >
       <HomepageHeader />

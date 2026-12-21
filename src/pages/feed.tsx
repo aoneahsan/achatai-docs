@@ -16,7 +16,10 @@ export default function FeedPage(): ReactNode {
     ? translate({ id: 'feed.heading.withPosts', message: 'Posts and changelog' })
     : translate({ id: 'feed.heading', message: 'Changelog feed' });
   return (
-    <Layout title={heading} description={data.description}>
+    <Layout
+      title={withPosts ? heading : translate({ id: 'feed.meta.title', message: 'AChat changelog feed, also as RSS' })}
+      description={data.description}
+    >
       <main className="container margin-vert--lg">
         <h1>{heading}</h1>
         <p>

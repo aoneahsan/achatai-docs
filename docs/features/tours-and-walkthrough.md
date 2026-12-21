@@ -1,7 +1,7 @@
 ---
 sidebar_position: 19
 title: Page tours and How AChat works
-description: The page tour on Chats, Features, Plans and pricing, Communities and Account, and the six-step How AChat works page.
+description: "Two ways to learn AChat without leaving it: the page tour on Chats, Features, Plans and pricing, Communities and Account, and the six-step How AChat works page."
 keywords: [AChat tour, how AChat works, AChat walkthrough, AChat help, AChat getting started]
 last_update:
   date: 2026-10-25

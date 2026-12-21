@@ -1,6 +1,7 @@
 ---
 sidebar_position: 18
-title: Plans & pricing
+title: "Plans & pricing: Free, Pro and Team / Family"
+sidebar_label: "Plans & pricing"
 description: AChat's Free, Pro and Team / Family plans, the four allowances they change, how paying by card or bank transfer works, and how referrals earn plan months.
 keywords: [AChat pricing, AChat Pro, family plan, team plan, chat app plans, pay by card, bank transfer, referrals]
 last_update:

@@ -642,5 +642,18 @@
   "sitemap.lead.withPosts": {
     "message": "Все страницы документации AChat, сгруппированные как в боковой панели. Для поисковиков, RSS-ридеров и ИИ-ассистентов {sitemap} перечисляет каждую страницу, а {feedXml} отдаёт публикации блога и историю изменений в RSS; на странице {feedPage} — те же записи.",
     "description": "AChat docs site string"
+  },
+  "home.definition": {
+    "message": "AChat — мессенджер для веба и Android, где вы общаетесь с друзьями, семьёй и сообществами, не сообщая номер телефона: личные чаты и закрытые группы защищены сквозным шифрованием, а анонимным комнатам аккаунт не нужен вовсе.",
+    "description": "The one-sentence definition under the docs home heading (seo/project.seo.json definition)."
+  },
+  "apps.meta.title": {
+    "message": "AChat в браузере и на Android"
+  },
+  "feed.meta.title": {
+    "message": "Журнал изменений AChat, также в RSS"
+  },
+  "sitemap.meta.title": {
+    "message": "Карта сайта: все страницы документации AChat"
   }
 }

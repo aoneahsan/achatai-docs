@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: "What you get per platform"
-description: "The platforms an AChat white-label licence covers today: the web app, and the mobile app (Android, with iOS on request)."
+description: "The platforms an AChat white-label licence covers today: the web app at your own address and the mobile app (Android, with iOS on request), and what isn't sold."
 keywords: [AChat white label web app, AChat white label Android app, white-label iOS chat app]
 last_update:
   date: 2026-11-13

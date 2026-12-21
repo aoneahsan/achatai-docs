@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: Moving from Session to AChat
-description: "Session ties no identifier to you and routes messages through onion routing. When AChat's communities and link rooms are worth adding, and how. Checked 2026-12-18."
+description: "Session ties no identifier to you and routes messages through onion routing. When AChat's communities and link rooms are worth adding, and how to add them."
 last_update:
   date: 2026-12-18
   author: AChat team

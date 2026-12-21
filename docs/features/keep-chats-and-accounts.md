@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: Kept rooms & your account
-description: Keep an anonymous AChat room past its default history, release it, and manage your account — username, data export and account deletion.
+description: "Keep an anonymous AChat room past its default history and release it later, and manage your account: your username, a data export and deleting the account."
 keywords: [keep chat room, kept rooms, delete AChat account, export chat data, change username]
 last_update:
   date: 2026-10-05

@@ -1,7 +1,8 @@
 ---
 sidebar_position: 3
-title: Admin oversight
-description: What AChat's administrators can and can't see and do — chat details but never messages, reports, suspensions, room restrictions, plan grants — and the action log.
+title: "Admin oversight: what AChat admins can see"
+sidebar_label: "Admin oversight"
+description: "What AChat's administrators can and can't see and do: chat details but never messages, reports, suspensions, room restrictions, plan grants and the action log."
 keywords: [AChat admin, moderation, content moderation, admin access to messages, action log]
 last_update:
   date: 2026-10-02

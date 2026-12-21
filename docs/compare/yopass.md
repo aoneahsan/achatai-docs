@@ -1,7 +1,7 @@
 ---
 sidebar_position: 25
 title: Moving from Yopass to AChat
-description: "Yopass makes one-time secret links encrypted in your browser and self-destructing after viewing. AChat keeps a conversation open until you're done. Checked 2026-12-20."
+description: "Yopass makes one-time secret links, encrypted in your browser and destroyed after viewing. AChat keeps a conversation open until you're done with it."
 last_update:
   date: 2026-12-20
   author: AChat team

@@ -167,9 +167,10 @@ describe('built docs search contract', () => {
     expect(existsSync(join(BUILD, 'sitemap.xml'))).toBe(true);
   });
 
-  // Docusaurus writes one sitemap per locale: build/sitemap.xml and build/<locale>/sitemap.xml.
+  // Docusaurus writes one sitemap per locale: build/sitemap.xml and build/<locale>/sitemap.xml. The root one also lists
+  // every page in every language (src/plugins/sitemap-locales.ts), so each URL is checked once.
   const sitemaps = ['', ...LOCALES].map((l) => join(BUILD, l, 'sitemap.xml')).filter((f) => existsSync(f));
-  const urls = sitemaps.flatMap((f) => sitemapUrls(readFileSync(f, 'utf8')));
+  const urls = [...new Set(sitemaps.flatMap((f) => sitemapUrls(readFileSync(f, 'utf8'))))];
 
   it('lists only slashed URLs on this host', () => {
     expect(sitemaps.length).toBe(LOCALES.length + 1);
