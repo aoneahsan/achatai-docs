@@ -1,9 +1,9 @@
 ---
 sidebar_position: 9
 title: Passer de Viber à AChat
-description: "Viber, ce sont des appels et des messages gratuits. Gardez-le pour les appels ; déplacez vos messages vers AChat sans numéro de téléphone, ou essayez d'abord un salon par lien. Vérifié le 2026-12-03."
+description: "Viber, ce sont des appels et des messages gratuits. Gardez-le pour les appels ; déplacez vos messages vers AChat sans numéro de téléphone, ou essayez d'abord un salon par lien. Vérifié le 2026-12-22."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-22
   author: Équipe AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Viber vous offre des appels et des messages gratuits, avec des discussions synchronisées entre vos appareils.** Si les appels comptent autant que l'écrit, gardez Viber : AChat ne fait pas d'appels du tout. On y déplace sa messagerie quand on préfère laisser le numéro de téléphone en dehors, ou qu'on veut un salon que tout le monde peut rejoindre par un lien.
 
-Dernière vérification le 2026-12-03. Voir [AChat et Viber](https://achat.aoneahsan.com/fr/compare/viber) pour la comparaison.
+Dernière vérification le 2026-12-22. Voir [AChat et Viber](https://achat.aoneahsan.com/fr/compare/viber) pour la comparaison.
 
 ## Utiliser les deux
 

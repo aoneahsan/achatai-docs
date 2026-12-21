@@ -1,9 +1,9 @@
 ---
 sidebar_position: 3
 title: Moving from Telegram to AChat
-description: "Leaving Telegram for AChat: link every device you use before you need it, save the recovery key, and rebuild groups from contacts. Checked 2026-12-09."
+description: "Leaving Telegram for AChat: link every device you use before you need it, save the recovery key, and rebuild groups from contacts. Checked 2026-12-22."
 last_update:
-  date: 2026-12-09
+  date: 2026-12-22
   author: AChat team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Telegram is a cloud messenger: you sign in with your phone number, and your chats are simply there on every device.** End-to-end encryption comes only with secret chats. If having everything everywhere matters more to you than that, Telegram fits. AChat encrypts personal chats and private groups end to end as standard and never asks for a phone number. The cost is that your history follows your devices, not a cloud.
 
-Checked 2026-12-09. The side-by-side page is [AChat and Telegram](https://achat.aoneahsan.com/compare/telegram).
+Checked 2026-12-22. The side-by-side page is [AChat and Telegram](https://achat.aoneahsan.com/compare/telegram).
 
 ## Before your first message
 
@@ -29,15 +29,15 @@ Your Telegram history stays in Telegram. AChat doesn't import chats from other a
 
 | Feature | AChat | Telegram |
 |---|---|---|
-| Sign up without a phone number | Yes | No (<a href="https://web.archive.org/web/20261219121157/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
-| End-to-end encryption on personal chats | Yes | Partly (<a href="https://web.archive.org/web/20261219121157/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
-| History comes back on a new device | Partly | Yes (<a href="https://web.archive.org/web/20261219121157/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
+| Sign up without a phone number | Yes | No (<a href="https://web.archive.org/web/20261221210344/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
+| End-to-end encryption on personal chats | Yes | Partly (<a href="https://web.archive.org/web/20261221210344/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
+| History comes back on a new device | Partly | Yes (<a href="https://web.archive.org/web/20261221210344/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 
 That "Partly" is the trade. Another linked device or your recovery key brings your history back. Without either, recovery help can restore it after a seven-day wait, unless you've turned it off. AChat also has no voice or video calls.
 
 | Plan | Price | Source |
 |---|---|---|
-| Private messaging | Free | <a href="https://web.archive.org/web/20261219121157/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
-| Premium | Not stated | <a href="https://web.archive.org/web/20261209042833/https://telegram.org/faq_premium" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
+| Private messaging | Free | <a href="https://web.archive.org/web/20261221210344/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
+| Premium | Not stated | <a href="https://web.archive.org/web/20261221210124/https://telegram.org/faq_premium" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
 Our side is on the [pricing page](https://achat.aoneahsan.com/pricing). The <a href="https://telegram.org" target="_blank" rel="noopener noreferrer nofollow">Telegram website</a> has their current answers.

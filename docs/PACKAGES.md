@@ -1,6 +1,10 @@
 # Documentation dependencies
 
-**Last Updated:** 2026-12-02
+**Last Updated:** 2026-12-22
+
+Pass of 2026-12-22 (`/complete-project` run `2026-12-22-complete`): TypeScript 7.1.2, `oxlint` 1.99.0 with
+`oxlint-tsgolint` 7.1.2000 (its TypeScript 7.1 backend), Vite 8.4.5 and `@types/react` 19.3.4. Typecheck, the typed lint
+gate and the build (1,133 pages, no warnings) pass on them; no source change was needed.
 
 ## December 2026 pass
 

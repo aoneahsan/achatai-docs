@@ -1,9 +1,9 @@
 ---
 sidebar_position: 6
 title: Session سے AChat پر آنا
-description: Session آپ سے کوئی شناخت نہیں جوڑتا اور پیغامات اونین روٹنگ سے بھیجتا ہے۔ کب AChat کی کمیونٹیز اور لنک والے رومز شامل کرنے کے لائق ہیں، اور کیسے۔ 2026-12-18 کو جانچا گیا۔
+description: Session آپ سے کوئی شناخت نہیں جوڑتا اور پیغامات اونین روٹنگ سے بھیجتا ہے۔ کب AChat کی کمیونٹیز اور لنک والے رومز شامل کرنے کے لائق ہیں، اور کیسے۔ 2026-12-22 کو جانچا گیا۔
 last_update:
-  date: 2026-12-18
+  date: 2026-12-22
   author: AChat ٹیم
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Session آپ کا اکاؤنٹ ایسی کسی شناخت کے بغیر بناتا ہے جو آپ سے جڑی ہو، پیغامات اونین روٹنگ سے بھیجتا ہے، اور نئی ڈیوائس پر ریکوری پاس ورڈ سے آپ کی Account ID واپس لاتا ہے۔** جن گفتگوؤں میں یہ اہم ہے، ان کے لیے Session پر رہیں۔ AChat اکاؤنٹ Google سے سائن اِن کرتا ہے۔ AChat شامل کرنے کی وجوہات ہیں چینلز اور تھریڈز والی کمیونٹیز، اور ایسے رومز جن میں لوگ لنک سے شامل ہوتے ہیں۔
 
-2026-12-18 کو جانچا گیا۔ آمنے سامنے: [AChat اور Session](https://achat.aoneahsan.com/ur/compare/session)۔
+2026-12-22 کو جانچا گیا۔ آمنے سامنے: [AChat اور Session](https://achat.aoneahsan.com/ur/compare/session)۔
 
 ## کیا لائیں، اور کیا چھوڑیں
 
@@ -28,10 +28,15 @@ Session سے کچھ بھی امپورٹ نہیں ہوتا۔
 
 | فیچر | AChat | Session |
 |---|---|---|
-| فون نمبر کے بغیر سائن اپ | ہاں | ہاں (<a href="https://web.archive.org/web/20261218150318/https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| ذاتی چیٹس میں اینڈ ٹو اینڈ انکرپشن | ہاں | ہاں (<a href="https://web.archive.org/web/20261218150318/https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| نئی ڈیوائس پر ہسٹری واپس آتی ہے | جزوی | جزوی (<a href="https://web.archive.org/web/20261218150318/https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| فون نمبر کے بغیر سائن اپ | ہاں | ہاں (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| ذاتی چیٹس میں اینڈ ٹو اینڈ انکرپشن | ہاں | ہاں (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| نئی ڈیوائس پر ہسٹری واپس آتی ہے | جزوی | جزوی (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 
 ریکوری کی اور ہر منسلک ڈیوائس کھو دیں، تو آپ کی AChat تاریخ صرف ریکوری مدد بحال کر سکتی ہے، سات دن کے انتظار کے بعد، اگر اسے بند نہیں کیا گیا۔ AChat میں آواز یا ویڈیو کال نہیں۔
 
-Session کی درج کرنے لائق کوئی قیمت ہمیں نہیں ملی۔ AChat کی [قیمتوں کے صفحے](https://achat.aoneahsan.com/ur/pricing) پر ہے۔ خود <a href="https://getsession.org" target="_blank" rel="noopener noreferrer nofollow">Session کی ویب سائٹ</a> پر جانچیں۔
+| پلان | قیمت | ماخذ |
+|---|---|---|
+| Session | مفت | <a href="https://getsession.org/pro" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Pro | $2.99 ماہانہ سے | <a href="https://getsession.org/pro" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+
+AChat کی قیمتیں [قیمتوں کے صفحے](https://achat.aoneahsan.com/ur/pricing) پر ہیں۔ Session کی قیمتیں خود <a href="https://getsession.org" target="_blank" rel="noopener noreferrer nofollow">Session کی ویب سائٹ</a> پر جانچیں۔

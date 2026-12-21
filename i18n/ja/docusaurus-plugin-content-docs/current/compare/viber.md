@@ -1,9 +1,9 @@
 ---
 sidebar_position: 9
 title: Viber から AChat へ
-description: Viber は無料の通話とメッセージ。通話は Viber で続け、メッセージは電話番号なしの AChat へ。まずはリンクでルームを試すのも手です。2026-12-03 確認。
+description: Viber は無料の通話とメッセージ。通話は Viber で続け、メッセージは電話番号なしの AChat へ。まずはリンクでルームを試すのも手です。2026-12-22 確認。
 last_update:
-  date: 2026-12-03
+  date: 2026-12-22
   author: AChat チーム
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Viber は無料の通話とメッセージを提供し、チャットは端末間で同期されます。** 通話が文字と同じくらい大事なら、Viber は残しましょう。AChat には通話がまったくありません。メッセージを移す人は、電話番号を絡めたくないか、誰でもリンクから参加できるルームが欲しいからです。
 
-最終確認 2026-12-03。比較は [AChat と Viber](https://achat.aoneahsan.com/ja/compare/viber) をご覧ください。
+最終確認 2026-12-22。比較は [AChat と Viber](https://achat.aoneahsan.com/ja/compare/viber) をご覧ください。
 
 ## 両方を使う
 

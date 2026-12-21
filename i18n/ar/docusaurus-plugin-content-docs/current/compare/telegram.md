@@ -1,9 +1,9 @@
 ---
 sidebar_position: 3
 title: الانتقال من Telegram إلى AChat
-description: "من Telegram إلى AChat: ربط كل أجهزتك قبل الحاجة إليها، وحفظ مفتاح الاسترداد، وإعادة بناء المجموعات من جهات اتصالك. تم التحقق في 2026-12-09."
+description: "من Telegram إلى AChat: ربط كل أجهزتك قبل الحاجة إليها، وحفظ مفتاح الاسترداد، وإعادة بناء المجموعات من جهات اتصالك. تم التحقق في 2026-12-22."
 last_update:
-  date: 2026-12-09
+  date: 2026-12-22
   author: فريق AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Telegram تطبيق مراسلة سحابي: تسجيل الدخول فيه برقم هاتفك، ومحادثاتك موجودة ببساطة على كل جهاز.** ولا يأتي التشفير من الطرف إلى الطرف إلا مع المحادثات السرية. إن كان وجود كل شيء في كل مكان أهم لك من ذلك، فـ Telegram مناسب. أما AChat فيشفّر المحادثات الشخصية والمجموعات الخاصة من الطرف إلى الطرف افتراضيًا ولا يطلب رقم هاتف أبدًا. والثمن أن سجلّك يتبع أجهزتك، لا سحابة.
 
-تم التحقق في 2026-12-09. وصفحة المقارنة جنبًا إلى جنب هي [AChat وTelegram](https://achat.aoneahsan.com/ar/compare/telegram).
+تم التحقق في 2026-12-22. وصفحة المقارنة جنبًا إلى جنب هي [AChat وTelegram](https://achat.aoneahsan.com/ar/compare/telegram).
 
 ## قبل رسالتك الأولى
 
@@ -29,15 +29,15 @@ last_update:
 
 | الميزة | AChat | Telegram |
 |---|---|---|
-| التسجيل بلا رقم هاتف | نعم | لا (<a href="https://web.archive.org/web/20261219121157/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| تشفير تام بين الطرفين في المحادثات الشخصية | نعم | جزئيًا (<a href="https://web.archive.org/web/20261219121157/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| يعود السجل على جهاز جديد | جزئيًا | نعم (<a href="https://web.archive.org/web/20261219121157/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| التسجيل بلا رقم هاتف | نعم | لا (<a href="https://web.archive.org/web/20261221210344/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| تشفير تام بين الطرفين في المحادثات الشخصية | نعم | جزئيًا (<a href="https://web.archive.org/web/20261221210344/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| يعود السجل على جهاز جديد | جزئيًا | نعم (<a href="https://web.archive.org/web/20261221210344/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 
 ذلك «جزئيًا» هو المقايضة. جهاز مرتبط آخر أو مفتاح الاسترداد يعيد سجلّك. ودون أيٍّ منهما، تستطيع مساعدة الاسترداد استعادته بعد انتظار سبعة أيام، ما لم تكن قد أُوقفت. وليس في AChat أيضًا مكالمات صوتية أو مرئية.
 
 | الخطة | السعر | المصدر |
 |---|---|---|
-| المراسلة الخاصة | مجاني | <a href="https://web.archive.org/web/20261219121157/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Premium | غير مذكور | <a href="https://web.archive.org/web/20261209042833/https://telegram.org/faq_premium" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| المراسلة الخاصة | مجاني | <a href="https://web.archive.org/web/20261221210344/https://telegram.org/faq" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Premium | غير مذكور | <a href="https://web.archive.org/web/20261221210124/https://telegram.org/faq_premium" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
 جانبنا في [صفحة الأسعار](https://achat.aoneahsan.com/ar/pricing). وفي <a href="https://telegram.org" target="_blank" rel="noopener noreferrer nofollow">موقع Telegram</a> إجاباتهم الحالية.

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 6
 title: Do Session para o AChat
-description: "O Session não liga nenhum identificador a você e envia mensagens por roteamento cebola. Quando vale a pena somar as comunidades e as salas por link do AChat, e como. Conferido em 2026-12-18."
+description: "O Session não liga nenhum identificador a você e envia mensagens por roteamento cebola. Quando vale a pena somar as comunidades e as salas por link do AChat, e como. Conferido em 2026-12-22."
 last_update:
-  date: 2026-12-18
+  date: 2026-12-22
   author: Equipe do AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **O Session cria a sua conta sem nenhum identificador ligado a você, manda as mensagens por roteamento cebola e restaura o seu Account ID num aparelho novo a partir de uma senha de recuperação.** Para as conversas em que isso importa, fique no Session. Uma conta do AChat entra com o Google. Os motivos para somar o AChat são comunidades com canais e conversas paralelas, e salas em que as pessoas entram por um link.
 
-Conferido em 2026-12-18. Lado a lado: [AChat e Session](https://achat.aoneahsan.com/pt-BR/compare/session).
+Conferido em 2026-12-22. Lado a lado: [AChat e Session](https://achat.aoneahsan.com/pt-BR/compare/session).
 
 ## O que trazer, e o que deixar
 
@@ -28,10 +28,15 @@ Nada é importado do Session.
 
 | Recurso | AChat | Session |
 |---|---|---|
-| Cadastro sem número de telefone | Sim | Sim (<a href="https://web.archive.org/web/20261218150318/https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
-| Criptografia de ponta a ponta nas conversas pessoais | Sim | Sim (<a href="https://web.archive.org/web/20261218150318/https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
-| O histórico volta em um dispositivo novo | Em parte | Em parte (<a href="https://web.archive.org/web/20261218150318/https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
+| Cadastro sem número de telefone | Sim | Sim (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
+| Criptografia de ponta a ponta nas conversas pessoais | Sim | Sim (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
+| O histórico volta em um dispositivo novo | Em parte | Em parte (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
 
 Perdeu a chave de recuperação e todos os aparelhos vinculados, só a ajuda de recuperação consegue restaurar o seu histórico do AChat, depois de uma espera de sete dias, a não ser que você a tenha desativado. O AChat não tem chamadas de voz nem de vídeo.
 
-Não encontramos preço para listar do Session. Os do AChat estão na [página de preços](https://achat.aoneahsan.com/pt-BR/pricing). Confira você mesmo no <a href="https://getsession.org" target="_blank" rel="noopener noreferrer nofollow">site do Session</a>.
+| Plano | Preço | Fonte |
+|---|---|---|
+| Session | Grátis | <a href="https://getsession.org/pro" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Pro | a partir de US$ 2,99 por mês | <a href="https://getsession.org/pro" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+
+Os preços do AChat estão na [página de preços](https://achat.aoneahsan.com/pt-BR/pricing). Confira os do Session por conta própria no <a href="https://getsession.org" target="_blank" rel="noopener noreferrer nofollow">site do Session</a>.

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 6
 title: Pasarte de Session a AChat
-description: "Session no vincula ningún identificador a ti y envía los mensajes por enrutamiento cebolla. Cuándo merece la pena sumar las comunidades y las salas por enlace de AChat, y cómo. Comprobado el 2026-12-18."
+description: "Session no vincula ningún identificador a ti y envía los mensajes por enrutamiento cebolla. Cuándo merece la pena sumar las comunidades y las salas por enlace de AChat, y cómo. Comprobado el 2026-12-22."
 last_update:
-  date: 2026-12-18
+  date: 2026-12-22
   author: Equipo de AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Session crea tu cuenta sin ningún identificador vinculado a ti, envía los mensajes por enrutamiento cebolla y recupera tu Account ID en un dispositivo nuevo con una contraseña de recuperación.** Para las conversaciones en las que eso importa, quédate en Session. Una cuenta de AChat inicia sesión con Google. Los motivos para sumar AChat son las comunidades con canales e hilos, y las salas a las que la gente se une desde un enlace.
 
-Comprobado el 2026-12-18. Lado a lado: [AChat y Session](https://achat.aoneahsan.com/es/compare/session).
+Comprobado el 2026-12-22. Lado a lado: [AChat y Session](https://achat.aoneahsan.com/es/compare/session).
 
 ## Qué traer y qué dejar
 
@@ -28,10 +28,15 @@ No se importa nada de Session.
 
 | Función | AChat | Session |
 |---|---|---|
-| Registro sin número de teléfono | Sí | Sí (<a href="https://web.archive.org/web/20261218150318/https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
-| Cifrado de extremo a extremo en chats personales | Sí | Sí (<a href="https://web.archive.org/web/20261218150318/https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
-| El historial vuelve en un dispositivo nuevo | En parte | En parte (<a href="https://web.archive.org/web/20261218150318/https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
+| Registro sin número de teléfono | Sí | Sí (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
+| Cifrado de extremo a extremo en chats personales | Sí | Sí (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
+| El historial vuelve en un dispositivo nuevo | En parte | En parte (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
 
 Si pierdes la clave de recuperación y todos los dispositivos vinculados, solo la ayuda de recuperación puede restaurar tu historial de AChat, tras una espera de siete días, salvo que la hayas desactivado. AChat no tiene llamadas de voz ni de vídeo.
 
-No encontramos un precio que indicar de Session. Los de AChat están en la [página de precios](https://achat.aoneahsan.com/es/pricing). Compruébalo tú en la <a href="https://getsession.org" target="_blank" rel="noopener noreferrer nofollow">web de Session</a>.
+| Plan | Precio | Fuente |
+|---|---|---|
+| Session | Gratis | <a href="https://getsession.org/pro" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
+| Pro | desde 2,99 US$ al mes | <a href="https://getsession.org/pro" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
+
+Los de AChat están en la [página de precios](https://achat.aoneahsan.com/es/pricing). Comprueba tú los de Session en la <a href="https://getsession.org" target="_blank" rel="noopener noreferrer nofollow">web de Session</a>.

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 5
 title: Переход из Threema в AChat
-description: "Threema не просит ни номера телефона, ни почты. Аккаунты AChat входят через Google, но анонимным комнатам не нужно ничего. Что переносить, а что оставить. Проверено 2026-12-03."
+description: "Threema не просит ни номера телефона, ни почты. Аккаунты AChat входят через Google, но анонимным комнатам не нужно ничего. Что переносить, а что оставить. Проверено 2026-12-22."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-22
   author: Команда AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Threema не просит ни номера телефона, ни почты и отдельно сохраняет ваш ID и чаты.** Если вы выбрали его именно потому, что при регистрации не нужно отдавать личные данные, оставайтесь. Аккаунт AChat входит через Google, так что он не настолько «пустой». Что добавляет AChat — это комнаты, в которые любой может войти по ссылке, и чат, который можно поставить на сайт.
 
-Проверено 2026-12-03. Сравнение рядом — на странице [AChat и Threema](https://achat.aoneahsan.com/ru/compare/threema).
+Проверено 2026-12-22. Сравнение рядом — на странице [AChat и Threema](https://achat.aoneahsan.com/ru/compare/threema).
 
 ## Два способа войти
 
@@ -31,14 +31,14 @@ last_update:
 
 | Возможность | AChat | Threema |
 |---|---|---|
-| Регистрация без номера телефона | Да | Да (<a href="https://web.archive.org/web/20261218112823/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">их страница</a>) |
-| Сквозное шифрование личных чатов | Да | Да (<a href="https://web.archive.org/web/20261218112823/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">их страница</a>) |
-| История возвращается на новом устройстве | Частично | Частично (<a href="https://web.archive.org/web/20261125193852/https://threema.com/en/faq/features" target="_blank" rel="noopener noreferrer nofollow">их страница</a>) |
+| Регистрация без номера телефона | Да | Да (<a href="https://web.archive.org/web/20261221210235/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">их страница</a>) |
+| Сквозное шифрование личных чатов | Да | Да (<a href="https://web.archive.org/web/20261221210235/https://threema.com/en" target="_blank" rel="noopener noreferrer nofollow">их страница</a>) |
+| История возвращается на новом устройстве | Частично | Частично (<a href="https://web.archive.org/web/20261221210210/https://threema.com/en/faq/features" target="_blank" rel="noopener noreferrer nofollow">их страница</a>) |
 
 Без привязанного устройства или ключа восстановления историю AChat может восстановить только помощь с восстановлением, после семи дней ожидания, если вы её не выключили. Голосовых и видеозвонков в AChat нет.
 
 | Тариф | Цена | Источник |
 |---|---|---|
-| Threema Private | 6,00 единоразово, в CHF, EUR или USD; цена зависит от магазина приложений и страны | <a href="https://web.archive.org/web/20261126142340/https://threema.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Threema Private | 6,00 единоразово, в CHF, EUR или USD; цена зависит от магазина приложений и страны | <a href="https://web.archive.org/web/20261221210145/https://threema.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
 
 Цены AChat — на [странице цен](https://achat.aoneahsan.com/ru/pricing). Цены Threema — на <a href="https://threema.ch/en" target="_blank" rel="noopener noreferrer nofollow">сайте Threema</a>.

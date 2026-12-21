@@ -1,9 +1,9 @@
 ---
 sidebar_position: 6
 title: Passer de Session à AChat
-description: "Session ne vous associe aucun identifiant et fait transiter les messages par routage en oignon. Quand les communautés et salons par lien d'AChat valent d'être ajoutés, et comment. Vérifié le 2026-12-18."
+description: "Session ne vous associe aucun identifiant et fait transiter les messages par routage en oignon. Quand les communautés et salons par lien d'AChat valent d'être ajoutés, et comment. Vérifié le 2026-12-22."
 last_update:
-  date: 2026-12-18
+  date: 2026-12-22
   author: Équipe AChat
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Session crée votre compte sans aucun identifiant lié à vous, fait passer les messages par routage en oignon et restaure votre Account ID sur un nouvel appareil grâce à un mot de passe de récupération.** Pour les conversations où cela compte, restez sur Session. Un compte AChat se connecte avec Google. Les raisons d'ajouter AChat sont les communautés avec canaux et fils, et les salons que l'on rejoint par un lien.
 
-Vérifié le 2026-12-18. Côte à côte : [AChat et Session](https://achat.aoneahsan.com/fr/compare/session).
+Vérifié le 2026-12-22. Côte à côte : [AChat et Session](https://achat.aoneahsan.com/fr/compare/session).
 
 ## Ce qu'il faut apporter, et ce qu'il faut laisser
 
@@ -28,10 +28,15 @@ Rien n'est importé depuis Session.
 
 | Fonctionnalité | AChat | Session |
 |---|---|---|
-| Inscription sans numéro de téléphone | Oui | Oui (<a href="https://web.archive.org/web/20261218150318/https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
-| Chiffrement de bout en bout des chats personnels | Oui | Oui (<a href="https://web.archive.org/web/20261218150318/https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
-| L'historique revient sur un nouvel appareil | En partie | En partie (<a href="https://web.archive.org/web/20261218150318/https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
+| Inscription sans numéro de téléphone | Oui | Oui (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
+| Chiffrement de bout en bout des chats personnels | Oui | Oui (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
+| L'historique revient sur un nouvel appareil | En partie | En partie (<a href="https://getsession.org/faq" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
 
 Perdez la clé de récupération et tous vos appareils associés, et seule l'aide à la récupération peut restaurer votre historique AChat, après une attente de sept jours, sauf si vous l'avez désactivée. AChat n'a pas d'appels vocaux ou vidéo.
 
-Nous n'avons pas trouvé de prix à indiquer pour Session. Ceux d'AChat sont sur la [page des tarifs](https://achat.aoneahsan.com/fr/pricing). Vérifiez par vous-même sur le <a href="https://getsession.org" target="_blank" rel="noopener noreferrer nofollow">site de Session</a>.
+| Forfait | Prix | Source |
+|---|---|---|
+| Session | Gratuit | <a href="https://getsession.org/pro" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Pro | à partir de 2,99 $ par mois | <a href="https://getsession.org/pro" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+
+Les prix d'AChat sont sur la [page des tarifs](https://achat.aoneahsan.com/fr/pricing). Vérifiez ceux de Session par vous-même sur le <a href="https://getsession.org" target="_blank" rel="noopener noreferrer nofollow">site de Session</a>.

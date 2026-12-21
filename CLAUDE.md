@@ -1,12 +1,12 @@
 # AChat documentation
 
-**Last Updated:** 2026-12-07
+**Last Updated:** 2026-12-22 (stack line: TypeScript 7.1.2); 2026-12-07
 
 | Context | Value |
 |---|---|
 | Repository | Public `aoneahsan/achatai-docs` · `main` (live rebuild docs) · `rebuild-release` (retained branch at the same commit) · remote `o` |
 | Product source | The app at `../achat` (the rebuild, live since the W9 cutover) |
-| Stack | Docusaurus 3.10.2 · TypeScript 7.0.2 · Node 26 LTS · Yarn 4.19.0 (`yarn.lock`) |
+| Stack | Docusaurus 3.10.2 · TypeScript 7.1.2 · Node 26 LTS · Yarn 4.19.0 (`yarn.lock`) |
 | Last optimized | 2026-12-07 |
 | Next routine optimization eligible | 2027-01-06 |
 | Guide bytes | 6,253 B |

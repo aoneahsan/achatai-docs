@@ -1,9 +1,9 @@
 ---
 sidebar_position: 9
 title: Von Viber zu AChat wechseln
-description: "Viber steht für kostenlose Anrufe und Nachrichten. Behalte es für Anrufe; zieh deine Nachrichten ohne Telefonnummer zu AChat um, oder probier erst einen Raum per Link. Geprüft am 2026-12-03."
+description: "Viber steht für kostenlose Anrufe und Nachrichten. Behalte es für Anrufe; zieh deine Nachrichten ohne Telefonnummer zu AChat um, oder probier erst einen Raum per Link. Geprüft am 2026-12-22."
 last_update:
-  date: 2026-12-03
+  date: 2026-12-22
   author: AChat-Team
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Viber gibt dir kostenlose Anrufe und Nachrichten, mit Chats, die zwischen deinen Geräten synchron bleiben.** Sind Anrufe genauso wichtig wie Schreiben, behalte Viber; AChat telefoniert überhaupt nicht. Leute ziehen ihre Nachrichten um, wenn sie die Telefonnummer lieber heraushalten oder einen Raum wollen, dem jeder per Link beitreten kann.
 
-Zuletzt geprüft am 2026-12-03. Den Vergleich gibt es unter [AChat und Viber](https://achat.aoneahsan.com/de/compare/viber).
+Zuletzt geprüft am 2026-12-22. Den Vergleich gibt es unter [AChat und Viber](https://achat.aoneahsan.com/de/compare/viber).
 
 ## Beides nutzen
 

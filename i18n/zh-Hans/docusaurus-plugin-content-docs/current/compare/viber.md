@@ -1,9 +1,9 @@
 ---
 sidebar_position: 9
 title: 从 Viber 搬到 AChat
-description: Viber 是免费通话和消息。通话继续用它；把消息搬到不需要手机号的 AChat，或先用链接试一个房间。核对于 2026-12-03。
+description: Viber 是免费通话和消息。通话继续用它；把消息搬到不需要手机号的 AChat，或先用链接试一个房间。核对于 2026-12-22。
 last_update:
-  date: 2026-12-03
+  date: 2026-12-22
   author: AChat 团队
 ---
 
@@ -11,7 +11,7 @@ last_update:
 
 **Viber 提供免费通话和消息，聊天在你的设备之间同步。** 通话和打字一样重要时，留着 Viber；AChat 完全不做通话。人们搬走消息，是因为更想不牵扯手机号，或者想要一个谁都能凭链接加入的房间。
 
-最后核对于 2026-12-03。对比见 [AChat 与 Viber](https://achat.aoneahsan.com/zh-Hans/compare/viber)。
+最后核对于 2026-12-22。对比见 [AChat 与 Viber](https://achat.aoneahsan.com/zh-Hans/compare/viber)。
 
 ## 两个一起用
 
