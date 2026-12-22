@@ -4,6 +4,10 @@
   background: var(--ifm-color-primary-darkest);
   color: #fff;
   padding-block: 3rem;
+  /* Below the fold on every page: drawn when it nears the screen, keeping its last drawn height after that. Until then
+     its content holds 28rem, which with the padding is the 536-541 px it measures (22 December 2026). */
+  content-visibility: auto;
+  contain-intrinsic-block-size: auto 28rem;
 }
 .inner {
   max-width: var(--ifm-container-width-xl);

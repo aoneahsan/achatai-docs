@@ -18,7 +18,7 @@ last_update:
 - **Meldungen:** über Personen, Räume und Communities. Admins sehen nur, was die meldende Person schicken wollte, nie, wer es geschickt hat.
 - **Privater Standortverlauf:** Admins können ihn nicht öffnen.
 
-## Was Admins tun können {#what-admins-can-do}
+## Was Admins tun können {/* #what-admins-can-do */}
 
 | Aktion | Wirkung |
 |---|---|

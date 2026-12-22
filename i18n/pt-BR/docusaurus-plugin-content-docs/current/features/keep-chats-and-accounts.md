@@ -36,7 +36,7 @@ A página **Conta** tem estas abas: **Conta**, **Dispositivos**, **Recuperação
 - **Foto de perfil:** troque a foto da sua conta Google por uma sua.
 - **Exportação:** **Dados** te dá um arquivo com o seu perfil, os seus contatos e as conversas que este aparelho consegue ler, gerado no seu aparelho. Guarde num lugar privado.
 
-## Excluir sua conta {#delete-your-account}
+## Excluir sua conta {/* #delete-your-account */}
 
 1. Abra **Conta**, depois a aba **Dados**, e escolha **Excluir conta**.
 2. Se você é dono de um grupo ou comunidade, passe a posse para outra pessoa antes.

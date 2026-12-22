@@ -29,7 +29,7 @@ Un grupo reúne a personas de tus contactos en un chat con cifrado de extremo a 
 
 Un mensaje que borra un admin va a la Papelera del grupo, y solo los admins pueden restaurarlo.
 
-### Grupos que dejaste {#groups-youve-left}
+### Grupos que dejaste {/* #groups-youve-left */}
 
 Un grupo que dejaste, o del que te quitaron, se queda en tu lista de chats en los dispositivos que lo habían abierto. Ábrelo para leer los mensajes que ya están en ese dispositivo, bajo un aviso que dice que saliste o que te quitaron. Es de solo lectura: no hay cuadro de mensaje, y los mensajes no tienen respuesta, reacción ni otras acciones. No llegan mensajes nuevos, y estos grupos no entran en la [búsqueda](/features/search-and-history).
 

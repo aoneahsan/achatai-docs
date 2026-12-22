@@ -23,7 +23,7 @@ last_update:
 
 Alle vier sind in der App: Schlüssel, verbundene Apps und Webhooks unter **Konto › Andere Apps**, die Anmeldung in zwei Schritten unter **Konto › Sicherheit**.
 
-## Was andere Apps erreichen {#what-other-apps-can-reach}
+## Was andere Apps erreichen {/* #what-other-apps-can-reach */}
 
 Eine App kommt nur über einen Schlüssel herein, den du erstellt hast, oder eine Verbindung, die du erlaubt hast. In beiden Fällen gelten drei Regeln.
 
@@ -35,7 +35,7 @@ Eine App kommt nur über einen Schlüssel herein, den du erstellt hast, oder ein
 
 Die letzte Regel ist keine Einstellung. Die Nachrichten deiner Direktchats, Gruppen und Räume mit Passwort sind auf deinen Geräten verschlossen, und die Server von AChat können sie nicht lesen, also auch kein Schlüssel und kein Assistent. Dasselbe gilt für deine Geräteschlüssel, deinen Wiederherstellungsschlüssel und deine Codes für die Anmeldung in zwei Schritten. Siehe [Sicherheit und Verschlüsselung](/concepts/security-and-encryption).
 
-## Was dein Tarif erlaubt {#what-your-plan-allows}
+## Was dein Tarif erlaubt {/* #what-your-plan-allows */}
 
 | | Free | Pro | Team / Family |
 |---|---|---|---|

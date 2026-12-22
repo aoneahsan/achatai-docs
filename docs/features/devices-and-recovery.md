@@ -35,7 +35,7 @@ Removing a device signs it out and stops new messages reaching it. Anything alre
 
 Without a recovery key or a linked device, only recovery help can restore your message history, and only while it's on.
 
-## Recovery help {#recovery-help}
+## Recovery help {/* #recovery-help */}
 
 If you lose every linked device and your recovery key, AChat can help restore your chat history after you sign in, pass two-step verification and wait seven days. Your account email receives notices along the way.
 

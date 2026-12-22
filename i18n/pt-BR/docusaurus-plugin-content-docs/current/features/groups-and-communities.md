@@ -29,7 +29,7 @@ Um grupo reúne pessoas dos seus contatos numa conversa com criptografia de pont
 
 Uma mensagem que um admin apaga vai para a Lixeira do grupo, e só admins podem restaurá-la.
 
-### Grupos de que você saiu {#groups-youve-left}
+### Grupos de que você saiu {/* #groups-youve-left */}
 
 Um grupo de que você saiu, ou do qual foi removido, continua na lista de conversas dos aparelhos que o abriram. Abra para ler as mensagens que já estão naquele aparelho, sob uma faixa que diz que você saiu ou foi removido. É só leitura: não há caixa de mensagem, e as mensagens não têm resposta, reação nem outras ações. Mensagens novas não chegam, e esses grupos não entram na [busca](/features/search-and-history).
 

@@ -87,7 +87,7 @@ curl -s "$ACHAT_API/status?kind.eq=text&created_at.gte=2026-11-21T00:00:00Z&sort
   -H "Authorization: Bearer $ACHAT_KEY"
 ```
 
-## Limites {#limits}
+## Limites {/* #limits */}
 
 Chaque clé ou connexion peut faire 120 requêtes par minute. En plus, votre forfait fixe combien de requêtes le compte entier peut faire chaque jour, comptées à partir de minuit UTC sur toutes les clés et tous les assistants (5 000 sur Free par défaut ; voir [ce que permet votre forfait](./index.md#what-your-plan-allows)). Chaque réponse porte `ratelimit-limit`, `ratelimit-remaining` et `ratelimit-reset` (les secondes avant la remise à zéro de la limite la plus stricte) ; un `429` ajoute `retry-after` en secondes. Les requêtes continuent de compter pendant les refus : patientez plutôt que de réessayer en boucle.
 
@@ -224,7 +224,7 @@ curl -s "$ACHAT_API/chats?kind.eq=anonymous_room" -H "Authorization: Bearer $ACH
 
 Une discussion directe, un groupe ou un salon avec mot de passe figure dans la liste, avec son nom et l'heure de son dernier message, mais jamais ses messages.
 
-## Messages {#messages}
+## Messages {/* #messages */}
 
 Les messages des salons ouverts et des canaux dont vous faites partie, tels qu'ils ont été écrits : lecture seule, avec `chats:read`. Les salons avec mot de passe, les discussions directes et les groupes n'y figurent pas, pas plus que les messages à vue unique, les messages retirés par un modérateur, les pièces jointes, les réactions ou les sondages.
 

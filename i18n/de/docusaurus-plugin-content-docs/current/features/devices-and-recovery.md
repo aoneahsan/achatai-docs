@@ -35,7 +35,7 @@ Ein Gerät zu entfernen meldet es ab, und neue Nachrichten erreichen es nicht me
 
 Ohne Wiederherstellungsschlüssel und ohne verknüpftes Gerät kann nur die Wiederherstellungshilfe deinen Nachrichtenverlauf wiederherstellen, und nur, solange sie an ist.
 
-## Wiederherstellungshilfe {#recovery-help}
+## Wiederherstellungshilfe {/* #recovery-help */}
 
 Wenn du alle verknüpften Geräte und deinen Wiederherstellungsschlüssel verlierst, kann AChat helfen, deinen Chatverlauf wiederherzustellen, nachdem du dich angemeldet, die Bestätigung in zwei Schritten bestanden und sieben Tage gewartet hast. Die E-Mail-Adresse deines Kontos bekommt dabei Hinweise.
 

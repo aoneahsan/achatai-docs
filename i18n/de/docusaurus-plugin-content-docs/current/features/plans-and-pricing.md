@@ -35,7 +35,7 @@ Du bezahlst im Web, angemeldet in deinem Konto. Wähl auf der Preisseite einen T
 
 **Abbrechen** über die Preisseite oder **Konto**: Dein Tarif läuft bis zum Ende des bezahlten Zeitraums, und keine Verlängerungszahlung wird erwartet.
 
-### Karte {#card}
+### Karte {/* #card */}
 
 Kartenzahlungen nimmt Polar (Polar Software, Inc.) entgegen, das den Tarif verkauft. Du gibst deine Karte auf einer Seite von Polar ein, und AChat erhält deine Kartennummer nie.
 

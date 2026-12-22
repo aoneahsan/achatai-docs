@@ -87,7 +87,7 @@ curl -s "$ACHAT_API/status?kind.eq=text&created_at.gte=2026-11-21T00:00:00Z&sort
   -H "Authorization: Bearer $ACHAT_KEY"
 ```
 
-## Límites {#limits}
+## Límites {/* #limits */}
 
 Cada clave o conexión puede hacer 120 solicitudes por minuto. Además, tu plan fija cuántas solicitudes puede hacer la cuenta entera al día, contadas desde la medianoche UTC sumando todas las claves y asistentes (5000 en Free de forma predeterminada; consulta [lo que permite tu plan](./index.md#what-your-plan-allows)). Cada respuesta lleva `ratelimit-limit`, `ratelimit-remaining` y `ratelimit-reset` (segundos hasta que se reinicia el límite más estricto); un `429` añade `retry-after` en segundos. Las solicitudes siguen contando mientras se te rechaza, así que espera en lugar de reintentar en bucle.
 
@@ -224,7 +224,7 @@ curl -s "$ACHAT_API/chats?kind.eq=anonymous_room" -H "Authorization: Bearer $ACH
 
 Un chat directo, un grupo o una sala con contraseña aparece en la lista, con su nombre y la hora de su último mensaje, pero sus mensajes nunca.
 
-## Mensajes {#messages}
+## Mensajes {/* #messages */}
 
 Los mensajes de las salas abiertas y los canales a los que perteneces, tal como se escribieron: solo lectura, con `chats:read`. Las salas con contraseña, los chats directos y los grupos no están aquí, ni tampoco los mensajes de una sola visualización, los mensajes que quitó un moderador, los adjuntos, las reacciones o las encuestas.
 

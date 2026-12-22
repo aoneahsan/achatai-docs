@@ -23,7 +23,7 @@ last_update:
 
 这四项都在应用里：密钥、已连接的应用和 Webhook 在 **账户 › 其他应用** 下，两步登录在 **账户 › 安全** 下。
 
-## 其他应用能访问什么 {#what-other-apps-can-reach}
+## 其他应用能访问什么 {/* #what-other-apps-can-reach */}
 
 应用只能通过你创建的密钥或你批准的连接进来。无论哪种，都遵守三条规则。
 
@@ -35,7 +35,7 @@ last_update:
 
 最后一条不是一个设置。你的私人聊天、群组和带密码房间里的消息锁在你的设备上，AChat 的服务器读不了，所以任何密钥或助手也读不了。你的设备密钥、恢复密钥和两步验证码也一样。见[安全与加密](/concepts/security-and-encryption)。
 
-## 你的套餐允许什么 {#what-your-plan-allows}
+## 你的套餐允许什么 {/* #what-your-plan-allows */}
 
 | | Free | Pro | Team / Family |
 |---|---|---|---|

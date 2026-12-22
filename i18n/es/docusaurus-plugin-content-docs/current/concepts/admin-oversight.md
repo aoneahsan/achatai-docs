@@ -18,7 +18,7 @@ last_update:
 - **Denuncias:** sobre personas, salas y comunidades. Los admins ven solo lo que quien denunció eligió enviar, nunca quién lo envió.
 - **Historial de ubicación privado:** los admins no pueden abrirlo.
 
-## Qué pueden hacer los admins {#what-admins-can-do}
+## Qué pueden hacer los admins {/* #what-admins-can-do */}
 
 | Acción | Efecto |
 |---|---|

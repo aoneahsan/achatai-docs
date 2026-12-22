@@ -24,7 +24,7 @@ Crear una clave requiere haber iniciado sesión en los últimos 10 minutos. Con 
 
 AChat te envía un correo cada vez que se crea una clave.
 
-## Permisos {#permissions}
+## Permisos {/* #permissions */}
 
 Cada tipo de dato tiene hasta tres casillas: **Leer**, **Cambiar** y **Borrar**. Cambiar incluye Leer. Borrar no incluye nada más y nunca se marca por ti.
 

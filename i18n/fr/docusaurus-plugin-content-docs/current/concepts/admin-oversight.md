@@ -18,7 +18,7 @@ last_update:
 - **Signalements :** sur des personnes, des salons et des communautés. Les admins ne voient que ce que la personne qui signale a choisi d'envoyer, jamais qui l'a envoyé.
 - **Historique de localisation privé :** les admins ne peuvent pas l'ouvrir.
 
-## Ce que peuvent faire les admins {#what-admins-can-do}
+## Ce que peuvent faire les admins {/* #what-admins-can-do */}
 
 | Action | Effet |
 |---|---|

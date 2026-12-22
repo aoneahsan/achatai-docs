@@ -82,7 +82,7 @@ Cada ferramenta precisa da permissão ao lado, e a lista de ferramentas do assis
 
 Os campos são os da API; veja [A API do AChat](./api.md). Listas retornam até 50 registros por chamada, com um cursor para a próxima página. Mensagens vêm só de salas abertas e canais. Uma conversa direta, um grupo ou uma sala com senha mostram o nome e os membros, nunca o que foi dito.
 
-## Exclusões esperam por você {#deletes-wait-for-you}
+## Exclusões esperam por você {/* #deletes-wait-for-you */}
 
 Um assistente nunca apaga. Quando você pede para tirar um post de status ou desbloquear alguém, ele chama `prepare_delete_status` ou `prepare_delete_blocks`, e o AChat responde com um link para `https://achat.aoneahsan.com/developers/confirm/…`.
 

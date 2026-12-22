@@ -24,7 +24,7 @@ Zum Erstellen eines Schlüssels brauchst du eine Anmeldung in den letzten 10 Min
 
 AChat schickt dir jedes Mal eine E-Mail, wenn ein Schlüssel erstellt wird.
 
-## Berechtigungen {#permissions}
+## Berechtigungen {/* #permissions */}
 
 Jede Art von Daten hat bis zu drei Häkchen: **Lesen**, **Ändern** und **Löschen**. Ändern schließt Lesen ein. Löschen schließt nichts anderes ein und wird nie für dich angekreuzt.
 

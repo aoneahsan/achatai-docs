@@ -35,7 +35,7 @@ Tu paies sur le web, connecté à ton compte. Choisis un forfait sur la page des
 
 **Annuler** depuis la page des tarifs ou **Compte** : ton forfait court jusqu'à la fin de la période payée, et aucun paiement de renouvellement n'est attendu.
 
-### Carte {#card}
+### Carte {/* #card */}
 
 Les paiements par carte sont encaissés par Polar (Polar Software, Inc.), qui vend le forfait. Tu saisis ta carte sur une page gérée par Polar, et AChat ne reçoit jamais ton numéro de carte.
 

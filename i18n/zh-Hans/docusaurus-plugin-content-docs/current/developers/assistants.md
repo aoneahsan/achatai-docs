@@ -82,7 +82,7 @@ AChat 上的授权页面会写明应用名称、它把你送回的地址，以�
 
 字段和 API 的一样；见 [AChat API](./api.md)。列表每次调用最多返回 50 条记录，并附带获取下一页的游标。消息只来自开放房间和频道。私人聊天、群组或带密码的房间只显示名称和成员，从不显示说了什么。
 
-## 删除要等你 {#deletes-wait-for-you}
+## 删除要等你 {/* #deletes-wait-for-you */}
 
 助手从不删除。当你让它删除一条动态或取消屏蔽某人时，它会调用 `prepare_delete_status` 或 `prepare_delete_blocks`，AChat 会回复一个指向 `https://achat.aoneahsan.com/developers/confirm/…` 的链接。
 

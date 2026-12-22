@@ -24,7 +24,7 @@ Criar uma chave exige um login nos últimos 10 minutos. Com o [login em duas eta
 
 O AChat te manda um e-mail toda vez que uma chave é criada.
 
-## Permissões {#permissions}
+## Permissões {/* #permissions */}
 
 Cada tipo de dado tem até três marcações: **Ler**, **Alterar** e **Apagar**. Alterar inclui Ler. Apagar não inclui mais nada e nunca é marcado por você.
 

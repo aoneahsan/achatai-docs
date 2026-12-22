@@ -36,7 +36,7 @@ La página **Cuenta** tiene estas pestañas: **Cuenta**, **Dispositivos**, **Rec
 - **Foto de perfil:** sustituye la foto de tu cuenta de Google por una tuya.
 - **Exportación:** **Datos** te da un archivo con tu perfil, tus contactos y los chats que este dispositivo puede leer, generado en tu dispositivo. Guárdalo en un sitio privado.
 
-## Eliminar tu cuenta {#delete-your-account}
+## Eliminar tu cuenta {/* #delete-your-account */}
 
 1. Abre **Cuenta**, luego la pestaña **Datos**, y elige **Eliminar cuenta**.
 2. Si eres propietario de un grupo o una comunidad, haz propietaria a otra persona primero.

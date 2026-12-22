@@ -41,7 +41,7 @@ Un chat eliminado también espera en la Papelera, para que puedas recuperarlo.
 
 Las copias que la gente ya guardó, reenvió o capturó se quedan con ella.
 
-## Mensajes temporales {#disappearing-messages}
+## Mensajes temporales {/* #disappearing-messages */}
 
 Un ajuste por chat: **Desactivado**, **1 minuto**, **1 hora** o **1 día**. Se aplica a los mensajes nuevos de todos los del chat; los ya enviados mantienen su propio temporizador. Una línea en el chat avisa cuando alguien lo cambia, y cada mensaje muestra una cuenta atrás.
 
@@ -55,7 +55,7 @@ Activa **Ver una vez** para tu próximo mensaje. Queda tapado hasta que se abre,
 
 Envía una encuesta y la gente vota en el chat. Una encuesta muestra cuántas personas eligieron cada opción, no quiénes, y cada persona puede elegir una opción. Quien la envió puede cerrarla: después nadie puede votar, los resultados se quedan y se marca la opción que va en cabeza. Una encuesta cerrada se puede volver a abrir.
 
-## Archivo y archivo privado {#archive-and-private-archive}
+## Archivo y archivo privado {/* #archive-and-private-archive */}
 
 - **Archivar** oculta un chat de tu lista sin borrarlo. No cambia nada para nadie más.
 - **Archiva un mensaje o una respuesta** desde su menú. Tu propio mensaje queda oculto para todos hasta que lo desarchives; el de otra persona, solo para ti. Archivar un mensaje principal se lleva su hilo. Si otras personas respondieron a tu mensaje, sus respuestas se quedan bajo «Mensaje archivado», y el hilo no admite respuestas nuevas hasta que lo desarchives.

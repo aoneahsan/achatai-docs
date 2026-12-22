@@ -36,7 +36,7 @@ La page **Compte** a ces onglets : **Compte**, **Appareils**, **Récupération
 - **Photo de profil :** remplace la photo de ton compte Google par la tienne.
 - **Export :** **Données** te donne un fichier avec ton profil, tes contacts et les discussions que cet appareil peut lire, créé sur ton appareil. Range-le dans un endroit privé.
 
-## Supprimer ton compte {#delete-your-account}
+## Supprimer ton compte {/* #delete-your-account */}
 
 1. Ouvre **Compte**, puis l'onglet **Données**, et choisis **Supprimer le compte**.
 2. Si un groupe ou une communauté t'appartient, confie-le d'abord à quelqu'un d'autre.

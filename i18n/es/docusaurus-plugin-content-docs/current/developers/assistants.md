@@ -82,7 +82,7 @@ Cada herramienta necesita el permiso que tiene al lado, y la lista de herramient
 
 Los campos son los de la API; consulta [La API de AChat](./api.md). Las listas devuelven hasta 50 registros por llamada, con un cursor para la página siguiente. Los mensajes solo vienen de salas abiertas y canales. Un chat directo, un grupo o una sala con contraseña muestran su nombre y sus miembros, nunca lo que se dijo.
 
-## Los borrados te esperan {#deletes-wait-for-you}
+## Los borrados te esperan {/* #deletes-wait-for-you */}
 
 Un asistente nunca borra. Cuando le pides quitar un estado o desbloquear a alguien, llama a `prepare_delete_status` o `prepare_delete_blocks`, y AChat responde con un enlace a `https://achat.aoneahsan.com/developers/confirm/…`.
 

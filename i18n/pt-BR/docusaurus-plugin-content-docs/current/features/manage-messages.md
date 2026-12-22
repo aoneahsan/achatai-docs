@@ -41,7 +41,7 @@ Uma conversa apagada também espera na Lixeira, para você trazê-la de volta.
 
 Cópias que as pessoas já salvaram, encaminharam ou capturaram ficam com elas.
 
-## Mensagens temporárias {#disappearing-messages}
+## Mensagens temporárias {/* #disappearing-messages */}
 
 Uma configuração por conversa: **Desligado**, **1 minuto**, **1 hora** ou **1 dia**. Vale para as mensagens novas de todo mundo na conversa; as mensagens já enviadas mantêm o próprio tempo. Uma linha na conversa avisa quando alguém muda, e cada mensagem mostra uma contagem regressiva.
 
@@ -55,7 +55,7 @@ Ligue a **Visualização única** para a sua próxima mensagem. Ela fica coberta
 
 Mande uma enquete e as pessoas votam na conversa. A enquete mostra quantas pessoas escolheram cada opção, não quem, e cada pessoa pode escolher uma opção. Quem mandou pode encerrá-la: depois disso ninguém vota, os resultados ficam e a opção que está na frente é marcada. Uma enquete encerrada pode ser reaberta.
 
-## Arquivo e arquivo privado {#archive-and-private-archive}
+## Arquivo e arquivo privado {/* #archive-and-private-archive */}
 
 - **Arquivar** esconde uma conversa da sua lista sem apagá-la. Nada muda para mais ninguém.
 - **Arquive uma mensagem ou uma resposta** pelo menu. A sua própria mensagem fica escondida para todo mundo até você desarquivar; a de outra pessoa fica escondida só para você. Arquivar uma mensagem principal leva a conversa paralela junto. Se outras pessoas responderam à sua mensagem, as respostas delas ficam sob "Mensagem arquivada", e a conversa paralela não aceita respostas novas até você desarquivar.

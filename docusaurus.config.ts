@@ -5,7 +5,9 @@ import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import changelogFeed, { FEED_TITLE, FEED_TITLE_WITH_POSTS } from './src/plugins/changelog-feed';
 import docsDirectory from './src/plugins/docs-directory';
+import ecosystemWords from './src/plugins/ecosystem-words';
 import notFoundHead from './src/plugins/not-found-head';
+import prismOnDemand from './src/plugins/prism-on-demand';
 import faqSchema from './src/plugins/faq-schema';
 import linkLawGate from './src/plugins/link-law-gate';
 import rehypeLinkLaw from './src/plugins/rehype-link-law';
@@ -290,15 +292,20 @@ const config: Config = {
   // URL and link carries the slash (owner, 2026-11-27).
   trailingSlash: true,
 
+  // The fleet's Docusaurus baseline: the v4 behaviours now, and the faster toolchain (Rspack, SWC, Lightning CSS).
+  future: { v4: true, faster: true },
+
   markdown: {
     mermaid: true,
-    hooks: { onBrokenMarkdownLinks: 'warn' },
+    hooks: { onBrokenMarkdownLinks: 'throw' },
   },
   themes: ['@docusaurus/theme-mermaid'],
   plugins: [
     changelogFeed,
     docsDirectory,
+    ecosystemWords,
     notFoundHead,
+    prismOnDemand,
     faqSchema,
     linkLawGate,
     // The old team page moved to /about-developer (ecosystem standard, OD-31); its address keeps working.
@@ -507,7 +514,11 @@ const config: Config = {
     prism: {
       theme: prismThemes.github,
       darkTheme: prismThemes.dracula,
-      additionalLanguages: ['bash', 'json', 'typescript', 'jsx', 'tsx', 'yaml', 'diff'],
+      // Only what prism-react-renderer doesn't already bundle (it ships json, javascript, typescript, jsx, tsx, yaml and
+      // python); the pages use bash. Every extra language re-walks the grammars when it is registered: the seven listed
+      // before 22 December 2026 cost 36 ms of script. src/theme/CodeBlock registers them with the pages that show code
+      // (src/plugins/prism-on-demand.ts keeps the highlighter out of every other page).
+      additionalLanguages: ['bash'],
     },
     announcementBar: {
       id: 'achat-rebuild',

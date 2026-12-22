@@ -87,7 +87,7 @@ curl -s "$ACHAT_API/status?kind.eq=text&created_at.gte=2026-11-21T00:00:00Z&sort
   -H "Authorization: Bearer $ACHAT_KEY"
 ```
 
-## Limits {#limits}
+## Limits {/* #limits */}
 
 Jeder Schlüssel und jede Verbindung darf 120 Anfragen pro Minute stellen. Dazu legt dein Tarif fest, wie viele Anfragen das ganze Konto pro Tag stellen darf, gezählt ab Mitternacht UTC über alle Schlüssel und Assistenten (5.000 bei Free standardmäßig; siehe [was dein Tarif erlaubt](./index.md#what-your-plan-allows)). Jede Antwort trägt `ratelimit-limit`, `ratelimit-remaining` und `ratelimit-reset` (Sekunden, bis das engste Limit zurückgesetzt wird); ein `429` fügt `retry-after` in Sekunden hinzu. Anfragen zählen weiter, während du abgelehnt wirst, also warte lieber, statt in einer Schleife zu wiederholen.
 
@@ -224,7 +224,7 @@ curl -s "$ACHAT_API/chats?kind.eq=anonymous_room" -H "Authorization: Bearer $ACH
 
 Ein Direktchat, eine Gruppe oder ein Raum mit Passwort steht in der Liste, mit Namen und der Zeit der letzten Nachricht, aber seine Nachrichten nie.
 
-## Nachrichten {#messages}
+## Nachrichten {/* #messages */}
 
 Nachrichten in den offenen Räumen und Kanälen, zu denen du gehörst, so wie sie geschrieben wurden: nur lesbar, mit `chats:read`. Räume mit Passwort, Direktchats und Gruppen sind nicht hier, ebenso wenig Einmal-ansehen-Nachrichten, von Moderatoren entfernte Nachrichten, Anhänge, Reaktionen oder Umfragen.
 

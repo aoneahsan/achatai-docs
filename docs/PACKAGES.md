@@ -6,6 +6,16 @@ Pass of 2026-12-22 (`/complete-project` run `2026-12-22-complete`): TypeScript 7
 `oxlint-tsgolint` 7.1.2000 (its TypeScript 7.1 backend), Vite 8.4.5 and `@types/react` 19.3.4. Typecheck, the typed lint
 gate and the build (1,133 pages, no warnings) pass on them; no source change was needed.
 
+Speed pass of the same day: `@docusaurus/faster` 3.10.2 added, and `future: { v4: true, faster: true }` set. The build
+runs on Rspack with the SWC and Lightning CSS minifiers (11 s for one locale, 61-83 s for all 11), and the site takes
+Docusaurus 4's defaults now: MDX 1 heading ids moved to the `{/* #id */}` comment form in 141 headings, and theme CSS sits
+in cascade layers. The HTML minifier writes unquoted attribute values, so every build check reads tags through
+`src/plugins/html-tags.ts` (a quoted-only reader had made the 404 check fail and could have hidden third-party links
+from the link-law gate). Each extra Prism language is now registered by the code block (`src/theme/CodeBlock`), and
+`src/plugins/prism-on-demand.ts` keeps the highlighter out of every page's start-up script: main.js went from 757 KB to
+460 KB with the per-language ecosystem lines (`src/plugins/ecosystem-words.ts`), and the docs home's blocking time
+from 490 ms to a median of 101 ms on a loaded machine (Lighthouse mobile, three runs).
+
 ## December 2026 pass
 
 The public AChat docs site now uses Docusaurus 3.10.2, React 19.3.1, TypeScript 7.0.2, Vite 8.4.1, Vitest 5.1.2, `@types/react` 19.3.3, Oxlint 1.96.0, `oxlint-tsgolint` 7.0.2009 and Yarn 4.19.0. `.nvmrc` selects Node 26.14.0 LTS; the engine range matches the supported Node lines of Vite and Vitest. This repository has no `typescript-eslint` or Capacitor CLI, so TypeScript 7 works here without inheriting a blocker from another project. A fresh `npm-check-updates` run found no newer direct packages.

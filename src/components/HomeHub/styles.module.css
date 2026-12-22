@@ -1,6 +1,12 @@
 /* The docs home under its hero. Steps read as a numbered path with one rule down the side, guides as an
    index of links, never six boxed cards. Phones first; two columns from 48rem. Colours come from the docs tokens. */
-.hub { max-width: 72rem; padding-block: 2.5rem 4.5rem; display: grid; gap: 3.5rem; }
+.hub { max-width: 72rem; padding-block: 2.5rem 4.5rem; display: grid; grid-template-columns: minmax(0, 1fr); gap: 3.5rem; }
+/* The home is a 3,000-word guide, and laying all of it out before the first tap cost a phone 88 ms of its main thread
+   (Lighthouse, 22 December 2026). Each section is drawn when it nears the screen and keeps its last drawn height; until
+   then it holds the median section's height at that width (measured 22 December 2026: 1,400 px on a 412 px phone,
+   860 px at 768, 690 px at 1350). Only the height: a width estimate set the grid column to it and pushed the Arabic
+   home 244 px sideways on a phone. */
+.hub > section { content-visibility: auto; contain-intrinsic-block-size: auto 88rem; }
 .hub h2 { margin: 0 0 1.25rem; font-size: clamp(1.5rem, 3vw, 2.1rem); line-height: 1.15; letter-spacing: -.02em; text-wrap: balance; }
 .hub h3 { margin: 0 0 .25rem; font-size: 1.1rem; line-height: 1.35; }
 .hub p { margin: 0; max-width: 38rem; }
@@ -16,8 +22,12 @@
 .guides span { color: var(--ifm-color-emphasis-700); }
 .faq { display: grid; gap: 1.75rem; }
 @media (min-width: 48rem) {
+  .hub > section { contain-intrinsic-block-size: auto 54rem; }
   .about { display: grid; grid-template-columns: minmax(12rem, 1fr) minmax(0, 2fr); gap: 3rem; }
   .guides { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 997px) {
+  .hub > section { contain-intrinsic-block-size: auto 44rem; }
 }
 /* The guides and questions keep a readable measure on a wide screen: more columns, not longer lines. */
 @media (min-width: 100rem) {

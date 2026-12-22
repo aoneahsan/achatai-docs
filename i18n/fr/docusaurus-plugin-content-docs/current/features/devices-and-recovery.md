@@ -35,7 +35,7 @@ Retirer un appareil le déconnecte et empêche les nouveaux messages de lui parv
 
 Sans clé de récupération ni appareil associé, seule l'aide à la récupération peut restaurer ton historique de messages, et seulement tant qu'elle est activée.
 
-## Aide à la récupération {#recovery-help}
+## Aide à la récupération {/* #recovery-help */}
 
 Si tu perds tous tes appareils associés et ta clé de récupération, AChat peut t'aider à restaurer ton historique de discussions après ta connexion, la vérification en deux étapes et une attente de sept jours. L'adresse e-mail de ton compte reçoit des avis tout au long du processus.
 

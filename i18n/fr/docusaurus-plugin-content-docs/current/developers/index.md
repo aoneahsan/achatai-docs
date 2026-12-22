@@ -23,7 +23,7 @@ last_update:
 
 Les quatre se trouvent dans l'app : clés, apps connectées et webhooks dans **Compte › Autres apps**, connexion en deux étapes dans **Compte › Sécurité**.
 
-## Ce que les autres apps peuvent atteindre {#what-other-apps-can-reach}
+## Ce que les autres apps peuvent atteindre {/* #what-other-apps-can-reach */}
 
 Une app n'entre que par une clé que vous avez créée ou une connexion que vous avez approuvée. Dans les deux cas, trois règles s'appliquent.
 
@@ -35,7 +35,7 @@ Une app n'entre que par une clé que vous avez créée ou une connexion que vous
 
 La dernière règle n'est pas un réglage. Les messages de vos discussions directes, groupes et salons avec mot de passe sont verrouillés sur vos appareils, et les serveurs d'AChat ne peuvent pas les lire ; aucune clé ni aucun assistant non plus. Il en va de même pour les clés de vos appareils, votre clé de récupération et vos codes de connexion en deux étapes. Voir [Sécurité et chiffrement](/concepts/security-and-encryption).
 
-## Ce que permet votre forfait {#what-your-plan-allows}
+## Ce que permet votre forfait {/* #what-your-plan-allows */}
 
 | | Free | Pro | Team / Family |
 |---|---|---|---|

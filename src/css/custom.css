@@ -118,6 +118,30 @@ html[lang='hi'] {
  * Every device (responsive audit 2026-12-02). Mobile first: base rules, then pointer and min-width queries add to them.
  * ------------------------------------------------------------------------- */
 
+/* WCAG 1.4.1: a link inside a sentence differs from the words around it by more than colour. The purple sits under the
+   3:1 a colour-only link needs against the body text (link-in-text-block on the docs home, 22 December 2026), so a link
+   in running text is underlined. Links that stand alone (menus, cards, buttons, a link that starts a list item) aren't. */
+:where(main, .hero) :where(p, td, dd, blockquote) a:not(.button),
+:where(main, .hero) li > a:not(:first-child) {
+  text-decoration-line: underline;
+  text-decoration-thickness: from-font;
+  text-underline-offset: 0.18em;
+}
+
+/* The footer sits below the fold on every page: drawn when it nears the screen, keeping its last drawn height after.
+   Until then it holds its measured height: its columns stack into 1,177 px on a phone and sit in one 398 px row from
+   997 px (22 December 2026); the estimate is the content's share, without the 4rem of padding. Only the height, so no
+   estimate can widen the page. */
+.footer {
+  content-visibility: auto;
+  contain-intrinsic-block-size: auto 70rem;
+}
+@media (min-width: 997px) {
+  .footer {
+    contain-intrinsic-block-size: auto 21rem;
+  }
+}
+
 /* RED-DOCS-03: one reading measure. Paragraphs, lists, quotes and callouts stop at 70ch, so a line stays readable on a
    laptop and on a wide screen; tables, code and images keep the whole column. */
 .markdown > :where(p, ul, ol, blockquote, dl, details, .theme-admonition) {

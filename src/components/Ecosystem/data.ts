@@ -1,7 +1,7 @@
 import roster from '../../data/ecosystem.json';
-import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
-import copy from '../../data/ecosystem-copy.json';
+import { usePluginData } from '@docusaurus/useGlobalData';
 import owner from '../../data/owner-profile.json';
+import type { EcosystemWords } from '../../plugins/ecosystem-words';
 
 /*
  * The Zaions roster for the docs site: the vendored showcase rows (AChat
@@ -62,27 +62,19 @@ export const productLd = (p: Product): object =>
         publisher: { '@id': ZAIONS_ID },
       };
 
-const words = copy.words as Record<string, Record<string, string>>;
-
 export type Words = (key: string, vars?: Record<string, string | number>) => string;
 
 /**
- * The approved lines in one language, with `{name}`-style slots filled.
- * @param locale the site language (each build renders one)
+ * The approved lines in the page's language, with `{name}`-style slots filled. The table is this build's own language
+ * (the `ecosystem-words` plugin), so no page carries the other ten.
  */
-export function wordsFor(locale: string): Words {
-  const table = words[locale] ?? words.en!;
+export function useW(): Words {
+  const table = usePluginData('ecosystem-words') as EcosystemWords;
   return (key, vars = {}) => {
-    const text = table[key] ?? words.en![key];
+    const text = table[key];
     if (text === undefined) throw new Error(`ecosystem copy: missing ${key}`);
     return text.replace(/\{(\w+)\}/g, (_, name: string) => String(vars[name] ?? `{${name}}`));
   };
-}
-
-/** The approved lines in the page's language. */
-export function useW(): Words {
-  const { i18n } = useDocusaurusContext();
-  return wordsFor(i18n.currentLocale);
 }
 
 /** The app host for product links outside these docs. */

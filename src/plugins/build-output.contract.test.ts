@@ -4,6 +4,7 @@ import { describe, expect, it } from 'vitest';
 import ecosystem from '../data/ecosystem.json';
 import { COMPARISONS, HOME_CHANGED } from '../data/home';
 import { isOwnedUrl } from '../data/link-policy';
+import { tagsOf, tokens } from './html-tags';
 import planOffers from '../data/plan-offers.json';
 
 /*
@@ -29,10 +30,14 @@ export const sitemapUrls = (xml: string): string[] =>
 /** The problems one built page has against the contract (empty when it passes). */
 export function pageProblems(url: string, html: string): string[] {
   const out: string[] = [];
-  if (/<meta[^>]+name="robots"[^>]+noindex/i.test(html)) out.push('noindex');
+  const metas = tagsOf(html, 'meta');
+  const named = (name: string) => metas.filter((t) => (t.attrs.name ?? '').toLowerCase() === name);
+  if (named('robots').some((t) => /\bnoindex\b/i.test(t.attrs.content ?? ''))) out.push('noindex');
   if ((html.match(/<title[ >]/g) ?? []).length !== 1) out.push('title count');
-  if ((html.match(/<meta[^>]+name="description"/g) ?? []).length !== 1) out.push('description count');
-  const canonicals = [...html.matchAll(/<link[^>]+rel="canonical"[^>]+href="([^"]+)"/g)].map((m) => m[1]);
+  if (named('description').length !== 1) out.push('description count');
+  const canonicals = tagsOf(html, 'link')
+    .filter((t) => tokens(t.attrs.rel).includes('canonical'))
+    .map((t) => t.attrs.href ?? '');
   if (canonicals.length !== 1 || canonicals[0] !== url) out.push(`canonical ${canonicals.join(',') || 'missing'}`);
   for (const m of html.matchAll(/<script\b[^>]*type="?application\/ld\+json"?[^>]*>([\s\S]*?)<\/script>/g)) {
     try {
@@ -132,12 +137,12 @@ export function publisherProblems(path: string, html: string): string[] {
     out.push("the owner's own site is marked as an app");
   for (const q of hiddenQuestions(html)) out.push(`question not on the page: ${q}`);
 
-  const links = [...body.matchAll(/<a\b[^>]*\bhref="?(https?:[^"\s>]+)"?[^>]*>/g)].map((m) => ({
-    href: (m[1] ?? '').replace(/&amp;/g, '&'),
-    rel: /\brel="?([^">]*)/.exec(m[0])?.[1] ?? '',
-  }));
+  const links = tagsOf(body, 'a')
+    .map((t) => ({ href: t.attrs.href ?? '', rel: tokens(t.attrs.rel) }))
+    .filter((l) => /^https?:/i.test(l.href));
   for (const { href, rel } of links)
-    if (isOwnedUrl(href) && /nofollow|ugc|sponsored/.test(rel)) out.push(`our link is not followed: ${href}`);
+    if (isOwnedUrl(href) && rel.some((r) => r === 'nofollow' || r === 'ugc' || r === 'sponsored'))
+      out.push(`our link is not followed: ${href}`);
   if (!links.some((l) => l.href === PROJECT_PAGE)) out.push('no project page link');
 
   // /ecosystem is the list itself; every other page ends with the band.
@@ -159,6 +164,17 @@ describe('docs config', () => {
   it('uses the slashed URL form and fails on broken links', () => {
     expect(config).toMatch(/^\s*trailingSlash: true,/m);
     expect(config).toMatch(/^\s*onBrokenLinks: 'throw',/m);
+  });
+
+  // A width estimate on a content-visibility section set the home's grid column to 640 px, so the page overflowed a
+  // phone and the Arabic home slid 244 px sideways (22 December 2026). Estimates hold the block size only.
+  it('estimates content-visibility sizes on the block axis only', () => {
+    const sheets = readdirSync(join(ROOT, 'src'), { recursive: true, encoding: 'utf8' }).filter((f) => f.endsWith('.css'));
+    const wide = sheets.filter((f) =>
+      /contain-intrinsic-(size|width|inline-size)\s*:/.test(readFileSync(join(ROOT, 'src', f), 'utf8')),
+    );
+    expect(sheets.length).toBeGreaterThan(0);
+    expect(wide).toEqual([]);
   });
 });
 
@@ -260,6 +276,21 @@ describe('built docs search contract', () => {
       expect(html.match(/hreflang=/g) ?? [], `${l || 'en'} 404`).toEqual([]);
     }
   });
+
+  // The highlighter now arrives with the pages that show code (src/plugins/prism-on-demand.ts keeps it out of the
+  // start-up script); src/theme/CodeBlock registers the bash grammar, without which a block renders as plain text.
+  it('highlights every bash block', () => {
+    const blocks = readdirSync(BUILD, { recursive: true, encoding: 'utf8' })
+      .filter((f) => f.endsWith('.html'))
+      .flatMap((f) =>
+        [...readFileSync(join(BUILD, f), 'utf8').matchAll(/<pre\b[^>]*\blanguage-bash\b[\s\S]*?<\/pre>/g)].map((m) => ({
+          f,
+          html: m[0],
+        })),
+      );
+    expect(blocks.length).toBeGreaterThan(0);
+    expect(blocks.filter((b) => !/class="?token (?!plain)/.test(b.html)).map((b) => b.f)).toEqual([]);
+  }, 60_000);
 
   it('ends llms.txt with an Optional section and links only built pages', () => {
     const llms = readFileSync(join(BUILD, 'llms.txt'), 'utf8');

@@ -23,7 +23,7 @@ last_update:
 
 Os quatro ficam no app: chaves, apps conectados e webhooks em **Conta › Outros apps**, login em duas etapas em **Conta › Segurança**.
 
-## O que outros apps conseguem acessar {#what-other-apps-can-reach}
+## O que outros apps conseguem acessar {/* #what-other-apps-can-reach */}
 
 Um app só entra por uma chave que você criou ou uma conexão que você aprovou. De um jeito ou de outro, valem três regras.
 
@@ -35,7 +35,7 @@ Um app só entra por uma chave que você criou ou uma conexão que você aprovou
 
 A última regra não é uma configuração. As mensagens das suas conversas diretas, grupos e salas com senha ficam trancadas nos seus aparelhos, e os servidores do AChat não conseguem lê-las, então nenhuma chave ou assistente consegue. O mesmo vale para as chaves dos seus aparelhos, a sua chave de recuperação e os seus códigos de duas etapas. Veja [Segurança e criptografia](/concepts/security-and-encryption).
 
-## O que o seu plano permite {#what-your-plan-allows}
+## O que o seu plano permite {/* #what-your-plan-allows */}
 
 | | Free | Pro | Team / Family |
 |---|---|---|---|

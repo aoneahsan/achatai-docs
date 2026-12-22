@@ -35,7 +35,7 @@ Remover um aparelho tira ele da conta e faz as mensagens novas pararem de chegar
 
 Sem chave de recuperação nem aparelho vinculado, só a ajuda de recuperação consegue restaurar o seu histórico de mensagens, e só enquanto estiver ativada.
 
-## Ajuda de recuperação {#recovery-help}
+## Ajuda de recuperação {/* #recovery-help */}
 
 Se você perder todos os aparelhos vinculados e a sua chave de recuperação, o AChat pode ajudar a restaurar o seu histórico de conversas depois que você entrar, concluir o login em duas etapas e esperar sete dias. O e-mail da sua conta recebe avisos ao longo do caminho.
 

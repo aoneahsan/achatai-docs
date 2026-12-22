@@ -82,7 +82,7 @@ AChat の同意ページには、アプリの名前、あなたを戻すアド�
 
 フィールドは API と同じです。[AChat API](./api.md) をご覧ください。一覧は 1 回の呼び出しで最大 50 件を返し、次のページ用のカーソルが付きます。メッセージはオープンなルームとチャンネルからだけです。個人チャット、グループ、パスワード付きのルームは名前とメンバーが見えるだけで、話した内容は見えません。
 
-## 削除はあなたを待ちます {#deletes-wait-for-you}
+## 削除はあなたを待ちます {/* #deletes-wait-for-you */}
 
 アシスタントが削除することはありません。ステータスの投稿を消したり誰かのブロックを解除したりを頼むと、`prepare_delete_status` か `prepare_delete_blocks` を呼び出し、AChat は `https://achat.aoneahsan.com/developers/confirm/…` へのリンクを返します。
 

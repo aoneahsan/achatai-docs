@@ -29,7 +29,7 @@ Eine Gruppe holt Menschen aus deinen Kontakten in einen Ende-zu-Ende-verschlüss
 
 Eine Nachricht, die ein Admin löscht, kommt in den Papierkorb der Gruppe, und nur Admins können sie wiederherstellen.
 
-### Gruppen, die du verlassen hast {#groups-youve-left}
+### Gruppen, die du verlassen hast {/* #groups-youve-left */}
 
 Eine Gruppe, die du verlassen hast oder aus der du entfernt wurdest, bleibt in der Chatliste der Geräte, die sie geöffnet hatten. Öffne sie, um die Nachrichten zu lesen, die schon auf diesem Gerät sind, unter einem Banner, das sagt, dass du ausgetreten bist oder entfernt wurdest. Sie ist nur lesbar: kein Nachrichtenfeld, und Nachrichten haben keine Antwort, Reaktion oder andere Aktionen. Neue Nachrichten kommen nicht an, und diese Gruppen sind nicht Teil der [Suche](/features/search-and-history).
 

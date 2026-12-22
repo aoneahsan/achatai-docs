@@ -82,7 +82,7 @@ https://vhkerwyxmhaxfyjbvsha.supabase.co/functions/v1/mcp
 
 الحقول هي حقول الواجهة نفسها؛ التفاصيل في [واجهة برمجة AChat](./api.md). تُرجع القوائم حتى 50 سجلًا في كل استدعاء، مع مؤشر للصفحة التالية. ولا تأتي الرسائل إلا من الغرف المفتوحة والقنوات. والمحادثة المباشرة أو المجموعة أو الغرفة ذات كلمة المرور تُظهر اسمها وأعضاءها، ولا تُظهر أبدًا ما قيل فيها.
 
-## الحذف ينتظرك {#deletes-wait-for-you}
+## الحذف ينتظرك {/* #deletes-wait-for-you */}
 
 المساعد لا يحذف أبدًا. عند طلب إزالة منشور حالة أو رفع الحظر عن أحد، يستدعي `prepare_delete_status` أو `prepare_delete_blocks`، فيرد AChat برابط إلى `https://achat.aoneahsan.com/developers/confirm/…`.
 

@@ -41,7 +41,7 @@ Ein gelöschter Chat wartet ebenfalls im Papierkorb, damit du ihn zurückholen k
 
 Kopien, die Leute schon gespeichert, weitergeleitet oder abfotografiert haben, bleiben bei ihnen.
 
-## Verschwindende Nachrichten {#disappearing-messages}
+## Verschwindende Nachrichten {/* #disappearing-messages */}
 
 Eine Einstellung pro Chat: **Aus**, **1 Minute**, **1 Stunde** oder **1 Tag**. Sie gilt für neue Nachrichten aller im Chat; schon gesendete behalten ihren eigenen Timer. Eine Zeile im Chat sagt, wenn jemand sie ändert, und jede Nachricht zeigt einen Countdown.
 
@@ -55,7 +55,7 @@ Schalte **Einmal ansehen** für deine nächste Nachricht ein. Sie bleibt verdeck
 
 Schick eine Umfrage, und die Leute stimmen im Chat ab. Eine Umfrage zeigt, wie viele Leute jede Option gewählt haben, nicht wer, und jede Person kann eine Option wählen. Wer sie geschickt hat, kann sie schließen: Danach kann niemand mehr abstimmen, die Ergebnisse bleiben und die führende Option wird markiert. Eine geschlossene Umfrage lässt sich wieder öffnen.
 
-## Archiv und privates Archiv {#archive-and-private-archive}
+## Archiv und privates Archiv {/* #archive-and-private-archive */}
 
 - **Archivieren** blendet einen Chat aus deiner Liste aus, ohne ihn zu löschen. Für niemanden sonst ändert sich etwas.
 - **Archiviere eine Nachricht oder Antwort** über ihr Menü. Deine eigene Nachricht ist für alle verborgen, bis du sie zurückholst; die von jemand anderem nur für dich. Eine Hauptnachricht zu archivieren, nimmt ihren Thread mit. Haben andere auf deine Nachricht geantwortet, bleiben ihre Antworten unter „Nachricht archiviert“, und der Thread nimmt keine neuen Antworten an, bis du sie zurückholst.

@@ -82,7 +82,7 @@ Chaque outil a besoin de la permission indiquée à côté, et la liste d'outils
 
 Les champs sont ceux de l'API ; voir [L'API d'AChat](./api.md). Les listes renvoient jusqu'à 50 éléments par appel, avec un curseur pour la page suivante. Les messages ne viennent que des salons ouverts et des canaux. Une discussion directe, un groupe ou un salon avec mot de passe montrent leur nom et leurs membres, jamais ce qui s'y est dit.
 
-## Les suppressions vous attendent {#deletes-wait-for-you}
+## Les suppressions vous attendent {/* #deletes-wait-for-you */}
 
 Un assistant ne supprime jamais. Quand vous lui demandez de retirer un statut ou de débloquer quelqu'un, il appelle `prepare_delete_status` ou `prepare_delete_blocks`, et AChat répond avec un lien vers `https://achat.aoneahsan.com/developers/confirm/…`.
 

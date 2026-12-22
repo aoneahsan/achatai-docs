@@ -87,7 +87,7 @@ curl -s "$ACHAT_API/status?kind.eq=text&created_at.gte=2026-11-21T00:00:00Z&sort
   -H "Authorization: Bearer $ACHAT_KEY"
 ```
 
-## 制限 {#limits}
+## 制限 {/* #limits */}
 
 キーや接続ごとに 1 分あたり 120 リクエストまでです。さらに、アカウント全体が 1 日に送れるリクエスト数をプランが決めます。UTC の午前 0 時から、すべてのキーとアシスタントを合わせて数えます（Free は初期設定で 5,000。[プランで使える量](./index.md#what-your-plan-allows)を参照）。すべての応答に `ratelimit-limit`、`ratelimit-remaining`、`ratelimit-reset`（いちばん厳しい制限がリセットされるまでの秒数）が付き、`429` には秒単位の `retry-after` が加わります。拒否されているあいだもリクエストは数えられるので、ループで再試行せず、間を空けてください。
 
@@ -224,7 +224,7 @@ curl -s "$ACHAT_API/chats?kind.eq=anonymous_room" -H "Authorization: Bearer $ACH
 
 個人チャット、グループ、パスワード付きのルームは、名前と最後のメッセージの時刻とともに一覧に出ますが、メッセージが出ることはありません。
 
-## メッセージ {#messages}
+## メッセージ {/* #messages */}
 
 参加しているオープンなルームとチャンネルのメッセージを、書かれたとおりに。`chats:read` による読み取りのみです。パスワード付きのルーム、個人チャット、グループはここになく、1 回だけ表示のメッセージ、モデレーターが削除したメッセージ、添付ファイル、リアクション、投票もありません。
 

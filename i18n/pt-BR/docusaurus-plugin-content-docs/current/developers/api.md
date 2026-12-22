@@ -87,7 +87,7 @@ curl -s "$ACHAT_API/status?kind.eq=text&created_at.gte=2026-11-21T00:00:00Z&sort
   -H "Authorization: Bearer $ACHAT_KEY"
 ```
 
-## Limites {#limits}
+## Limites {/* #limits */}
 
 Cada chave ou conexão pode fazer 120 pedidos por minuto. Além disso, o seu plano define quantos pedidos a conta inteira pode fazer por dia, contados a partir da meia-noite UTC, somando todas as chaves e assistentes (5.000 no Free, por padrão; veja [o que o seu plano permite](./index.md#what-your-plan-allows)). Toda resposta traz `ratelimit-limit`, `ratelimit-remaining` e `ratelimit-reset` (segundos até o limite mais apertado zerar); um `429` acrescenta `retry-after` em segundos. Os pedidos continuam contando enquanto você é recusado, então espere em vez de repetir num loop.
 
@@ -224,7 +224,7 @@ curl -s "$ACHAT_API/chats?kind.eq=anonymous_room" -H "Authorization: Bearer $ACH
 
 Uma conversa direta, um grupo ou uma sala com senha aparece na lista, com o nome e o horário da última mensagem, mas as mensagens nunca aparecem.
 
-## Mensagens {#messages}
+## Mensagens {/* #messages */}
 
 Mensagens nas salas abertas e canais de que você participa, do jeito que as pessoas escreveram: só leitura, com `chats:read`. Salas com senha, conversas diretas e grupos não estão aqui, nem mensagens de visualização única, mensagens que um moderador removeu, anexos, reações ou enquetes.
 

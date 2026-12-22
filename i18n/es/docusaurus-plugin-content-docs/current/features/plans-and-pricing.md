@@ -35,7 +35,7 @@ Pagas en la web, con la sesión iniciada en tu cuenta. Elige un plan en la pági
 
 **Cancelar** desde la página de precios o **Cuenta**: tu plan sigue hasta el final del periodo que pagaste, y no se espera ningún pago de renovación.
 
-### Tarjeta {#card}
+### Tarjeta {/* #card */}
 
 Los pagos con tarjeta los cobra Polar (Polar Software, Inc.), que vende el plan. Introduces tu tarjeta en una página de Polar, y AChat nunca recibe el número de tu tarjeta.
 

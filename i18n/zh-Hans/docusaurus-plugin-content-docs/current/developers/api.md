@@ -87,7 +87,7 @@ curl -s "$ACHAT_API/status?kind.eq=text&created_at.gte=2026-11-21T00:00:00Z&sort
   -H "Authorization: Bearer $ACHAT_KEY"
 ```
 
-## 限制 {#limits}
+## 限制 {/* #limits */}
 
 每个密钥或连接每分钟最多 120 次请求。此外，你的套餐还决定整个账户每天能发多少请求，从 UTC 午夜开始，所有密钥和助手合计（Free 默认 5,000；见[你的套餐允许什么](./index.md#what-your-plan-allows)）。每个响应都带有 `ratelimit-limit`、`ratelimit-remaining` 和 `ratelimit-reset`（距离最紧的那个限制重置还有几秒）；`429` 还会加上以秒计的 `retry-after`。被拒绝时请求仍会计数，所以请退避，而不是在循环里重试。
 
@@ -224,7 +224,7 @@ curl -s "$ACHAT_API/chats?kind.eq=anonymous_room" -H "Authorization: Bearer $ACH
 
 私人聊天、群组或带密码的房间会被列出，带有名称和最后一条消息的时间，但它们的消息永远不会出现。
 
-## 消息 {#messages}
+## 消息 {/* #messages */}
 
 你所在的开放房间和频道里的消息，原样呈现：只读，需要 `chats:read`。带密码的房间、私人聊天和群组不在这里，阅后即焚的消息、被管理员移除的消息、附件、表情回应和投票也不在。
 

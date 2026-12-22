@@ -24,7 +24,7 @@ Créer une clé demande une connexion dans les 10 dernières minutes. Avec la [c
 
 AChat vous envoie un e-mail à chaque création de clé.
 
-## Permissions {#permissions}
+## Permissions {/* #permissions */}
 
 Chaque type de données a jusqu'à trois cases : **Lire**, **Modifier** et **Supprimer**. Modifier inclut Lire. Supprimer n'inclut rien d'autre et n'est jamais coché à votre place.
 

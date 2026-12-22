@@ -29,7 +29,7 @@ Un groupe réunit des personnes de tes contacts dans une discussion chiffrée de
 
 Un message supprimé par un admin va dans la Corbeille du groupe, et seuls les admins peuvent le restaurer.
 
-### Les groupes que tu as quittés {#groups-youve-left}
+### Les groupes que tu as quittés {/* #groups-youve-left */}
 
 Un groupe que tu as quitté, ou dont tu as été retiré, reste dans ta liste des discussions sur les appareils qui l'avaient ouvert. Ouvre-le pour lire les messages déjà présents sur cet appareil, sous un bandeau qui indique ton départ ou ton retrait. Il est en lecture seule : pas de zone de message, et les messages n'ont ni réponse, ni réaction, ni autre action. Les nouveaux messages n'arrivent pas, et ces groupes ne font pas partie de la [recherche](/features/search-and-history).
 

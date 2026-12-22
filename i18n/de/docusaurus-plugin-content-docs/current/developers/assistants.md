@@ -82,7 +82,7 @@ Jedes Werkzeug braucht die Berechtigung daneben, und die Werkzeugliste des Assis
 
 Die Felder sind die der API; siehe [Die AChat-API](./api.md). Listen liefern bis zu 50 Einträge pro Aufruf, mit einem Cursor für die nächste Seite. Nachrichten kommen nur aus offenen Räumen und Kanälen. Ein Direktchat, eine Gruppe oder ein Raum mit Passwort zeigt Namen und Mitglieder, nie, was gesagt wurde.
 
-## Löschen wartet auf dich {#deletes-wait-for-you}
+## Löschen wartet auf dich {/* #deletes-wait-for-you */}
 
 Ein Assistent löscht nie. Bittest du ihn, einen Status-Beitrag zu entfernen oder jemanden zu entsperren, ruft er `prepare_delete_status` oder `prepare_delete_blocks` auf, und AChat antwortet mit einem Link zu `https://achat.aoneahsan.com/developers/confirm/…`.
 

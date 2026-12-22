@@ -36,7 +36,7 @@ Die Seite **Konto** hat diese Tabs: **Konto**, **Geräte**, **Wiederherstellung*
 - **Profilfoto:** Ersetze das Foto aus deinem Google-Konto durch dein eigenes.
 - **Export:** **Daten** gibt dir eine Datei mit deinem Profil, deinen Kontakten und den Chats, die dieses Gerät lesen kann, erstellt auf deinem Gerät. Bewahre sie an einem privaten Ort auf.
 
-## Dein Konto löschen {#delete-your-account}
+## Dein Konto löschen {/* #delete-your-account */}
 
 1. Öffne **Konto**, dann den Tab **Daten**, und wähle **Konto löschen**.
 2. Gehört dir eine Gruppe oder Community, mach zuerst jemand anderen zum Eigentümer.

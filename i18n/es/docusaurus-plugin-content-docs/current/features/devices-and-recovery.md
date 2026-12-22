@@ -35,7 +35,7 @@ Quitar un dispositivo cierra su sesión y hace que dejen de llegarle mensajes nu
 
 Sin clave de recuperación ni dispositivo vinculado, solo la ayuda de recuperación puede restaurar tu historial de mensajes, y solo mientras esté activada.
 
-## Ayuda de recuperación {#recovery-help}
+## Ayuda de recuperación {/* #recovery-help */}
 
 Si pierdes todos tus dispositivos vinculados y tu clave de recuperación, AChat puede ayudarte a restaurar tu historial de chats después de que inicies sesión, pases la verificación en dos pasos y esperes siete días. El correo de tu cuenta recibe avisos durante el proceso.
 

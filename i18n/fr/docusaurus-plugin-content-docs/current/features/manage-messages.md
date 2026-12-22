@@ -41,7 +41,7 @@ Une discussion supprimée attend aussi dans la Corbeille, pour que tu puisses la
 
 Les copies que les gens ont déjà enregistrées, transférées ou capturées restent chez eux.
 
-## Messages éphémères {#disappearing-messages}
+## Messages éphémères {/* #disappearing-messages */}
 
 Un réglage par discussion : **Désactivée**, **1 minute**, **1 heure** ou **1 jour**. Il s'applique aux nouveaux messages de tout le monde dans la discussion ; les messages déjà envoyés gardent leur propre minuteur. Une ligne dans la discussion indique quand quelqu'un le change, et chaque message affiche un compte à rebours.
 
@@ -55,7 +55,7 @@ Active la **Vue unique** pour ton prochain message. Il reste masqué jusqu'à so
 
 Envoie un sondage et chacun vote dans la discussion. Un sondage montre combien de personnes ont choisi chaque option, pas qui, et chaque personne peut choisir une option. La personne qui l'a envoyé peut le clore : plus personne ne peut voter, les résultats restent et l'option en tête est marquée. Un sondage clos peut être rouvert.
 
-## Archive et archive privée {#archive-and-private-archive}
+## Archive et archive privée {/* #archive-and-private-archive */}
 
 - **Archiver** masque une discussion de ta liste sans la supprimer. Rien ne change pour les autres.
 - **Archive un message ou une réponse** depuis son menu. Ton propre message est masqué pour tout le monde jusqu'à ce que tu le désarchives ; celui de quelqu'un d'autre n'est masqué que pour toi. Archiver un message principal emporte son fil. Si d'autres ont répondu à ton message, leurs réponses restent sous « Message archivé », et le fil n'accepte plus de nouvelles réponses tant que tu n'as pas désarchivé.
