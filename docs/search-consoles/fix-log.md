@@ -68,3 +68,19 @@ yarn build && yarn test                                                         
 - Google sitemap: sc-domain:achat-docs.aoneahsan.com, 204
 - Bing API: not sent, no key (IndexNow covers Bing)
 - Yandex API: not sent, no token (IndexNow covers Yandex)
+
+### 2026-12-22 · seo-submit · docs
+
+- IndexNow: 44 addresses, 422
+- Google sitemap: not sent, no service account
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)
+- Why 422: Git Bash on Windows rewrote the `--changed` paths into Windows paths (`c:/Program Files/Git/compare/…`), so
+  the request named addresses on another host. Sent again below with path conversion off.
+
+### 2026-12-22 · seo-submit · docs
+
+- IndexNow: 44 addresses, 200
+- Google sitemap: not sent, no service account
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)
