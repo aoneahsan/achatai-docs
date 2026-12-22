@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkachatai_docs=self.webpackChunkachatai_docs||[]).push([["6079"],{6402(c,e,a){a.d(e,{createArchitectureServices:()=>s.S});var s=a(5016);a(9302)}}]);

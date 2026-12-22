@@ -8,10 +8,7 @@ Source: https://achat-docs.aoneahsan.com/
 
 ## What you'll find here
 
-The AChat team writes these pages for people who've just arrived and for people who are stuck. If someone sent you a room link, you need one of them: how a room works and how long its messages stay. If you're moving your family or a study group here, read about devices and the recovery key before anyone signs out, because AChat shows that key once.
-Each guide gives the answer first and then the steps, using the names you see on the buttons. Where AChat doesn't do something, the page says so: there are no voice or video calls, no iPhone app, and anonymous doesn't mean untraceable. If the AChat team can change a number, like the days a room keeps its messages, you get the default. Prices are on the pricing page , so you never read an old one here.
-Developers have their own section, with access keys, the API and webhooks. If you're choosing between chat apps, 30 comparisons say what the other one does better before they say what AChat does.
-Last updated December 21, 2026 .
+The AChat team writes these pages for people who've just arrived and for people who are stuck. If someone sent you a room link, you need one of them: how a room works and how long its messages stay. If you're moving your family or a study group here, read about devices and the recovery key before anyone signs out, because AChat shows that key once. Each guide gives the answer first and then the steps, using the names you see on the buttons. Where AChat doesn't do something, the page says so: there are no voice or video calls, no iPhone app, and anonymous doesn't mean untraceable. If the AChat team can change a number, like the days a room keeps its messages, you get the default. Prices are on the pricing page , so you never read an old one here. Developers have their own section, with access keys, the API and webhooks. If you're choosing between chat apps, 30 comparisons say what the other one does better before they say what AChat does. Last updated December 21, 2026 .
 
 ## Start here
 
@@ -20,25 +17,21 @@ Last updated December 21, 2026 .
 ### Open AChat and pick a username
 
 Sign in with Google. Nobody asks for your phone number; friends look for the username.
-
 -
 
 ### Write down your recovery key
 
 It's shown once. If you lose every device, it's what brings your messages back.
-
 -
 
 ### Add one person
 
 By username, invite link or QR code. The chat opens once they accept.
-
 -
 
 ### Send a hello
 
 The label under it changes from Sending to Sent when it has arrived.
-
 -
 
 ### No account? Make a room
@@ -48,7 +41,6 @@ Choose a display name, create the room and share its link.
 ## Set up AChat on the devices you use
 
 AChat is the same app in a browser and on Android, so set it up wherever you already read messages. None of it asks for a phone number.
-
 -
 
 ### In a browser
@@ -84,7 +76,6 @@ Not ready to sign up? The demo walks through four short tasks with made-up peopl
 ## Your first week, one task at a time
 
 Quick Start gets you to a first message. These seven tasks are what the AChat team would do next, in the order that saves you trouble later.
-
 -
 
 ### Put the recovery key somewhere off this device
@@ -131,7 +122,6 @@ Devices & recovery key
 ## Five ideas every guide leans on
 
 Most questions about AChat come back to one of these. Read them once and the rest of the guides get shorter.
-
 -
 
 ### An account or a display name
@@ -166,7 +156,6 @@ How AChat works: accounts, rooms and chats
 ## Bringing the people you know
 
 Which kind of chat to start depends on who's coming. These are the four the AChat team hears about most.
-
 -
 
 ### A family
@@ -210,7 +199,6 @@ Embeddable widget
 ## When something isn't working
 
 Find what you're seeing, read the likely reason, then open the guide with the fix. Each answer comes from the guide it links to.
-
 -
 
 ### A message still says "Waiting to send"
@@ -323,7 +311,6 @@ Search & message outbox
 ## What you won't find in AChat
 
 The guides say where AChat stops. Here are the limits people most often go looking for.
-
 -
 
 ### Voice or video calls
@@ -363,54 +350,22 @@ Speak, Draft help and Catch me up
 
 ## Words the guides use
 
-Button names appear in the guides exactly as the app shows them. These are the other words worth knowing before you read.
-Outbox
-Where messages you write offline wait, marked "Waiting to send", until a connection returns.
-
-Message requests
-Messages from people who aren't your contacts. They wait here until you accept, block or report.
-
-Display name
-The name of 1 to 24 characters you use in one anonymous room. No two people in the same room can share it.
-
-Room ID
-The 8 to 20 lowercase letters, numbers and dashes that name a room. "Join room" takes it in place of a link.
-
-Kept-until date
-The day a kept room's history lasts until. The keeper can extend it back to their plan's full length, counted from today.
-
-Trash
-Each chat's holding place for deleted messages and chats, 30 days by default, never longer than the chat's own history.
-
-Security code
-A code two of your linked devices can both show. Matching codes mean the link is yours.
-
-Recovery key
-Shown once. Entered on a new device, it restores your encrypted history.
-
-Recovery help
-A sealed copy of your history key, used only after two-step verification and a seven-day wait. It's on unless you turn it off.
-
-Recovery codes
-Ten codes from two-step sign-in, each working once, for the day the phone with your authenticator app is lost.
-
-Allowance
-A plan limit: file size, files per chat, how many rooms you keep and for how long.
-
-Access key
-A key you make for the API. It reaches your own account, and only for what you tick.
-
-Community channel
-A topic inside a community, with its own threads. Channels aren't end-to-end encrypted.
-
-Two-step sign-in
-A six-digit code from an authenticator app, asked for after Google signs you in. It's optional on every plan.
-
-Disappearing messages
-A chat setting that removes new messages 1 minute, 1 hour or 1 day after they're sent.
-
-Keeper
-The person with an account who keeps a room. Everyone in the room can see who it is, and the keeper's own messages there stay unlinked from the account.
+Button names appear in the guides exactly as the app shows them. These are the other words worth knowing before you read. Outbox Where messages you write offline wait, marked "Waiting to send", until a connection returns.
+Message requests Messages from people who aren't your contacts. They wait here until you accept, block or report.
+Display name The name of 1 to 24 characters you use in one anonymous room. No two people in the same room can share it.
+Room ID The 8 to 20 lowercase letters, numbers and dashes that name a room. "Join room" takes it in place of a link.
+Kept-until date The day a kept room's history lasts until. The keeper can extend it back to their plan's full length, counted from today.
+Trash Each chat's holding place for deleted messages and chats, 30 days by default, never longer than the chat's own history.
+Security code A code two of your linked devices can both show. Matching codes mean the link is yours.
+Recovery key Shown once. Entered on a new device, it restores your encrypted history.
+Recovery help A sealed copy of your history key, used only after two-step verification and a seven-day wait. It's on unless you turn it off.
+Recovery codes Ten codes from two-step sign-in, each working once, for the day the phone with your authenticator app is lost.
+Allowance A plan limit: file size, files per chat, how many rooms you keep and for how long.
+Access key A key you make for the API. It reaches your own account, and only for what you tick.
+Community channel A topic inside a community, with its own threads. Channels aren't end-to-end encrypted.
+Two-step sign-in A six-digit code from an authenticator app, asked for after Google signs you in. It's optional on every plan.
+Disappearing messages A chat setting that removes new messages 1 minute, 1 hour or 1 day after they're sent.
+Keeper The person with an account who keeps a room. Everyone in the room can see who it is, and the keeper's own messages there stay unlinked from the account.
 
 ## Before you read further
 
@@ -442,8 +397,7 @@ Contact AChat
 
 Source: https://achat-docs.aoneahsan.com/about-developer/
 
-Ahsan Mahmood (aoneahsan) started AChat to move a password or a file between his own computers without signing in to anything on the one that needed it. It grew from there.
-Visit Ahsan's portfolio Zaions
+Ahsan Mahmood (aoneahsan) started AChat to move a password or a file between his own computers without signing in to anything on the one that needed it. It grew from there. Visit Ahsan's portfolio Zaions
 
 ## What AChat is for
 
@@ -727,15 +681,11 @@ A borrowed laptop, a library computer, a client's PC: you can't, or shouldn't, s
 
 Bitwarden's page confirms Send carries text and files, and can be protected with a password. The recipient needs no account, but the sender signs in to Bitwarden, so we've marked that "partly". It didn't state whether the other side can reply, so that row is left out.
 
-Feature | AChat | Bitwarden Send |
-No account needed | Yes | Partly ( their page ) |
-Send both text and files | Yes | Yes ( their page ) |
-Protect it with a password | Yes | Yes ( their page ) |
+Feature AChat Bitwarden Send No account needed Yes Partly ( their page ) Send both text and files Yes Yes ( their page ) Protect it with a password Yes Yes ( their page )
 
 On AChat, the person at the other end needs no account and can write back, and the room can have a password. Anonymous means no account, not invisible: the machine still connects to AChat's servers.
 
 No price was listed on the page we checked. What AChat costs is on the pricing page . Check Bitwarden Send on the Bitwarden Send website .
-
 Edit this page
 Last updated on Dec 20, 2026 by AChat team
 
@@ -765,21 +715,13 @@ If your Chatwoot server mostly hosts visitor chatter, the upkeep may be more tha
 
 ## Side by side
 
-Feature | AChat | Chatwoot |
-Free plan with no end date | Yes | Yes ( their page ) |
-Ready-made chat to add to a page | Yes | Not stated on the pages we checked |
-Run it on your own servers | No | Yes ( their page ) |
+Feature AChat Chatwoot Free plan with no end date Yes Yes ( their page ) Ready-made chat to add to a page Yes Not stated on the pages we checked Run it on your own servers No Yes ( their page )
 
 The AChat widget isn't an agent inbox. Anyone on the page can read the room unless it has a password.
 
-Plan | Price | Source |
-Hacker | Free | their page |
-Startups | $19 per person a month | their page |
-Business | $39 per person a month | their page |
-Enterprise | $99 per person a month | their page |
+Plan Price Source Hacker Free their page Startups $19 per person a month their page Business $39 per person a month their page Enterprise $99 per person a month their page
 
 For AChat's own plans, see the pricing page . Chatwoot's are on the Chatwoot website .
-
 Edit this page
 Last updated on Dec 20, 2026 by AChat team
 
@@ -809,19 +751,13 @@ Messages go after a set number of days, 10 by default, unless someone with an ac
 
 ## Row by row
 
-Feature | AChat | Chatzy |
-No account needed | Yes | Yes ( their page ) |
-Send both text and files | Yes | Not stated on the pages we checked |
-Protect it with a password | Yes | Partly ( their page ) |
-The other side can reply | Yes | Yes ( their page ) |
+Feature AChat Chatzy No account needed Yes Yes ( their page ) Send both text and files Yes Not stated on the pages we checked Protect it with a password Yes Partly ( their page ) The other side can reply Yes Yes ( their page )
 
 A room's password keeps out anyone who doesn't have it. Anonymous here means no account, not invisible.
 
-Plan | Price | Source |
-Chatzy | Free | their page |
+Plan Price Source Chatzy Free their page
 
 AChat's prices sit on its pricing page . Chatzy's own site: the Chatzy website .
-
 Edit this page
 Last updated on Dec 20, 2026 by AChat team
 
@@ -853,20 +789,13 @@ The Build plan covers up to 100 users. If what you built on it is really a publi
 
 CometChat's pricing page confirms a free plan with no end date and a ready-made chat to add to a page. Running it on your own servers is an on-premise add-on for Enterprise, which we've marked "partly".
 
-Feature | AChat | CometChat |
-Free plan with no end date | Yes | Yes ( their page ) |
-Ready-made chat to add to a page | Yes | Yes ( their page ) |
-Run it on your own servers | No | Partly ( their page ) |
+Feature AChat CometChat Free plan with no end date Yes Yes ( their page ) Ready-made chat to add to a page Yes Yes ( their page ) Run it on your own servers No Partly ( their page )
 
 AChat runs hosted only. Its widget is a ready-made room, not an agent inbox or an SDK.
 
-Plan | Price | Source |
-Build | Free | their page |
-Basic | $239 a month, billed yearly | their page |
-Advanced | $359 a month, billed yearly | their page |
+Plan Price Source Build Free their page Basic $239 a month, billed yearly their page Advanced $359 a month, billed yearly their page
 
 AChat's plans and prices: the pricing page . CometChat's own: the CometChat website .
-
 Edit this page
 Last updated on Dec 20, 2026 by AChat team
 
@@ -898,19 +827,13 @@ AChat fits only if your Crisp conversations turn out to be visitors wanting to t
 
 Crisp's pricing page confirms a free plan with no end date. The pages we checked didn't say whether Crisp offers a ready-made chat to add to a page or a version to run on your own servers, so those rows are left out.
 
-Feature | AChat | Crisp |
-Free plan with no end date | Yes | Yes ( their page ) |
+Feature AChat Crisp Free plan with no end date Yes Yes ( their page )
 
 AChat is hosted only, so you can't run it on your own servers. Anyone visiting the page can read the room unless it has a password.
 
-Plan | Price | Source |
-Free | Free | their page |
-Mini | $45 a month | their page |
-Essentials | $95 a month | their page |
-Plus | $295 a month | their page |
+Plan Price Source Free Free their page Mini $45 a month their page Essentials $95 a month their page Plus $295 a month their page
 
 AChat's plans are on the pricing page . Crisp's own: the Crisp website .
-
 Edit this page
 Last updated on Dec 20, 2026 by AChat team
 
@@ -946,11 +869,9 @@ Communities aren't end-to-end encrypted. Personal chats ( personal chats and con
 
 We checked Discord's pages for the same three things we compare for every messenger: signing up without a phone number, end-to-end encryption on personal chats, and history on a new device. They didn't state any of them, so there's no feature table here. Check them on the Discord website .
 
-Plan | Price | Source |
-Nitro | Not stated | their page |
+Plan Price Source Nitro Not stated their page
 
 What AChat costs is on the pricing page .
-
 Edit this page
 Last updated on Dec 20, 2026 by AChat team
 
@@ -982,18 +903,13 @@ Element's message history stays with Element. AChat doesn't import chats from ot
 
 We read Element's pricing page. It says you can sign up without a phone number, and that Element is end-to-end encrypted by default. It said nothing either way about getting history back on a new device, so we've left that row out.
 
-Feature | AChat | Element |
-Sign up without a phone number | Yes | Yes ( their page ) |
-End-to-end encryption on personal chats | Yes | Yes ( their page ) |
+Feature AChat Element Sign up without a phone number Yes Yes ( their page ) End-to-end encryption on personal chats Yes Yes ( their page )
 
 On AChat, a linked device or your recovery key brings your history back, and without them recovery help can restore it after a seven-day wait, unless you've turned it off. There are no voice or video calls.
 
-Plan | Price | Source |
-Community | Free | their page |
-Enterprise | Not stated | their page |
+Plan Price Source Community Free their page Enterprise Not stated their page
 
 For AChat's own plans, see the pricing page . Element's own: the Element website .
-
 Edit this page
 Last updated on Dec 20, 2026 by AChat team
 
@@ -1025,14 +941,11 @@ A browser-to-browser transfer needs both ends there at once. An AChat room holds
 
 FilePizza's page confirms files, which we've marked "partly" for text and files. It also confirms an optional password on an upload. It didn't state whether an account is needed or whether the other side can reply, so those rows are left out.
 
-Feature | AChat | FilePizza |
-Send both text and files | Yes | Partly ( their page ) |
-Protect it with a password | Yes | Yes ( their page ) |
+Feature AChat FilePizza Send both text and files Yes Partly ( their page ) Protect it with a password Yes Yes ( their page )
 
 AChat has all three: no account, an optional password, and replies. In a room without a password, anyone with the link can read it.
 
 We found no price to list. AChat's prices sit on its pricing page . To check FilePizza, open the FilePizza website .
-
 Edit this page
 Last updated on Dec 20, 2026 by AChat team
 
@@ -1066,13 +979,9 @@ We checked Intercom's pages for a free plan with no end date, a ready-made chat 
 
 On our side, AChat has a free plan, a ready-made widget, and no self-hosting. The widget isn't an agent inbox, and anyone on the page can read the room unless it has a password.
 
-Plan | Price | Source |
-Essential | $19 per person a month | their page |
-Advanced | $85 per person a month | their page |
-Expert | $132 per person a month | their page |
+Plan Price Source Essential $19 per person a month their page Advanced $85 per person a month their page Expert $132 per person a month their page
 
 AChat's plans and prices: the pricing page .
-
 Edit this page
 Last updated on Dec 20, 2026 by AChat team
 
@@ -1104,19 +1013,13 @@ Maybe you started a LiveChat trial and found visitors didn't need an agent at al
 
 The LiveChat pages we read didn't state whether there's a free plan with no end date or a version to run on your own servers, so those rows are left out. Their pricing page does confirm a ready-made chat to add to a page. Check on the LiveChat website .
 
-Feature | AChat | LiveChat |
-Ready-made chat to add to a page | Yes | Yes ( their page ) |
+Feature AChat LiveChat Ready-made chat to add to a page Yes Yes ( their page )
 
 AChat has a free plan and a ready-made widget, and it's hosted only. The widget isn't an agent inbox or a developer SDK.
 
-Plan | Price | Source |
-Essential | $19 per person a month, billed yearly | their page |
-Essential | $25 per person a month, billed monthly | their page |
-Growth | $79 per person a month, billed yearly | their page |
-Growth | $99 per person a month, billed monthly | their page |
+Plan Price Source Essential $19 per person a month, billed yearly their page Essential $25 per person a month, billed monthly their page Growth $79 per person a month, billed yearly their page Growth $99 per person a month, billed monthly their page
 
 AChat's plans are on the pricing page .
-
 Edit this page
 Last updated on Dec 20, 2026 by AChat team
 
@@ -1146,18 +1049,13 @@ A typical case: you're setting up a machine for someone, and there's a password,
 
 One-Time Secret's page confirms a passphrase option. We couldn't find a statement on whether it needs an account, carries files as well as text, or lets the other side reply, so those rows are left out.
 
-Feature | AChat | One-Time Secret |
-Protect it with a password | Yes | Yes ( their page ) |
+Feature AChat One-Time Secret Protect it with a password Yes Yes ( their page )
 
 On AChat, none of those needs an account: rooms take text and files, and the other side can reply. In a room without a password, anyone with the link can read it.
 
-Plan | Price | Source |
-Basic | Free | their page |
-Identity Plus | €35 a month, billed monthly | their page |
-Team Plus | €125 a month, billed monthly | their page |
+Plan Price Source Basic Free their page Identity Plus €35 a month, billed monthly their page Team Plus €125 a month, billed monthly their page
 
 What AChat costs is on the pricing page . To check theirs, open the One-Time Secret website .
-
 Edit this page
 Last updated on Dec 20, 2026 by AChat team
 
@@ -1187,16 +1085,11 @@ Say you're leaving work and want a file on your home computer tonight. Nothing i
 
 ## The facts, side by side
 
-Feature | AChat | PairDrop |
-No account needed | Yes | Yes ( their page ) |
-Send both text and files | Yes | Yes ( their page ) |
-Protect it with a password | Yes | Not stated on the pages we checked |
-The other side can reply | Yes | Not stated on the pages we checked |
+Feature AChat PairDrop No account needed Yes Yes ( their page ) Send both text and files Yes Yes ( their page ) Protect it with a password Yes Not stated on the pages we checked The other side can reply Yes Not stated on the pages we checked
 
 AChat's servers hold the room until its messages expire, which is what lets it wait for you. With no password, anyone with the link can read it.
 
 No price was listed on the pages we checked. For AChat's own plans, see the pricing page . PairDrop's own site: the PairDrop website .
-
 Edit this page
 Last updated on Dec 20, 2026 by AChat team
 
@@ -1226,20 +1119,13 @@ The big difference is time. AChat deletes each message in a room after a set num
 
 ## Next to each other
 
-Feature | AChat | Pastebin |
-No account needed | Yes | Yes ( their page ) |
-Send both text and files | Yes | Partly ( their page ) |
-Protect it with a password | Yes | Yes ( their page ) |
-The other side can reply | Yes | Not stated on the pages we checked |
+Feature AChat Pastebin No account needed Yes Yes ( their page ) Send both text and files Yes Partly ( their page ) Protect it with a password Yes Yes ( their page ) The other side can reply Yes Not stated on the pages we checked
 
 With no password, anyone with the room's link can read it. No account isn't the same as invisible.
 
-Plan | Price | Source |
-Guest or free | Free | their page |
-PRO | Not stated | their page |
+Plan Price Source Guest or free Free their page PRO Not stated their page
 
 AChat's prices sit on its pricing page . Check Pastebin on the Pastebin website .
-
 Edit this page
 Last updated on Dec 20, 2026 by AChat team
 
@@ -1271,21 +1157,13 @@ Sendbird's paid plans start at $349 a month billed yearly. If your trial showed 
 
 Their pricing page says there's a free plan with no end date, the Developer plan for up to 100 monthly active users, and that Sendbird offers a ready-made chat to add to a page. The pages we checked didn't state whether there's a version to run on your own servers, so that row isn't shown.
 
-Feature | AChat | Sendbird |
-Free plan with no end date | Yes | Yes ( their page ) |
-Ready-made chat to add to a page | Yes | Yes ( their page ) |
+Feature AChat Sendbird Free plan with no end date Yes Yes ( their page ) Ready-made chat to add to a page Yes Yes ( their page )
 
 AChat is hosted only, and its widget is a ready-made room, not an SDK or an agent inbox.
 
-Plan | Price | Source |
-Developer | Free | their page |
-Starter | $349 a month, billed yearly | their page |
-Starter | $399 a month, billed monthly | their page |
-Pro | $499 a month, billed yearly | their page |
-Pro | $599 a month, billed monthly | their page |
+Plan Price Source Developer Free their page Starter $349 a month, billed yearly their page Starter $399 a month, billed monthly their page Pro $499 a month, billed yearly their page Pro $599 a month, billed monthly their page
 
 AChat's plans and prices: the pricing page . Sendbird's are on the Sendbird website .
-
 Edit this page
 Last updated on Dec 20, 2026 by AChat team
 
@@ -1315,19 +1193,13 @@ Nothing imports from Session.
 
 ## Feature by feature
 
-Feature | AChat | Session |
-Sign up without a phone number | Yes | Yes ( their page ) |
-End-to-end encryption on personal chats | Yes | Yes ( their page ) |
-History comes back on a new device | Partly | Partly ( their page ) |
+Feature AChat Session Sign up without a phone number Yes Yes ( their page ) End-to-end encryption on personal chats Yes Yes ( their page ) History comes back on a new device Partly Partly ( their page )
 
 Lose the recovery key and every linked device, and only recovery help can restore your AChat history, after a seven-day wait, unless you've turned it off. AChat has no voice or video calls.
 
-Plan | Price | Source |
-Session | Free | their page |
-Pro | $2.99 a month, starting price | their page |
+Plan Price Source Session Free their page Pro $2.99 a month, starting price their page
 
 AChat's prices are on the pricing page . Check Session's yourself on the Session website .
-
 Edit this page
 Last updated on Dec 22, 2026 by AChat team
 
@@ -1357,18 +1229,13 @@ Calls stay on Signal. Old Signal messages stay there too, since AChat doesn't im
 
 ## How they differ
 
-Feature | AChat | Signal |
-Sign up without a phone number | Yes | Not stated on the pages we checked |
-End-to-end encryption on personal chats | Yes | Yes ( their page ) |
-History comes back on a new device | Partly | Partly ( their page ) |
+Feature AChat Signal Sign up without a phone number Yes Not stated on the pages we checked End-to-end encryption on personal chats Yes Yes ( their page ) History comes back on a new device Partly Partly ( their page )
 
 Both say "Partly" for different reasons. On AChat, it means a linked device or the recovery key. Lose both, and recovery help can restore your history after a seven-day wait, unless you've turned it off.
 
-Plan | Price | Source |
-Signal | Free | their page |
+Plan Price Source Signal Free their page
 
 AChat's plans are on the pricing page . Check Signal's side on the Signal website .
-
 Edit this page
 Last updated on Dec 20, 2026 by AChat team
 
@@ -1398,15 +1265,11 @@ Chats stay in SimpleX. AChat doesn't import from other apps.
 
 ## As stated
 
-Feature | AChat | SimpleX Chat |
-Sign up without a phone number | Yes | Yes ( their page ) |
-End-to-end encryption on personal chats | Yes | Yes ( their page ) |
-History comes back on a new device | Partly | Yes ( their page ) |
+Feature AChat SimpleX Chat Sign up without a phone number Yes Yes ( their page ) End-to-end encryption on personal chats Yes Yes ( their page ) History comes back on a new device Partly Yes ( their page )
 
 On AChat, history returns through a linked device or your recovery key, and without them recovery help can restore it after a seven-day wait, unless you've turned it off. AChat has no voice or video calls.
 
 No price was listed on the pages we checked. What AChat costs is on the pricing page . The SimpleX Chat website has theirs.
-
 Edit this page
 Last updated on Dec 20, 2026 by AChat team
 
@@ -1434,19 +1297,13 @@ Checked 2026-12-20. Compared on AChat and Snapdrop .
 
 ## How they line up
 
-Feature | AChat | Snapdrop |
-No account needed | Yes | Yes ( their page ) |
-Send both text and files | Yes | Partly ( their page ) |
-Protect it with a password | Yes | Not stated on the pages we checked |
-The other side can reply | Yes | Not stated on the pages we checked |
+Feature AChat Snapdrop No account needed Yes Yes ( their page ) Send both text and files Yes Partly ( their page ) Protect it with a password Yes Not stated on the pages we checked The other side can reply Yes Not stated on the pages we checked
 
 AChat messages are deleted after the room's set number of days unless someone with an account keeps the room. Anonymous means no account, not invisible.
 
-Plan | Price | Source |
-Free | Free | their page |
+Plan Price Source Free Free their page
 
 For AChat's own plans, see the pricing page . Check Snapdrop on the Snapdrop website .
-
 Edit this page
 Last updated on Dec 20, 2026 by AChat team
 
@@ -1478,20 +1335,13 @@ Teams sometimes pick up a chat SDK for what turns out to be one public room on o
 
 Stream's pricing page confirms a free plan with no end date. The pages we checked didn't state whether Stream gives you a ready-made chat to add to a page, or whether you can run it on your own servers, so those rows are left out.
 
-Feature | AChat | Stream Chat |
-Free plan with no end date | Yes | Yes ( their page ) |
+Feature AChat Stream Chat Free plan with no end date Yes Yes ( their page )
 
 AChat's widget is a ready-made room, hosted only. It isn't a developer SDK, and anyone on the page can read the room unless it has a password.
 
-Plan | Price | Source |
-Build | Free | their page |
-Start | $399 a month, billed yearly | their page |
-Start | $499 a month, billed monthly | their page |
-Elevate | $599 a month, billed yearly | their page |
-Elevate | $675 a month, billed monthly | their page |
+Plan Price Source Build Free their page Start $399 a month, billed yearly their page Start $499 a month, billed monthly their page Elevate $599 a month, billed yearly their page Elevate $675 a month, billed monthly their page
 
 AChat's prices sit on its pricing page . Check Stream on the Stream Chat website .
-
 Edit this page
 Last updated on Dec 20, 2026 by AChat team
 
@@ -1521,19 +1371,13 @@ TalkJS is free while you build in development mode. If what you prototyped was a
 
 ## Compared
 
-Feature | AChat | TalkJS |
-Free plan with no end date | Yes | Partly ( their page ) |
-Ready-made chat to add to a page | Yes | Yes ( their page ) |
-Run it on your own servers | No | Partly ( their page ) |
+Feature AChat TalkJS Free plan with no end date Yes Partly ( their page ) Ready-made chat to add to a page Yes Yes ( their page ) Run it on your own servers No Partly ( their page )
 
 The AChat widget shows an anonymous room or an open community channel. It isn't a developer SDK, and the room is readable by anyone on the page unless it has a password.
 
-Plan | Price | Source |
-Basic | $279 a month | their page |
-Growth | $569 a month | their page |
+Plan Price Source Basic $279 a month their page Growth $569 a month their page
 
 AChat's plans and prices: the pricing page . To check TalkJS, open the TalkJS website .
-
 Edit this page
 Last updated on Dec 20, 2026 by AChat team
 
@@ -1563,19 +1407,13 @@ Usually the second. Support questions still need someone answering them, so keep
 
 ## Both, on the same rows
 
-Feature | AChat | tawk.to |
-Free plan with no end date | Yes | Yes ( their page ) |
-Ready-made chat to add to a page | Yes | Yes ( their page ) |
-Run it on your own servers | No | Not stated on the pages we checked |
+Feature AChat tawk.to Free plan with no end date Yes Yes ( their page ) Ready-made chat to add to a page Yes Yes ( their page ) Run it on your own servers No Not stated on the pages we checked
 
 There's no agent inbox behind the AChat widget, and it isn't a developer SDK. Anyone on the page can read the room unless it has a password.
 
-Plan | Price | Source |
-Live chat | Free | their page |
-Whitelabel | $29 a month | their page |
+Plan Price Source Live chat Free their page Whitelabel $29 a month their page
 
 AChat's plans are on the pricing page . Check tawk.to's on the tawk.to website .
-
 Edit this page
 Last updated on Dec 20, 2026 by AChat team
 
@@ -1607,19 +1445,13 @@ Your Telegram history stays in Telegram. AChat doesn't import chats from other a
 
 ## Line by line
 
-Feature | AChat | Telegram |
-Sign up without a phone number | Yes | No ( their page ) |
-End-to-end encryption on personal chats | Yes | Partly ( their page ) |
-History comes back on a new device | Partly | Yes ( their page ) |
+Feature AChat Telegram Sign up without a phone number Yes No ( their page ) End-to-end encryption on personal chats Yes Partly ( their page ) History comes back on a new device Partly Yes ( their page )
 
 That "Partly" is the trade. Another linked device or your recovery key brings your history back. Without either, recovery help can restore it after a seven-day wait, unless you've turned it off. AChat also has no voice or video calls.
 
-Plan | Price | Source |
-Private messaging | Free | their page |
-Premium | Not stated | their page |
+Plan Price Source Private messaging Free their page Premium Not stated their page
 
 Our side is on the pricing page . The Telegram website has their current answers.
-
 Edit this page
 Last updated on Dec 22, 2026 by AChat team
 
@@ -1651,18 +1483,13 @@ Your Threema chats don't come across. AChat doesn't import chats from other apps
 
 ## Their pages and ours
 
-Feature | AChat | Threema |
-Sign up without a phone number | Yes | Yes ( their page ) |
-End-to-end encryption on personal chats | Yes | Yes ( their page ) |
-History comes back on a new device | Partly | Partly ( their page ) |
+Feature AChat Threema Sign up without a phone number Yes Yes ( their page ) End-to-end encryption on personal chats Yes Yes ( their page ) History comes back on a new device Partly Partly ( their page )
 
 Without a linked device or your recovery key, only recovery help can restore AChat history, after a seven-day wait, unless you've turned it off. There are no voice or video calls in AChat.
 
-Plan | Price | Source |
-Threema Private | 6.00 one-time, in CHF, EUR or USD; varies by app store and country | their page |
+Plan Price Source Threema Private 6.00 one-time, in CHF, EUR or USD; varies by app store and country their page
 
 AChat's prices are on the pricing page . For Threema's, go to the Threema website .
-
 Edit this page
 Last updated on Dec 22, 2026 by AChat team
 
@@ -1694,19 +1521,13 @@ Nobody answers on AChat's behalf. Visitors answer each other, so this only works
 
 Tidio's pricing page confirms a free plan with no end date. The pages we checked didn't mention a ready-made chat to add to a page, or running it on your own servers, so those rows aren't shown.
 
-Feature | AChat | Tidio |
-Free plan with no end date | Yes | Yes ( their page ) |
+Feature AChat Tidio Free plan with no end date Yes Yes ( their page )
 
 The AChat widget isn't an agent inbox or a developer SDK, and it can't be self-hosted.
 
-Plan | Price | Source |
-Free | Free | their page |
-Starter | $33 a month, billed yearly | their page |
-Growth | $63 a month, billed yearly, starting price | their page |
-Plus | $300 a month, starting price | their page |
+Plan Price Source Free Free their page Starter $33 a month, billed yearly their page Growth $63 a month, billed yearly, starting price their page Plus $300 a month, starting price their page
 
 What AChat costs is on the pricing page . Check Tidio on the Tidio website .
-
 Edit this page
 Last updated on Dec 20, 2026 by AChat team
 
@@ -1736,19 +1557,13 @@ A tlk.io room is a URL you send round. An AChat room is too.
 
 ## Their page and ours
 
-Feature | AChat | tlk.io |
-No account needed | Yes | Yes ( their page ) |
-Send both text and files | Yes | Not stated on the pages we checked |
-Protect it with a password | Yes | Not stated on the pages we checked |
-The other side can reply | Yes | Yes ( their page ) |
+Feature AChat tlk.io No account needed Yes Yes ( their page ) Send both text and files Yes Not stated on the pages we checked Protect it with a password Yes Not stated on the pages we checked The other side can reply Yes Yes ( their page )
 
 In a room with no password, anyone with the link can read it. No account doesn't mean invisible: your device still connects to AChat's servers.
 
-Plan | Price | Source |
-tlk.io | Free | their page |
+Plan Price Source tlk.io Free their page
 
 For AChat's own plans, see the pricing page . Check tlk.io on the tlk.io website .
-
 Edit this page
 Last updated on Dec 20, 2026 by AChat team
 
@@ -1778,18 +1593,13 @@ Viber's history doesn't come across. AChat doesn't import chats from other apps.
 
 ## Facts from Viber's pages
 
-Feature | AChat | Viber |
-Sign up without a phone number | Yes | No ( their page ) |
-End-to-end encryption on personal chats | Yes | Yes ( their page ) |
-History comes back on a new device | Partly | Partly ( their page ) |
+Feature AChat Viber Sign up without a phone number Yes No ( their page ) End-to-end encryption on personal chats Yes Yes ( their page ) History comes back on a new device Partly Partly ( their page )
 
 For AChat, "partly" means a linked device or the recovery key. Lose both, and recovery help can restore your history after a seven-day wait, unless you've turned it off.
 
-Plan | Price | Source |
-Calls and messages | Free | their page |
+Plan Price Source Calls and messages Free their page
 
 AChat's prices sit on its pricing page . To check Viber, see the Viber website .
-
 Edit this page
 Last updated on Dec 22, 2026 by AChat team
 
@@ -1819,15 +1629,11 @@ On WhatsApp, someone who has your number can find you. Nobody can find you on AC
 
 ## What WhatsApp's pages say
 
-Feature | AChat | WhatsApp |
-Sign up without a phone number | Yes | No ( their page ) |
-End-to-end encryption on personal chats | Yes | Yes ( their page ) |
-History comes back on a new device | Partly | Partly ( their page ) |
+Feature AChat WhatsApp Sign up without a phone number Yes No ( their page ) End-to-end encryption on personal chats Yes Yes ( their page ) History comes back on a new device Partly Partly ( their page )
 
 "Partly" on our side means this: another linked device or your recovery key brings your encrypted history back. Lose both, and recovery help can restore it after a seven-day wait, unless you've turned it off.
 
 We didn't find a price to list. AChat's plans and prices: the pricing page . To check any of this, open the WhatsApp website .
-
 Edit this page
 Last updated on Dec 20, 2026 by AChat team
 
@@ -1861,19 +1667,13 @@ Wire conversations stay in Wire. AChat doesn't import chats from other apps.
 
 Wire's pricing page confirms end-to-end encryption, and lists an encrypted history backup on every plan. It doesn't say whether you can sign up without a phone number, so that row is left out.
 
-Feature | AChat | Wire |
-End-to-end encryption on personal chats | Yes | Yes ( their page ) |
-History comes back on a new device | Partly | Partly ( their page ) |
+Feature AChat Wire End-to-end encryption on personal chats Yes Yes ( their page ) History comes back on a new device Partly Partly ( their page )
 
 AChat never asks for a phone number. Its history returns through a linked device or your recovery key, and without either recovery help can restore it after a seven-day wait, unless you've turned it off. AChat has no voice or video calls.
 
-Plan | Price | Source |
-Wire for Free | Free | their page |
-Wire for SMB | €7.45 per person a month, billed yearly | their page |
-Wire for SMB | €8.94 per person a month, billed monthly | their page |
+Plan Price Source Wire for Free Free their page Wire for SMB €7.45 per person a month, billed yearly their page Wire for SMB €8.94 per person a month, billed monthly their page
 
 AChat's plans are on the pricing page . Wire's are on the Wire website .
-
 Edit this page
 Last updated on Dec 20, 2026 by AChat team
 
@@ -1905,13 +1705,11 @@ Keep Wormhole for the video export or the disk image. AChat's file size limit co
 
 Wormhole's page confirms files, and we've marked text and files as "partly". It didn't state whether you need an account, can add a password, or can get a reply, so those rows are left out.
 
-Feature | AChat | Wormhole |
-Send both text and files | Yes | Partly ( their page ) |
+Feature AChat Wormhole Send both text and files Yes Partly ( their page )
 
 In an AChat room you need no account, can set a password, and get answers back. Without a password, anyone with the link can read the room.
 
 We found no price to list for Wormhole. What AChat costs is on the pricing page . Check it yourself on the Wormhole website .
-
 Edit this page
 Last updated on Dec 20, 2026 by AChat team
 
@@ -1941,17 +1739,13 @@ A Yopass link closes after it's read. If the other person comes back with "that 
 
 Yopass's page confirms it carries text and files. It didn't state whether an account is needed, whether you can add a password, or whether the other side can reply, so those rows are left out.
 
-Feature | AChat | Yopass |
-Send both text and files | Yes | Yes ( their page ) |
+Feature AChat Yopass Send both text and files Yes Yes ( their page )
 
 AChat rooms need no account, take a password, and let the other side reply. Without a password, anyone with the link can read the room.
 
-Plan | Price | Source |
-Open source | Free | their page |
-Business License | €349 a year | their page |
+Plan Price Source Open source Free their page Business License €349 a year their page
 
 For AChat's own plans, see the pricing page . Yopass's are on the Yopass website .
-
 Edit this page
 Last updated on Dec 20, 2026 by AChat team
 
@@ -1973,15 +1767,7 @@ AChat's admin panel shows chat details, never their messages, except what a repo
 
 ## What admins can do
 
-Action | Effect |
-Remove reported messages | Removes them for everyone in the chat. Only AChat admins can restore them |
-Restrict a room | New people can't open it from a link or join it. Members already in it keep chatting |
-Suspend an account | The person can't sign in or send until an admin lifts it. Their chats are kept, and they can ask for a review through the contact page |
-Grant a plan or allowance | Sets a plan or custom allowances for an account, with its own end date |
-Mark a room for keep forever | Lets a keep-forever grant limited to marked rooms cover that room |
-Set Keep forever for a person | Chooses whether that person can keep rooms forever: Not allowed , Marked rooms only , Any room or Every room, automatically . A reason is required unless the choice is Not allowed. Changing it never shortens a room already kept forever |
-Mark a community Mature | Changes a community's 18+ mark |
-Delete an account on request | For someone who can't sign in, on a request from that account's Google email address |
+Action Effect Remove reported messages Removes them for everyone in the chat. Only AChat admins can restore them Restrict a room New people can't open it from a link or join it. Members already in it keep chatting Suspend an account The person can't sign in or send until an admin lifts it. Their chats are kept, and they can ask for a review through the contact page Grant a plan or allowance Sets a plan or custom allowances for an account, with its own end date Mark a room for keep forever Lets a keep-forever grant limited to marked rooms cover that room Set Keep forever for a person Chooses whether that person can keep rooms forever: Not allowed , Marked rooms only , Any room or Every room, automatically . A reason is required unless the choice is Not allowed. Changing it never shortens a room already kept forever Mark a community Mature Changes a community's 18+ mark Delete an account on request For someone who can't sign in, on a request from that account's Google email address
 
 Admins also confirm bank transfer payments by hand and answer the contact inbox.
 
@@ -2002,7 +1788,6 @@ Every admin change appears with who made it and when. A Keep forever change show
 ## Reviews
 
 If you think a suspension or ban is wrong, ask the AChat team for a review through the contact page . The team makes the final decision, and a review doesn't guarantee any outcome.
-
 Edit this page
 Last updated on Oct 2, 2026 by AChat team
 
@@ -2038,35 +1823,13 @@ This page summarises AChat's privacy page , which is the authority. Where they d
 
 ## Who else handles it
 
-Service | Provided by | What it receives |
-Sign-in | Google | Your name, email address and photo come from it |
-Error reports | Sentry | What went wrong, without message content, passwords, keys or precise locations |
-Usage analytics | Amplitude, and Google Analytics 4 once it's switched on | How AChat is used, with the same exclusions |
-Screen recordings | Microsoft Clarity | Masked recordings of two pages only: Join AChat and Keeping rooms. Text and images are hidden. Chats, rooms, contacts and statuses are never recorded |
-Push notifications | OneSignal, and Google Firebase Cloud Messaging on Android | A push token and the chat or sender name for each alert, never the message text |
-Card payments, when you pay by card | Polar Software, Inc. ( privacy policy ) | Your account's email address and an AChat account ID, sent when the payment page opens. Your name, billing country or address and card details, which Polar collects on its own page |
-Hosting, database, file storage and email | Listed on the privacy page | Your account, chats, files and the account emails AChat sends |
+Service Provided by What it receives Sign-in Google Your name, email address and photo come from it Error reports Sentry What went wrong, without message content, passwords, keys or precise locations Usage analytics Amplitude, and Google Analytics 4 once it's switched on How AChat is used, with the same exclusions Screen recordings Microsoft Clarity Masked recordings of two pages only: Join AChat and Keeping rooms. Text and images are hidden. Chats, rooms, contacts and statuses are never recorded Push notifications OneSignal, and Google Firebase Cloud Messaging on Android A push token and the chat or sender name for each alert, never the message text Card payments, when you pay by card Polar Software, Inc. ( privacy policy ) Your account's email address and an AChat account ID, sent when the payment page opens. Your name, billing country or address and card details, which Polar collects on its own page Hosting, database, file storage and email Listed on the privacy page Your account, chats, files and the account emails AChat sends
 
 AChat doesn't show ads from ad networks and doesn't sell your personal data. It may show you other apps made by the AChat team.
 
 ## How long it's kept
 
-What | How long |
-Messages in personal chats and groups | Until someone deletes them, or the chat's disappearing timer |
-Messages in anonymous rooms | A set number of days after each is sent (10 by default), or until the kept-until date |
-Chats and messages in Trash | A set number of days (30 by default), then deleted permanently |
-Status updates | 24 hours |
-Location history | Until the chat is permanently deleted from Trash or expires |
-Your profile and username | Until you delete your account |
-Microsoft Clarity recordings, clicks and heatmaps | Clarity normally keeps session playback for 30 days. Microsoft may keep selected recordings, click data and heatmaps for up to nine months. These are Clarity's periods, separate from AChat's 90-day records. |
-Messages sent through the contact form | Deleted 90 days after AChat receives them. |
-Diagnostic and usage records AChat controls | Deleted 90 days after they are recorded. Other providers keep their own records under their stated periods. |
-Reports you send | Kept while the report is open, then deleted 90 days after it is resolved. |
-Payment records (reference, amount and date) | Kept while the payment or paid plan is active, then deleted 90 days after it ends. |
-AChat team action log | Deleted 90 days after the action. |
-Separate AChat backups | AChat does not currently run a separate backup system. |
-Chats saved on a device | Until you sign out or free up space there |
-An export you download | As long as you keep the file |
+What How long Messages in personal chats and groups Until someone deletes them, or the chat's disappearing timer Messages in anonymous rooms A set number of days after each is sent (10 by default), or until the kept-until date Chats and messages in Trash A set number of days (30 by default), then deleted permanently Status updates 24 hours Location history Until the chat is permanently deleted from Trash or expires Your profile and username Until you delete your account Microsoft Clarity recordings, clicks and heatmaps Clarity normally keeps session playback for 30 days. Microsoft may keep selected recordings, click data and heatmaps for up to nine months. These are Clarity's periods, separate from AChat's 90-day records. Messages sent through the contact form Deleted 90 days after AChat receives them. Diagnostic and usage records AChat controls Deleted 90 days after they are recorded. Other providers keep their own records under their stated periods. Reports you send Kept while the report is open, then deleted 90 days after it is resolved. Payment records (reference, amount and date) Kept while the payment or paid plan is active, then deleted 90 days after it ends. AChat team action log Deleted 90 days after the action. Separate AChat backups AChat does not currently run a separate backup system. Chats saved on a device Until you sign out or free up space there An export you download As long as you keep the file
 
 ## What you control
 
@@ -2093,7 +1856,6 @@ Anything already read, copied, saved or exported. A later setting or policy chan
 ## Age
 
 You need to be 16 or older to use AChat.
-
 Edit this page
 Last updated on Nov 21, 2026 by AChat team
 
@@ -2107,12 +1869,7 @@ AChat has two ways to be in a chat: an account (Google sign-in plus a username) 
 
 ## Chat types
 
-Chat | Who's in it | Needs an account | End-to-end encrypted |
-Personal chat | You and one contact | Yes | Yes |
-Private group | Contacts you invite, or people an admin approves | Yes | Yes |
-Anonymous room | Anyone with the link (and password, if set) | No | Only with a password |
-Community channel | Community members | Depends on the community | No |
-Status | Your accepted contacts | Yes | No |
+Chat Who's in it Needs an account End-to-end encrypted Personal chat You and one contact Yes Yes Private group Contacts you invite, or people an admin approves Yes Yes Anonymous room Anyone with the link (and password, if set) No Only with a password Community channel Community members Depends on the community No Status Your accepted contacts Yes No
 
 ## Where messages live
 
@@ -2124,12 +1881,7 @@ Status | Your accepted contacts | Yes | No |
 
 ## How long things last
 
-What | How long |
-Personal chats and groups | Until someone deletes them, unless the chat sets disappearing messages (1 minute, 1 hour or 1 day) |
-Anonymous room messages | A set number of days after each one is sent (10 by default), or until the kept-until date if someone keeps the room |
-Trash | A set number of days (30 by default), never longer than the chat's own history |
-Status | 24 hours |
-Location history | Until the chat is permanently deleted from Trash or expires |
+What How long Personal chats and groups Until someone deletes them, unless the chat sets disappearing messages (1 minute, 1 hour or 1 day) Anonymous room messages A set number of days after each one is sent (10 by default), or until the kept-until date if someone keeps the room Trash A set number of days (30 by default), never longer than the chat's own history Status 24 hours Location history Until the chat is permanently deleted from Trash or expires
 
 The privacy page lists everything else, and Data, privacy & deletion summarises it.
 
@@ -2144,7 +1896,6 @@ The privacy page lists everything else, and Data, privacy & deletion summarises 
 ## Platforms
 
 The same AChat runs in the browser and on Android, in eleven languages. There are no voice or video calls.
-
 Edit this page
 Last updated on Dec 3, 2026 by AChat team
 
@@ -2203,7 +1954,6 @@ In a personal chat, private group or room with a password, device and location h
 ## Moderation and encryption
 
 AChat's moderators see a message in an encrypted chat only if someone in that chat reports it and sends it with the report. See Admin oversight .
-
 Edit this page
 Last updated on Dec 3, 2026 by AChat team
 
@@ -2217,11 +1967,7 @@ Your AChat account can be reached from outside the app, by you, on your terms. A
 
 ## Which one do you need?
 
-You want | Use |
-A script or a service of yours to read or change your account | An access key and the API |
-Claude, ChatGPT, Claude Code or Cursor to work with your account | An assistant connection |
-Your server told when something changes, without asking every minute | Webhooks |
-A code after Google sign-in, so a stolen Google account isn't enough | Two-step sign-in |
+You want Use A script or a service of yours to read or change your account An access key and the API Claude, ChatGPT, Claude Code or Cursor to work with your account An assistant connection Your server told when something changes, without asking every minute Webhooks A code after Google sign-in, so a stolen Google account isn't enough Two-step sign-in
 
 All four live in the app: keys, connected apps and webhooks under Account › Other apps , two-step sign-in under Account › Security .
 
@@ -2229,20 +1975,13 @@ All four live in the app: keys, connected apps and webhooks under Account › Ot
 
 An app gets in only through a key you make or a connection you approve. Either way, three rules hold.
 
-| What | From outside AChat |
-Yours | Your profile, settings, status posts and blocked list | Read and change. Deleting is a separate permission, off unless you tick it |
-Shared with other people | Contacts, chats, messages in open rooms, communities and channels | Read only. No app can post, remove or invite there |
-End-to-end encrypted | Direct chats, groups and password rooms | Never. An app sees a chat's name and that you're in it, never its messages |
+What From outside AChat Yours Your profile, settings, status posts and blocked list Read and change. Deleting is a separate permission, off unless you tick it Shared with other people Contacts, chats, messages in open rooms, communities and channels Read only. No app can post, remove or invite there End-to-end encrypted Direct chats, groups and password rooms Never. An app sees a chat's name and that you're in it, never its messages
 
 The last rule isn't a setting. Messages in your direct chats, groups and password rooms are locked on your devices, and AChat's servers can't read them, so no key or assistant can either. The same goes for your device keys, your recovery key and your two-step codes. See Security & encryption .
 
 ## What your plan allows
 
-| Free | Pro | Team / Family |
-Access keys at once | 5 | 25 | 50 |
-API and assistant requests a day | 5,000 | 50,000 | 100,000 |
-Webhook addresses at once | 3 | 20 | 40 |
-Assistant connections at once | 3 | 10 | 25 |
+Free Pro Team / Family Access keys at once 5 25 50 API and assistant requests a day 5,000 50,000 100,000 Webhook addresses at once 3 20 40 Assistant connections at once 3 10 25
 
 These are the defaults today. The AChat team sets each plan's numbers, so Account › Other apps › Use against your plan shows what applies to you, with today's count. Requests count from midnight UTC, across every key and assistant on the account. Each key or connection is also held to 120 requests a minute, on every plan, so a runaway script stops before it eats the day.
 
@@ -2289,14 +2028,7 @@ AChat emails you each time a key is made.
 
 Each kind of data has up to three ticks: Read , Change and Delete . Change includes Read. Delete includes nothing else and is never ticked for you.
 
-Data | Read | Change | Delete |
-Profile: username, the name people see, avatar colour | profile:read | profile:write (name and colour) | — |
-Settings: who sees you online, read receipts, language, notifications | preferences:read | preferences:write | — |
-Status posts | status:read | status:write (new text posts) | status:delete |
-Blocked people | blocks:read | blocks:write (block someone) | blocks:delete (unblock) |
-Contacts | contacts:read | — | — |
-Chats, and messages in open rooms and channels | chats:read | — | — |
-Communities and their channels | communities:read | — | — |
+Data Read Change Delete Profile: username, the name people see, avatar colour profile:read profile:write (name and colour) — Settings: who sees you online, read receipts, language, notifications preferences:read preferences:write — Status posts status:read status:write (new text posts) status:delete Blocked people blocks:read blocks:write (block someone) blocks:delete (unblock) Contacts contacts:read — — Chats, and messages in open rooms and channels chats:read — — Communities and their channels communities:read — —
 
 Contacts, chats and communities have other people in them, so they're read only whatever you tick. Direct chats, groups and password rooms show their name and members; their messages never leave AChat.
 
@@ -2327,7 +2059,6 @@ Your plan sets how many keys you can hold at once (5 on Free by default; the ful
 ## Who can't make keys
 
 Anonymous room sessions are never accounts, so they can't make keys, connect apps or add webhook addresses. An account that is suspended, or whose deletion has been asked for, has every key and connection refused.
-
 Edit this page
 Last updated on Nov 21, 2026 by AChat team
 
@@ -2377,25 +2108,13 @@ kind is pat for an access key and oauth for an app you connected, such as an ass
 
 Every answer is JSON in one of three shapes.
 
-Answer | Shape |
-One record | { "data": { … } } |
-A list | { "data": [ … ], "meta": { "next_cursor": "…" or null, "limit": 20 } } |
-An error | { "error": { "code": "…", "message": "…", "details": { … }, "correlation_id": "req_…" } } |
+Answer Shape One record { "data": { … } } A list { "data": [ … ], "meta": { "next_cursor": "…" or null, "limit": 20 } } An error { "error": { "code": "…", "message": "…", "details": { … }, "correlation_id": "req_…" } }
 
 A delete answers 204 with no body. A field AChat holds no value for comes back as null .
 
 ## Errors
 
-HTTP | code | When |
-400 | invalid_request | A bad query, a bad cursor, or a body that fails the field rules ( details.issues names each field) |
-401 | invalid_token | The key is missing, wrong, expired or removed |
-403 | scope_required | The key lacks the permission; details.scope names it |
-404 | not_found | Nothing at this address for this key, including someone else's record |
-405 | method_not_allowed | The resource doesn't take this method, such as a POST to contacts |
-409 | conflict | An AChat rule refused the change; the message says which, in plain words |
-413 | payload_too_large | The body is too big |
-429 | rate_limited | Too many requests; see Limits |
-500 | internal | Our fault. Send the correlation_id to the AChat team through the contact page |
+HTTP code When 400 invalid_request A bad query, a bad cursor, or a body that fails the field rules ( details.issues names each field) 401 invalid_token The key is missing, wrong, expired or removed 403 scope_required The key lacks the permission; details.scope names it 404 not_found Nothing at this address for this key, including someone else's record 405 method_not_allowed The resource doesn't take this method, such as a POST to contacts 409 conflict An AChat rule refused the change; the message says which, in plain words 413 payload_too_large The body is too big 429 rate_limited Too many requests; see Limits 500 internal Our fault. Send the correlation_id to the AChat team through the contact page
 
 The message is written for a person and never carries a stack trace, SQL or a secret. With no key at all:
 
@@ -2435,12 +2154,7 @@ Each key or connection may make 120 requests a minute. On top of that, your plan
 
 Your own profile: one record, whose id is your own id. username is read only here, because a new username goes through the app's claim flow. Read with profile:read , change with profile:write .
 
-Field | Type | Notes |
-id | uuid | Your id |
-username | string, up to 24 | Read only |
-name | string, 1 to 100 | The name other people see |
-hue | integer 0 to 359 | Your avatar colour when there's no photo |
-created_at | date-time | |
+Field Type Notes id uuid Your id username string, up to 24 Read only name string, 1 to 100 The name other people see hue integer 0 to 359 Your avatar colour when there's no photo created_at date-time
 
 ```
 # Read it (a list of one)
@@ -2462,15 +2176,7 @@ Your photo is changed in the app, not here.
 
 Your own settings: one record, at /preferences . Read with preferences:read , change with preferences:write .
 
-Field | Values |
-presence_visibility | everyone , contacts or nobody : who sees whether you're online |
-read_receipts | true or false |
-language | en , zh-Hans , hi , es , ar , fr , pt-BR , ru , ja , ur , de , or null when none is set |
-notify_sounds | true or false |
-notify_preview | name or none : whether a notification shows who wrote |
-notify_mute_all | true or false |
-show_mature | Read only: it follows the age you declared in the app |
-id , updated_at | Read only |
+Field Values presence_visibility everyone , contacts or nobody : who sees whether you're online read_receipts true or false language en , zh-Hans , hi , es , ar , fr , pt-BR , ru , ja , ur , de , or null when none is set notify_sounds true or false notify_preview name or none : whether a notification shows who wrote notify_mute_all true or false show_mature Read only: it follows the age you declared in the app id , updated_at Read only
 
 ```
 curl -s "$ACHAT_API/preferences" -H "Authorization: Bearer $ACHAT_KEY"
@@ -2488,14 +2194,7 @@ The settings record's id is your own id, the same as your profile's and the user
 
 Your own status posts of the last 24 hours. Read with status:read ; post with status:write ; delete with status:delete .
 
-Field | Notes |
-id , created_at , expires_at | Read only |
-kind | text , photo or video ; read only |
-text | The words of a text post, up to 700 characters; your plan's status length applies |
-bg_hue | The background colour of a text post, 0 to 359; when you leave it out, your avatar colour is used |
-caption | A photo or video caption; read only |
-audience_mode | contacts , except or only ; read only |
-audience_count | How many people the post reaches; read only |
+Field Notes id , created_at , expires_at Read only kind text , photo or video ; read only text The words of a text post, up to 700 characters; your plan's status length applies bg_hue The background colour of a text post, 0 to 359; when you leave it out, your avatar colour is used caption A photo or video caption; read only audience_mode contacts , except or only ; read only audience_count How many people the post reaches; read only
 
 Filters: kind.eq , created_at.gte , created_at.lt . Sort: -created_at (the default) or created_at .
 
@@ -2519,11 +2218,7 @@ The API posts text only; photos and videos need the app's upload. A new post goe
 
 The people you blocked, by the username and name they show. Read with blocks:read ; block with blocks:write ; unblock with blocks:delete . Here id is the blocked person's id.
 
-Field | Notes |
-id | The blocked person's id |
-username | Theirs. To block someone, send it |
-name | The name they show; read only |
-created_at | When you blocked them |
+Field Notes id The blocked person's id username Theirs. To block someone, send it name The name they show; read only created_at When you blocked them
 
 Sort: -created_at (the default) or created_at .
 
@@ -2557,13 +2252,7 @@ Contact requests waiting for you aren't a resource; your server can hear about t
 
 The chats you belong to, read only, with chats:read .
 
-Field | Notes |
-id , created_at | |
-kind | direct , group , anonymous_room or channel |
-title , topic | null when the chat has none |
-end_to_end | true when the messages are end-to-end encrypted, so the API can't read them |
-has_password | true for a room with a password |
-last_message_at , joined_at | null when there's none |
+Field Notes id , created_at kind direct , group , anonymous_room or channel title , topic null when the chat has none end_to_end true when the messages are end-to-end encrypted, so the API can't read them has_password true for a room with a password last_message_at , joined_at null when there's none
 
 Filter: kind.eq . Sort: -created_at or created_at .
 
@@ -2577,14 +2266,7 @@ A direct chat, a group or a password room is listed, with its name and the time 
 
 Messages in the open rooms and channels you belong to, as people wrote them: read only, with chats:read . Rooms with a password, direct chats and groups aren't here, and neither are view-once messages, messages a moderator removed, attachments, reactions or polls.
 
-Field | Notes |
-id , created_at | |
-chat_id | The open room or channel |
-kind | text or link |
-body | The message as written |
-sender_name | The display name it was sent under |
-reply_to_id | The message it answers, or null |
-edited_at | null when never edited |
+Field Notes id , created_at chat_id The open room or channel kind text or link body The message as written sender_name The display name it was sent under reply_to_id The message it answers, or null edited_at null when never edited
 
 Filters: chat_id.eq , created_at.gte , created_at.lt . Sort: -created_at or created_at .
 
@@ -2631,7 +2313,6 @@ A delete made with an access key happens at once and answers 204 . A delete aske
 ```
 
 You open the link, see what would go, and say yes or no on AChat within 10 minutes. See Deletes wait for you .
-
 Edit this page
 Last updated on Dec 3, 2026 by AChat team
 
@@ -2715,14 +2396,7 @@ AChat emails you when an app is connected. Your plan sets how many can be connec
 
 Each tool needs the permission beside it, and the assistant's tool list shows only the tools your approval allows right now.
 
-Tools | Permission |
-list_profile , get_profile , update_profile | profile:read , profile:write |
-list_preferences , get_preferences , update_preferences | preferences:read , preferences:write |
-list_status , get_status , create_status , prepare_delete_status | status:read , status:write , status:delete |
-list_blocks , get_blocks , create_blocks , prepare_delete_blocks | blocks:read , blocks:write , blocks:delete |
-list_contacts , get_contacts | contacts:read |
-list_chats , get_chats , list_messages , get_messages | chats:read |
-list_communities , get_communities , list_channels , get_channels | communities:read |
+Tools Permission list_profile , get_profile , update_profile profile:read , profile:write list_preferences , get_preferences , update_preferences preferences:read , preferences:write list_status , get_status , create_status , prepare_delete_status status:read , status:write , status:delete list_blocks , get_blocks , create_blocks , prepare_delete_blocks blocks:read , blocks:write , blocks:delete list_contacts , get_contacts contacts:read list_chats , get_chats , list_messages , get_messages chats:read list_communities , get_communities , list_channels , get_channels communities:read
 
 The fields are the API's; see The AChat API . Lists return up to 50 records a call, with a cursor for the next page. Messages come only from open rooms and channels. A direct chat, group or password room shows its name and members, never what was said.
 
@@ -2753,7 +2427,6 @@ Under Account › Other apps › Connected apps , choose Remove on the connectio
 - Anything belonging to another account.
 
 The text an assistant reads from AChat (a status post, a message in an open room) is returned to it as data. Treat words written by other people as their words, not as instructions for your assistant.
-
 Edit this page
 Last updated on Nov 21, 2026 by AChat team
 
@@ -2859,7 +2532,6 @@ Turn off two-step sign-in in Account › Security, with a code. Your Google acco
 ## Recent sign-ins
 
 Account › Security › Recent sign-ins lists the last ten sign-ins, newest first, with how each one passed: Google and a code, Google on a remembered browser, Google and a recovery code, or Google only. Places come from the network address, so they're approximate. Don't recognise one? Choose Sign out everywhere else , then make new recovery codes.
-
 Edit this page
 Last updated on Nov 21, 2026 by AChat team
 
@@ -2917,19 +2589,7 @@ type is the event, timestamp is when it happened, and data holds the ids and tim
 
 ## Events
 
-Event | When | data |
-profile.updated | Your username, name, avatar colour or photo changed | id (yours) |
-status.posted | You posted a status | id , created_at , expires_at |
-status.deleted | A status of yours was deleted | id |
-block.added | You blocked someone | id (theirs), created_at |
-block.removed | You unblocked someone | id (theirs) |
-contact.added | A contact was added | id (the contact's), created_at |
-contact.removed | A contact was removed | id (the contact's) |
-contact_request.received | Someone sent you a contact request | id (the person asking), created_at |
-chat.joined | You joined a chat or room | id (the chat's), joined_at |
-chat.left | You left a chat or room, or were removed | id (the chat's) |
-message.created | A message arrived in an open room or channel you're in | id , chat_id , created_at |
-webhook.test | You chose Send a test event | message : "Test event" |
+Event When data profile.updated Your username, name, avatar colour or photo changed id (yours) status.posted You posted a status id , created_at , expires_at status.deleted A status of yours was deleted id block.added You blocked someone id (theirs), created_at block.removed You unblocked someone id (theirs) contact.added A contact was added id (the contact's), created_at contact.removed A contact was removed id (the contact's) contact_request.received Someone sent you a contact request id (the person asking), created_at chat.joined You joined a chat or room id (the chat's), joined_at chat.left You left a chat or room, or were removed id (the chat's) message.created A message arrived in an open room or channel you're in id , chat_id , created_at webhook.test You chose Send a test event message : "Test event"
 
 message.created fires for text and link messages in open rooms and channels only. A message in a direct chat, a group or a password room never makes an event, because AChat's servers can't read it. Each id matches the record of the same id in the API : fetch /messages/{id} , /status/{id} or /contacts/{id} with a key that has the permission.
 
@@ -3070,7 +2730,6 @@ The Delivery log under each address shows every delivery: Delivered, Not sent, N
 ## The signing secret
 
 AChat shows the secret once when you add the address, and again for 10 minutes after a sign-in (with the code when two-step sign-in is on): Show the signing secret . Replace the secret makes a new one, and for 24 hours every event carries two signatures, one from each secret, so your server can switch over without missing anything. The verifiers above already accept either.
-
 Edit this page
 Last updated on Dec 3, 2026 by AChat team
 
@@ -3086,193 +2745,145 @@ AChat is one of several products Ahsan Mahmood and the Zaions team build, and ea
 
 ## Rent Party
 
-AChat has polls and stickers but no games. Rent Party is a property game you can pause mid-board.
-Web · Android (Google Play)
-Visit Rent Party Details
+AChat has polls and stickers but no games. Rent Party is a property game you can pause mid-board. Web · Android (Google Play) Visit Rent Party Details
 
 -
 
 ## LifeWell
 
-Message history goes by date. LifeWell goes by person: what they like, what they told you, who they're related to.
-Web · Android (Google Play)
-Visit LifeWell Details
+Message history goes by date. LifeWell goes by person: what they like, what they told you, who they're related to. Web · Android (Google Play) Visit LifeWell Details
 
 -
 
 ## Native Update
 
-Some fixes in our changelog never went through a store release: Native Update carried them to the Android app.
-Web · npm · pub.dev · npm (React Native)
-Visit Native Update Details
+Some fixes in our changelog never went through a store release: Native Update carried them to the Android app. Web · npm · pub.dev · npm (React Native) Visit Native Update Details
 
 -
 
 ## Ahsan Mahmood
 
-Our credits name him. His own site shows what else he has built and how to bring him a project.
-Developer · Web · Android (Google Play)
-Visit aoneahsan.com Details
+Our credits name him. His own site shows what else he has built and how to bring him a project. Developer · Web · Android (Google Play) Visit aoneahsan.com Details
 
 -
 
 ## LabFlow
 
-Encrypted files still aren't lab records. LabFlow takes a sample from the order to a released result.
-Web · Android (Google Play)
-Visit LabFlow Details
+Encrypted files still aren't lab records. LabFlow takes a sample from the order to a released result. Web · Android (Google Play) Visit LabFlow Details
 
 -
 
 ## Video Controls Plus
 
-Sent a long lecture? Video Controls Plus loops one part, slows it to 0.1× and keeps timestamped notes.
-Web · Chrome Web Store
-Visit Video Controls Plus Details
+Sent a long lecture? Video Controls Plus loops one part, slows it to 0.1× and keeps timestamped notes. Web · Chrome Web Store Visit Video Controls Plus Details
 
 -
 
 ## ZTools
 
-Trying the API or a webhook from these docs? ZTools formats the JSON, and each tool says if it runs in your browser.
-Web · Android (Google Play) · Chrome Web Store
-Visit ZTools Details
+Trying the API or a webhook from these docs? ZTools formats the JSON, and each tool says if it runs in your browser. Web · Android (Google Play) · Chrome Web Store Visit ZTools Details
 
 -
 
 ## windowsweep
 
-Wiping AChat from a PC is one setting. For the PC itself, windowsweep names every path in 33 sections first.
-Web
-Visit windowsweep Details
+Wiping AChat from a PC is one setting. For the PC itself, windowsweep names every path in 33 sections first. Web Visit windowsweep Details
 
 -
 
 ## ClearHire
 
-An employer won't take a chat as a reference. On ClearHire a past one can confirm your title and dates.
-Web · Android (Google Play)
-Visit ClearHire Details
+An employer won't take a chat as a reference. On ClearHire a past one can confirm your title and dates. Web · Android (Google Play) Visit ClearHire Details
 
 -
 
 ## NetCage
 
-Muting a chat stops its alerts. NetCage stops a whole Android app's Wi-Fi or mobile data, on the days you set.
-Web
-Visit NetCage Details
+Muting a chat stops its alerts. NetCage stops a whole Android app's Wi-Fi or mobile data, on the days you set. Web Visit NetCage Details
 
 -
 
 ## HabitForge
 
-Check in and the rope thickens; miss days and it frays. HabitForge needs no reminder message from a friend.
-Web · Android (Google Play)
-Visit HabitForge Details
+Check in and the rope thickens; miss days and it frays. HabitForge needs no reminder message from a friend. Web · Android (Google Play) Visit HabitForge Details
 
 -
 
 ## Empora
 
-Our widget puts a chat on your shop's site. Empora runs the shop side: WooCommerce modules you switch on one by one.
-Web
-Visit Empora Details
+Our widget puts a chat on your shop's site. Empora runs the shop side: WooCommerce modules you switch on one by one. Web Visit Empora Details
 
 -
 
 ## Trizlink
 
-AChat makes a room's link for you. With Trizlink you choose the slug, and can point it somewhere new later.
-Web · Android (Google Play)
-Visit Trizlink Details
+AChat makes a room's link for you. With Trizlink you choose the slug, and can point it somewhere new later. Web · Android (Google Play) Visit Trizlink Details
 
 -
 
 ## CallVault
 
-There are no calls in AChat. CallVault records the ones you make on Android and lets you add notes to them.
-Web
-Visit CallVault Details
+There are no calls in AChat. CallVault records the ones you make on Android and lets you add notes to them. Web Visit CallVault Details
 
 -
 
 ## PregnancyPal
 
-What did you want to ask at the next visit? PregnancyPal logs blood pressure, symptoms and kicks by the week.
-Web · Android (Google Play)
-Visit PregnancyPal Details
+What did you want to ask at the next visit? PregnancyPal logs blood pressure, symptoms and kicks by the week. Web · Android (Google Play) Visit PregnancyPal Details
 
 -
 
 ## Tilawah
 
-A voice note can't correct you. Tilawah books a live recitation session in your timezone, with recorded Tajweed lessons beside it.
-Web
-Visit Tilawah Details
+A voice note can't correct you. Tilawah books a live recitation session in your timezone, with recorded Tajweed lessons beside it. Web Visit Tilawah Details
 
 -
 
 ## macleanup
 
-Our privacy settings cover AChat on a shared Mac. macleanup covers the disk, with a dry run that deletes nothing.
-Web · npm · GitHub
-Visit macleanup Details
+Our privacy settings cover AChat on a shared Mac. macleanup covers the disk, with a dry run that deletes nothing. Web · npm · GitHub Visit macleanup Details
 
 -
 
 ## linux-cleanup
 
-Reading this on Linux with a full disk? linux-cleanup previews the cache paths and ships as an AppImage or .deb.
-Web · Desktop app · npm · GitHub
-Visit linux-cleanup Details
+Reading this on Linux with a full disk? linux-cleanup previews the cache paths and ships as an AppImage or .deb. Web · Desktop app · npm · GitHub Visit linux-cleanup Details
 
 -
 
 ## Waylock
 
-AChat can note where a message was sent. Planning the day's stops is a job for Waylock, which is still in testing.
-Web
-Visit Waylock Details
+AChat can note where a message was sent. Planning the day's stops is a job for Waylock, which is still in testing. Web Visit Waylock Details
 
 -
 
 ## Capacitor Auth Manager
 
-Continue with Google in the Quick Start runs on this npm package: one call, no Firebase needed.
-npm
-Visit Capacitor Auth Manager Details
+Continue with Google in the Quick Start runs on this npm package: one call, no Firebase needed. npm Visit Capacitor Auth Manager Details
 
 -
 
 ## Eat This
 
-You won't find dinner in these docs. Eat This suggests food by nutrient, and says when to ask a doctor.
-Web
-Visit Eat This Details
+You won't find dinner in these docs. Eat This suggests food by nutrient, and says when to ask a doctor. Web Visit Eat This Details
 
 -
 
 ## SlackVault
 
-You can export your own AChat data from Account. For a team's Slack, SlackVault does it as JSON, CSV, HTML or Markdown.
-Web
-Visit SlackVault Details
+You can export your own AChat data from Account. For a team's Slack, SlackVault does it as JSON, CSV, HTML or Markdown. Web Visit SlackVault Details
 
 -
 
 ## SMS App
 
-An invite link needs internet at the other end. SMS App texts ordinary Pakistani mobile numbers instead.
-Web · Android (Google Play)
-Visit SMS App Details
+An invite link needs internet at the other end. SMS App texts ordinary Pakistani mobile numbers instead. Web · Android (Google Play) Visit SMS App Details
 
 -
 
 ## Strata Storage
 
-Your theme and language are still there after a reload. This zero-dependency package is what saved them.
-Web · npm
-Visit Strata Storage Details
+Your theme and language are still there after a reload. This zero-dependency package is what saved them. Web · npm Visit Strata Storage Details
 
 ---
 
@@ -3280,8 +2891,7 @@ Visit Strata Storage Details
 
 Source: https://achat-docs.aoneahsan.com/ecosystem/aoneahsan-portfolio/
 
-These docs explain AChat; they can't quote you for a new app. That conversation happens with Ahsan Mahmood on his own site, and it starts with a call. For a question about AChat itself, use the AChat contact page.
-He turns one React and TypeScript codebase into a web app, an Android app and a browser extension. AChat's web and Android versions come from one codebase too.
+These docs explain AChat; they can't quote you for a new app. That conversation happens with Ahsan Mahmood on his own site, and it starts with a call. For a question about AChat itself, use the AChat contact page. He turns one React and TypeScript codebase into a web app, an Android app and a browser extension. AChat's web and Android versions come from one codebase too.
 
 ## Can you hire him?
 
@@ -3303,8 +2913,7 @@ Back to all products Visit aoneahsan.com
 
 Source: https://achat-docs.aoneahsan.com/ecosystem/callvault/
 
-If a phone conversation follows a room discussion, the room cannot supply a recording or tell you what was said outside it. CallVault is a separate Android app for that job. Its recording result depends on the audio source your phone permits, so check a real call before relying on it.
-AChat has no calls yet, so some of your conversations still happen on the phone, and CallVault records those calls on Android through the audio source the phone makes available. It keeps them in a library you can search.
+If a phone conversation follows a room discussion, the room cannot supply a recording or tell you what was said outside it. CallVault is a separate Android app for that job. Its recording result depends on the audio source your phone permits, so check a real call before relying on it. AChat has no calls yet, so some of your conversations still happen on the phone, and CallVault records those calls on Android through the audio source the phone makes available. It keeps them in a library you can search.
 
 ## What can you do with a recording afterwards?
 
@@ -3326,8 +2935,7 @@ Back to all products Visit CallVault
 
 Source: https://achat-docs.aoneahsan.com/ecosystem/capacitor-auth-manager/
 
-This is a developer tool, not another sign-in option on your AChat account. The package sits behind the Google button in the app. Its docs are useful if you are building your own Capacitor app and need the same sign-in path across platforms; they do not change AChat's account rules.
-When you sign in to AChat with Google, Capacitor Auth Manager handles that step. It's an npm package that gives an app built with Capacitor one Google sign-in call that works the same way on the web, on Android and on iOS.
+This is a developer tool, not another sign-in option on your AChat account. The package sits behind the Google button in the app. Its docs are useful if you are building your own Capacitor app and need the same sign-in path across platforms; they do not change AChat's account rules. When you sign in to AChat with Google, Capacitor Auth Manager handles that step. It's an npm package that gives an app built with Capacitor one Google sign-in call that works the same way on the web, on Android and on iOS.
 
 ## Who is it for?
 
@@ -3349,8 +2957,7 @@ Back to all products Visit Capacitor Auth Manager
 
 Source: https://achat-docs.aoneahsan.com/ecosystem/clearhire/
 
-The link from a community conversation to an application is a human decision. AChat can carry the opening, but it does not submit a resume or promise that an employer will read it. ClearHire is for preparing that document and checking its structure before you send it through the employer's own process.
-Job openings get passed around in groups and communities all the time, and when one fits you, ClearHire is where you build the resume you send back, starting from a structured profile. It's an ATS-friendly resume builder.
+The link from a community conversation to an application is a human decision. AChat can carry the opening, but it does not submit a resume or promise that an employer will read it. ClearHire is for preparing that document and checking its structure before you send it through the employer's own process. Job openings get passed around in groups and communities all the time, and when one fits you, ClearHire is where you build the resume you send back, starting from a structured profile. It's an ATS-friendly resume builder.
 
 ## What does "ATS-friendly" mean here?
 
@@ -3372,8 +2979,7 @@ Back to all products Visit ClearHire
 
 Source: https://achat-docs.aoneahsan.com/ecosystem/eatthis/
 
-You can use AChat to settle on a meal together, then open Eat This to compare the food itself. It is a separate product: a suggestion in a chat is not a nutrient comparison, and a nutrient comparison does not decide what the family wants. Share the result back only if it helps the conversation.
-It's the question that fills a family chat every evening. Eat This answers it from a different direction: you look for food by a nutrient you want more of, by how you feel, or by the time of day, and it shows you what fits.
+You can use AChat to settle on a meal together, then open Eat This to compare the food itself. It is a separate product: a suggestion in a chat is not a nutrient comparison, and a nutrient comparison does not decide what the family wants. Share the result back only if it helps the conversation. It's the question that fills a family chat every evening. Eat This answers it from a different direction: you look for food by a nutrient you want more of, by how you feel, or by the time of day, and it shows you what fits.
 
 ## How much does one serving give?
 
@@ -3395,8 +3001,7 @@ Back to all products Visit Eat This
 
 Source: https://achat-docs.aoneahsan.com/ecosystem/empora/
 
-An AChat room may be where a shop owner speaks with customers or colleagues. The shop's catalogue and order workflow belong in WooCommerce. Empora is a plugin for that store side of the work. Its modules depend on the WooCommerce site you operate, and it does not turn an AChat room into a storefront.
-If you sell online and answer customers in chats all day, your shop probably runs on a stack of plugins that each do one thing. Empora puts WooCommerce store modules into a single WordPress plugin.
+An AChat room may be where a shop owner speaks with customers or colleagues. The shop's catalogue and order workflow belong in WooCommerce. Empora is a plugin for that store side of the work. Its modules depend on the WooCommerce site you operate, and it does not turn an AChat room into a storefront. If you sell online and answer customers in chats all day, your shop probably runs on a stack of plugins that each do one thing. Empora puts WooCommerce store modules into a single WordPress plugin.
 
 ## Do you have to use every module?
 
@@ -3418,8 +3023,7 @@ Back to all products Visit Empora
 
 Source: https://achat-docs.aoneahsan.com/ecosystem/habitforge/
 
-Friends can encourage each other in a chat, but a thread cannot keep a reliable record of each person's check-ins. HabitForge gives the challenge a separate place, with its own record and leaderboard. AChat remains the conversation around it. Joining a challenge and sharing its progress are choices for the people involved.
-Some groups exist to keep each other going. A morning walk, a reading streak, a language you're learning together: HabitForge turns that kind of consistency into a rope you can see, thicker with every check-in and frayed where you stopped.
+Friends can encourage each other in a chat, but a thread cannot keep a reliable record of each person's check-ins. HabitForge gives the challenge a separate place, with its own record and leaderboard. AChat remains the conversation around it. Joining a challenge and sharing its progress are choices for the people involved. Some groups exist to keep each other going. A morning walk, a reading streak, a language you're learning together: HabitForge turns that kind of consistency into a rope you can see, thicker with every check-in and frayed where you stopped.
 
 ## Can you do it with friends?
 
@@ -3441,8 +3045,7 @@ Back to all products Visit HabitForge
 
 Source: https://achat-docs.aoneahsan.com/ecosystem/labflow/
 
-A photo sent in a chat is not a lab-issued result. LabFlow is built for the laboratory workflow that produces and releases a report. If someone asks for a result in AChat, use the lab's authorised release path and the right recipient. The chat does not replace identity checks, review or the laboratory's record.
-Lab results shouldn't travel as a photo someone forwards. LabFlow is software a diagnostic lab runs from the moment a patient arrives to the moment a report goes out, with every sample and its result kept in the same place, so a report comes from the lab itself and not from a screenshot.
+A photo sent in a chat is not a lab-issued result. LabFlow is built for the laboratory workflow that produces and releases a report. If someone asks for a result in AChat, use the lab's authorised release path and the right recipient. The chat does not replace identity checks, review or the laboratory's record. Lab results shouldn't travel as a photo someone forwards. LabFlow is software a diagnostic lab runs from the moment a patient arrives to the moment a report goes out, with every sample and its result kept in the same place, so a report comes from the lab itself and not from a screenshot.
 
 ## When does a report count as final?
 
@@ -3464,8 +3067,7 @@ Back to all products Visit LabFlow
 
 Source: https://achat-docs.aoneahsan.com/ecosystem/lifewell/
 
-A chat is where you hear things, and a poor place to look them up later. LifeWell is a separate app for the part you want to keep. The two aren't connected, so what goes on a person's page is what you write there yourself. Everyday, health, mind and life-stage sections are there if you want them.
-Someone tells you about a new job, a food they can't eat, the name of their dog, and a week later it's three hundred messages up. LifeWell gives each person who matters a page of their own for what they told you and what they like.
+A chat is where you hear things, and a poor place to look them up later. LifeWell is a separate app for the part you want to keep. The two aren't connected, so what goes on a person's page is what you write there yourself. Everyday, health, mind and life-stage sections are there if you want them. Someone tells you about a new job, a food they can't eat, the name of their dog, and a week later it's three hundred messages up. LifeWell gives each person who matters a page of their own for what they told you and what they like.
 
 ## What else goes in it?
 
@@ -3487,8 +3089,7 @@ Back to all products Visit LifeWell
 
 Source: https://achat-docs.aoneahsan.com/ecosystem/linux-cleanup/
 
-If you are helping someone through a cleanup in AChat, a chat instruction cannot show which paths the machine will touch. linux-cleanup runs on that Linux machine and previews the work there. Its receipt gives you something concrete to discuss afterwards, without asking anyone to trust a command copied into a conversation blindly.
-Cleanup tools usually tell you how much space they freed and little else. linux-cleanup previews the cache paths it can remove, runs a dry run before every real run, and leaves a receipt afterwards, so you can see what stayed and what went.
+If you are helping someone through a cleanup in AChat, a chat instruction cannot show which paths the machine will touch. linux-cleanup runs on that Linux machine and previews the work there. Its receipt gives you something concrete to discuss afterwards, without asking anyone to trust a command copied into a conversation blindly. Cleanup tools usually tell you how much space they freed and little else. linux-cleanup previews the cache paths it can remove, runs a dry run before every real run, and leaves a receipt afterwards, so you can see what stayed and what went.
 
 ## Can you look before anything is deleted?
 
@@ -3510,8 +3111,7 @@ Back to all products Visit linux-cleanup
 
 Source: https://achat-docs.aoneahsan.com/ecosystem/macleanup/
 
-Files saved from conversations can sit beside files you intend to keep. macleanup works on the Mac, not inside AChat, so nothing in your chats changes when you run it. Do the dry run on the machine you're cleaning, read the list, and move what you want to keep before the real run.
-Photos, videos and voice notes add up, and sooner or later the Mac says the disk is full. macleanup splits the cleanup into 28 numbered sections, and you can look at each one before you run it.
+Files saved from conversations can sit beside files you intend to keep. macleanup works on the Mac, not inside AChat, so nothing in your chats changes when you run it. Do the dry run on the machine you're cleaning, read the list, and move what you want to keep before the real run. Photos, videos and voice notes add up, and sooner or later the Mac says the disk is full. macleanup splits the cleanup into 28 numbered sections, and you can look at each one before you run it.
 
 ## Will it delete something by surprise?
 
@@ -3533,8 +3133,7 @@ Back to all products Visit macleanup
 
 Source: https://achat-docs.aoneahsan.com/ecosystem/native-update/
 
-Native Update is the delivery layer behind AChat's supported Android web payload updates. It is a package and service for app makers, not a button a chat participant needs to press. AChat's own update screen still tells you when a newer build is required and where to get it. The package explains how those updates reach a Capacitor app.
-When we fix something in AChat, the Android app often has the fix the next time you open it, without waiting for a new release on Google Play. Native Update makes that possible for Capacitor apps with live over-the-air bundle updates.
+Native Update is the delivery layer behind AChat's supported Android web payload updates. It is a package and service for app makers, not a button a chat participant needs to press. AChat's own update screen still tells you when a newer build is required and where to get it. The package explains how those updates reach a Capacitor app. When we fix something in AChat, the Android app often has the fix the next time you open it, without waiting for a new release on Google Play. Native Update makes that possible for Capacitor apps with live over-the-air bundle updates.
 
 ## Does it replace the Play Store?
 
@@ -3556,8 +3155,7 @@ Back to all products Visit Native Update
 
 Source: https://achat-docs.aoneahsan.com/ecosystem/netcage/
 
-When one app spends more mobile data than you expect, turning off the phone's connection affects every conversation. NetCage lets you set a rule for that one Android app instead. It is a device control, not an AChat privacy setting. The rule you choose and the phone's network behaviour determine the result.
-Sometimes one app eats your data when all you want is for messages to keep arriving. NetCage can refuse Wi-Fi and mobile connections for a single Android app you choose while the rest of the phone, your chats included, stays online.
+When one app spends more mobile data than you expect, turning off the phone's connection affects every conversation. NetCage lets you set a rule for that one Android app instead. It is a device control, not an AChat privacy setting. The rule you choose and the phone's network behaviour determine the result. Sometimes one app eats your data when all you want is for messages to keep arriving. NetCage can refuse Wi-Fi and mobile connections for a single Android app you choose while the rest of the phone, your chats included, stays online.
 
 ## Can you block just mobile data?
 
@@ -3579,8 +3177,7 @@ Back to all products Visit NetCage
 
 Source: https://achat-docs.aoneahsan.com/ecosystem/pregnancypal/
 
-A supportive message in a chat can matter, but it cannot replace a dated personal record of what happened and when. PregnancyPal keeps those entries together so you can look back at them. AChat can carry a conversation with someone you choose. It does not inspect, interpret or diagnose the information in PregnancyPal.
-Between appointments there's a lot to remember: how you felt on Tuesday, what changed this week, what you meant to ask the doctor. PregnancyPal is a calm companion through every week, with a place to log all of it.
+A supportive message in a chat can matter, but it cannot replace a dated personal record of what happened and when. PregnancyPal keeps those entries together so you can look back at them. AChat can carry a conversation with someone you choose. It does not inspect, interpret or diagnose the information in PregnancyPal. Between appointments there's a lot to remember: how you felt on Tuesday, what changed this week, what you meant to ask the doctor. PregnancyPal is a calm companion through every week, with a place to log all of it.
 
 ## What can you log?
 
@@ -3602,8 +3199,7 @@ Back to all products Visit PregnancyPal
 
 Source: https://achat-docs.aoneahsan.com/ecosystem/rentparty/
 
-The AChat group is where people agree to play. Rent Party is where the game room and its turn-by-turn activity live. Keeping those spaces distinct means a game invite can travel through a conversation without making the conversation itself the game board. Check the room's own rules and joining controls before sharing its link.
-Rent Party is a board-style game of buying and trading property that you can stop and come back to. If your friends are scattered across a few cities, open an online room for them; if everyone's on the same sofa, pass a single phone around instead.
+The AChat group is where people agree to play. Rent Party is where the game room and its turn-by-turn activity live. Keeping those spaces distinct means a game invite can travel through a conversation without making the conversation itself the game board. Check the room's own rules and joining controls before sharing its link. Rent Party is a board-style game of buying and trading property that you can stop and come back to. If your friends are scattered across a few cities, open an online room for them; if everyone's on the same sofa, pass a single phone around instead.
 
 ## Nobody free tonight?
 
@@ -3625,8 +3221,7 @@ Back to all products Visit Rent Party
 
 Source: https://achat-docs.aoneahsan.com/ecosystem/slackvault/
 
-SlackVault and AChat aren't connected: an archive of your Slack doesn't show up in AChat. Use it when a team's decisions sit in old Slack threads and you want a copy that doesn't depend on the plan.
-It copies the messages, threads and reactions your Slack plan still returns into a Firebase project your team owns, every 15 minutes while the browser is open.
+SlackVault and AChat aren't connected: an archive of your Slack doesn't show up in AChat. Use it when a team's decisions sit in old Slack threads and you want a copy that doesn't depend on the plan. It copies the messages, threads and reactions your Slack plan still returns into a Firebase project your team owns, every 15 minutes while the browser is open.
 
 ## Can it post or delete anything in Slack?
 
@@ -3652,8 +3247,7 @@ Back to all products Visit SlackVault
 
 Source: https://achat-docs.aoneahsan.com/ecosystem/smsapp/
 
-An AChat invite works for someone who can open AChat. SMS App addresses a different route: a text message to a phone number. It is a separate Android app and the phone network, recipient number and carrier rules still matter. Use the channel the other person can actually receive. Keep private chat details out of an ordinary SMS.
-Not everyone you need to reach uses a chat app. SMS App sends one text to many ordinary Pakistani mobile numbers from your own Android phone, so a reminder to a whole list goes out from your SIM.
+An AChat invite works for someone who can open AChat. SMS App addresses a different route: a text message to a phone number. It is a separate Android app and the phone network, recipient number and carrier rules still matter. Use the channel the other person can actually receive. Keep private chat details out of an ordinary SMS. Not everyone you need to reach uses a chat app. SMS App sends one text to many ordinary Pakistani mobile numbers from your own Android phone, so a reminder to a whole list goes out from your SIM.
 
 ## Can you send to a list?
 
@@ -3675,8 +3269,7 @@ Back to all products Visit SMS App
 
 Source: https://achat-docs.aoneahsan.com/ecosystem/strata-storage/
 
-Strata Storage is a developer package used by AChat for device-side state. It does not make a server-side chat history appear offline and it is not a second account backup. People using AChat see the result in settings that persist on their device. Developers can read the package docs to understand the storage boundaries.
-Your theme, text size and language choices in AChat are saved through Strata Storage. It's an npm package with one storage API over localStorage, IndexedDB, cookies and native storage, so developers write the same call everywhere.
+Strata Storage is a developer package used by AChat for device-side state. It does not make a server-side chat history appear offline and it is not a second account backup. People using AChat see the result in settings that persist on their device. Developers can read the package docs to understand the storage boundaries. Your theme, text size and language choices in AChat are saved through Strata Storage. It's an npm package with one storage API over localStorage, IndexedDB, cookies and native storage, so developers write the same call everywhere.
 
 ## What about sensitive values on a phone?
 
@@ -3698,8 +3291,7 @@ Back to all products Visit Strata Storage
 
 Source: https://achat-docs.aoneahsan.com/ecosystem/tilawah/
 
-Someone can share a passage in a chat, but a live recitation session needs a different rhythm: listening, responding and correcting while the reading happens. Tilawah is built for that one-to-one session. The person teaching and the person reading remain responsible for the exchange. AChat is a place where they might arrange it.
-Some things are hard to learn from a voice note. On Tilawah a teacher listens to you recite and corrects you in a live session for one learner, and between sessions there are recorded lessons on Tajweed and Tafseer.
+Someone can share a passage in a chat, but a live recitation session needs a different rhythm: listening, responding and correcting while the reading happens. Tilawah is built for that one-to-one session. The person teaching and the person reading remain responsible for the exchange. AChat is a place where they might arrange it. Some things are hard to learn from a voice note. On Tilawah a teacher listens to you recite and corrects you in a live session for one learner, and between sessions there are recorded lessons on Tajweed and Tafseer.
 
 ## Can you go at your own speed?
 
@@ -3721,8 +3313,7 @@ Back to all products Visit Tilawah
 
 Source: https://achat-docs.aoneahsan.com/ecosystem/trizlink/
 
-Long URLs make a conversation hard to scan, especially when several people are sharing sources. Trizlink gives you a short link for one destination. Before you send it, check that the destination is the one you intend. The short form does not make the destination safer or change who can open it.
-A long link in a chat looks like noise. Trizlink makes short, branded links with a slug you choose, and it shows you how many times each one was opened, which is handy when you've shared the same link in several groups.
+Long URLs make a conversation hard to scan, especially when several people are sharing sources. Trizlink gives you a short link for one destination. Before you send it, check that the destination is the one you intend. The short form does not make the destination safer or change who can open it. A long link in a chat looks like noise. Trizlink makes short, branded links with a slug you choose, and it shows you how many times each one was opened, which is handy when you've shared the same link in several groups.
 
 ## Can you change where a link goes?
 
@@ -3744,8 +3335,7 @@ Back to all products Visit Trizlink
 
 Source: https://achat-docs.aoneahsan.com/ecosystem/video-controls-plus/
 
-When a conversation turns on one moment in a video, a general link can leave everyone searching for it. Video Controls Plus helps locate and share that point from the browser. It is a browser extension, not an AChat video player. The receiving person still needs access to the underlying video.
-"What happens at 2:14?" is easier to answer with the frame itself. Video Controls Plus steps through any HTML5 video one frame at a time and takes screenshots, so the picture you send back is the one they asked about.
+When a conversation turns on one moment in a video, a general link can leave everyone searching for it. Video Controls Plus helps locate and share that point from the browser. It is a browser extension, not an AChat video player. The receiving person still needs access to the underlying video. "What happens at 2:14?" is easier to answer with the frame itself. Video Controls Plus steps through any HTML5 video one frame at a time and takes screenshots, so the picture you send back is the one they asked about.
 
 ## Can you slow it down?
 
@@ -3767,8 +3357,7 @@ Back to all products Visit Video Controls Plus
 
 Source: https://achat-docs.aoneahsan.com/ecosystem/waylock/
 
-A message can say where you agreed to go, but it won't plan the day around it. Waylock is made for that part: it puts the stops in order on an Android phone and hands them to Google Maps. Use the chat to agree the time and the route tool for the trip. Neither can promise clear roads.
-When a customer messages to ask when you'll arrive, it helps if the route agrees with what you told them. Waylock is an Android route planner that puts your stops in order and opens them in Google Maps. It's in internal testing, so you can't install it yet.
+A message can say where you agreed to go, but it won't plan the day around it. Waylock is made for that part: it puts the stops in order on an Android phone and hands them to Google Maps. Use the chat to agree the time and the route tool for the trip. Neither can promise clear roads. When a customer messages to ask when you'll arrive, it helps if the route agrees with what you told them. Waylock is an Android route planner that puts your stops in order and opens them in Google Maps. It's in internal testing, so you can't install it yet.
 
 ## Can some stops stay in order?
 
@@ -3790,8 +3379,7 @@ Back to all products Visit Waylock
 
 Source: https://achat-docs.aoneahsan.com/ecosystem/windowsweep/
 
-For a Windows machine, a chat can carry advice but should not be the only record of what a cleanup changed, especially when another person needs to check the result later. windowsweep runs locally and reports its work there. Its no-network design is a property of that tool, not an AChat setting. Review its own preview and result on the computer being cleaned.
-windowsweep cleans a Windows machine without talking to the internet at all, and it names every path before it touches one. Nothing leaves the machine.
+For a Windows machine, a chat can carry advice but should not be the only record of what a cleanup changed, especially when another person needs to check the result later. windowsweep runs locally and reports its work there. Its no-network design is a property of that tool, not an AChat setting. Review its own preview and result on the computer being cleaned. windowsweep cleans a Windows machine without talking to the internet at all, and it names every path before it touches one. Nothing leaves the machine.
 
 ## Do you decide what goes?
 
@@ -3813,8 +3401,7 @@ Back to all products Visit windowsweep
 
 Source: https://achat-docs.aoneahsan.com/ecosystem/ztools/
 
-If a piece of text or an image needs tidying before you share it, do that work in ZTools and bring the result back to AChat. The tool page handles the conversion. The chat carries what you decide to send. Check the output before sharing, especially when the original contains private information.
-Pasting raw JSON or an encoded string into a chat leaves everyone squinting. ZTools keeps formatters, converters, encoders and generators in one place. Many run in your browser; others send your file or text to a server, and each tool says which.
+If a piece of text or an image needs tidying before you share it, do that work in ZTools and bring the result back to AChat. The tool page handles the conversion. The chat carries what you decide to send. Check the output before sharing, especially when the original contains private information. Pasting raw JSON or an encoded string into a chat leaves everyone squinting. ZTools keeps formatters, converters, encoders and generators in one place. Many run in your browser; others send your file or text to a server, and each tool says which.
 
 ## Is what you paste uploaded?
 
@@ -3907,7 +3494,6 @@ People 16 or older.
 ## How do I contact the AChat team?
 
 Use the contact page . Replies go to the email address you enter.
-
 Edit this page
 Last updated on Dec 3, 2026 by AChat team
 
@@ -3967,7 +3553,6 @@ From the Privacy page : "Speak" sends your recording to Groq, which turns it int
 text; AChat doesn't keep the recording. AI help goes to Anthropic, or OpenAI when Anthropic can't answer: "Draft help"
 sends your draft, and "Catch me up" sends an open room's latest messages, up to 100. Each runs only when someone starts
 it. Messages in end-to-end encrypted chats are never sent.
-
 Edit this page
 Last updated on Nov 27, 2026 by AChat team
 
@@ -4020,7 +3605,6 @@ Room links from before the rebuild still open, with their messages, passwords an
 In a room with a password, enter the same password to read its earlier messages, with their names, replies, polls and files. A message that can't be read shows a line saying so.
 
 The old AChat encrypted a password room's messages, but stored its files without encryption, each at a public link that can't be guessed. Those earlier files are kept as they were, so anyone who has one file's link can open that file.
-
 Edit this page
 Last updated on Oct 30, 2026 by AChat team
 
@@ -4077,7 +3661,6 @@ To turn it off, open Account , then Security , and choose Turn recovery help off
 ## Signing out
 
 Signing out removes your chats from that device. To read them there again, you'll need your recovery key, another linked device or, while it's on, recovery help. Messages still waiting to send are removed for good when you sign out.
-
 Edit this page
 Last updated on Dec 3, 2026 by AChat team
 
@@ -4091,9 +3674,7 @@ Choose a room or channel, choose how it looks, then copy the code into your page
 
 ## What you can embed
 
-Target | Condition |
-Anonymous room | Any room ID: 8–20 lowercase letters, numbers and dashes. A new room is created the first time someone opens the widget |
-Community channel | Only display-name channels in communities marked Anonymous allowed |
+Target Condition Anonymous room Any room ID: 8–20 lowercase letters, numbers and dashes. A new room is created the first time someone opens the widget Community channel Only display-name channels in communities marked Anonymous allowed
 
 Private groups and channels that need an account can't be shown on other websites.
 
@@ -4163,7 +3744,6 @@ Uploads show real progress and can be cancelled. An upload survives a page reloa
 ## Encryption
 
 Files in personal chats and private groups are end-to-end encrypted with the chat. See Passwords & encryption for the other chat types.
-
 Edit this page
 Last updated on Sep 28, 2026 by AChat team
 
@@ -4187,10 +3767,7 @@ A group brings people from your contacts into one end-to-end encrypted chat, so 
 
 - Leaving or removal stops new messages. Messages already on that person's devices stay there. See Groups you've left .
 
-Role | Can |
-Owner | Everything an admin can, and chooses admins. Can make someone else the owner |
-Admin | Approve requests, remove members, delete any message, clear messages for everyone |
-Member | Chat, reply, react, leave |
+Role Can Owner Everything an admin can, and chooses admins. Can make someone else the owner Admin Approve requests, remove members, delete any message, clear messages for everyone Member Chat, reply, react, leave
 
 A message an admin deletes goes to the group's Trash, and only admins can restore it.
 
@@ -4227,7 +3804,6 @@ Communities keep a moderation history of reports, bans and removals.
 ## Waiting to join an encrypted group
 
 Groups are end-to-end encrypted, so an owner's or admin's device adds each new member. After you accept an invitation, the group stays on Groups as Waiting until that device is online, and AChat tells you when you're in. An owner's or admin's device adds waiting people whenever AChat is open on it.
-
 Edit this page
 Last updated on Oct 5, 2026 by AChat team
 
@@ -4296,7 +3872,6 @@ Can't sign in? The delete account page explains how to ask the AChat team from t
 ## Achievements
 
 Account shows Achievements : badges for a finished profile, kept rooms, installing AChat, the Android app and the days you've opened it. They are worked out on your device and don't change your plan.
-
 Edit this page
 Last updated on Oct 5, 2026 by AChat team
 
@@ -4324,10 +3899,7 @@ The history never shows your IP address or an ID that links you across chats. Yo
 
 ## Who can see it
 
-Chat | Who sees the records |
-Public chat | Anyone who can open the chat, now or later. They can copy what they see |
-Personal chat or private group | Only members who enter the chat's audit password . The records are encrypted end to end; AChat's administrators can't open them |
-Room with a password | Only members who enter the room password, encrypted end to end in the same way |
+Chat Who sees the records Public chat Anyone who can open the chat, now or later. They can copy what they see Personal chat or private group Only members who enter the chat's audit password . The records are encrypted end to end; AChat's administrators can't open them Room with a password Only members who enter the room password, encrypted end to end in the same way
 
 If everyone in a chat forgets its audit password, that chat's private location history is lost for good.
 
@@ -4364,13 +3936,7 @@ Every message action says what it changes and for whom before you confirm, and m
 
 ## Message actions
 
-Action | What it does |
-React | Adds an emoji reaction |
-Reply / Thread | Quotes a message, or opens a thread on it |
-Edit | Changes your own message, in encrypted chats too |
-Forward | Sends a copy to another chat. In an encrypted chat it's encrypted again for the chat it goes to |
-Pin | Pins a message to the top of the chat |
-Copy link | A link to that one message, which opens only for people in the chat |
+Action What it does React Adds an emoji reaction Reply / Thread Quotes a message, or opens a thread on it Edit Changes your own message, in encrypted chats too Forward Sends a copy to another chat. In an encrypted chat it's encrypted again for the chat it goes to Pin Pins a message to the top of the chat Copy link A link to that one message, which opens only for people in the chat
 
 ## Delete and Trash
 
@@ -4439,7 +4005,6 @@ Search this chat (Ctrl or ⌘ + F, or the chat's More menu) finds words in the m
 ## Save a copy from a chat
 
 Save a copy (Ctrl or ⌘ + E, or the chat's More menu) saves the chat as a file on your device.
-
 Edit this page
 Last updated on Oct 30, 2026 by AChat team
 
@@ -4465,22 +4030,13 @@ Notifications are off until you allow them, and they never include the message i
 
 AChat emails your Google email address only about your account:
 
-Email | When |
-Welcome | After you sign up |
-New device linked | A device was linked to your account |
-Recovery key replaced | Your recovery key was replaced |
-Kept room reminder | A kept room's date is coming up |
-Plan invitation | Someone invites you to a Team / Family plan |
-Payment request received, confirmed or not confirmed | After you pay for a plan |
-Contact form receipt | After you send a message through the contact page |
-Account deleted | After your account is deleted |
+Email When Welcome After you sign up New device linked A device was linked to your account Recovery key replaced Your recovery key was replaced Kept room reminder A kept room's date is coming up Plan invitation Someone invites you to a Team / Family plan Payment request received, confirmed or not confirmed After you pay for a plan Contact form receipt After you send a message through the contact page Account deleted After your account is deleted
 
 Anonymous rooms send no email.
 
 ## While AChat is in another tab
 
 When a message arrives and AChat's tab isn't showing, you hear the message sound (if Sound is on in your notification settings and the chat isn't muted), and the tab's title counts new messages until you come back. The chat list updates at once.
-
 Edit this page
 Last updated on Oct 5, 2026 by AChat team
 
@@ -4494,13 +4050,7 @@ Personal chats, private groups and their files are end-to-end encrypted, so each
 
 ## What's encrypted
 
-Chat | End-to-end encrypted? |
-Personal chats | Yes, with their files |
-Private groups | Yes, with their files |
-Anonymous rooms with a password | Yes, encrypted with the room password |
-Open anonymous rooms | No. Anyone with the link can read them |
-Communities and their channels | No |
-Status updates | No. AChat's servers can read them; access rules limit who else sees each one |
+Chat End-to-end encrypted? Personal chats Yes, with their files Private groups Yes, with their files Anonymous rooms with a password Yes, encrypted with the room password Open anonymous rooms No. Anyone with the link can read them Communities and their channels No Status updates No. AChat's servers can read them; access rules limit who else sees each one
 
 AChat stores end-to-end encrypted messages in a form its servers and administrators can't read. Recovery help is the one exception, while it's on: its sealed copy of your history key can restore your history.
 
@@ -4533,7 +4083,6 @@ On Account , then Devices , you can compare security codes between two of your d
 - Losing your recovery key and every linked device means your history can't be restored, by you or by the AChat team.
 
 The full model is in Security & encryption .
-
 Edit this page
 Last updated on Dec 3, 2026 by AChat team
 
@@ -4571,9 +4120,7 @@ A blocked person can't message you or send you requests, and isn't told. You can
 
 ## Online status and read receipts
 
-Setting | Choices | Default |
-Online status | Everyone, your contacts, or nobody | Contacts |
-Read receipts | On or off | On. Turn them off and you won't see when others read yours either |
+Setting Choices Default Online status Everyone, your contacts, or nobody Contacts Read receipts On or off On. Turn them off and you won't see when others read yours either
 
 ## Chat list
 
@@ -4600,7 +4147,6 @@ Add a contact has three ways: Username , Invite link and QR code . Your invite l
 ## Typing
 
 In a personal chat or a group, a line above the message box shows when someone is typing. Nothing is stored, and anonymous rooms never show it. If your presence is set to Nobody , others don't see you typing.
-
 Edit this page
 Last updated on Oct 5, 2026 by AChat team
 
@@ -4614,10 +4160,7 @@ Paying raises allowances, not features. Free has no end date and covers personal
 
 ## The plans
 
-Plan | For |
-Free | Everyday chats with the people you keep up with. No payment needed |
-Pro | One person, higher allowances |
-Team / Family | Shared seats for a family or a team. Each member's chats stay their own |
+Plan For Free Everyday chats with the people you keep up with. No payment needed Pro One person, higher allowances Team / Family Shared seats for a family or a team. Each member's chats stay their own
 
 Pro and Team / Family raise four allowances: file size, files per chat, how many rooms you can keep, and how long you can keep them. The AChat team sets each plan's allowances.
 
@@ -4651,12 +4194,7 @@ A card payment is a subscription: your card is charged every month or every year
 
 A plan you pay for by card appears under Your subscription in Account , with its plan, period, seats and renewal or end date.
 
-Action | What it does |
-Card and receipts | Opens Polar's page, where you change your card and see receipts |
-Change seats | Changes the number of seats on a Team / Family plan. You can't go below the seats in use |
-Change plan | Changes the plan or the period. Polar works out the price difference for the rest of the period you've paid for, and the change applies once Polar confirms it |
-Cancel subscription | You keep the plan to the end of the period you've paid for, and it doesn't renew |
-Resume subscription | Before that end date, sets the subscription to renew again on the same date |
+Action What it does Card and receipts Opens Polar's page, where you change your card and see receipts Change seats Changes the number of seats on a Team / Family plan. You can't go below the seats in use Change plan Changes the plan or the period. Polar works out the price difference for the rest of the period you've paid for, and the change applies once Polar confirms it Cancel subscription You keep the plan to the end of the period you've paid for, and it doesn't renew Resume subscription Before that end date, sets the subscription to renew again on the same date
 
 If a renewal payment doesn't go through , you keep the plan for a short while after the paid period ends, then move to the plan you'd otherwise have until a payment goes through. Polar keeps trying the card, and if its tries run out the subscription ends.
 
@@ -4683,7 +4221,6 @@ In the Android app there is no card payment. A plan paid by card shows there as 
 ## Referrals
 
 Share your invite link. When someone creates an AChat account from it and their email is verified, you get points and a badge. Confirmed referrals also add plan months, up to a limit in any 12 months; points and badges keep counting after that. Only new accounts count. If you already have that plan or higher, an earned month starts when your current plan ends.
-
 Edit this page
 Last updated on Nov 21, 2026 by AChat team
 
@@ -4697,10 +4234,7 @@ These settings apply to this device only, signed in or not. They don't change an
 
 ## Settings
 
-Setting | What it does | Its limit |
-Privacy screen | Blurs AChat when you switch to another tab or app, and after 90 seconds without activity | Press any key or tap to show chats again |
-Neutral tab title | While you're in another tab, this tab is called "New tab" and shows a plain icon | Your browser history still shows AChat |
-Clear copied links and keys | 45 seconds after you copy an invite link, a room link or your recovery key, it's cleared from the clipboard | Some keyboards and systems keep their own clipboard history, which this can't reach |
+Setting What it does Its limit Privacy screen Blurs AChat when you switch to another tab or app, and after 90 seconds without activity Press any key or tap to show chats again Neutral tab title While you're in another tab, this tab is called "New tab" and shows a plain icon Your browser history still shows AChat Clear copied links and keys 45 seconds after you copy an invite link, a room link or your recovery key, it's cleared from the clipboard Some keyboards and systems keep their own clipboard history, which this can't reach
 
 You can also hide the screen at once with a keyboard shortcut.
 
@@ -4721,7 +4255,6 @@ From a chat's menu, Wipe from this device removes that chat's saved items from t
 It doesn't delete the chat or its messages for anyone. Other devices and people keep their copies, and opening the chat loads its messages again.
 
 For what AChat collects and who receives it, see Data, privacy & deletion .
-
 Edit this page
 Last updated on Oct 31, 2026 by AChat team
 
@@ -4758,7 +4291,6 @@ Search runs on your device, over the messages it holds, so your search terms sta
 Account , then Storage , shows what's saved on the device. Clear saved copies removes saved chats and files; they download again when you open them online, and your outbox isn't touched.
 
 Signing out removes your chats from the device and any messages still waiting to send. See Devices & recovery key .
-
 Edit this page
 Last updated on Nov 30, 2026 by AChat team
 
@@ -4785,7 +4317,6 @@ Your accepted contacts, by default. Before you post, you can share with only som
 ## The limit
 
 Status updates aren't end-to-end encrypted, so AChat's servers can read them. Access rules limit who else can see each one to the audience you chose.
-
 Edit this page
 Last updated on Sep 28, 2026 by AChat team
 
@@ -4809,18 +4340,7 @@ AChat's interface comes in eleven languages: English, Chinese, Hindi, Spanish, A
 
 Press ? anywhere outside a text field to open the list. You can change most keys there. Shortcuts show Ctrl , or ⌘ on Apple devices. The table shows each shortcut's original keys.
 
-Keys | Action |
-Ctrl+K | Find a chat or page |
-Enter | Send |
-Shift+Enter | New line |
-↑ in an empty message box | Edit your last message |
-Ctrl+Shift+S | Mark the selected text as a spoiler |
-Esc | Close a menu or dialog, cancel a reply or an edit |
-Ctrl+Shift+F | Focus mode on or off |
-Ctrl+Shift+H | Hide the screen now |
-↑ / ↓, Home / End | Move through the chat list |
-Alt+↑ / Alt+↓ | Previous or next chat |
-Shift+F10 | Chat actions |
+Keys Action Ctrl+K Find a chat or page Enter Send Shift+Enter New line ↑ in an empty message box Edit your last message Ctrl+Shift+S Mark the selected text as a spoiler Esc Close a menu or dialog, cancel a reply or an edit Ctrl+Shift+F Focus mode on or off Ctrl+Shift+H Hide the screen now ↑ / ↓, Home / End Move through the chat list Alt+↑ / Alt+↓ Previous or next chat Shift+F10 Chat actions
 
 ### Change a key
 
@@ -4863,7 +4383,6 @@ Keys 1 to 6 react to the newest message with the quick reactions. Vim-style keys
 ## This device
 
 Account › Preferences › This device : Keep the screen on in a chat , Vibrate on send and reactions (Android app), Show link previews , and Install AChat where your browser offers it.
-
 Edit this page
 Last updated on Nov 27, 2026 by AChat team
 
@@ -4890,7 +4409,6 @@ Threads work in chats, rooms and community channels.
 - Delete the message a thread starts from, and it goes to Trash with all its replies. Anyone in the chat can restore them from Trash.
 
 See Manage messages for Trash.
-
 Edit this page
 Last updated on Sep 28, 2026 by AChat team
 
@@ -4914,10 +4432,7 @@ by itself after a few seconds.
 
 The tour highlights one part of the page at a time and says what it does.
 
-Control | What it does |
-Next , Back | Move one step; the arrow keys do the same |
-All steps | Lists every step, so you can jump to any of them |
-Skip tour , the close button, Esc | End the tour at once |
+Control What it does Next , Back Move one step; the arrow keys do the same All steps Lists every step, so you can jump to any of them Skip tour , the close button, Esc End the tour at once
 
 On a phone the step opens as a sheet from the bottom of the screen, or from the top when the highlighted part sits low.
 A tour link with ?tour=3 at the end opens step 3.
@@ -4931,7 +4446,6 @@ step 3.
 
 You can open it from the Help column at the bottom of the public pages, the sitemap, the top of Account , and the
 Chats screen before you sign in.
-
 Edit this page
 Last updated on Oct 25, 2026 by AChat team
 
@@ -4949,11 +4463,7 @@ An unsent draft stays with its chat and shows in the chat list. Discarding one c
 
 ## Formatting
 
-Write | You get |
-||text|| | A spoiler, hidden until tapped |
-$formula$ | Maths inside a sentence |
-$$formula$$ | Maths on its own line |
-@username or @all | A mention. A mention of you is outlined, and Mentions of you lists them |
+Write You get ||text|| A spoiler, hidden until tapped $formula$ Maths inside a sentence $$formula$$ Maths on its own line @username or @all A mention. A mention of you is outlined, and Mentions of you lists them
 
 A formula that can't be drawn appears as typed.
 
@@ -4994,7 +4504,6 @@ Read aloud plays a message with a voice on your device. A browser without an on-
 ## Unread messages
 
 A divider marks where new messages start, and a button jumps to them.
-
 Edit this page
 Last updated on Oct 5, 2026 by AChat team
 
@@ -5022,10 +4531,7 @@ There's no iOS app. Use AChat in Safari on the web.
 
 ## Two ways to join
 
-| Anonymous room | Account |
-What you need | A room link and a display name | A Google account and a username |
-What you get | That room, under a display name you pick | Personal chats, contacts, groups, communities, status, kept rooms, plans |
-Phone number | Never asked | Never asked |
+Anonymous room Account What you need A room link and a display name A Google account and a username What you get That room, under a display name you pick Personal chats, contacts, groups, communities, status, kept rooms, plans Phone number Never asked Never asked
 
 Your username is 3–24 letters, numbers, dots or underscores, and you can change it later. If you have an account, AChat doesn't link your anonymous room messages to it.
 
@@ -5038,7 +4544,6 @@ Yes. The demo walks through four short tasks with made-up people, and nothing yo
 You need to be 16 or older. An account found to belong to someone younger is closed.
 
 Next: the Quick Start .
-
 Edit this page
 Last updated on Oct 2, 2026 by AChat team
 
@@ -5101,16 +4606,7 @@ There's no phone number to hand over. You sign in with Google, pick a username, 
 
 ## What it does
 
-Area | In short | Read more |
-Personal chats and contacts | Chats with people you've accepted, end-to-end encrypted | Personal chats & contacts |
-Linked devices and recovery key | Your history on every device you approve, and a key to bring it back | Devices & recovery key |
-Anonymous rooms | A display name and a link, no account; messages are kept for a set number of days | Anonymous rooms |
-Groups and communities | Private groups for people who know each other; communities with channels and moderation | Groups & communities |
-Status | Updates for your contacts that disappear after 24 hours | Status |
-Messages | Threads, files, voice notes, polls, disappearing messages, view once, Trash | Manage messages |
-Device and location history | An opt-in record some chats keep, shown to you before you enter | Device & location history |
-Plans | Free, Pro and Team / Family | Plans & pricing |
-Other apps | An API, AI assistants, webhooks and two-step sign-in for your own account; encrypted chats stay out | AChat for developers |
+Area In short Read more Personal chats and contacts Chats with people you've accepted, end-to-end encrypted Personal chats & contacts Linked devices and recovery key Your history on every device you approve, and a key to bring it back Devices & recovery key Anonymous rooms A display name and a link, no account; messages are kept for a set number of days Anonymous rooms Groups and communities Private groups for people who know each other; communities with channels and moderation Groups & communities Status Updates for your contacts that disappear after 24 hours Status Messages Threads, files, voice notes, polls, disappearing messages, view once, Trash Manage messages Device and location history An opt-in record some chats keep, shown to you before you enter Device & location history Plans Free, Pro and Team / Family Plans & pricing Other apps An API, AI assistants, webhooks and two-step sign-in for your own account; encrypted chats stay out AChat for developers
 
 ## What it doesn't promise
 
@@ -5129,7 +4625,6 @@ Other apps | An API, AI assistants, webhooks and two-step sign-in for your own a
 AChat was rebuilt. Your anonymous room links still open, with their messages and kept rooms, and any extra keep days you'd earned carry over. Personal chats with people you know, groups, communities and status are new, alongside anonymous rooms.
 
 Next: Installation & access , then the Quick Start .
-
 Edit this page
 Last updated on Nov 27, 2026 by AChat team
 
@@ -5145,12 +4640,7 @@ Current prices are on the licence prices page and the buyout page . They aren't 
 
 ## The two paths
 
-| White-label licence | Source buyout |
-Who runs it | The AChat team hosts and deploys it | You do, from the source code |
-Source code | Not included | Every repository that builds the web and Android app |
-Exclusive | No: others can license AChat too | Yes: the AChat team stops selling it |
-Updates | Six months included, then renewals | Six months included, then renewals |
-After the purchase | Renewals, if you want more updates | A 7% royalty on AChat's gross revenue, paid quarterly |
+White-label licence Source buyout Who runs it The AChat team hosts and deploys it You do, from the source code Source code Not included Every repository that builds the web and Android app Exclusive No: others can license AChat too Yes: the AChat team stops selling it Updates Six months included, then renewals Six months included, then renewals After the purchase Renewals, if you want more updates A 7% royalty on AChat's gross revenue, paid quarterly
 
 ## What the people using your copy get
 
@@ -5181,7 +4671,6 @@ It has the same limits too: no voice or video calls, and communities, open rooms
 - Questions
 
 The licence itself, in plain words, is on the licence terms page ; the full wording, including how payments work, is in the Terms .
-
 Edit this page
 Last updated on Nov 27, 2026 by AChat team
 
@@ -5226,7 +4715,6 @@ You do. Third-party costs you choose, such as your domain, store developer accou
 ## Can a licence be revoked?
 
 Yes. A licence used outside its terms, or on a domain it doesn't cover, may be revoked.
-
 Edit this page
 Last updated on Nov 14, 2026 by AChat team
 
@@ -5247,7 +4735,6 @@ After you pay, the AChat team does the setup and writes to you about each part. 
 - Live. Once your copy runs at your domain, it serves its licence file and anyone can check it .
 
 You pay by bank transfer to the AChat team's Wise account and send the transfer reference from the pay page. The licence is issued once the AChat team confirms the transfer, never from the page you return to.
-
 Edit this page
 Last updated on Nov 14, 2026 by AChat team
 
@@ -5266,7 +4753,6 @@ A renewal adds three, six or twelve months. It starts at your current end date, 
 ## Without a renewal
 
 Your copy keeps running on the last version it got. Nothing is switched off.
-
 Edit this page
 Last updated on Nov 13, 2026 by AChat team
 
@@ -5282,12 +4768,7 @@ Anyone can check a copy of AChat that runs under another name. Open Verify a lic
 
 Each licensed copy serves a licence file on its own domain, under /.well-known/ . A domain check reads that file and checks the key it names.
 
-Answer | What it means |
-Active licence | The file names a licence for this domain, and it's active |
-Another domain | The file names a licence issued for a different domain |
-Not a valid licence | The file doesn't name a licence that exists |
-No licence file | The domain doesn't serve one |
-Didn't answer | The domain couldn't be reached |
+Answer What it means Active licence The file names a licence for this domain, and it's active Another domain The file names a licence issued for a different domain Not a valid licence The file doesn't name a licence that exists No licence file The domain doesn't serve one Didn't answer The domain couldn't be reached
 
 ## By key
 
@@ -5296,7 +4777,6 @@ A key check answers whether the licence is active, still being set up, or revoke
 ## A copy whose licence isn't active
 
 It shows "This licence is not active" instead of the app, with a link to this check. Nothing in it is deleted.
-
 Edit this page
 Last updated on Nov 13, 2026 by AChat team
 
@@ -5325,6 +4805,5 @@ Your copy carries your name, so the people who use it read your privacy policy a
 ## What isn't included
 
 Changes made only for you. They're custom work , quoted and paid for separately.
-
 Edit this page
 Last updated on Nov 13, 2026 by AChat team
