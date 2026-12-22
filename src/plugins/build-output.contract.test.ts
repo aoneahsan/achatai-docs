@@ -27,6 +27,13 @@ export const fileFor = (path: string): string => join(decodeURIComponent(path), 
 export const sitemapUrls = (xml: string): string[] =>
   [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1] ?? '');
 
+/** The <loc> of every sitemap entry with no <lastmod>. */
+export const undatedUrls = (xml: string): string[] =>
+  [...xml.matchAll(/<url>([\s\S]*?)<\/url>/g)]
+    .map((m) => m[1] ?? '')
+    .filter((entry) => !/<lastmod>[^<]+<\/lastmod>/.test(entry))
+    .map((entry) => /<loc>([^<]+)<\/loc>/.exec(entry)?.[1] ?? '(no loc)');
+
 /** The problems one built page has against the contract (empty when it passes). */
 export function pageProblems(url: string, html: string): string[] {
   const out: string[] = [];
@@ -192,6 +199,12 @@ describe('built docs search contract', () => {
     expect(sitemaps.length).toBe(LOCALES.length + 1);
     expect(urls.length).toBeGreaterThan(500);
     expect(urls.filter((u) => !u.startsWith(`${SITE}/`) || !u.endsWith('/'))).toEqual([]);
+  });
+
+  // A search engine reads <lastmod> as the page's last real change. When the faster flags arrived on 22 December 2026,
+  // Docusaurus 3.10.2's eager git reader dropped it from every React page (the home, /apps, /ecosystem: 330 URLs).
+  it('dates every sitemap URL', () => {
+    expect(sitemaps.flatMap((f) => undatedUrls(readFileSync(f, 'utf8')))).toEqual([]);
   });
 
   it('gives every sitemap URL an indexable page with one self-canonical', () => {

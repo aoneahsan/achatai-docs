@@ -292,8 +292,11 @@ const config: Config = {
   // URL and link carries the slash (owner, 2026-11-27).
   trailingSlash: true,
 
-  // The fleet's Docusaurus baseline: the v4 behaviours now, and the faster toolchain (Rspack, SWC, Lightning CSS).
-  future: { v4: true, faster: true },
+  // The fleet's Docusaurus baseline: the v4 behaviours now, and the faster toolchain (Rspack, SWC, Lightning CSS), which
+  // v4 turns on. The eager git reader stays off: in 3.10.2 it misses the site-relative paths the sitemap looks up for
+  // React pages, which then ship without <lastmod>. Back on with the first stable release whose reader resolves them
+  // (docs/PACKAGES.md); the contract test "dates every sitemap URL" says when.
+  future: { v4: true, faster: { gitEagerVcs: false } },
 
   markdown: {
     mermaid: true,

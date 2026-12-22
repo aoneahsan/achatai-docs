@@ -16,6 +16,18 @@ from the link-law gate). Each extra Prism language is now registered by the code
 460 KB with the per-language ecosystem lines (`src/plugins/ecosystem-words.ts`), and the docs home's blocking time
 from 490 ms to a median of 101 ms on a loaded machine (Lighthouse mobile, three runs).
 
+**One faster flag off: `gitEagerVcs`** (22 December 2026). With it on, Docusaurus 3.10.2 reads the whole git history
+once and keys it by absolute path, but the sitemap plugin looks up a React page by its site-relative `sourceFilePath`
+(`src/pages/apps.tsx`), finds nothing and drops the page's `<lastmod>`: 330 of 1,133 URLs (the home, `/apps`,
+`/about-developer`, `/feed`, `/sitemap` and the 25 `/ecosystem` pages, in all eleven locales) went out undated in the
+first deploy with the flags. Markdown pages were unaffected because their plugins pass the date in the route. The fix
+exists upstream: the eager reader in `@docusaurus/utils` 4.0.0-canary-7275 resolves the path against `siteDir` before
+the lookup; 3.10.2, the latest stable, does not. So `future.faster.gitEagerVcs: false` keeps the per-file git reader,
+which resolves the path from the build's folder, and every other faster flag stays on.
+- **Check again** when a Docusaurus release after 3.10.2 lands: remove `faster: { gitEagerVcs: false }` (leaving
+  `future: { v4: true }`), run `yarn gates`, and keep it removed only if the contract test "dates every sitemap URL"
+  passes. It failed with the flag on (630 undated entries across the eleven sitemaps) and passes with it off.
+
 ## December 2026 pass
 
 The public AChat docs site now uses Docusaurus 3.10.2, React 19.3.1, TypeScript 7.0.2, Vite 8.4.1, Vitest 5.1.2, `@types/react` 19.3.3, Oxlint 1.96.0, `oxlint-tsgolint` 7.0.2009 and Yarn 4.19.0. `.nvmrc` selects Node 26.14.0 LTS; the engine range matches the supported Node lines of Vite and Vitest. This repository has no `typescript-eslint` or Capacitor CLI, so TypeScript 7 works here without inheriting a blocker from another project. A fresh `npm-check-updates` run found no newer direct packages.
