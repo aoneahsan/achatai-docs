@@ -24,7 +24,7 @@ AChat wird nicht mehr verkauft, und niemand sonst kann es lizenzieren. Vor dem K
 
 ## Muss man nach einem Kauf noch etwas zahlen?
 
-Ja, eine Lizenzgebühr. Der Käufer zahlt dem AChat-Team 7 % des Bruttoumsatzes von AChat, ohne die von ihm erhobene Umsatz- oder Mehrwertsteuer. Sie wird vierteljährlich mit einer Umsatzaufstellung gezahlt, solange AChat Umsatz macht, und bleibt auch nach einem Weiterverkauf von AChat geschuldet. Die [Lizenzbedingungen](https://achat.aoneahsan.com/de/white-label/license-terms#wl-buyout) und die [Bedingungen](https://achat.aoneahsan.com/de/terms#white-label) legen das fest.
+Ja, eine Lizenzgebühr. Der Käufer zahlt dem AChat-Team 7 % des Bruttoumsatzes von AChat, ohne die von ihm erhobene Umsatz- oder Mehrwertsteuer. Sie wird vierteljährlich mit einer Umsatzaufstellung gezahlt, solange AChat Umsatz macht, und bleibt auch nach einem Weiterverkauf von AChat geschuldet. Die [Lizenzbedingungen](https://achat.aoneahsan.com/de/white-label/license-terms#wl-buyout) und die [Bedingungen](https://achat.aoneahsan.com/de/terms#white-label) legen das fest.
 
 ## Wie bezahlen wir?
 

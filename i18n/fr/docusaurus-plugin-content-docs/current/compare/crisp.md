@@ -36,8 +36,8 @@ AChat n'existe qu'en version hébergée : vous ne pouvez pas l'installer sur v
 | Forfait | Prix | Source |
 |---|---|---|
 | Free | Gratuit | <a href="https://crisp.chat/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
-| Mini | 45 $ par mois | <a href="https://crisp.chat/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
-| Essentials | 95 $ par mois | <a href="https://crisp.chat/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
-| Plus | 295 $ par mois | <a href="https://crisp.chat/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Mini | 45 $ par mois | <a href="https://crisp.chat/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Essentials | 95 $ par mois | <a href="https://crisp.chat/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Plus | 295 $ par mois | <a href="https://crisp.chat/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
 Les forfaits d'AChat sont sur la [page des tarifs](https://achat.aoneahsan.com/fr/pricing). Ceux de Crisp : le <a href="https://crisp.chat" target="_blank" rel="noopener noreferrer nofollow">site de Crisp</a>.

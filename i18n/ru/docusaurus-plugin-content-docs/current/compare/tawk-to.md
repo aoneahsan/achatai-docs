@@ -36,6 +36,6 @@ last_update:
 | Тариф | Цена | Источник |
 |---|---|---|
 | Онлайн-чат | Бесплатно | <a href="https://www.tawk.to/why-free/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Whitelabel | 29 $ в месяц | <a href="https://www.tawk.to/add-ons/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Whitelabel | 29 $ в месяц | <a href="https://www.tawk.to/add-ons/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
 
 Тарифы AChat — на [странице цен](https://achat.aoneahsan.com/ru/pricing). Тарифы tawk.to проверьте на <a href="https://www.tawk.to" target="_blank" rel="noopener noreferrer nofollow">сайте tawk.to</a>.

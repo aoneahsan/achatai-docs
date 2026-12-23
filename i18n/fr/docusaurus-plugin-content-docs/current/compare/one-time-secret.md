@@ -35,7 +35,7 @@ Sur AChat, rien de tout cela ne demande de compte : les salons acceptent texte
 | Forfait | Prix | Source |
 |---|---|---|
 | Basic | Gratuit | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
-| Identity Plus | 35 € par mois, facturation mensuelle | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
-| Team Plus | 125 € par mois, facturation mensuelle | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Identity Plus | 35 € par mois, facturation mensuelle | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Team Plus | 125 € par mois, facturation mensuelle | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
 Ce que coûte AChat est sur la [page des tarifs](https://achat.aoneahsan.com/fr/pricing). Pour vérifier les leurs, ouvrez le <a href="https://onetimesecret.com/" target="_blank" rel="noopener noreferrer nofollow">site de One-Time Secret</a>.

@@ -24,7 +24,7 @@ AChat est retiré de la vente et plus personne ne peut en obtenir la licence. Le
 
 ## Y a-t-il quelque chose à payer après un rachat ?
 
-Oui, une redevance. L'acheteur verse à l'équipe AChat 7 % du chiffre d'affaires brut d'AChat, hors taxe sur les ventes ou TVA qu'il collecte. Elle est payée chaque trimestre avec un relevé de chiffre d'affaires, tant qu'AChat génère des revenus, et reste due après une revente d'AChat. Les [conditions de licence](https://achat.aoneahsan.com/fr/white-label/license-terms#wl-buyout) et les [Conditions](https://achat.aoneahsan.com/fr/terms#white-label) le précisent.
+Oui, une redevance. L'acheteur verse à l'équipe AChat 7 % du chiffre d'affaires brut d'AChat, hors taxe sur les ventes ou TVA qu'il collecte. Elle est payée chaque trimestre avec un relevé de chiffre d'affaires, tant qu'AChat génère des revenus, et reste due après une revente d'AChat. Les [conditions de licence](https://achat.aoneahsan.com/fr/white-label/license-terms#wl-buyout) et les [Conditions](https://achat.aoneahsan.com/fr/terms#white-label) le précisent.
 
 ## Comment payons-nous ?
 

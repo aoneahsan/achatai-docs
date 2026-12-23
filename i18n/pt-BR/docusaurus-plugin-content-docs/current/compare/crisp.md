@@ -36,8 +36,8 @@ O AChat é só hospedado, então você não pode rodá-lo nos seus próprios ser
 | Plano | Preço | Fonte |
 |---|---|---|
 | Free | Grátis | <a href="https://crisp.chat/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Mini | US$ 45 por mês | <a href="https://crisp.chat/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Essentials | US$ 95 por mês | <a href="https://crisp.chat/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Plus | US$ 295 por mês | <a href="https://crisp.chat/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Mini | US$ 45 por mês | <a href="https://crisp.chat/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Essentials | US$ 95 por mês | <a href="https://crisp.chat/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Plus | US$ 295 por mês | <a href="https://crisp.chat/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
 
 Os planos do AChat estão na [página de preços](https://achat.aoneahsan.com/pt-BR/pricing). Os do Crisp: <a href="https://crisp.chat" target="_blank" rel="noopener noreferrer nofollow">site do Crisp</a>.

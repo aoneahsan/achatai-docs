@@ -35,9 +35,9 @@ AChat a une offre gratuite et un widget prêt à l'emploi, en version hébergée
 
 | Forfait | Prix | Source |
 |---|---|---|
-| Essential | 19 $ par personne et par mois, facturation annuelle | <a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
-| Essential | 25 $ par personne et par mois, facturation mensuelle | <a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
-| Growth | 79 $ par personne et par mois, facturation annuelle | <a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
-| Growth | 99 $ par personne et par mois, facturation mensuelle | <a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Essential | 19 $ par personne et par mois, facturation annuelle | <a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Essential | 25 $ par personne et par mois, facturation mensuelle | <a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Growth | 79 $ par personne et par mois, facturation annuelle | <a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Growth | 99 $ par personne et par mois, facturation mensuelle | <a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
 Les forfaits d'AChat sont sur la [page des tarifs](https://achat.aoneahsan.com/fr/pricing).

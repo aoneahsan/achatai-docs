@@ -38,7 +38,7 @@ O AChat roda só hospedado. O widget dele é uma sala pronta, não uma caixa de 
 | Plano | Preço | Fonte |
 |---|---|---|
 | Build | Grátis | <a href="https://www.cometchat.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Basic | US$ 239 por mês, cobrança anual | <a href="https://www.cometchat.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Advanced | US$ 359 por mês, cobrança anual | <a href="https://www.cometchat.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Basic | US$ 239 por mês, cobrança anual | <a href="https://www.cometchat.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Advanced | US$ 359 por mês, cobrança anual | <a href="https://www.cometchat.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
 
 Planos e preços do AChat: a [página de preços](https://achat.aoneahsan.com/pt-BR/pricing). Os do CometChat: o <a href="https://www.cometchat.com" target="_blank" rel="noopener noreferrer nofollow">site do CometChat</a>.

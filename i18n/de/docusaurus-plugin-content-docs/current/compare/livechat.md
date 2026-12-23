@@ -35,9 +35,9 @@ AChat hat einen kostenlosen Tarif und ein fertiges Widget, und es gibt es nur ge
 
 | Tarif | Preis | Quelle |
 |---|---|---|
-| Essential | 19 $ pro Person und Monat, jährliche Abrechnung | <a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
-| Essential | 25 $ pro Person und Monat, monatliche Abrechnung | <a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
-| Growth | 79 $ pro Person und Monat, jährliche Abrechnung | <a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
-| Growth | 99 $ pro Person und Monat, monatliche Abrechnung | <a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Essential | 19 $ pro Person und Monat, jährliche Abrechnung | <a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Essential | 25 $ pro Person und Monat, monatliche Abrechnung | <a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Growth | 79 $ pro Person und Monat, jährliche Abrechnung | <a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Growth | 99 $ pro Person und Monat, monatliche Abrechnung | <a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
 
 Die Tarife von AChat stehen auf der [Preisseite](https://achat.aoneahsan.com/de/pricing).

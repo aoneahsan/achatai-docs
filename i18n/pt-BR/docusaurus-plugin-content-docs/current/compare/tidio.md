@@ -36,8 +36,8 @@ O widget do AChat não é caixa de entrada de atendentes nem SDK para desenvolve
 | Plano | Preço | Fonte |
 |---|---|---|
 | Free | Grátis | <a href="https://www.tidio.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Starter | US$ 33 por mês, cobrança anual | <a href="https://www.tidio.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Growth | a partir de US$ 63 por mês, cobrança anual | <a href="https://www.tidio.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Plus | a partir de US$ 300 por mês | <a href="https://www.tidio.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Starter | US$ 33 por mês, cobrança anual | <a href="https://www.tidio.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Growth | a partir de US$ 63 por mês, cobrança anual | <a href="https://www.tidio.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Plus | a partir de US$ 300 por mês | <a href="https://www.tidio.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
 
 Quanto custa o AChat está na [página de preços](https://achat.aoneahsan.com/pt-BR/pricing). Confira o Tidio no <a href="https://www.tidio.com" target="_blank" rel="noopener noreferrer nofollow">site do Tidio</a>.

@@ -36,9 +36,9 @@ Das Widget von AChat ist ein fertiger Raum, nur gehostet. Es ist kein Entwickler
 | Tarif | Preis | Quelle |
 |---|---|---|
 | Build | Kostenlos | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
-| Start | 399 $ pro Monat, jährliche Abrechnung | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
-| Start | 499 $ pro Monat, monatliche Abrechnung | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
-| Elevate | 599 $ pro Monat, jährliche Abrechnung | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
-| Elevate | 675 $ pro Monat, monatliche Abrechnung | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Start | 399 $ pro Monat, jährliche Abrechnung | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Start | 499 $ pro Monat, monatliche Abrechnung | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Elevate | 599 $ pro Monat, jährliche Abrechnung | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Elevate | 675 $ pro Monat, monatliche Abrechnung | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
 
 Die Preise von AChat stehen auf der [Preisseite](https://achat.aoneahsan.com/de/pricing). Prüf Stream auf der <a href="https://getstream.io/chat/" target="_blank" rel="noopener noreferrer nofollow">Website von Stream Chat</a>.

@@ -35,6 +35,6 @@ Les salons AChat ne demandent aucun compte, acceptent un mot de passe et laissen
 | Forfait | Prix | Source |
 |---|---|---|
 | Open source | Gratuit | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
-| Business License | 349 € par an | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Business License | 349 € par an | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
 Pour les forfaits d'AChat, consultez la [page des tarifs](https://achat.aoneahsan.com/fr/pricing). Ceux de Yopass sont sur le <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">site de Yopass</a>.

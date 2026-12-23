@@ -35,9 +35,9 @@ O AChat tem plano grátis e um widget pronto, e é só hospedado. O widget não 
 
 | Plano | Preço | Fonte |
 |---|---|---|
-| Essential | US$ 19 por pessoa ao mês, cobrança anual | <a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Essential | US$ 25 por pessoa ao mês, cobrança mensal | <a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Growth | US$ 79 por pessoa ao mês, cobrança anual | <a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Growth | US$ 99 por pessoa ao mês, cobrança mensal | <a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Essential | US$ 19 por pessoa ao mês, cobrança anual | <a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Essential | US$ 25 por pessoa ao mês, cobrança mensal | <a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Growth | US$ 79 por pessoa ao mês, cobrança anual | <a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Growth | US$ 99 por pessoa ao mês, cobrança mensal | <a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
 
 Os planos do AChat estão na [página de preços](https://achat.aoneahsan.com/pt-BR/pricing).

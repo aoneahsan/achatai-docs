@@ -37,6 +37,6 @@ Perdeu a chave de recuperação e todos os aparelhos vinculados, só a ajuda de 
 | Plano | Preço | Fonte |
 |---|---|---|
 | Session | Grátis | <a href="https://getsession.org/pro" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Pro | a partir de US$ 2,99 por mês | <a href="https://getsession.org/pro" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Pro | a partir de US$ 2,99 por mês | <a href="https://getsession.org/pro" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
 
 Os preços do AChat estão na [página de preços](https://achat.aoneahsan.com/pt-BR/pricing). Confira os do Session por conta própria no <a href="https://getsession.org" target="_blank" rel="noopener noreferrer nofollow">site do Session</a>.

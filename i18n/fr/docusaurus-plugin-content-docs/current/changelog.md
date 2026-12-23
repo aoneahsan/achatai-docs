@@ -33,7 +33,7 @@ Les [notes de version](https://achat.aoneahsan.com/fr/feed) dans l'app font foi,
 ## Paiements en marque blanche et redevance du rachat (2026-11-14)
 
 - **Les licences, rachats et renouvellements se paient par virement bancaire Wise.** L'équipe AChat confirme le virement, puis la clé de licence arrive par e-mail.
-- **Un rachat comporte désormais une redevance :** 7 % du chiffre d'affaires brut d'AChat, payée chaque trimestre avec un relevé, tant qu'il génère des revenus. Voir [Questions sur la marque blanche](./white-label/faq.md).
+- **Un rachat comporte désormais une redevance :** 7 % du chiffre d'affaires brut d'AChat, payée chaque trimestre avec un relevé, tant qu'il génère des revenus. Voir [Questions sur la marque blanche](./white-label/faq.md).
 
 ## Licences en marque blanche et rachat du code (2026-11-13)
 

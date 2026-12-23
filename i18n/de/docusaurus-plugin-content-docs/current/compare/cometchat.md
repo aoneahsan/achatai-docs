@@ -38,7 +38,7 @@ AChat läuft nur gehostet. Sein Widget ist ein fertiger Raum, weder Agenten-Post
 | Tarif | Preis | Quelle |
 |---|---|---|
 | Build | Kostenlos | <a href="https://www.cometchat.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
-| Basic | 239 $ pro Monat, jährliche Abrechnung | <a href="https://www.cometchat.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
-| Advanced | 359 $ pro Monat, jährliche Abrechnung | <a href="https://www.cometchat.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Basic | 239 $ pro Monat, jährliche Abrechnung | <a href="https://www.cometchat.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Advanced | 359 $ pro Monat, jährliche Abrechnung | <a href="https://www.cometchat.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
 
 Tarife und Preise von AChat: die [Preisseite](https://achat.aoneahsan.com/de/pricing). Die von CometChat: die <a href="https://www.cometchat.com" target="_blank" rel="noopener noreferrer nofollow">Website von CometChat</a>.

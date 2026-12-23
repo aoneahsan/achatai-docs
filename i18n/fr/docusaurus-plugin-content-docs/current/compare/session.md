@@ -37,6 +37,6 @@ Perdez la clé de récupération et tous vos appareils associés, et seule l'aid
 | Forfait | Prix | Source |
 |---|---|---|
 | Session | Gratuit | <a href="https://getsession.org/pro" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
-| Pro | à partir de 2,99 $ par mois | <a href="https://getsession.org/pro" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Pro | à partir de 2,99 $ par mois | <a href="https://getsession.org/pro" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
 Les prix d'AChat sont sur la [page des tarifs](https://achat.aoneahsan.com/fr/pricing). Vérifiez ceux de Session par vous-même sur le <a href="https://getsession.org" target="_blank" rel="noopener noreferrer nofollow">site de Session</a>.

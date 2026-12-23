@@ -15,7 +15,7 @@ last_update:
 
 ## Antes de o teste virar conta
 
-Os planos pagos do Sendbird começam em US$ 349 por mês com cobrança anual. Se o seu teste mostrou que você só precisava de um lugar para os visitantes conversarem, experimente isto primeiro.
+Os planos pagos do Sendbird começam em US$ 349 por mês com cobrança anual. Se o seu teste mostrou que você só precisava de um lugar para os visitantes conversarem, experimente isto primeiro.
 
 1. Anote para que era o teste. Se era para mensagens entre os seus próprios usuários logados, continue avaliando o Sendbird; o widget do AChat não é um SDK para isso.
 2. Se era uma sala pública, monte uma na [página do widget](https://achat.aoneahsan.com/pt-BR/widget) no plano grátis do AChat ([widget incorporável](/features/embeddable-widget)).
@@ -37,9 +37,9 @@ O AChat é só hospedado, e o widget dele é uma sala pronta, não um SDK nem um
 | Plano | Preço | Fonte |
 |---|---|---|
 | Developer | Grátis | <a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Starter | US$ 349 por mês, cobrança anual | <a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Starter | US$ 399 por mês, cobrança mensal | <a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Pro | US$ 499 por mês, cobrança anual | <a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Pro | US$ 599 por mês, cobrança mensal | <a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Starter | US$ 349 por mês, cobrança anual | <a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Starter | US$ 399 por mês, cobrança mensal | <a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Pro | US$ 499 por mês, cobrança anual | <a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Pro | US$ 599 por mês, cobrança mensal | <a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
 
 Planos e preços do AChat: a [página de preços](https://achat.aoneahsan.com/pt-BR/pricing). Os do Sendbird estão no <a href="https://sendbird.com" target="_blank" rel="noopener noreferrer nofollow">site do Sendbird</a>.

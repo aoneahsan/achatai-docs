@@ -36,8 +36,8 @@ AChat работает только как сервис, поэтому запу
 | Тариф | Цена | Источник |
 |---|---|---|
 | Free | Бесплатно | <a href="https://crisp.chat/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Mini | 45 $ в месяц | <a href="https://crisp.chat/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Essentials | 95 $ в месяц | <a href="https://crisp.chat/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Plus | 295 $ в месяц | <a href="https://crisp.chat/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Mini | 45 $ в месяц | <a href="https://crisp.chat/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Essentials | 95 $ в месяц | <a href="https://crisp.chat/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Plus | 295 $ в месяц | <a href="https://crisp.chat/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
 
 Тарифы AChat — на [странице цен](https://achat.aoneahsan.com/ru/pricing). Тарифы Crisp — на <a href="https://crisp.chat" target="_blank" rel="noopener noreferrer nofollow">сайте Crisp</a>.

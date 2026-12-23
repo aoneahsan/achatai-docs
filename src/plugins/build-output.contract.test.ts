@@ -1,10 +1,12 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
+import { homedir } from 'node:os';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import ecosystem from '../data/ecosystem.json';
 import { COMPARISONS, HOME_CHANGED } from '../data/home';
 import { isOwnedUrl } from '../data/link-policy';
 import { tagsOf, tokens } from './html-tags';
+import { localPathIn, writtenForms } from './no-local-paths';
 import planOffers from '../data/plan-offers.json';
 
 /*
@@ -183,6 +185,28 @@ describe('docs config', () => {
     expect(sheets.length).toBeGreaterThan(0);
     expect(wide).toEqual([]);
   });
+
+  // Both gates are quiet when they are off: Docusaurus checks front-matter tags only against a tags file, and a plugin
+  // that nobody lists never runs.
+  it('fails the build on a tag and on a path from this machine', () => {
+    expect(config.match(/^\s*tags: 'tags\.yml',\n\s*onInlineTags: 'throw',$/gm) ?? []).toHaveLength(2);
+    expect(config).toMatch(/^\s*noLocalPaths,$/m);
+  });
+
+  // Every page's band is checked against this file, so a row lost from the file would lose its card with that check still
+  // green. The owner numbers his main products 1 to 20, and AChat is number 9.
+  it('takes the other 19 main products from one named commit of the roster, without its facts', () => {
+    expect(ecosystem.sourceCommit).toMatch(/^[0-9a-f]{40}$/);
+    expect(rows.flatMap((p) => p.mainOrder ?? [])).toEqual([1, 2, 3, 4, 5, 6, 7, 8, ...Array.from({ length: 11 }, (_, i) => i + 10)]);
+    expect(rows.filter((p) => 'facts' in p).map((p) => p.id)).toEqual([]);
+  });
+
+  // Band.tsx scrolls to a card's offsetLeft, which counts from the nearest positioned box. While that wasn't the row, a
+  // wide screen showed one product under another's number (23 December 2026).
+  it("makes the band's row the box its cards are measured from", () => {
+    const css = readFileSync(join(ROOT, 'src/components/Ecosystem/styles.module.css'), 'utf8');
+    expect(/^\.track \{[^}]*\}/m.exec(css)?.[0]).toMatch(/^\s*position: relative;$/m);
+  });
 });
 
 describe('built docs search contract', () => {
@@ -227,7 +251,31 @@ describe('built docs search contract', () => {
       const html = readFileSync(join(BUILD, fileFor(url.slice(SITE.length))), 'utf8');
       expect(html, url).toContain('"@type":"FAQPage"');
     }
-    expect(existsSync(join(BUILD, 'tags'))).toBe(false);
+    expect(['', ...LOCALES].filter((l) => existsSync(join(BUILD, l, 'tags')))).toEqual([]);
+  });
+
+  it('opens the band on 1 of 19', () => {
+    expect(textOf(readFileSync(join(BUILD, 'index.html'), 'utf8'))).toMatch(/\b1 of 19\b/);
+  });
+
+  // The tab icon and the navbar logo were the old app's keyhole for two months after the two bubbles took over.
+  it('draws one mark: the tab icon, the navbar logo and the social card', () => {
+    const bubble = '<ellipse cx="37" cy="31" rx="10.5" ry="14"/>';
+    const other = ['favicon.svg', 'logo.svg', 'social-card.svg'].filter(
+      (f) => !readFileSync(join(BUILD, 'img', f), 'utf8').includes(bubble),
+    );
+    expect(other).toEqual([]);
+  });
+
+  // A new export or an optimizer drops what an image says about itself, and the picture looks the same.
+  it("names the maker and the app inside each of the site's own images", () => {
+    const own = ['social-card.png', 'social-card.svg', 'apple-touch-icon.png', 'favicon.svg', 'logo.svg'];
+    const stamp = ['Ahsan Mahmood (aoneahsan)', 'Zaions', 'https://achat.aoneahsan.com'];
+    const unstamped = own.filter((f) => {
+      const bytes = readFileSync(join(BUILD, 'img', f), 'latin1');
+      return !stamp.every((words) => bytes.includes(words));
+    });
+    expect(unstamped).toEqual([]);
   });
 
   it('gives every page its publisher data, one h1, a fitting title of its own, the band and the project link', () => {
@@ -267,10 +315,15 @@ describe('built docs search contract', () => {
     expect(compared.length).toBe(COMPARISONS);
   });
 
+  // The plugin gate reads the scripts. This reads every text file, for the folders of whichever machine runs it.
   it('ships no path from a developer machine', () => {
+    const here = [ROOT, homedir()].flatMap((dir) => [dir, ...writtenForms(dir)]);
     const bad = readdirSync(BUILD, { recursive: true, encoding: 'utf8' })
-      .filter((f) => /\.(html|js|json|xml|txt|md|css)$/.test(f))
-      .filter((f) => /\/home\/[a-z]+\/|~\/\.claude/.test(readFileSync(join(BUILD, f), 'utf8')));
+      .filter((f) => /\.(html|js|json|xml|txt|md|css|svg|webmanifest)$/.test(f))
+      .filter((f) => {
+        const text = readFileSync(join(BUILD, f), 'utf8');
+        return /\/home\/[a-z]+\/|~\/\.claude/.test(text) || localPathIn(text, here);
+      });
     expect(bad).toEqual([]);
   }, 60_000);
 
@@ -320,5 +373,14 @@ describe('pageProblems', () => {
     expect(pageProblems(`${SITE}/a/`, ok)).toEqual([]);
     expect(pageProblems(`${SITE}/a/`, `${ok}<meta name="robots" content="noindex">`)).toEqual(['noindex']);
     expect(pageProblems(`${SITE}/a`, ok)).toEqual([`canonical ${SITE}/a/`]);
+  });
+});
+
+describe('localPathIn', () => {
+  it('finds a folder whichever slash a script writes it with', () => {
+    const forms = writtenForms('D:\\work\\site');
+    expect(localPathIn('{"path":"d:/work/site/src"}', forms)).toBe('D:/work/site');
+    expect(localPathIn(String.raw`{"path":"D:\\work\\site\\src"}`, forms)).toBe(String.raw`D:\\work\\site`);
+    expect(localPathIn('{"path":"@site/src"}', forms)).toBeUndefined();
   });
 });

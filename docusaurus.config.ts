@@ -10,6 +10,7 @@ import notFoundHead from './src/plugins/not-found-head';
 import prismOnDemand from './src/plugins/prism-on-demand';
 import faqSchema from './src/plugins/faq-schema';
 import linkLawGate from './src/plugins/link-law-gate';
+import noLocalPaths from './src/plugins/no-local-paths';
 import rehypeLinkLaw from './src/plugins/rehype-link-law';
 import { withLocaleAlternates } from './src/plugins/sitemap-locales';
 import { BLOG_DESCRIPTION, BLOG_PATH, BLOG_TITLE } from './src/data/blog';
@@ -311,6 +312,7 @@ const config: Config = {
     prismOnDemand,
     faqSchema,
     linkLawGate,
+    noLocalPaths,
     // The old team page moved to /about-developer (ecosystem standard, OD-31); its address keeps working.
     ['@docusaurus/plugin-client-redirects', { redirects: [{ from: '/about-the-author', to: '/about-developer' }] }],
   ],
@@ -327,7 +329,9 @@ const config: Config = {
           showLastUpdateAuthor: true,
           breadcrumbs: true,
           rehypePlugins: [rehypeLinkLaw],
-          // No tag pages: they only repeat other pages' links (owner, 2026-11-27). A tag in front matter fails the build.
+          // No tag pages: they only repeat other pages' links (owner, 2026-11-27). docs/tags.yml defines no tag, so one in
+          // front matter fails the build. Without a tags file Docusaurus skips this check, whatever onInlineTags says.
+          tags: 'tags.yml',
           onInlineTags: 'throw',
           // `docs/` is BOTH the published content dir and the home of the
           // fixed-path internal records below. Keep the paths (the global
@@ -360,8 +364,9 @@ const config: Config = {
           // A post's last update comes from git: shown under the post, and its sitemap lastmod. No name is shown.
           showLastUpdateTime: true,
           showLastUpdateAuthor: false,
-          // Every author and tag is defined once, in blog/authors.yml (and blog/tags.yml when a post uses one).
+          // Every author and tag is defined once, in blog/authors.yml and blog/tags.yml (no tag yet).
           onInlineAuthors: 'throw',
+          tags: 'tags.yml',
           onInlineTags: 'throw',
           onUntruncatedBlogPosts: 'throw',
           feedOptions: {

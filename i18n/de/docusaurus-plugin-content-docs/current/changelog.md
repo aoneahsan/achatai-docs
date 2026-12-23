@@ -33,7 +33,7 @@ Maßgeblich sind die [Versionshinweise](https://achat.aoneahsan.com/de/feed) in 
 ## White-Label-Zahlungen und die Lizenzgebühr beim Kauf (2026-11-14)
 
 - **Lizenzen, Käufe und Verlängerungen werden per Wise-Banküberweisung bezahlt.** Das AChat-Team bestätigt die Überweisung, dann kommt der Lizenzschlüssel per E-Mail.
-- **Ein Kauf trägt jetzt eine Lizenzgebühr:** 7 % des Bruttoumsatzes von AChat, vierteljährlich mit einer Umsatzaufstellung, solange es Umsatz macht. Siehe [Fragen zu White-Label](./white-label/faq.md).
+- **Ein Kauf trägt jetzt eine Lizenzgebühr:** 7 % des Bruttoumsatzes von AChat, vierteljährlich mit einer Umsatzaufstellung, solange es Umsatz macht. Siehe [Fragen zu White-Label](./white-label/faq.md).
 
 ## White-Label-Lizenzen und Quellcode-Kauf (2026-11-13)
 

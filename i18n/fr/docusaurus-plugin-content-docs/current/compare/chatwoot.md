@@ -36,8 +36,8 @@ Le widget d'AChat n'est pas une boîte de réception d'agents. Toute personne su
 | Forfait | Prix | Source |
 |---|---|---|
 | Hacker | Gratuit | <a href="https://www.chatwoot.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
-| Startups | 19 $ par personne et par mois | <a href="https://www.chatwoot.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
-| Business | 39 $ par personne et par mois | <a href="https://www.chatwoot.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
-| Enterprise | 99 $ par personne et par mois | <a href="https://www.chatwoot.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Startups | 19 $ par personne et par mois | <a href="https://www.chatwoot.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Business | 39 $ par personne et par mois | <a href="https://www.chatwoot.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Enterprise | 99 $ par personne et par mois | <a href="https://www.chatwoot.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
 Pour les forfaits d'AChat, consultez la [page des tarifs](https://achat.aoneahsan.com/fr/pricing). Ceux de Chatwoot sont sur le <a href="https://www.chatwoot.com" target="_blank" rel="noopener noreferrer nofollow">site de Chatwoot</a>.

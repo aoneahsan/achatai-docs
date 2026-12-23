@@ -36,6 +36,6 @@ Hinter dem Widget von AChat steht kein Agenten-Postfach, und es ist kein Entwick
 | Tarif | Preis | Quelle |
 |---|---|---|
 | Live-Chat | Kostenlos | <a href="https://www.tawk.to/why-free/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
-| Whitelabel | 29 $ pro Monat | <a href="https://www.tawk.to/add-ons/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Whitelabel | 29 $ pro Monat | <a href="https://www.tawk.to/add-ons/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
 
 Die Tarife von AChat stehen auf der [Preisseite](https://achat.aoneahsan.com/de/pricing). Prüf die von tawk.to auf der <a href="https://www.tawk.to" target="_blank" rel="noopener noreferrer nofollow">Website von tawk.to</a>.

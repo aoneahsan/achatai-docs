@@ -35,7 +35,7 @@ TalkJS бесплатен, пока вы строите в режиме разр
 
 | Тариф | Цена | Источник |
 |---|---|---|
-| Basic | 279 $ в месяц | <a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Growth | 569 $ в месяц | <a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Basic | 279 $ в месяц | <a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Growth | 569 $ в месяц | <a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
 
 Тарифы и цены AChat — на [странице цен](https://achat.aoneahsan.com/ru/pricing). Чтобы проверить TalkJS, откройте <a href="https://talkjs.com" target="_blank" rel="noopener noreferrer nofollow">сайт TalkJS</a>.

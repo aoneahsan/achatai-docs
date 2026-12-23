@@ -35,7 +35,7 @@ Das Widget von AChat zeigt einen anonymen Raum oder einen offenen Community-Kana
 
 | Tarif | Preis | Quelle |
 |---|---|---|
-| Basic | 279 $ pro Monat | <a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
-| Growth | 569 $ pro Monat | <a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Basic | 279 $ pro Monat | <a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Growth | 569 $ pro Monat | <a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
 
 Tarife und Preise von AChat: die [Preisseite](https://achat.aoneahsan.com/de/pricing). Um TalkJS zu prüfen, öffne die <a href="https://talkjs.com" target="_blank" rel="noopener noreferrer nofollow">Website von TalkJS</a>.

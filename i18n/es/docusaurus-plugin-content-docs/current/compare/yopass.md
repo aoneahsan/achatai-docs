@@ -35,6 +35,6 @@ Las salas de AChat no necesitan cuenta, admiten contraseña y dejan responder a 
 | Plan | Precio | Fuente |
 |---|---|---|
 | Código abierto | Gratis | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
-| Business License | 349 € al año | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
+| Business License | 349 € al año | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 
 Para los planes de AChat, consulta la [página de precios](https://achat.aoneahsan.com/es/pricing). Los de Yopass están en la <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">web de Yopass</a>.

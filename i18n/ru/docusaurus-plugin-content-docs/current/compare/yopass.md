@@ -35,6 +35,6 @@ last_update:
 | Тариф | Цена | Источник |
 |---|---|---|
 | С открытым кодом | Бесплатно | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Business License | 349 € в год | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Business License | 349 € в год | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
 
 Тарифы AChat — на [странице цен](https://achat.aoneahsan.com/ru/pricing). Тарифы Yopass — на <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">сайте Yopass</a>.

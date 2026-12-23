@@ -36,8 +36,8 @@ Le widget d'AChat n'est ni une boîte de réception d'agents, ni un SDK pour dé
 | Forfait | Prix | Source |
 |---|---|---|
 | Free | Gratuit | <a href="https://www.tidio.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
-| Starter | 33 $ par mois, facturation annuelle | <a href="https://www.tidio.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
-| Growth | à partir de 63 $ par mois, facturation annuelle | <a href="https://www.tidio.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
-| Plus | à partir de 300 $ par mois | <a href="https://www.tidio.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Starter | 33 $ par mois, facturation annuelle | <a href="https://www.tidio.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Growth | à partir de 63 $ par mois, facturation annuelle | <a href="https://www.tidio.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Plus | à partir de 300 $ par mois | <a href="https://www.tidio.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
 Ce que coûte AChat est sur la [page des tarifs](https://achat.aoneahsan.com/fr/pricing). Vérifiez Tidio sur le <a href="https://www.tidio.com" target="_blank" rel="noopener noreferrer nofollow">site de Tidio</a>.

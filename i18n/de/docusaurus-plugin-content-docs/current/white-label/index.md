@@ -10,7 +10,7 @@ last_update:
 
 # White-Label und Lizenzen
 
-**AChat kann unter dem Namen einer anderen Organisation laufen.** Mit einer White-Label-Lizenz hostet das AChat-Team AChat, stellt es unter deiner Domain bereit und versieht es mit deinem Namen, Logo und deinen Farben. Du bietest es deinen eigenen Leuten an. Willst du lieber den Code besitzen, kannst du AChat auch komplett kaufen: der Kaufpreis plus eine Lizenzgebühr von 7 % auf den Bruttoumsatz von AChat, solange es Umsatz macht.
+**AChat kann unter dem Namen einer anderen Organisation laufen.** Mit einer White-Label-Lizenz hostet das AChat-Team AChat, stellt es unter deiner Domain bereit und versieht es mit deinem Namen, Logo und deinen Farben. Du bietest es deinen eigenen Leuten an. Willst du lieber den Code besitzen, kannst du AChat auch komplett kaufen: der Kaufpreis plus eine Lizenzgebühr von 7 % auf den Bruttoumsatz von AChat, solange es Umsatz macht.
 
 Die aktuellen Preise stehen auf der [Seite mit den Lizenzpreisen](https://achat.aoneahsan.com/de/white-label/pricing) und der [Seite zum Kauf](https://achat.aoneahsan.com/de/white-label/buyout). Hier werden sie nicht wiederholt, damit sie immer nur an einer Stelle stehen.
 
@@ -22,7 +22,7 @@ Die aktuellen Preise stehen auf der [Seite mit den Lizenzpreisen](https://achat.
 | Quellcode | Nicht enthalten | Jedes Repository, aus dem die Web- und die Android-App entstehen |
 | Exklusiv | Nein: Auch andere können AChat lizenzieren | Ja: Das AChat-Team verkauft es nicht mehr |
 | Updates | Sechs Monate inklusive, dann Verlängerungen | Sechs Monate inklusive, dann Verlängerungen |
-| Nach dem Kauf | Verlängerungen, wenn du weitere Updates willst | 7 % Lizenzgebühr auf den Bruttoumsatz von AChat, vierteljährlich |
+| Nach dem Kauf | Verlängerungen, wenn du weitere Updates willst | 7 % Lizenzgebühr auf den Bruttoumsatz von AChat, vierteljährlich |
 
 ## Was die Leute bekommen, die deine Kopie nutzen
 

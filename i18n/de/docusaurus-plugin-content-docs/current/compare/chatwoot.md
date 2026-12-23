@@ -36,8 +36,8 @@ Das Widget von AChat ist kein Agenten-Postfach. Ohne Passwort kann jeder auf der
 | Tarif | Preis | Quelle |
 |---|---|---|
 | Hacker | Kostenlos | <a href="https://www.chatwoot.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
-| Startups | 19 $ pro Person und Monat | <a href="https://www.chatwoot.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
-| Business | 39 $ pro Person und Monat | <a href="https://www.chatwoot.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
-| Enterprise | 99 $ pro Person und Monat | <a href="https://www.chatwoot.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Startups | 19 $ pro Person und Monat | <a href="https://www.chatwoot.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Business | 39 $ pro Person und Monat | <a href="https://www.chatwoot.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Enterprise | 99 $ pro Person und Monat | <a href="https://www.chatwoot.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
 
 Die Tarife von AChat findest du auf der [Preisseite](https://achat.aoneahsan.com/de/pricing). Die von Chatwoot stehen auf der <a href="https://www.chatwoot.com" target="_blank" rel="noopener noreferrer nofollow">Website von Chatwoot</a>.

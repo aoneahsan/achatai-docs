@@ -36,8 +36,8 @@ last_update:
 | Тариф | Цена | Источник |
 |---|---|---|
 | Hacker | Бесплатно | <a href="https://www.chatwoot.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Startups | 19 $ за человека в месяц | <a href="https://www.chatwoot.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Business | 39 $ за человека в месяц | <a href="https://www.chatwoot.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Enterprise | 99 $ за человека в месяц | <a href="https://www.chatwoot.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Startups | 19 $ за человека в месяц | <a href="https://www.chatwoot.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Business | 39 $ за человека в месяц | <a href="https://www.chatwoot.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Enterprise | 99 $ за человека в месяц | <a href="https://www.chatwoot.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
 
 Тарифы AChat — на [странице цен](https://achat.aoneahsan.com/ru/pricing). Тарифы Chatwoot — на <a href="https://www.chatwoot.com" target="_blank" rel="noopener noreferrer nofollow">сайте Chatwoot</a>.

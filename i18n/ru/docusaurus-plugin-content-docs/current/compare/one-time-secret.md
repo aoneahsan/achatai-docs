@@ -35,7 +35,7 @@ last_update:
 | Тариф | Цена | Источник |
 |---|---|---|
 | Basic | Бесплатно | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Identity Plus | 35 € в месяц при помесячной оплате | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Team Plus | 125 € в месяц при помесячной оплате | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Identity Plus | 35 € в месяц при помесячной оплате | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Team Plus | 125 € в месяц при помесячной оплате | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
 
 Сколько стоит AChat — на [странице цен](https://achat.aoneahsan.com/ru/pricing). Чтобы проверить их цены, откройте <a href="https://onetimesecret.com/" target="_blank" rel="noopener noreferrer nofollow">сайт One-Time Secret</a>.

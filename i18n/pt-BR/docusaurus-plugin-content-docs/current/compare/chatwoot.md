@@ -36,8 +36,8 @@ O widget do AChat não é caixa de entrada de atendentes. Qualquer pessoa na pá
 | Plano | Preço | Fonte |
 |---|---|---|
 | Hacker | Grátis | <a href="https://www.chatwoot.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Startups | US$ 19 por pessoa ao mês | <a href="https://www.chatwoot.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Business | US$ 39 por pessoa ao mês | <a href="https://www.chatwoot.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Enterprise | US$ 99 por pessoa ao mês | <a href="https://www.chatwoot.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Startups | US$ 19 por pessoa ao mês | <a href="https://www.chatwoot.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Business | US$ 39 por pessoa ao mês | <a href="https://www.chatwoot.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Enterprise | US$ 99 por pessoa ao mês | <a href="https://www.chatwoot.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
 
 Para os planos do AChat, veja a [página de preços](https://achat.aoneahsan.com/pt-BR/pricing). Os do Chatwoot estão no <a href="https://www.chatwoot.com" target="_blank" rel="noopener noreferrer nofollow">site do Chatwoot</a>.

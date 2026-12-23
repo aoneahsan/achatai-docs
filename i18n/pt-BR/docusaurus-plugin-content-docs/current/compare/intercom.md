@@ -31,8 +31,8 @@ Do nosso lado, o AChat tem plano grátis, um widget pronto e não tem auto-hospe
 
 | Plano | Preço | Fonte |
 |---|---|---|
-| Essential | US$ 19 por pessoa ao mês | <a href="https://www.intercom.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Advanced | US$ 85 por pessoa ao mês | <a href="https://www.intercom.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Expert | US$ 132 por pessoa ao mês | <a href="https://www.intercom.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Essential | US$ 19 por pessoa ao mês | <a href="https://www.intercom.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Advanced | US$ 85 por pessoa ao mês | <a href="https://www.intercom.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Expert | US$ 132 por pessoa ao mês | <a href="https://www.intercom.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
 
 Planos e preços do AChat: a [página de preços](https://achat.aoneahsan.com/pt-BR/pricing).

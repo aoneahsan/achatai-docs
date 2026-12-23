@@ -36,9 +36,9 @@ last_update:
 | Тариф | Цена | Источник |
 |---|---|---|
 | Build | Бесплатно | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Start | 399 $ в месяц при оплате за год | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Start | 499 $ в месяц при помесячной оплате | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Elevate | 599 $ в месяц при оплате за год | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Elevate | 675 $ в месяц при помесячной оплате | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Start | 399 $ в месяц при оплате за год | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Start | 499 $ в месяц при помесячной оплате | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Elevate | 599 $ в месяц при оплате за год | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Elevate | 675 $ в месяц при помесячной оплате | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
 
 Цены AChat — на его [странице цен](https://achat.aoneahsan.com/ru/pricing). Stream проверьте на <a href="https://getstream.io/chat/" target="_blank" rel="noopener noreferrer nofollow">сайте Stream Chat</a>.

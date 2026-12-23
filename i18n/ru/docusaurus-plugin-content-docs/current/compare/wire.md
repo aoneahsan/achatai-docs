@@ -39,7 +39,7 @@ AChat никогда не просит номер телефона. Истори
 | Тариф | Цена | Источник |
 |---|---|---|
 | Wire for Free | Бесплатно | <a href="https://wire.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Wire for SMB | 7,45 € за человека в месяц при оплате за год | <a href="https://wire.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Wire for SMB | 8,94 € за человека в месяц при помесячной оплате | <a href="https://wire.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Wire for SMB | 7,45 € за человека в месяц при оплате за год | <a href="https://wire.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Wire for SMB | 8,94 € за человека в месяц при помесячной оплате | <a href="https://wire.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
 
 Тарифы AChat — на [странице цен](https://achat.aoneahsan.com/ru/pricing). Тарифы Wire — на <a href="https://wire.com" target="_blank" rel="noopener noreferrer nofollow">сайте Wire</a>.

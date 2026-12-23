@@ -35,7 +35,7 @@ Bei AChat braucht nichts davon ein Konto: Räume nehmen Text und Dateien, und di
 | Tarif | Preis | Quelle |
 |---|---|---|
 | Basic | Kostenlos | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
-| Identity Plus | 35 € pro Monat, monatliche Abrechnung | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
-| Team Plus | 125 € pro Monat, monatliche Abrechnung | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Identity Plus | 35 € pro Monat, monatliche Abrechnung | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Team Plus | 125 € pro Monat, monatliche Abrechnung | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
 
 Was AChat kostet, steht auf der [Preisseite](https://achat.aoneahsan.com/de/pricing). Um ihre Preise zu prüfen, öffne die <a href="https://onetimesecret.com/" target="_blank" rel="noopener noreferrer nofollow">Website von One-Time Secret</a>.

@@ -6,7 +6,7 @@
  *
  * It only adds. A tag, JSON-LD type or file the build already makes is left as it is, except that the app node
  * takes its description and missing fields from the facts file. Visible words are never added here: they belong
- * in the product's own pages. The same file in every Zaions site, version 1.1.3.
+ * in the product's own pages. The same file in every Zaions site, version 1.1.6.
  */
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
@@ -98,7 +98,8 @@ function trail(page) {
   return items.length > 1 ? { '@type': 'BreadcrumbList', itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, ...it })) } : null;
 }
 
-const FAQ_HEADING = /^(faq|frequently asked questions|questions)\b|questions people ask|common questions/i;
+/* A questions section in any of the ten languages (1.1.6). */
+const FAQ_HEADING = /^(faq|frequently asked questions|questions)\b|questions people ask|common questions|الأسئلة (المتكررة|الشائعة)|preguntas frecuentes|questions fréquentes|foire aux questions|अक्सर पूछे जाने वाले (सवाल|प्रश्न)|よくある(ご)?質問|perguntas frequentes|част(ые|о задаваемые) вопросы|اکثر پوچھے (گئے|جانے والے) سوالات|常见问题/i;
 
 /** Questions and answers a visible questions section already shows, word for word; null when there are none. */
 function questions(html) {
@@ -119,10 +120,10 @@ function sectionQuestions(flat, open) {
   const stop = level === 1 ? -1 : rest.search(new RegExp(`<h[1-${level}]\\b|</main>|</article>`, 'i'));
   const section = stop < 0 ? rest.replace(/<\/(main|article)>[\s\S]*/i, '') : rest.slice(0, stop);
   const found = [
-    ...[...section.matchAll(/<summary\b[^>]*>([\s\S]*?)<\/summary>([\s\S]*?)<\/details>/gi)],
-    ...[...section.matchAll(/<h[2-5]\b[^>]*>([\s\S]*?)<\/h[2-5]>([\s\S]*?)(?=<h[1-5]\b|$)/gi)],
-    ...[...section.matchAll(/<(?:p|dt)\b[^>]*>\s*(?:<strong>)?([^<]*\?)(?:<\/strong>)?\s*(?:<\/p>|<\/dt>|<br\s*\/?>)([\s\S]*?)(?=<(?:p|dt)\b[^>]*>\s*(?:<strong>)?[^<]*\?|$)/gi)],
-  ].map((m) => ({ name: words(m[1]), text: words(m[2]).replace(/[ \t\r\n]+([,.?!;:)])/g, '$1') })).filter((q) => q.name.endsWith('?') && q.text);
+    ...section.matchAll(/<summary\b[^>]*>([\s\S]*?)<\/summary>([\s\S]*?)<\/details>/gi),
+    ...section.matchAll(/<h[2-5]\b[^>]*>([\s\S]*?)<\/h[2-5]>([\s\S]*?)(?=<h[1-5]\b|$)/gi),
+    ...section.matchAll(/<(?:p|dt)\b[^>]*>\s*(?:<strong>)?([^<]*\?)(?:<\/strong>)?\s*(?:<\/p>|<\/dt>|<br\s*\/?>)([\s\S]*?)(?=<(?:p|dt)\b[^>]*>\s*(?:<strong>)?[^<]*\?|$)/gi),
+  ].map((m) => ({ name: words(m[1]), text: words(m[2]).replace(/[ \t\r\n]+([,.?!;:)])/g, '$1') })).filter((q) => /[?؟？]$|か$/.test(q.name) && q.text);
   return found.filter((q, i) => found.findIndex((o) => o.name === q.name) === i);
 }
 
@@ -158,7 +159,12 @@ for (const page of pages) {
     const modified = changed.get(page.canonical) ?? facts.lastReviewed;
     add.push(script({ '@type': 'TechArticle', headline: page.heading, url: page.canonical, inLanguage: (html.match(/<html[^>]*\blang=["']?([\w-]+)/i) ?? [])[1] ?? 'en', image, datePublished: born.get(page.path) ?? site.publishedOn ?? modified, dateModified: modified, author, publisher }));
   }
-  if (add.length) html = html.replace(/<\/head>/i, `${add.join('')}</head>`);
+  /* Tags go in the head; JSON-LD goes before </body>, so a large FAQ never pushes the <h1> past 50 KB. A replacer
+     function keeps "$'" or "$&" in an answer as text (1.1.5). */
+  const tags = add.filter((a) => !a.startsWith('<script')).join('');
+  const data = add.filter((a) => a.startsWith('<script')).join('');
+  if (tags) html = html.replace(/<\/head>/i, () => `${tags}</head>`);
+  if (data) html = /<\/body>/i.test(html) ? html.replace(/<\/body>(?![\s\S]*<\/body>)/i, () => `${data}</body>`) : html.replace(/<\/head>/i, () => `${data}</head>`);
   {
     const taken = new Set([...html.matchAll(/\bid=["']?([^"'\s>]+)/g)].map((m) => m[1]));
     html = html.replace(/<h([23])\b(?![^>]*\sid=)([^>]*)>([\s\S]*?)<\/h\1>/gi, (all, level, rest, inner) => {
@@ -186,7 +192,9 @@ if (site.touchIcon && existsSync(join(folder, site.touchIcon)) && pages[0] && !/
 
 /** Readable Markdown of one page's own content. */
 function markdown(page) {
-  const body = (page.html.match(/<article\b[^>]*>([\s\S]*?)<\/article>/i) ?? page.html.match(/<main\b[^>]*>([\s\S]*)<\/main>/i) ?? ['', ''])[1];
+  /* The article that holds the page's <h1> (a Docusaurus doc), else <main>: a carousel card is an <article> too (1.1.4). */
+  const own = [...page.html.matchAll(/<article\b[^>]*>([\s\S]*?)<\/article>/gi)].find((m) => /<h1\b/i.test(m[1]));
+  const body = (own ?? page.html.match(/<main\b[^>]*>([\s\S]*)<\/main>/i) ?? ['', ''])[1];
   const text = body.replace(/<!--[\s\S]*?-->/g, '').replace(/<(script|style|svg|noscript|template|nav|form|button)\b[\s\S]*?<\/\1>/gi, ' ').replace(/<h1\b[\s\S]*?<\/h1>/i, ' ')
     .replace(/<h([2-6])\b[^>]*>([\s\S]*?)<\/h\1>/gi, (_, n, t) => `\n\n${'#'.repeat(Number(n))} ${words(t)}\n\n`)
     .replace(/<pre\b[^>]*>([\s\S]*?)<\/pre>/gi, (_, t) => `\n\n\`\`\`\n${unescape(t.replace(/<br\s*\/?>|<\/div>/gi, '\n').replace(/<[^>]+>/g, '')).trim()}\n\`\`\`\n\n`)

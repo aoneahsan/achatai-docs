@@ -37,6 +37,6 @@ Verlierst du den Wiederherstellungsschlüssel und jedes verknüpfte Gerät, kann
 | Tarif | Preis | Quelle |
 |---|---|---|
 | Session | Kostenlos | <a href="https://getsession.org/pro" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
-| Pro | ab 2,99 $ pro Monat | <a href="https://getsession.org/pro" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Pro | ab 2,99 $ pro Monat | <a href="https://getsession.org/pro" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
 
 Die Preise von AChat stehen auf der [Preisseite](https://achat.aoneahsan.com/de/pricing). Prüf die von Session selbst auf der <a href="https://getsession.org" target="_blank" rel="noopener noreferrer nofollow">Website von Session</a>.

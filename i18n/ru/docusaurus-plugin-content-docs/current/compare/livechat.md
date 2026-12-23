@@ -35,9 +35,9 @@ last_update:
 
 | Тариф | Цена | Источник |
 |---|---|---|
-| Essential | 19 $ за человека в месяц при оплате за год | <a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Essential | 25 $ за человека в месяц при помесячной оплате | <a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Growth | 79 $ за человека в месяц при оплате за год | <a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Growth | 99 $ за человека в месяц при помесячной оплате | <a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Essential | 19 $ за человека в месяц при оплате за год | <a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Essential | 25 $ за человека в месяц при помесячной оплате | <a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Growth | 79 $ за человека в месяц при оплате за год | <a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Growth | 99 $ за человека в месяц при помесячной оплате | <a href="https://www.livechat.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
 
 Тарифы AChat — на [странице цен](https://achat.aoneahsan.com/ru/pricing).

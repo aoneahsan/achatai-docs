@@ -60,7 +60,7 @@ Schalte den **Fokusmodus** über das Menü eines Chats oder mit Strg+Umschalt+F 
 
 ## Seitenbereiche
 
-Jeder Seitenbereich in Chats (ein Raum, Chat-Info, geteilte Medien, Papierkorb, ein Thread und andere) öffnet sich mit 60 % des Chatbereichs. Zieh an seinem Rand oder fokussiere den Rand und nutze die Pfeiltasten; ein Doppelklick führt zurück auf 60 %. Jeder Bereich merkt sich seine Breite auf diesem Gerät und, wenn du angemeldet bist, in deinem Konto.
+Jeder Seitenbereich in Chats (ein Raum, Chat-Info, geteilte Medien, Papierkorb, ein Thread und andere) öffnet sich mit 60 % des Chatbereichs. Zieh an seinem Rand oder fokussiere den Rand und nutze die Pfeiltasten; ein Doppelklick führt zurück auf 60 %. Jeder Bereich merkt sich seine Breite auf diesem Gerät und, wenn du angemeldet bist, in deinem Konto.
 
 ## Darstellung als Datei
 

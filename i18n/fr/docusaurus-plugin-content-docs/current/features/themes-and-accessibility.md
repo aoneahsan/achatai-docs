@@ -60,7 +60,7 @@ Active le **Mode concentration** depuis le menu d'une discussion ou avec Ctrl+Ma
 
 ## Panneaux latéraux
 
-Chaque panneau latéral de Discussions (un salon, les infos de la discussion, les médias partagés, la Corbeille, un fil, etc.) s'ouvre à 60 % de la zone de discussion. Fais glisser son bord, ou place le focus sur le bord et utilise les flèches ; un double-clic revient à 60 %. Chaque panneau garde sa largeur sur cet appareil et, si ta session est ouverte, sur ton compte.
+Chaque panneau latéral de Discussions (un salon, les infos de la discussion, les médias partagés, la Corbeille, un fil, etc.) s'ouvre à 60 % de la zone de discussion. Fais glisser son bord, ou place le focus sur le bord et utilise les flèches ; un double-clic revient à 60 %. Chaque panneau garde sa largeur sur cet appareil et, si ta session est ouverte, sur ton compte.
 
 ## L'apparence en fichier
 

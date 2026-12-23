@@ -1,0 +1,3 @@
+# No tags: a tag page only repeats other pages' links (owner, 2026-11-27). Docusaurus checks front-matter tags only when
+# this file exists, so it stays, empty: any tag on a page, in any language, then fails the build.
+{}

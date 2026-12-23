@@ -31,8 +31,8 @@ last_update:
 
 | Тариф | Цена | Источник |
 |---|---|---|
-| Essential | 19 $ за человека в месяц | <a href="https://www.intercom.com/pricing" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Advanced | 85 $ за человека в месяц | <a href="https://www.intercom.com/pricing" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Expert | 132 $ за человека в месяц | <a href="https://www.intercom.com/pricing" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Essential | 19 $ за человека в месяц | <a href="https://www.intercom.com/pricing" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Advanced | 85 $ за человека в месяц | <a href="https://www.intercom.com/pricing" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Expert | 132 $ за человека в месяц | <a href="https://www.intercom.com/pricing" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
 
 Тарифы и цены AChat — на [странице цен](https://achat.aoneahsan.com/ru/pricing).

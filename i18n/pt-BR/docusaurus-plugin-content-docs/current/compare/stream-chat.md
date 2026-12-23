@@ -36,9 +36,9 @@ O widget do AChat é uma sala pronta, só hospedada. Não é um SDK para desenvo
 | Plano | Preço | Fonte |
 |---|---|---|
 | Build | Grátis | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Start | US$ 399 por mês, cobrança anual | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Start | US$ 499 por mês, cobrança mensal | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Elevate | US$ 599 por mês, cobrança anual | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Elevate | US$ 675 por mês, cobrança mensal | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Start | US$ 399 por mês, cobrança anual | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Start | US$ 499 por mês, cobrança mensal | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Elevate | US$ 599 por mês, cobrança anual | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Elevate | US$ 675 por mês, cobrança mensal | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
 
 Os preços do AChat estão na [página de preços](https://achat.aoneahsan.com/pt-BR/pricing). Confira o Stream no <a href="https://getstream.io/chat/" target="_blank" rel="noopener noreferrer nofollow">site do Stream Chat</a>.

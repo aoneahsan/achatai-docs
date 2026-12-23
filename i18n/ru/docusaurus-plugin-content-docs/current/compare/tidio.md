@@ -36,8 +36,8 @@ last_update:
 | Тариф | Цена | Источник |
 |---|---|---|
 | Free | Бесплатно | <a href="https://www.tidio.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Starter | 33 $ в месяц при оплате за год | <a href="https://www.tidio.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Growth | от 63 $ в месяц при оплате за год | <a href="https://www.tidio.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Plus | от 300 $ в месяц | <a href="https://www.tidio.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Starter | 33 $ в месяц при оплате за год | <a href="https://www.tidio.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Growth | от 63 $ в месяц при оплате за год | <a href="https://www.tidio.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Plus | от 300 $ в месяц | <a href="https://www.tidio.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
 
 Сколько стоит AChat — на [странице цен](https://achat.aoneahsan.com/ru/pricing). Tidio проверьте на <a href="https://www.tidio.com" target="_blank" rel="noopener noreferrer nofollow">сайте Tidio</a>.

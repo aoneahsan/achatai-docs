@@ -37,6 +37,6 @@ last_update:
 | Тариф | Цена | Источник |
 |---|---|---|
 | Session | Бесплатно | <a href="https://getsession.org/pro" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Pro | от 2,99 $ в месяц | <a href="https://getsession.org/pro" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Pro | от 2,99 $ в месяц | <a href="https://getsession.org/pro" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
 
 Цены AChat — на [странице цен](https://achat.aoneahsan.com/ru/pricing). Цены Session проверьте сами на <a href="https://getsession.org" target="_blank" rel="noopener noreferrer nofollow">сайте Session</a>.

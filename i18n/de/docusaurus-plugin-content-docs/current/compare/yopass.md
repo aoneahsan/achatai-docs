@@ -35,6 +35,6 @@ AChat-Räume brauchen kein Konto, nehmen ein Passwort und lassen die andere Seit
 | Tarif | Preis | Quelle |
 |---|---|---|
 | Open Source | Kostenlos | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
-| Business License | 349 € pro Jahr | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Business License | 349 € pro Jahr | <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
 
 Die Tarife von AChat findest du auf der [Preisseite](https://achat.aoneahsan.com/de/pricing). Die von Yopass stehen auf der <a href="https://yopass.se/" target="_blank" rel="noopener noreferrer nofollow">Website von Yopass</a>.

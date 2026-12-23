@@ -39,7 +39,7 @@ AChat ne demande jamais de numéro de téléphone. Son historique revient par un
 | Forfait | Prix | Source |
 |---|---|---|
 | Wire for Free | Gratuit | <a href="https://wire.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
-| Wire for SMB | 7,45 € par personne et par mois, facturation annuelle | <a href="https://wire.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
-| Wire for SMB | 8,94 € par personne et par mois, facturation mensuelle | <a href="https://wire.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Wire for SMB | 7,45 € par personne et par mois, facturation annuelle | <a href="https://wire.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Wire for SMB | 8,94 € par personne et par mois, facturation mensuelle | <a href="https://wire.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
 Les forfaits d'AChat sont sur la [page des tarifs](https://achat.aoneahsan.com/fr/pricing). Ceux de Wire sont sur le <a href="https://wire.com" target="_blank" rel="noopener noreferrer nofollow">site de Wire</a>.

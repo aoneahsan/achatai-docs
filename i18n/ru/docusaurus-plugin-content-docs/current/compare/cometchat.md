@@ -38,7 +38,7 @@ AChat работает только как сервис. Его виджет —
 | Тариф | Цена | Источник |
 |---|---|---|
 | Build | Бесплатно | <a href="https://www.cometchat.com/pricing" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Basic | 239 $ в месяц при оплате за год | <a href="https://www.cometchat.com/pricing" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Advanced | 359 $ в месяц при оплате за год | <a href="https://www.cometchat.com/pricing" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Basic | 239 $ в месяц при оплате за год | <a href="https://www.cometchat.com/pricing" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Advanced | 359 $ в месяц при оплате за год | <a href="https://www.cometchat.com/pricing" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
 
 Тарифы и цены AChat — на [странице цен](https://achat.aoneahsan.com/ru/pricing). Тарифы CometChat — на <a href="https://www.cometchat.com" target="_blank" rel="noopener noreferrer nofollow">сайте CometChat</a>.

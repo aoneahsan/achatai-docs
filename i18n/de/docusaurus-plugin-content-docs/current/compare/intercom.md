@@ -31,8 +31,8 @@ Auf unserer Seite hat AChat einen kostenlosen Tarif, ein fertiges Widget und kei
 
 | Tarif | Preis | Quelle |
 |---|---|---|
-| Essential | 19 $ pro Person und Monat | <a href="https://www.intercom.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
-| Advanced | 85 $ pro Person und Monat | <a href="https://www.intercom.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
-| Expert | 132 $ pro Person und Monat | <a href="https://www.intercom.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Essential | 19 $ pro Person und Monat | <a href="https://www.intercom.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Advanced | 85 $ pro Person und Monat | <a href="https://www.intercom.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Expert | 132 $ pro Person und Monat | <a href="https://www.intercom.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
 
 Tarife und Preise von AChat: die [Preisseite](https://achat.aoneahsan.com/de/pricing).

@@ -36,8 +36,8 @@ Das Widget von AChat ist weder ein Agenten-Postfach noch ein Entwickler-SDK, und
 | Tarif | Preis | Quelle |
 |---|---|---|
 | Free | Kostenlos | <a href="https://www.tidio.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
-| Starter | 33 $ pro Monat, jährliche Abrechnung | <a href="https://www.tidio.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
-| Growth | ab 63 $ pro Monat, jährliche Abrechnung | <a href="https://www.tidio.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
-| Plus | ab 300 $ pro Monat | <a href="https://www.tidio.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Starter | 33 $ pro Monat, jährliche Abrechnung | <a href="https://www.tidio.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Growth | ab 63 $ pro Monat, jährliche Abrechnung | <a href="https://www.tidio.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
+| Plus | ab 300 $ pro Monat | <a href="https://www.tidio.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ihre Seite</a> |
 
 Was AChat kostet, steht auf der [Preisseite](https://achat.aoneahsan.com/de/pricing). Prüf Tidio auf der <a href="https://www.tidio.com" target="_blank" rel="noopener noreferrer nofollow">Website von Tidio</a>.

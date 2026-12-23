@@ -15,7 +15,7 @@ Dernière vérification le 2026-12-20. La comparaison complète est sur [AChat e
 
 ## Avant que l'essai ne devienne une facture
 
-Les forfaits payants de Sendbird commencent à 349 $ par mois en facturation annuelle. Si votre essai a montré qu'il vous fallait seulement un endroit où les visiteurs se parlent, essayez d'abord ceci.
+Les forfaits payants de Sendbird commencent à 349 $ par mois en facturation annuelle. Si votre essai a montré qu'il vous fallait seulement un endroit où les visiteurs se parlent, essayez d'abord ceci.
 
 1. Notez à quoi servait l'essai. Si c'était la messagerie entre vos propres utilisateurs connectés, continuez d'évaluer Sendbird : le widget d'AChat n'est pas un SDK pour cela.
 2. Si c'était un salon public, créez-en un sur la [page du widget](https://achat.aoneahsan.com/fr/widget) avec l'offre gratuite d'AChat ([widget intégrable](/features/embeddable-widget)).
@@ -37,9 +37,9 @@ AChat n'existe qu'en version hébergée, et son widget est un salon prêt à l'e
 | Forfait | Prix | Source |
 |---|---|---|
 | Developer | Gratuit | <a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
-| Starter | 349 $ par mois, facturation annuelle | <a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
-| Starter | 399 $ par mois, facturation mensuelle | <a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
-| Pro | 499 $ par mois, facturation annuelle | <a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
-| Pro | 599 $ par mois, facturation mensuelle | <a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Starter | 349 $ par mois, facturation annuelle | <a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Starter | 399 $ par mois, facturation mensuelle | <a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Pro | 499 $ par mois, facturation annuelle | <a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Pro | 599 $ par mois, facturation mensuelle | <a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
 Forfaits et prix d'AChat : la [page des tarifs](https://achat.aoneahsan.com/fr/pricing). Ceux de Sendbird sont sur le <a href="https://sendbird.com" target="_blank" rel="noopener noreferrer nofollow">site de Sendbird</a>.

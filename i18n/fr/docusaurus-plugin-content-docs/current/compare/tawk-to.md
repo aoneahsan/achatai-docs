@@ -36,6 +36,6 @@ Il n'y a pas de boîte de réception d'agents derrière le widget d'AChat, et ce
 | Forfait | Prix | Source |
 |---|---|---|
 | Chat en direct | Gratuit | <a href="https://www.tawk.to/why-free/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
-| Whitelabel | 29 $ par mois | <a href="https://www.tawk.to/add-ons/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Whitelabel | 29 $ par mois | <a href="https://www.tawk.to/add-ons/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
 Les forfaits d'AChat sont sur la [page des tarifs](https://achat.aoneahsan.com/fr/pricing). Vérifiez ceux de tawk.to sur le <a href="https://www.tawk.to" target="_blank" rel="noopener noreferrer nofollow">site de tawk.to</a>.

@@ -35,7 +35,7 @@ O widget do AChat mostra uma sala anônima ou um canal aberto de comunidade. Nã
 
 | Plano | Preço | Fonte |
 |---|---|---|
-| Basic | US$ 279 por mês | <a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Growth | US$ 569 por mês | <a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Basic | US$ 279 por mês | <a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Growth | US$ 569 por mês | <a href="https://talkjs.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
 
 Planos e preços do AChat: a [página de preços](https://achat.aoneahsan.com/pt-BR/pricing). Para conferir o TalkJS, abra o <a href="https://talkjs.com" target="_blank" rel="noopener noreferrer nofollow">site do TalkJS</a>.

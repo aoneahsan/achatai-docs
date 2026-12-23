@@ -35,7 +35,7 @@ En AChat, nada de eso necesita cuenta: las salas admiten texto y archivos, y la 
 | Plan | Precio | Fuente |
 |---|---|---|
 | Basic | Gratis | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
-| Identity Plus | 35 € al mes, facturación mensual | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
-| Team Plus | 125 € al mes, facturación mensual | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
+| Identity Plus | 35 € al mes, facturación mensual | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
+| Team Plus | 125 € al mes, facturación mensual | <a href="https://onetimesecret.com/en/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 
 Lo que cuesta AChat está en la [página de precios](https://achat.aoneahsan.com/es/pricing). Para comprobar lo suyo, abre la <a href="https://onetimesecret.com/" target="_blank" rel="noopener noreferrer nofollow">web de One-Time Secret</a>.

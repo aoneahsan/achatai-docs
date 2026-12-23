@@ -36,9 +36,9 @@ Le widget d'AChat est un salon prêt à l'emploi, en version hébergée uniqueme
 | Forfait | Prix | Source |
 |---|---|---|
 | Build | Gratuit | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
-| Start | 399 $ par mois, facturation annuelle | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
-| Start | 499 $ par mois, facturation mensuelle | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
-| Elevate | 599 $ par mois, facturation annuelle | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
-| Elevate | 675 $ par mois, facturation mensuelle | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Start | 399 $ par mois, facturation annuelle | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Start | 499 $ par mois, facturation mensuelle | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Elevate | 599 $ par mois, facturation annuelle | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Elevate | 675 $ par mois, facturation mensuelle | <a href="https://getstream.io/chat/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
 Les prix d'AChat sont sur sa [page des tarifs](https://achat.aoneahsan.com/fr/pricing). Vérifiez Stream sur le <a href="https://getstream.io/chat/" target="_blank" rel="noopener noreferrer nofollow">site de Stream Chat</a>.

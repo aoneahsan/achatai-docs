@@ -15,7 +15,7 @@ last_update:
 
 ## Пока пробный период не стал счётом
 
-Платные тарифы Sendbird начинаются от 349 $ в месяц при оплате за год. Если пробный период показал, что вам нужно лишь место, где посетители могут поговорить, сначала попробуйте это.
+Платные тарифы Sendbird начинаются от 349 $ в месяц при оплате за год. Если пробный период показал, что вам нужно лишь место, где посетители могут поговорить, сначала попробуйте это.
 
 1. Запишите, для чего был пробный период. Если для переписки между вашими вошедшими пользователями, продолжайте оценивать Sendbird: виджет AChat — не SDK для этого.
 2. Если для публичной комнаты, соберите её на [странице виджета](https://achat.aoneahsan.com/ru/widget) на бесплатном тарифе AChat ([встраиваемый виджет](/features/embeddable-widget)).
@@ -37,9 +37,9 @@ AChat работает только как сервис, а его виджет 
 | Тариф | Цена | Источник |
 |---|---|---|
 | Developer | Бесплатно | <a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Starter | 349 $ в месяц при оплате за год | <a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Starter | 399 $ в месяц при помесячной оплате | <a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Pro | 499 $ в месяц при оплате за год | <a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
-| Pro | 599 $ в месяц при помесячной оплате | <a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Starter | 349 $ в месяц при оплате за год | <a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Starter | 399 $ в месяц при помесячной оплате | <a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Pro | 499 $ в месяц при оплате за год | <a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
+| Pro | 599 $ в месяц при помесячной оплате | <a href="https://sendbird.com/pricing/chat" target="_blank" rel="noopener noreferrer nofollow">их страница</a> |
 
 Тарифы и цены AChat — на [странице цен](https://achat.aoneahsan.com/ru/pricing). Тарифы Sendbird — на <a href="https://sendbird.com" target="_blank" rel="noopener noreferrer nofollow">сайте Sendbird</a>.

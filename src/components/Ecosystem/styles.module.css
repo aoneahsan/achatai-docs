@@ -57,6 +57,10 @@
   transform: scaleX(-1);
 }
 .track {
+  /* Makes the row the cards' offset parent. Band.tsx scrolls to a card's offsetLeft, which otherwise counts from the edge
+     of the band: on a screen wider than about 1,600 px the row then stopped a card or two away from the one its
+     position names. It also keeps hidden text inside a card from widening the page. */
+  position: relative;
   display: grid;
   grid-auto-flow: column;
   grid-auto-columns: 100%;

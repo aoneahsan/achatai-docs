@@ -36,6 +36,6 @@ Não há caixa de entrada de atendentes por trás do widget do AChat, e ele não
 | Plano | Preço | Fonte |
 |---|---|---|
 | Chat ao vivo | Grátis | <a href="https://www.tawk.to/why-free/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Whitelabel | US$ 29 por mês | <a href="https://www.tawk.to/add-ons/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Whitelabel | US$ 29 por mês | <a href="https://www.tawk.to/add-ons/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
 
 Os planos do AChat estão na [página de preços](https://achat.aoneahsan.com/pt-BR/pricing). Confira os do tawk.to no <a href="https://www.tawk.to" target="_blank" rel="noopener noreferrer nofollow">site do tawk.to</a>.
