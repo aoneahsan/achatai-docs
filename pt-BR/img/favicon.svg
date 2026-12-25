@@ -1,36 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="achat-mark-title">
+  <title id="achat-mark-title">AChat</title>
+  <desc>AChat: a messaging app for personal chats, groups, communities and anonymous rooms, on the web and Android. https://achat.aoneahsan.com</desc>
+  <metadata>
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/">
+      <rdf:Description rdf:about="">
+        <dc:title>AChat Docs favicon</dc:title>
+        <dc:description>AChat: a messaging app for personal chats, groups, communities and anonymous rooms, on the web and Android. https://achat.aoneahsan.com</dc:description>
+        <dc:creator>Ahsan Mahmood (aoneahsan)</dc:creator>
+        <dc:publisher>Zaions</dc:publisher>
+        <dc:rights>© 2026 Ahsan Mahmood (aoneahsan), Zaions. All rights reserved.</dc:rights>
+        <dc:subject>AChat, AChat Docs, AChat icon, achat.aoneahsan.com, achat-docs.aoneahsan.com, ahsan, ahsan mahmood, a1, aone, aoneahsan, a1ahsan, zaions, aoneahsan.com, zaions.com, ahsan projects, zaions projects, zaions products, ahsan products</dc:subject>
+        <dc:relation>https://achat.aoneahsan.com</dc:relation>
+        <dc:date>2026-09-26</dc:date>
+        <dcterms:modified>2026-12-22T22:09:51Z</dcterms:modified>
+      </rdf:Description>
+    </rdf:RDF>
+  </metadata>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#7c3aed"/>
-      <stop offset="0.55" stop-color="#5b21b6"/>
-      <stop offset="1" stop-color="#3b0f73"/>
+    <linearGradient id="achat-mark-bg" x1="6" y1="2" x2="58" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5b4ef0"/>
+      <stop offset="1" stop-color="#6c3fe0"/>
     </linearGradient>
-    <radialGradient id="glowA" cx="0.74" cy="0.2" r="0.62">
-      <stop offset="0" stop-color="#a855f7" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    <radialGradient id="achat-mark-hi" cx="16" cy="4" r="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="key" x1="0" y1="0" x2="0.6" y2="1">
-      <stop offset="0" stop-color="#c4b5fd"/>
-      <stop offset="0.5" stop-color="#a855f7"/>
-      <stop offset="1" stop-color="#7c3aed"/>
-    </linearGradient>
+    <!-- The gap: the right bubble, grown by a 4.5 stroke, is carved out of the left one. -->
+    <mask id="achat-mark-gap" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64">
+      <rect width="64" height="64" fill="#ffffff"/>
+      <g transform="rotate(-24 37 31)" fill="#000000" stroke="#000000" stroke-width="4.5" stroke-linejoin="round">
+        <ellipse cx="37" cy="31" rx="10.5" ry="14"/>
+        <path d="M42 40 43 51 33 43.5z"/>
+      </g>
+    </mask>
   </defs>
-
-  <rect width="1024" height="1024" rx="224" fill="url(#bg)"/>
-  <rect width="1024" height="1024" rx="224" fill="url(#glowA)"/>
-
-  <!-- 10-day countdown ring dissolving at the top -->
-  <path d="M620.64 243.12 A290 290 0 1 1 403.36 243.12"
-        fill="none" stroke="#ffffff" stroke-width="26" stroke-linecap="round"/>
-  <circle cx="587.06" cy="231.88" r="14" fill="#ffffff"/>
-  <circle cx="557.36" cy="225.57" r="9" fill="#ffffff" fill-opacity="0.6"/>
-  <circle cx="532.23" cy="222.71" r="5" fill="#ffffff" fill-opacity="0.35"/>
-
-  <!-- chat bubble with tail -->
-  <rect x="339" y="366" width="346" height="250" rx="66" fill="#ffffff"/>
-  <path d="M410 612 L372 672 L474 612 Z" fill="#ffffff"/>
-
-  <!-- keyhole = client-side end-to-end privacy -->
-  <circle cx="512" cy="466" r="46" fill="url(#key)"/>
-  <path d="M491 480 H533 L548 556 H476 Z" fill="url(#key)"/>
+  <path d="M32 2C7.7 2 2 7.7 2 32s5.7 30 30 30 30-5.7 30-30S56.3 2 32 2z" fill="url(#achat-mark-bg)"/>
+  <path d="M32 2C7.7 2 2 7.7 2 32s5.7 30 30 30 30-5.7 30-30S56.3 2 32 2z" fill="url(#achat-mark-hi)"/>
+  <g fill="#ffffff">
+    <g mask="url(#achat-mark-gap)">
+      <g transform="rotate(24 27 31)">
+        <ellipse cx="27" cy="31" rx="10.5" ry="14"/>
+        <path d="M22 40 21 51 31 43.5z"/>
+      </g>
+    </g>
+    <g transform="rotate(-24 37 31)" opacity="0.84">
+      <ellipse cx="37" cy="31" rx="10.5" ry="14"/>
+      <path d="M42 40 43 51 33 43.5z"/>
+    </g>
+  </g>
 </svg>
