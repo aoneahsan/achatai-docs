@@ -8,7 +8,7 @@ import ecosystem from './ecosystem.json';
  */
 
 /** Hosts we own outright, with every subdomain. */
-const OWNED_DOMAINS = ['aoneahsan.com', 'zaions.com', 'trizlink.com'] as const;
+const OWNED_DOMAINS = ['aoneahsan.com', 'zaions.com', 'trizlink.com', 'lifewellapp.com', 'playrentparty.com', 'nativeupdate.com', 'emporacommerce.com'] as const;
 
 /** Shared hosts where only our own paths are ours: our profiles, store listings and packages. */
 const OWNED_PATHS: readonly { host: string; prefix: string }[] = [
