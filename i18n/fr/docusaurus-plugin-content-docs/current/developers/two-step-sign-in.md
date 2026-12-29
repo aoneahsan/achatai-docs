@@ -1,10 +1,10 @@
 ---
 sidebar_position: 6
 title: "Connexion en deux étapes"
-description: "Ajoutez un code à six chiffres d'une app d'authentification après la connexion Google sur AChat. La mise en place, les dix codes de secours, mémoriser un navigateur 7 jours, la perte du téléphone, et ce que l'équipe AChat peut faire ou non pour vous."
+description: "Ajoutez un code à six chiffres d'une app d'authentification après la connexion Google sur AChat. La mise en place, les dix codes de secours, mémoriser un navigateur 30 jours, la perte du téléphone, et ce que l'équipe AChat peut faire ou non pour vous."
 keywords: [connexion en deux étapes AChat, 2FA AChat, app d'authentification, codes de secours, mémoriser ce navigateur, téléphone perdu AChat]
 last_update:
-  date: 2026-11-21
+  date: 2026-12-29
   author: Équipe AChat
 ---
 
@@ -37,7 +37,7 @@ Après Google, saisissez le code que votre app affiche pour AChat. Après cinq c
 
 ### Mémoriser ce navigateur
 
-Cochez **Mémoriser ce navigateur pendant 7 jours** sur un ordinateur ou un téléphone qui n'est qu'à vous, et ce navigateur saute le code pendant 7 jours. Les 7 jours ne recommencent pas quand vous revenez.
+Cochez **Mémoriser ce navigateur pendant 30 jours** sur un ordinateur ou un téléphone qui n'est qu'à vous, et ce navigateur saute le code pendant 30 jours. Les 30 jours ne recommencent pas quand vous revenez.
 
 Un navigateur mémorisé demande quand même le code avant d'afficher, de créer ou de remplacer une [clé d'accès](./access-keys.md) ou un secret de webhook, et avant chaque écran d'admin. **Compte › Sécurité › Navigateurs qui sautent le code** les liste avec leur date de fin ; vous pouvez en **Oublier** un, ou **Oublier tous les navigateurs**. Se déconnecter oublie le navigateur sur lequel vous êtes.
 
