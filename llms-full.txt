@@ -2503,7 +2503,7 @@ After Google, type the code your app shows for AChat. After five codes that don'
 
 ### Remember this browser
 
-Tick Remember this browser for 7 days on a computer or phone that's yours alone, and that browser skips the code for 7 days. The 7 days don't restart when you come back.
+Tick Remember this browser for 30 days on a computer or phone that's yours alone, and that browser skips the code for 30 days. The 30 days don't restart when you come back.
 
 A remembered browser still asks for the code before it shows, makes or replaces an access key or a webhook secret, and before every admin screen. Account › Security › Browsers that skip the code lists each one with its end date; Forget one, or Forget every browser . Signing out forgets the browser you're on.
 
@@ -2543,7 +2543,7 @@ Turn off two-step sign-in in Account › Security, with a code. Your Google acco
 
 Account › Security › Recent sign-ins lists the last ten sign-ins, newest first, with how each one passed: Google and a code, Google on a remembered browser, Google and a recovery code, or Google only. Places come from the network address, so they're approximate. Don't recognise one? Choose Sign out everywhere else , then make new recovery codes.
 Edit this page
-Last updated on Nov 21, 2026 by AChat team
+Last updated on Dec 29, 2026 by AChat team
 
 ---
 
