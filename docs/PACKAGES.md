@@ -1,6 +1,6 @@
 # Documentation dependencies
 
-**Last Updated:** 2026-12-22
+**Last Updated:** 2027-01-01
 
 Pass of 2026-12-22 (`/complete-project` run `2026-12-22-complete`): TypeScript 7.1.2, `oxlint` 1.99.0 with
 `oxlint-tsgolint` 7.1.2000 (its TypeScript 7.1 backend), Vite 8.4.5 and `@types/react` 19.3.4. Typecheck, the typed lint
@@ -27,6 +27,12 @@ which resolves the path from the build's folder, and every other faster flag sta
 - **Check again** when a Docusaurus release after 3.10.2 lands: remove `faster: { gitEagerVcs: false }` (leaving
   `future: { v4: true }`), run `yarn gates`, and keep it removed only if the contract test "dates every sitemap URL"
   passes. It failed with the flag on (630 undated entries across the eleven sitemaps) and passes with it off.
+
+## 2027-01-01: every package at its latest
+
+- **`package.json`:** 3 updated; no majors.
+- Node 26.15.1; indirect packages refreshed inside their ranges.
+- This section replaces older notes below that say otherwise.
 
 ## December 2026 pass
 
