@@ -4,7 +4,7 @@ title: "Login em duas etapas"
 description: "Some um código de seis dígitos de um app autenticador depois do login com o Google no AChat. Como configurar, os dez códigos de recuperação, lembrar um navegador por 30 dias, perder o celular e o que a equipe do AChat pode e não pode fazer por você."
 keywords: [login em duas etapas do AChat, 2FA do AChat, app autenticador, códigos de recuperação, lembrar este navegador, perdi o celular AChat]
 last_update:
-  date: 2026-12-29
+  date: 2027-01-02
   author: Equipe do AChat
 ---
 
@@ -39,7 +39,7 @@ Depois do Google, digite o código que o app mostra para o AChat. Depois de cinc
 
 Marque **Lembrar este navegador por 30 dias** num computador ou celular que é só seu, e esse navegador pula o código por 30 dias. Os 30 dias não recomeçam quando você volta.
 
-Um navegador lembrado ainda pede o código antes de mostrar, criar ou trocar uma [chave de acesso](./access-keys.md) ou um segredo de webhook, e antes de toda tela de admin. **Conta › Segurança › Navegadores que pulam o código** lista cada um com a data de término; **Esquecer** um, ou **Esquecer todos os navegadores**. Sair da conta esquece o navegador em que você está.
+Um navegador lembrado ainda pede o código antes de mostrar, criar ou trocar uma [chave de acesso](./access-keys.md) ou um segredo de webhook. **Conta › Segurança › Navegadores que pulam o código** lista cada um com a data de término; **Esquecer** um, ou **Esquecer todos os navegadores**. Sair da conta esquece o navegador em que você está.
 
 ## Perdeu o celular?
 

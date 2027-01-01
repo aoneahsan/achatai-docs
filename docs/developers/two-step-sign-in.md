@@ -5,7 +5,7 @@ sidebar_label: "Two-step sign-in"
 description: "Add a six-digit code from an authenticator app after Google sign-in: setup, the ten recovery codes, remembering a browser for 30 days, and losing your phone."
 keywords: [AChat two-step sign-in, AChat 2FA, authenticator app, recovery codes, remember this browser, lost phone AChat]
 last_update:
-  date: 2026-12-29
+  date: 2027-01-02
   author: AChat team
 ---
 
@@ -40,7 +40,7 @@ After Google, type the code your app shows for AChat. After five codes that don'
 
 Tick **Remember this browser for 30 days** on a computer or phone that's yours alone, and that browser skips the code for 30 days. The 30 days don't restart when you come back.
 
-A remembered browser still asks for the code before it shows, makes or replaces an [access key](./access-keys.md) or a webhook secret, and before every admin screen. **Account › Security › Browsers that skip the code** lists each one with its end date; **Forget** one, or **Forget every browser**. Signing out forgets the browser you're on.
+A remembered browser still asks for the code before it shows, makes or replaces an [access key](./access-keys.md) or a webhook secret. **Account › Security › Browsers that skip the code** lists each one with its end date; **Forget** one, or **Forget every browser**. Signing out forgets the browser you're on.
 
 ## Lost your phone?
 

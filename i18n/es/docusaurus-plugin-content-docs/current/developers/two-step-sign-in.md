@@ -4,7 +4,7 @@ title: "Inicio de sesión en dos pasos"
 description: "Añade un código de seis dígitos de una app de autenticación después de iniciar sesión con Google en AChat. Cómo configurarlo, los diez códigos de recuperación, recordar un navegador 30 días, perder el teléfono y lo que el equipo de AChat puede y no puede hacer por ti."
 keywords: [inicio de sesión en dos pasos de AChat, 2FA de AChat, app de autenticación, códigos de recuperación, recordar este navegador, perdí el teléfono AChat]
 last_update:
-  date: 2026-12-29
+  date: 2027-01-02
   author: Equipo de AChat
 ---
 
@@ -39,7 +39,7 @@ Después de Google, escribe el código que tu app muestra para AChat. Tras cinco
 
 Marca **Recordar este navegador durante 30 días** en un ordenador o teléfono que solo uses tú, y ese navegador se salta el código durante 30 días. Los 30 días no vuelven a empezar cuando regresas.
 
-Un navegador recordado sigue pidiendo el código antes de mostrar, crear o sustituir una [clave de acceso](./access-keys.md) o un secreto de webhook, y antes de cada pantalla de admin. **Cuenta › Seguridad › Navegadores que se saltan el código** muestra cada uno con su fecha de fin; puedes **Olvidar** uno u **Olvidar todos los navegadores**. Cerrar sesión olvida el navegador en el que estás.
+Un navegador recordado sigue pidiendo el código antes de mostrar, crear o sustituir una [clave de acceso](./access-keys.md) o un secreto de webhook. **Cuenta › Seguridad › Navegadores que se saltan el código** muestra cada uno con su fecha de fin; puedes **Olvidar** uno u **Olvidar todos los navegadores**. Cerrar sesión olvida el navegador en el que estás.
 
 ## ¿Perdiste el teléfono?
 

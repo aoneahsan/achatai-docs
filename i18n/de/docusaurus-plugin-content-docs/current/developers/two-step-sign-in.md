@@ -4,7 +4,7 @@ title: "Anmeldung in zwei Schritten"
 description: "Füge nach der Google-Anmeldung bei AChat einen sechsstelligen Code aus einer Authenticator-App hinzu. Einrichtung, die zehn Wiederherstellungscodes, einen Browser 30 Tage merken, Handy verloren und was das AChat-Team für dich tun kann und was nicht."
 keywords: [AChat Anmeldung in zwei Schritten, AChat 2FA, Authenticator-App, Wiederherstellungscodes, diesen Browser merken, Handy verloren AChat]
 last_update:
-  date: 2026-12-29
+  date: 2027-01-02
   author: AChat-Team
 ---
 
@@ -39,7 +39,7 @@ Gib nach Google den Code ein, den deine App für AChat zeigt. Nach fünf falsche
 
 Setz auf einem Computer oder Handy, das nur dir gehört, das Häkchen bei **Diesen Browser 30 Tage lang merken**, dann überspringt dieser Browser den Code 30 Tage lang. Die 30 Tage beginnen nicht neu, wenn du wiederkommst.
 
-Ein gemerkter Browser fragt trotzdem nach dem Code, bevor er einen [Zugangsschlüssel](./access-keys.md) oder ein Webhook-Geheimnis anzeigt, erstellt oder ersetzt, und vor jedem Admin-Bildschirm. **Konto › Sicherheit › Browser, die den Code überspringen** listet jeden mit seinem Enddatum; **Vergessen** einen davon oder **Alle Browser vergessen**. Abmelden vergisst den Browser, in dem du gerade bist.
+Ein gemerkter Browser fragt trotzdem nach dem Code, bevor er einen [Zugangsschlüssel](./access-keys.md) oder ein Webhook-Geheimnis anzeigt, erstellt oder ersetzt. **Konto › Sicherheit › Browser, die den Code überspringen** listet jeden mit seinem Enddatum; **Vergessen** einen davon oder **Alle Browser vergessen**. Abmelden vergisst den Browser, in dem du gerade bist.
 
 ## Handy verloren?
 
